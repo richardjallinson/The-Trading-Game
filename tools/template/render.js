@@ -1,0 +1,207 @@
+(async () => {
+  // Numbers built into the page, replaced by data/game.json when the page is served from GitHub Pages.
+  let D = JSON.parse(document.getElementById('tg-data').textContent);
+  try {
+    const res = await fetch('data/game.json?t=' + Date.now(), {cache: 'no-store'});
+    if (res.ok) { const fresh = await res.json(); if (fresh && Array.isArray(fresh.standings)) D = fresh; }
+  } catch (e) { /* offline or not on GitHub Pages: keep the built-in numbers */ }
+  const $ = (id) => document.getElementById(id);
+  const known = {'Jerry (ChatGPT)': '#FF9F43', 'Claude (AI)': '#6EA8FF'};
+  const palette = ['#7ED957', '#C38BFF', '#2FD4B0', '#FF5FA8', '#3EE0E0', '#B7E34A', '#E5875A', '#F5C542'];
+  const color = (name, kind) => {
+    if (kind === 'Benchmark') return '#B3B9C2';
+    if (known[name]) return known[name];
+    let s = 0; for (const ch of String(name)) s += ch.codePointAt(0);
+    return palette[s % palette.length];
+  };
+  const num = (x) => x != null && x !== '' && !isNaN(+x);
+  const fix = (x, d) => Math.abs(+x).toLocaleString('en-US', {minimumFractionDigits: d, maximumFractionDigits: d});
+  const money = (x) => !num(x) ? '—' : (+x < 0 ? '−$' : '$') + fix(x, 2);
+  const pct = (x) => !num(x) ? '—' : (+x > 0 ? '+' : +x < 0 ? '−' : '') + fix(x * 100, 2) + '%';
+  const pts = (x) => !num(x) ? '—' : (+x > 0 ? '+' : +x < 0 ? '−' : '') + fix(x * 100, 2) + ' pts';
+  const level = (x) => !num(x) ? '—' : fix(x, 2);
+  const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const when = (s, dateOnly) => {
+    if (!s) return '—';
+    const m = String(s).match(/^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?/);
+    if (!m) return String(s);
+    let t = months[+m[2] - 1] + ' ' + (+m[3]);
+    if (m[4] && !dateOnly) { let h = +m[4]; const ap = h >= 12 ? 'PM' : 'AM'; h = h % 12 || 12; t += ', ' + h + ':' + m[5] + ' ' + ap; }
+    return t;
+  };
+  const tone = (x) => !num(x) ? 'tg-flat' : +x > 0 ? 'tg-up' : +x < 0 ? 'tg-down' : 'tg-flat';
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const dotFor = (name, kind) => { const d = el('span', 'tg-dot'); d.style.background = color(name, kind); return d; };
+  const days = ['2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18', '2026-12-21', '2026-12-22', '2026-12-23', '2026-12-24'];
+
+  // Poster toggle
+  document.querySelectorAll('.tg-banner').forEach((btn) => btn.addEventListener('click', () => {
+    const full = document.getElementById('tg-full'); if (!full) return;
+    full.hidden = !full.hidden; btn.setAttribute('aria-expanded', full.hidden ? 'false' : 'true');
+  }));
+  document.querySelectorAll('#tg-full').forEach((img) => img.addEventListener('click', () => { img.hidden = true; document.querySelectorAll('.tg-banner').forEach((btn) => btn.setAttribute('aria-expanded', 'false')); }));
+
+  // Day counter
+  const t = new Intl.DateTimeFormat('en-CA', {timeZone: 'America/Toronto', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date());
+  const n = days.filter((d) => d <= t).length;
+  $('tg-day').textContent = n === 0 ? 'Starts Dec 11' : t > days[days.length - 1] ? 'Round finished' : days.includes(t) ? 'Trading day ' + n + ' of 10' : 'After day ' + n + ' of 10';
+  if (D.updated) $('tg-updated').textContent = 'Numbers last refreshed ' + when(D.updated) + ' ET';
+
+  const rows = D.standings || [];
+  const b = D.benchmark || null;
+
+  // Lede
+  if (rows.length) {
+    const top = rows[0];
+    const tied = rows.filter((r) => r['Total value'] === top['Total value']);
+    const lead = $('tg-lead');
+    if (tied.length > 1) lead.append(document.createTextNode(tied.length === rows.length ? 'Everyone is even at ' : tied.map((r) => r.Player).join(' and ') + ' are tied at '));
+    else { const who = el('b', null, top.Player); who.style.color = color(top.Player); lead.append(who, document.createTextNode(' leads with ')); }
+    lead.append(el('b', null, money(top['Total value'])), document.createTextNode(' ('), el('span', tone(top.Return), pct(top.Return)), document.createTextNode(').'));
+    lead.firstChild && lead.firstChild.nodeValue === '—' && lead.removeChild(lead.firstChild);
+  }
+  if (b) { $('tg-tsx').textContent = pct(b.Return); $('tg-tsx').className = tone(b.Return); }
+
+  // Cards
+  const cards = $('tg-cards');
+  rows.forEach((r, i) => {
+    const c = el('article', 'tg-player' + (i === 0 && rows.length > 1 && r['Total value'] !== rows[1]['Total value'] ? ' is-lead' : ''));
+    c.append(el('span', 'tg-rank', '#' + r.Rank));
+    const nm = el('div', 'tg-name'); nm.append(dotFor(r.Player), el('span', null, r.Player)); c.append(nm);
+    c.append(el('div', 'tg-big tg-serif', money(r['Total value'])));
+    const r1 = el('div', 'tg-row'); const vs = el('span'); vs.append(el('b', tone(r['Vs TSX']), pts(r['Vs TSX'])), document.createTextNode(' vs TSX'));
+    r1.append(el('b', tone(r.Return), pct(r.Return)), vs); c.append(r1);
+    const r2 = el('div', 'tg-row'); r2.style.marginTop = '6px';
+    const cash = el('span'); cash.append(document.createTextNode('Cash '), el('b', null, money(r.Cash)));
+    const sh = el('span'); sh.append(document.createTextNode('Stocks '), el('b', null, money(r['Shares value'])));
+    r2.append(cash, sh); c.append(r2);
+    cards.append(c);
+  });
+  if (b) {
+    const c = el('article', 'tg-player is-bench');
+    const nm = el('div', 'tg-name'); nm.append(dotFor('TSX', 'Benchmark'), el('span', null, 'TSX index (benchmark)')); c.append(nm);
+    c.append(el('div', 'tg-big tg-serif', level(b.Latest)));
+    const r1 = el('div', 'tg-row'); r1.append(el('b', tone(b.Return), pct(b.Return)), el('span', null, 'from ' + level(b.Start))); c.append(r1);
+    const r2 = el('div', 'tg-row'); r2.style.marginTop = '6px'; r2.append(document.createTextNode('As of ' + when(b['As of (ET)']) + ' ET')); c.append(r2);
+    cards.append(c);
+  }
+
+  // Legend + chart
+  const race = D.race || [];
+  const series = []; race.forEach((d) => { if (!series.find((s) => s.name === d.Series)) series.push({name: d.Series, kind: d.Kind}); });
+  series.forEach((s) => {
+    const sp = el('span'); const sw = el('i', 'tg-swatch' + (s.kind === 'Benchmark' ? ' is-dash' : '')); sw.style.borderTopColor = color(s.name, s.kind);
+    sp.append(sw, el('span', null, s.kind === 'Benchmark' ? 'TSX' : s.name)); $('tg-legend').append(sp);
+  });
+  const NS = 'http://www.w3.org/2000/svg';
+  const sv = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
+  const drawChart = () => {
+    const box = $('tg-chart'); box.replaceChildren();
+    if (!race.length) { box.append(el('p', 'tg-empty', 'No values yet.')); return; }
+    const dates = [...new Set(race.map((d) => d.Date))].sort();
+    const W = Math.max(280, box.clientWidth || 340), H = 250, m = {t: 12, r: 14, b: 28, l: 54};
+    const pad0 = dates.length > 1 ? 0.15 : 0.5;
+    const span = W - m.l - m.r, stepW = dates.length > 1 ? span / (dates.length - 1 + 2 * pad0) : 0;
+    const x = (d) => dates.length > 1 ? m.l + stepW * (pad0 + dates.indexOf(d)) : m.l + span / 2;
+    let lo = Math.min(0, ...race.map((d) => d.Return)), hi = Math.max(0, ...race.map((d) => d.Return));
+    const pad = Math.max((hi - lo) * 0.15, 0.005); lo -= pad; hi += pad;
+    const raw = (hi - lo) / 5, mag = Math.pow(10, Math.floor(Math.log10(raw))), step = [1, 2, 2.5, 5, 10].map((k) => k * mag).find((k) => k >= raw);
+    lo = Math.floor(lo / step) * step; hi = Math.ceil(hi / step) * step;
+    const y = (v) => m.t + (hi - v) / (hi - lo) * (H - m.t - m.b);
+    const svg = sv('svg', {viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: 'img', 'aria-label': "Line chart of each player's return since Dec 10, compared with the TSX"});
+    for (let v = lo; v <= hi + step / 2; v += step) {
+      const vv = Math.abs(v) < step / 1000 ? 0 : v;
+      sv('line', {x1: m.l, x2: W - m.r, y1: y(vv), y2: y(vv), stroke: vv === 0 ? '#8A6F33' : '#2B3D5E', 'stroke-width': vv === 0 ? 1.5 : 1}, svg);
+      const tx = sv('text', {x: m.l - 8, y: y(vv), dy: '0.32em', 'text-anchor': 'end'}, svg); tx.textContent = pct(vv).replace(/\.?0+%$/, '%');
+    }
+    const every = Math.max(1, Math.ceil(dates.length * 46 / span));
+    dates.forEach((d, i) => {
+      if (i % every && i !== dates.length - 1) return;
+      const tx = sv('text', {x: x(d), y: H - 8, 'text-anchor': 'middle'}, svg); tx.textContent = d === '2026-12-10' ? 'Start' : when(d, true);
+    });
+    series.forEach((s) => {
+      const pts = race.filter((d) => d.Series === s.name).sort((a, c) => (a.Date < c.Date ? -1 : 1));
+      const c = color(s.name, s.kind);
+      sv('path', {d: pts.map((p, i) => (i ? 'L' : 'M') + x(p.Date) + ',' + y(p.Return)).join(''), fill: 'none', stroke: c, 'stroke-width': s.kind === 'Benchmark' ? 2 : 2.5, 'stroke-dasharray': s.kind === 'Benchmark' ? '5 4' : 'none'}, svg);
+      pts.forEach((p) => sv('circle', {cx: x(p.Date), cy: y(p.Return), r: 3.5, fill: p.Point === 'Latest' ? '#07101F' : c, stroke: c, 'stroke-width': 2}, svg));
+    });
+    const rule = sv('line', {y1: m.t, y2: H - m.b, stroke: '#C9A24A', 'stroke-width': 1, opacity: 0}, svg);
+    const wrap = el('div'); wrap.style.position = 'relative';
+    const tip = el('div', 'tg-tip'); tip.hidden = true;
+    const showAt = (clientX) => {
+      const rect = wrap.getBoundingClientRect(); const scale = W / (rect.width || W);
+      const xv = (clientX - rect.left) * scale;
+      let best = dates[0]; dates.forEach((d) => { if (Math.abs(x(d) - xv) < Math.abs(x(best) - xv)) best = d; });
+      rule.setAttribute('x1', x(best)); rule.setAttribute('x2', x(best)); rule.setAttribute('opacity', 1);
+      const at = race.filter((d) => d.Date === best); const latest = at.some((d) => d.Point === 'Latest');
+      tip.replaceChildren(el('b', null, best === '2026-12-10' ? 'Start (Dec 10 close)' : when(best, true) + (latest ? ' · latest prices' : ' close')), ...series.map((s) => {
+        const d = at.find((a) => a.Series === s.name); const row = el('div');
+        const nm = el('span', null, s.kind === 'Benchmark' ? 'TSX' : s.name); nm.style.color = color(s.name, s.kind);
+        row.append(nm, el('span', d ? tone(d.Return) : 'tg-flat', d ? pct(d.Return) : '—')); return row;
+      }));
+      tip.hidden = false;
+      const left = x(best) / scale, tw = tip.offsetWidth || 160, ww = rect.width;
+      tip.style.left = Math.max(0, Math.min(ww - tw, left + 12 > ww - tw ? left - tw - 12 : left + 12)) + 'px'; tip.style.top = '4px';
+    };
+    const hit = sv('rect', {x: m.l, y: m.t, width: span, height: H - m.t - m.b, fill: 'transparent'}, svg);
+    hit.style.cursor = 'crosshair';
+    hit.addEventListener('pointermove', (e) => showAt(e.clientX));
+    hit.addEventListener('click', (e) => showAt(e.clientX));
+    hit.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') { tip.hidden = true; rule.setAttribute('opacity', 0); } });
+    wrap.append(svg, tip); box.append(wrap);
+  };
+  let lastW = 0;
+  const redraw = () => { const w = $('tg-chart').clientWidth; if (w && w !== lastW) { lastW = w; drawChart(); } };
+
+  // Holdings
+  const pos = D.positions || [];
+  rows.forEach((p) => {
+    const card = el('div', 'tg-card');
+    const head = el('div', 'tg-block-head'); const nm = el('div', 'tg-name'); nm.append(dotFor(p.Player), el('span', null, p.Player));
+    const cash = el('div', 'tg-row'); cash.append(document.createTextNode('Cash '), el('b', null, money(p.Cash)));
+    head.append(nm, cash); card.append(head);
+    const mine = pos.filter((r) => r.Player === p.Player);
+    if (!mine.length) { card.append(el('p', 'tg-empty', 'No stocks yet. All cash.')); $('tg-positions').append(card); return; }
+    const wrapT = el('div', 'tg-table-wrap'); const tb = el('table', 'tg-table');
+    const hr = el('tr'); ['Stock', 'Shares', 'Price', 'Value'].forEach((h) => hr.append(el('th', null, h)));
+    const thead = el('thead'); thead.append(hr); tb.append(thead); const body = el('tbody');
+    mine.forEach((r) => {
+      const tr = el('tr'); const c1 = el('td'); c1.append(el('b', null, r.Ticker), el('span', 'tg-small', r.Name || ''));
+      const c3 = el('td', null, money(r.Price)); if (r['Quote time']) c3.append(el('span', 'tg-small', when(r['Quote time'])));
+      tr.append(c1, el('td', null, String(r.Shares)), c3, el('td', null, money(r.Value))); body.append(tr);
+    });
+    tb.append(body); wrapT.append(tb); card.append(wrapT); $('tg-positions').append(card);
+  });
+
+  // Trades
+  const trades = (D.trades || []).map((r, i) => ({r, i})).filter(({r}) => r.Player && r.Action);
+  trades.sort((a, c) => { const ta = String(a.r['Decision time (ET)'] || ''), tc = String(c.r['Decision time (ET)'] || ''); return ta === tc ? c.i - a.i : (ta < tc ? 1 : -1); });
+  if (!trades.length) $('tg-trades').append(el('li', 'tg-empty', 'No trades yet.'));
+  trades.forEach(({r}) => {
+    const li = el('li', 'tg-trade'); const act = String(r.Action); const top = el('div', 'tg-trade-top');
+    top.append(el('span', 'tg-badge ' + (act === 'Sell' ? 'sell' : act === 'Dividend' ? 'div' : 'buy'), act));
+    if (act !== 'Dividend') top.append(el('b', null, String(r.Shares ?? '')), el('b', null, r.Ticker || ''), document.createTextNode('at'), el('b', null, money(r['Price (C$)'])), document.createTextNode('='));
+    else top.append(el('b', null, r.Ticker || ''));
+    top.append(el('b', null, money(r['Total (C$)']))); li.append(top);
+    const meta = el('div', 'tg-meta'); const who = el('span'); const d = dotFor(r.Player); d.style.display = 'inline-block'; d.style.marginRight = '6px';
+    who.append(d, el('span', null, r.Player));
+    const dt = String(r['Decision time (ET)'] || '');
+    meta.append(who, el('span', null, r['Company or ETF'] || ''), el('span', null, when(dt) + (dt.includes('T') ? ' ET' : '')), el('span', null, 'cash left ' + money(r['Cash left (C$)'])));
+    li.append(meta);
+    if (r.Notes) li.append(el('div', 'tg-why', r.Notes));
+    if (r['Quote time and source']) li.append(el('div', 'tg-src', 'Quote: ' + r['Quote time and source']));
+    $('tg-trades').append(li);
+  });
+
+  // Tabs
+  const show = (id) => {
+    document.querySelectorAll('.tg-panel').forEach((s) => { s.hidden = s.id !== id; });
+    document.querySelectorAll('.tg-tab').forEach((b2) => { const on = b2.getAttribute('aria-controls') === id; b2.classList.toggle('is-on', on); b2.setAttribute('aria-selected', on ? 'true' : 'false'); });
+    if (id === 'scoreboard') { lastW = 0; requestAnimationFrame(redraw); }
+  };
+  document.querySelectorAll('.tg-tab').forEach((b2) => b2.addEventListener('click', () => { show(b2.getAttribute('aria-controls')); history.replaceState(null, '', '#' + b2.getAttribute('aria-controls')); }));
+  const h = (location.hash || '').slice(1);
+  show(['scoreboard', 'holdings', 'trades', 'rules'].includes(h) ? h : 'scoreboard');
+  window.addEventListener('resize', redraw);
+  requestAnimationFrame(redraw);
+})();
