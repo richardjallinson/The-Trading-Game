@@ -11,6 +11,12 @@ struct TradesTab: View {
         return names
     }
 
+    private var waiting: [Standing] {
+        store.game.standings.filter { s in
+            !store.game.trades.contains { $0.player == s.player } && (filter == "All" || filter == s.player)
+        }
+    }
+
     private var shown: [Trade] {
         let all = store.game.tradesNewestFirst
         return filter == "All" ? all : all.filter { $0.player == filter }
@@ -28,13 +34,28 @@ struct TradesTab: View {
                     }
                 }
             }
-            if shown.isEmpty {
+            if shown.isEmpty && waiting.isEmpty {
                 Text("No trades yet.")
                     .foregroundColor(Theme.muted)
                     .card()
             }
             ForEach(shown) { t in
                 TradeRow(trade: t)
+            }
+            // A player with no trades still gets a line, so everyone shows up here.
+            ForEach(waiting) { s in
+                VStack(alignment: .leading, spacing: 6) {
+                    HStack(spacing: 6) {
+                        PlayerDot(name: s.player, size: 8)
+                        Text(s.player).foregroundColor(PlayerStyle.color(s.player))
+                    }
+                    .font(.caption)
+                    Text("No trades yet." + (s.note.lowercased().contains("join") ? " " + s.note + "." : ""))
+                        .font(.footnote)
+                        .foregroundColor(Theme.text)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                .card()
             }
         }
     }

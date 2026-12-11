@@ -20,7 +20,7 @@ struct ScoreboardTab: View {
             if let b = store.game.benchmark {
                 BenchmarkCard(benchmark: b)
             }
-            RaceCard(points: store.game.race)
+            RaceCard(points: store.game.race, players: store.game.standings.map(\.player))
         }
     }
 
@@ -172,6 +172,8 @@ struct BenchmarkCard: View {
 /// Gain or loss since the start for each player and the TSX, one point per close.
 struct RaceCard: View {
     let points: [RacePoint]
+    /// Everyone on the scoreboard, so a player who hasn't started yet is still in the legend.
+    var players: [String] = []
 
     private var sorted: [RacePoint] {
         points.sorted { $0.date == $1.date ? $0.series < $1.series : $0.date < $1.date }
@@ -182,7 +184,20 @@ struct RaceCard: View {
         for p in sorted where !seen.contains(p.series) { seen.append(p.series) }
         // Players first, the TSX last.
         let bench = Set(sorted.filter(\.isBenchmark).map(\.series))
-        return seen.filter { !bench.contains($0) } + seen.filter { bench.contains($0) }
+        let waiting = players.filter { !seen.contains($0) }
+        return seen.filter { !bench.contains($0) } + waiting + seen.filter { bench.contains($0) }
+    }
+
+    private func isWaiting(_ name: String) -> Bool {
+        !sorted.contains { $0.series == name }
+    }
+
+    /// Lines that sit on top of each other stay visible: earlier players are drawn wider, underneath.
+    private func width(_ name: String) -> CGFloat {
+        if isBench(name) { return 2 }
+        let drawn = seriesNames.filter { !isBench($0) && !isWaiting($0) }
+        let i = drawn.firstIndex(of: name) ?? 0
+        return 2.5 + 1.5 * CGFloat(drawn.count - 1 - i)
     }
 
     private func label(_ date: String) -> String {
@@ -215,7 +230,7 @@ struct RaceCard: View {
             ForEach(seriesNames, id: \.self) { name in
                 HStack(spacing: 6) {
                     PlayerDot(name: name, isBenchmark: isBench(name), size: 9)
-                    Text(isBench(name) ? "TSX" : name)
+                    Text(isBench(name) ? "TSX" : name + (isWaiting(name) ? " (starts Dec 14)" : ""))
                         .font(.caption)
                         .foregroundColor(Theme.cream)
                 }
@@ -224,7 +239,7 @@ struct RaceCard: View {
     }
 
     private var chart: some View {
-        let names = seriesNames
+        let names = seriesNames.filter { !isWaiting($0) }
         return Chart {
             RuleMark(y: .value("Even", 0.0))
                 .foregroundStyle(Theme.goldDark)
@@ -236,7 +251,7 @@ struct RaceCard: View {
                     series: .value("Player", p.series)
                 )
                 .foregroundStyle(by: .value("Player", p.series))
-                .lineStyle(StrokeStyle(lineWidth: p.isBenchmark ? 2 : 3, dash: p.isBenchmark ? [5, 4] : []))
+                .lineStyle(StrokeStyle(lineWidth: width(p.series), lineCap: .round, dash: p.isBenchmark ? [5, 4] : []))
                 PointMark(
                     x: .value("Day", label(p.date)),
                     y: .value("Return", p.returnPct)

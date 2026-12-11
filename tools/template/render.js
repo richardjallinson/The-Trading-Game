@@ -90,9 +90,15 @@
   // Legend + chart
   const race = D.race || [];
   const series = []; race.forEach((d) => { if (!series.find((s) => s.name === d.Series)) series.push({name: d.Series, kind: d.Kind}); });
+  // Every player is in the legend, even before their first point (e.g. a late joiner).
+  rows.forEach((p) => { if (!series.find((s) => s.name === p.Player)) series.push({name: p.Player, kind: 'Player', waiting: true, note: p.Note}); });
+  series.sort((a, c) => (a.kind === 'Benchmark') - (c.kind === 'Benchmark'));
+  const players = series.filter((s) => s.kind !== 'Benchmark' && !s.waiting);
+  // Lines that sit on top of each other stay visible: earlier players are drawn wider, underneath.
+  const widthOf = (s) => s.kind === 'Benchmark' ? 2 : 2.5 + 1.5 * (players.length - 1 - players.indexOf(s));
   series.forEach((s) => {
     const sp = el('span'); const sw = el('i', 'tg-swatch' + (s.kind === 'Benchmark' ? ' is-dash' : '')); sw.style.borderTopColor = color(s.name, s.kind);
-    sp.append(sw, el('span', null, s.kind === 'Benchmark' ? 'TSX' : s.name)); $('tg-legend').append(sp);
+    sp.append(sw, el('span', null, s.kind === 'Benchmark' ? 'TSX' : s.name + (s.waiting ? ' (starts Dec 14)' : ''))); $('tg-legend').append(sp);
   });
   const NS = 'http://www.w3.org/2000/svg';
   const sv = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
@@ -120,11 +126,11 @@
       if (i % every && i !== dates.length - 1) return;
       const tx = sv('text', {x: x(d), y: H - 8, 'text-anchor': 'middle'}, svg); tx.textContent = d === '2026-12-10' ? 'Start' : when(d, true);
     });
-    series.forEach((s) => {
+    series.filter((s) => !s.waiting).forEach((s) => {
       const pts = race.filter((d) => d.Series === s.name).sort((a, c) => (a.Date < c.Date ? -1 : 1));
-      const c = color(s.name, s.kind);
-      sv('path', {d: pts.map((p, i) => (i ? 'L' : 'M') + x(p.Date) + ',' + y(p.Return)).join(''), fill: 'none', stroke: c, 'stroke-width': s.kind === 'Benchmark' ? 2 : 2.5, 'stroke-dasharray': s.kind === 'Benchmark' ? '5 4' : 'none'}, svg);
-      pts.forEach((p) => sv('circle', {cx: x(p.Date), cy: y(p.Return), r: 3.5, fill: p.Point === 'Latest' ? '#07101F' : c, stroke: c, 'stroke-width': 2}, svg));
+      const c = color(s.name, s.kind); const w = widthOf(s);
+      sv('path', {d: pts.map((p, i) => (i ? 'L' : 'M') + x(p.Date) + ',' + y(p.Return)).join(''), fill: 'none', stroke: c, 'stroke-width': w, 'stroke-linecap': 'round', 'stroke-dasharray': s.kind === 'Benchmark' ? '5 4' : 'none'}, svg);
+      pts.forEach((p) => sv('circle', {cx: x(p.Date), cy: y(p.Return), r: 1.5 + w / 2 + 1, fill: p.Point === 'Latest' ? '#07101F' : c, stroke: c, 'stroke-width': 2}, svg));
     });
     const rule = sv('line', {y1: m.t, y2: H - m.b, stroke: '#C9A24A', 'stroke-width': 1, opacity: 0}, svg);
     const wrap = el('div'); wrap.style.position = 'relative';
@@ -138,7 +144,7 @@
       tip.replaceChildren(el('b', null, best === '2026-12-10' ? 'Start (Dec 10 close)' : when(best, true) + (latest ? ' · latest prices' : ' close')), ...series.map((s) => {
         const d = at.find((a) => a.Series === s.name); const row = el('div');
         const nm = el('span', null, s.kind === 'Benchmark' ? 'TSX' : s.name); nm.style.color = color(s.name, s.kind);
-        row.append(nm, el('span', d ? tone(d.Return) : 'tg-flat', d ? pct(d.Return) : '—')); return row;
+        row.append(nm, el('span', d ? tone(d.Return) : 'tg-flat', d ? pct(d.Return) : (s.waiting ? 'not started' : '—'))); return row;
       }));
       tip.hidden = false;
       const left = x(best) / scale, tw = tip.offsetWidth || 160, ww = rect.width;
@@ -162,7 +168,7 @@
     const cash = el('div', 'tg-row'); cash.append(document.createTextNode('Cash '), el('b', null, money(p.Cash)));
     head.append(nm, cash); card.append(head);
     const mine = pos.filter((r) => r.Player === p.Player);
-    if (!mine.length) { card.append(el('p', 'tg-empty', 'No stocks yet. All cash.')); $('tg-positions').append(card); return; }
+    if (!mine.length) { card.append(el('p', 'tg-empty', 'No stocks yet. All cash.' + (p.Note && /join/i.test(p.Note) ? ' ' + p.Note + '.' : ''))); $('tg-positions').append(card); return; }
     const wrapT = el('div', 'tg-table-wrap'); const tb = el('table', 'tg-table');
     const hr = el('tr'); ['Stock', 'Shares', 'Price', 'Value'].forEach((h) => hr.append(el('th', null, h)));
     const thead = el('thead'); thead.append(hr); tb.append(thead); const body = el('tbody');
@@ -178,6 +184,12 @@
   const trades = (D.trades || []).map((r, i) => ({r, i})).filter(({r}) => r.Player && r.Action);
   trades.sort((a, c) => { const ta = String(a.r['Decision time (ET)'] || ''), tc = String(c.r['Decision time (ET)'] || ''); return ta === tc ? c.i - a.i : (ta < tc ? 1 : -1); });
   if (!trades.length) $('tg-trades').append(el('li', 'tg-empty', 'No trades yet.'));
+  // A player with no trades still gets a line, so everyone shows up in every tab.
+  rows.filter((p) => !trades.some(({r}) => r.Player === p.Player)).forEach((p) => {
+    const li = el('li', 'tg-trade'); const who = el('div', 'tg-meta'); const sp = el('span'); const d = dotFor(p.Player); d.style.display = 'inline-block'; d.style.marginRight = '6px';
+    sp.append(d, el('span', null, p.Player)); who.append(sp); li.append(who);
+    li.append(el('div', 'tg-why', 'No trades yet.' + (p.Note && /join/i.test(p.Note) ? ' ' + p.Note + '.' : ''))); $('tg-trades').append(li);
+  });
   trades.forEach(({r}) => {
     const li = el('li', 'tg-trade'); const act = String(r.Action); const top = el('div', 'tg-trade-top');
     top.append(el('span', 'tg-badge ' + (act === 'Sell' ? 'sell' : act === 'Dividend' ? 'div' : 'buy'), act));
