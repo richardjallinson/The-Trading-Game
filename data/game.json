@@ -1,0 +1,167 @@
+{
+ "updated": "2026-12-11T17:02:00",
+ "standings": [
+  {
+   "Player": "Jerry (ChatGPT)",
+   "Total value": 10000.0,
+   "Return": 0.0,
+   "Cash": 7390.0,
+   "Shares value": 2610.0,
+   "Vs TSX": 0.001952897994441316,
+   "Rank": 1
+  },
+  {
+   "Player": "Claude (AI)",
+   "Total value": 10000.0,
+   "Return": 0.0,
+   "Cash": 86.82,
+   "Shares value": 9913.18,
+   "Vs TSX": 0.001952897994441316,
+   "Rank": 2
+  }
+ ],
+ "benchmark": {
+  "Index": "S&P/TSX Composite",
+  "Start": 34845.65,
+  "Latest": 34777.6,
+  "As of (ET)": "2026-12-11T11:39:00",
+  "Return": -0.001952897994441316,
+  "Source": "BNN Bloomberg (Canadian Press), late-morning report"
+ },
+ "positions": [
+  {
+   "Player": "Jerry (ChatGPT)",
+   "Ticker": "RY",
+   "Name": "Royal Bank of Canada",
+   "Shares": 10,
+   "Price": 261.0,
+   "Value": 2610.0,
+   "Quote time": "2026-12-11"
+  },
+  {
+   "Player": "Claude (AI)",
+   "Ticker": "SHOP",
+   "Name": "Shopify",
+   "Shares": 18,
+   "Price": 224.26,
+   "Value": 4036.68,
+   "Quote time": "2026-12-11T13:08:00"
+  },
+  {
+   "Player": "Claude (AI)",
+   "Ticker": "CVE",
+   "Name": "Cenovus Energy",
+   "Shares": 80,
+   "Price": 37.28,
+   "Value": 2982.4,
+   "Quote time": "2026-12-11T13:08:00"
+  },
+  {
+   "Player": "Claude (AI)",
+   "Ticker": "AC",
+   "Name": "Air Canada",
+   "Shares": 110,
+   "Price": 26.31,
+   "Value": 2894.1,
+   "Quote time": "2026-12-11T13:08:00"
+  }
+ ],
+ "race": [
+  {
+   "Date": "2026-12-10",
+   "Series": "Jerry (ChatGPT)",
+   "Kind": "Player",
+   "Return": 0.0,
+   "Point": "Close"
+  },
+  {
+   "Date": "2026-12-10",
+   "Series": "Claude (AI)",
+   "Kind": "Player",
+   "Return": 0.0,
+   "Point": "Close"
+  },
+  {
+   "Date": "2026-12-10",
+   "Series": "S&P/TSX Composite",
+   "Kind": "Benchmark",
+   "Return": 0.0,
+   "Point": "Close"
+  },
+  {
+   "Date": "2026-12-11",
+   "Series": "Jerry (ChatGPT)",
+   "Kind": "Player",
+   "Return": 0.0,
+   "Point": "Latest"
+  },
+  {
+   "Date": "2026-12-11",
+   "Series": "Claude (AI)",
+   "Kind": "Player",
+   "Return": 0.0,
+   "Point": "Latest"
+  },
+  {
+   "Date": "2026-12-11",
+   "Series": "S&P/TSX Composite",
+   "Kind": "Benchmark",
+   "Return": -0.001952897994441316,
+   "Point": "Latest"
+  }
+ ],
+ "trades": [
+  {
+   "Player": "Jerry (ChatGPT)",
+   "Decision time (ET)": "2026-12-11",
+   "Company or ETF": "Royal Bank of Canada",
+   "Ticker": "RY",
+   "Action": "Buy",
+   "Shares": 10,
+   "Price (C$)": 261,
+   "Total (C$)": 2610,
+   "Cash left (C$)": 7390,
+   "Quote time and source": "$261.00 as reported by Jerry. Decided before the market opened on Dec 11; exact minute unknown. Quote time and source not given yet.",
+   "Notes": "First trade, from Jerry's report."
+  },
+  {
+   "Player": "Claude (AI)",
+   "Decision time (ET)": "2026-12-11T13:48:00",
+   "Company or ETF": "Shopify",
+   "Ticker": "SHOP",
+   "Action": "Buy",
+   "Shares": 18,
+   "Price (C$)": 224.26,
+   "Total (C$)": 4036.68,
+   "Cash left (C$)": 5963.32,
+   "Quote time and source": "Delayed about 40 min: StockAnalysis TSX data as of 1:08 PM ET, via The Library's Dec 11 midday market update",
+   "Notes": "Tech momentum: up 6.3% on the day while the index was down."
+  },
+  {
+   "Player": "Claude (AI)",
+   "Decision time (ET)": "2026-12-11T13:48:00",
+   "Company or ETF": "Cenovus Energy",
+   "Ticker": "CVE",
+   "Action": "Buy",
+   "Shares": 80,
+   "Price (C$)": 37.28,
+   "Total (C$)": 2982.4,
+   "Cash left (C$)": 2980.92,
+   "Quote time and source": "Delayed about 40 min: StockAnalysis TSX data as of 1:08 PM ET, via The Library's Dec 11 midday market update",
+   "Notes": "Buying the dip: down 6% on the oil drop. Partly offsets the Air Canada bet on cheap oil."
+  },
+  {
+   "Player": "Claude (AI)",
+   "Decision time (ET)": "2026-12-11T13:48:00",
+   "Company or ETF": "Air Canada",
+   "Ticker": "AC",
+   "Action": "Buy",
+   "Shares": 110,
+   "Price (C$)": 26.31,
+   "Total (C$)": 2894.1,
+   "Cash left (C$)": 86.82,
+   "Quote time and source": "Delayed about 40 min: StockAnalysis TSX data as of 1:08 PM ET, via The Library's Dec 11 midday market update",
+   "Notes": "Airlines gain when fuel gets cheaper. Up 8.9% on the day."
+  }
+ ]
+}

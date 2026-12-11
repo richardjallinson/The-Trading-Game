@@ -1,0 +1,97 @@
+import SwiftUI
+
+/// Every trade, newest first, with the quote it used.
+struct TradesTab: View {
+    @EnvironmentObject var store: DataStore
+    @State private var filter = "All"
+
+    private var players: [String] {
+        var names: [String] = []
+        for t in store.game.trades where !names.contains(t.player) { names.append(t.player) }
+        return names
+    }
+
+    private var shown: [Trade] {
+        let all = store.game.tradesNewestFirst
+        return filter == "All" ? all : all.filter { $0.player == filter }
+    }
+
+    var body: some View {
+        GamePage {
+            SectionTitle("Trade log")
+            Note("Every trade, newest first, logged when it was decided, with the quote it used.")
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 8) {
+                    Chip(title: "All", selected: filter == "All") { filter = "All" }
+                    ForEach(players, id: \.self) { name in
+                        Chip(title: name, selected: filter == name) { filter = name }
+                    }
+                }
+            }
+            if shown.isEmpty {
+                Text("No trades yet.")
+                    .foregroundColor(Theme.muted)
+                    .card()
+            }
+            ForEach(shown) { t in
+                TradeRow(trade: t)
+            }
+        }
+    }
+}
+
+struct TradeRow: View {
+    let trade: Trade
+
+    private var isSell: Bool { trade.action.lowercased() == "sell" }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack(alignment: .firstTextBaseline) {
+                Tag(text: trade.action.uppercased(), color: isSell ? Theme.red : Theme.green)
+                Text(headline)
+                    .font(.headline)
+                    .foregroundColor(Theme.cream)
+                Spacer(minLength: 6)
+                Text(Fmt.money(trade.total))
+                    .font(.headline)
+                    .foregroundColor(Theme.text)
+            }
+            HStack(spacing: 6) {
+                PlayerDot(name: trade.player, size: 8)
+                Text(trade.player)
+                    .foregroundColor(PlayerStyle.color(trade.player))
+                Text("·").foregroundColor(Theme.muted)
+                Text(time)
+                    .foregroundColor(Theme.muted)
+            }
+            .font(.caption)
+            Text(trade.company + " · cash left " + Fmt.money(trade.cashLeft))
+                .font(.caption)
+                .foregroundColor(Theme.muted)
+            if !trade.notes.isEmpty {
+                Text(trade.notes)
+                    .font(.footnote)
+                    .foregroundColor(Theme.text)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            if !trade.quote.isEmpty {
+                Text("Quote: " + trade.quote)
+                    .font(.caption)
+                    .foregroundColor(Theme.muted)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+        .card()
+        .accessibilityElement(children: .combine)
+    }
+
+    private var headline: String {
+        if trade.action.lowercased() == "dividend" { return trade.ticker }
+        return Fmt.shares(trade.shares) + " " + trade.ticker + " @ " + Fmt.money(trade.price)
+    }
+
+    private var time: String {
+        Fmt.when(trade.decisionTime) + (trade.decisionTime.contains("T") ? " ET" : "")
+    }
+}

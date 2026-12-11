@@ -1,0 +1,98 @@
+import SwiftUI
+import Combine
+import UIKit
+
+/// On iPhone, a solid navy band behind the tab bar so content doesn't show through it.
+/// (Same as Prophecy Scanner.)
+struct TabBarBacking: ViewModifier {
+    func body(content: Content) -> some View {
+        if UIDevice.current.userInterfaceIdiom == .phone {
+            content.overlay {
+                GeometryReader { geo in
+                    let inset = geo.safeAreaInsets.bottom
+                    VStack(spacing: 0) {
+                        Spacer(minLength: 0)
+                        LinearGradient(colors: [Theme.bg.opacity(0), Theme.bg], startPoint: .top, endPoint: .bottom)
+                            .frame(height: 14)
+                        Theme.bg
+                            .frame(height: inset)
+                    }
+                    .frame(width: geo.size.width, height: geo.size.height + inset, alignment: .bottom)
+                }
+                .allowsHitTesting(false)
+                .accessibilityHidden(true)
+            }
+        } else {
+            content
+        }
+    }
+}
+
+/// The four tabs. Loads the scores when the app opens, when it comes back to the front,
+/// and every five minutes while it's open.
+struct RootView: View {
+    @EnvironmentObject var store: DataStore
+    @Environment(\.scenePhase) private var scenePhase
+    @State private var selection = "scoreboard"
+
+    private let timer = Timer.publish(every: 300, on: .main, in: .common).autoconnect()
+
+    var body: some View {
+        TabView(selection: $selection) {
+            ScoreboardTab()
+                .modifier(TabBarBacking())
+                .tabItem { Label("Scoreboard", systemImage: "trophy") }
+                .tag("scoreboard")
+            HoldingsTab()
+                .modifier(TabBarBacking())
+                .tabItem { Label("Holdings", systemImage: "briefcase") }
+                .tag("holdings")
+            TradesTab()
+                .modifier(TabBarBacking())
+                .tabItem { Label("Trades", systemImage: "list.bullet.rectangle") }
+                .tag("trades")
+            RulesTab()
+                .modifier(TabBarBacking())
+                .tabItem { Label("Rules", systemImage: "book") }
+                .tag("rules")
+        }
+        .task { await store.refreshIfStale() }
+        .onChange(of: scenePhase) { phase in
+            if phase == .active { Task { await store.refreshIfStale() } }
+        }
+        .onReceive(timer) { _ in
+            if scenePhase == .active { Task { await store.refresh() } }
+        }
+    }
+}
+
+/// Navy scrolling page used by every tab, with pull to refresh.
+struct GamePage<Content: View>: View {
+    @EnvironmentObject var store: DataStore
+    let content: Content
+
+    init(@ViewBuilder content: () -> Content) {
+        self.content = content()
+    }
+
+    var body: some View {
+        ZStack {
+            ScreenBackground()
+            ScrollView {
+                VStack(alignment: .leading, spacing: 14) {
+                    content
+                    if let err = store.lastError {
+                        Text(err)
+                            .font(.footnote)
+                            .foregroundColor(Theme.amber)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                    }
+                }
+                .padding(.horizontal, 16)
+                .padding(.vertical, 12)
+                .readable()
+            }
+            .refreshable { await store.refresh() }
+        }
+    }
+}
