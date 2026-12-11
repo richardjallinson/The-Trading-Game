@@ -19,7 +19,8 @@ struct HoldingsTab: View {
                 HoldingsCard(
                     player: name,
                     positions: store.game.positions.filter { $0.player == name },
-                    cash: store.game.standings.first { $0.player == name }?.cash
+                    cash: store.game.standings.first { $0.player == name }?.cash,
+                    note: store.game.standings.first { $0.player == name }?.note ?? ""
                 )
             }
         }
@@ -30,6 +31,7 @@ struct HoldingsCard: View {
     let player: String
     let positions: [Position]
     let cash: Double?
+    var note: String = ""
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
@@ -40,7 +42,7 @@ struct HoldingsCard: View {
                     .foregroundColor(Theme.gold)
             }
             if positions.isEmpty {
-                Text("No shares yet.")
+                Text("No shares yet. All cash." + (note.lowercased().contains("join") ? " " + note + "." : ""))
                     .font(.subheadline)
                     .foregroundColor(Theme.muted)
             }
