@@ -75,6 +75,7 @@
     const cash = el('span'); cash.append(document.createTextNode('Cash '), el('b', null, money(r.Cash)));
     const sh = el('span'); sh.append(document.createTextNode('Stocks '), el('b', null, money(r['Shares value'])));
     r2.append(cash, sh); c.append(r2);
+    if (r.Note) { const nt = el('div', 'tg-row', r.Note); nt.style.marginTop = '6px'; nt.style.color = 'var(--gold-trim)'; nt.style.fontSize = '13px'; c.append(nt); }
     cards.append(c);
   });
   if (b) {

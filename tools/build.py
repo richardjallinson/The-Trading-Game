@@ -71,7 +71,7 @@ def num(x):
 def collect(raw, updated=None):
     S = sheets_from(raw)
     sb = S.get('Scoreboard', [])
-    players = section(sb, lambda r: r[0] == 'Player' and r[1] == 'Start (C$)', ['Player', 'Start', 'Cash', 'Shares value', 'Total value', 'Return'])
+    players = section(sb, lambda r: r[0] == 'Player' and r[1] == 'Start (C$)', ['Player', 'Start', 'Cash', 'Shares value', 'Total value', 'Return', 'Note'])
     bench = section(sb, lambda r: r[0] == 'Index', ['Index', 'Start', 'Latest', 'As of (ET)', 'Return', 'Source'])
     holds = section(sb, lambda r: r[0] == 'Player' and r[1] == 'Ticker', ['Player', 'Ticker', 'Shares', 'Price', 'Value'])
     trades = table(S.get('Trades', []))
@@ -79,9 +79,24 @@ def collect(raw, updated=None):
     hist = table(S.get('Daily values', []))
     b = bench[0] if bench else None
     tsx = num(b['Return']) if b else None
+    bname0 = b['Index'] if b else 'S&P/TSX Composite'
+    # TSX return at each close, to compare a late joiner from the day they started.
+    tsx_at = {str(r['Date'])[:10]: num(r.get('Return')) for r in hist if r.get('Player') == bname0 and r.get('Date')}
+    first_day = {}
+    for r in hist:
+        if r.get('Player') and r.get('Date') and r.get('Player') != bname0:
+            d = str(r['Date'])[:10]
+            first_day[r['Player']] = min(first_day.get(r['Player'], d), d)
+    def vs_tsx(player, ret):
+        if tsx is None or ret is None: return None
+        d0 = first_day.get(player)
+        if d0 is None: return None
+        base = tsx_at.get(d0)
+        if base is None: return None
+        return ret - ((1 + tsx) / (1 + base) - 1)
     standings = sorted(({'Player': p['Player'], 'Total value': num(p['Total value']), 'Return': num(p['Return']),
                          'Cash': num(p['Cash']), 'Shares value': num(p['Shares value']),
-                         'Vs TSX': (num(p['Return']) - tsx) if tsx is not None and num(p['Return']) is not None else None}
+                         'Vs TSX': vs_tsx(p['Player'], num(p['Return'])), 'Note': p.get('Note')}
                         for p in players if p['Player']), key=lambda r: -(r['Total value'] if r['Total value'] is not None else -1e18))
     for i, r in enumerate(standings): r['Rank'] = i + 1
     positions = []
