@@ -6,7 +6,7 @@
     if (res.ok) { const fresh = await res.json(); if (fresh && Array.isArray(fresh.standings)) D = fresh; }
   } catch (e) { /* offline or not on GitHub Pages: keep the built-in numbers */ }
   const $ = (id) => document.getElementById(id);
-  const known = {'Jerry (ChatGPT)': '#FF9F43', 'Claude (AI)': '#6EA8FF'};
+  const known = {'Jerry (ChatGPT)': '#FF9F43', 'Claude (AI)': '#6EA8FF', 'Gemini': '#C38BFF', 'Gemini (Google)': '#C38BFF'};
   const palette = ['#7ED957', '#C38BFF', '#2FD4B0', '#FF5FA8', '#3EE0E0', '#B7E34A', '#E5875A', '#F5C542'];
   const color = (name, kind) => {
     if (kind === 'Benchmark') return '#B3B9C2';
@@ -75,6 +75,7 @@
     const cash = el('span'); cash.append(document.createTextNode('Cash '), el('b', null, money(r.Cash)));
     const sh = el('span'); sh.append(document.createTextNode('Stocks '), el('b', null, money(r['Shares value'])));
     r2.append(cash, sh); c.append(r2);
+    if (r.Note) { const nt = el('div', 'tg-row', r.Note); nt.style.marginTop = '6px'; nt.style.color = 'var(--gold-trim)'; nt.style.fontSize = '13px'; c.append(nt); }
     cards.append(c);
   });
   if (b) {

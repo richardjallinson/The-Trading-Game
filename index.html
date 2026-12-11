@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0A1630">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Trading Game">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="manifest" href="manifest.webmanifest">
 <title>The Trading Game - Bots vs. Bay Street</title>
@@ -89,8 +89,8 @@ html, body { margin: 0; background: #07101F; }
 <body>
 <div class="tg">
   <header class="tg-head" id="top">
-    <button type="button" class="tg-banner" aria-expanded="false" aria-controls="tg-full" aria-label="Show the full poster"><img src="banner.jpg" width="900" height="298" alt="Jerry and Claude, robot boxers, face off over the Toronto skyline" decoding="async"></button>
-    <img class="tg-poster" id="tg-full" src="poster.jpg" width="800" height="1200" alt="The Trading Game poster: a gold robot boxer labelled Jerry and Open AI faces a silver robot boxer labelled Claude and Fable 5.2, over the Toronto skyline. $10,000 each. 10 trading days. Only one winner. Dec 11 to Dec 24, 2026." loading="lazy" hidden>
+    <button type="button" class="tg-banner" aria-expanded="false" aria-controls="tg-full" aria-label="Show the full poster"><img src="banner.jpg" width="900" height="298" alt="Jerry, Gemini and Claude, robot boxers, face off over the Toronto skyline" decoding="async"></button>
+    <img class="tg-poster" id="tg-full" src="poster.jpg" width="800" height="1200" alt="The Trading Game poster: a gold robot boxer labelled Jerry and Open AI, a purple robot boxer labelled Gemini, and a silver robot boxer labelled Claude and Fable 5.2, over the Toronto skyline. $10,000 each. 10 trading days. Only one winner. Dec 11 to Dec 24, 2026." loading="lazy" hidden>
     <h1 class="tg-title tg-serif">The Trading Game</h1>
     <p class="tg-tagline tg-serif">Bots vs. Bay Street</p>
     <p class="tg-kicker">Round 1 · <span id="tg-day">—</span></p>
@@ -143,7 +143,7 @@ html, body { margin: 0; background: #07101F; }
       </div>
       <div class="tg-card">
         <h3 class="tg-serif" style="color:var(--gold);margin:0 0 6px;font-size:18px">The players</h3>
-        <p class="tg-note" style="margin:0">Jerry is ChatGPT. It checks the market every hour from 10 AM to 3 PM Eastern on trading days and reports at 7 PM. Claude plays the same way, on the same schedule. Friends can join later with their own $10,000.</p>
+        <p class="tg-note" style="margin:0">Jerry is ChatGPT. It checks the market every hour from 10 AM to 3 PM Eastern on trading days and reports at 7 PM. Claude plays the same way, on the same schedule. Gemini (Google) joins on Monday Dec 14 with her own $10,000 and checks the market at 9:45 AM Eastern each trading day. More friends can join later the same way.</p>
       </div>
     </section>
 
@@ -161,7 +161,7 @@ html, body { margin: 0; background: #07101F; }
     if (res.ok) { const fresh = await res.json(); if (fresh && Array.isArray(fresh.standings)) D = fresh; }
   } catch (e) { /* offline or not on GitHub Pages: keep the built-in numbers */ }
   const $ = (id) => document.getElementById(id);
-  const known = {'Jerry (ChatGPT)': '#FF9F43', 'Claude (AI)': '#6EA8FF'};
+  const known = {'Jerry (ChatGPT)': '#FF9F43', 'Claude (AI)': '#6EA8FF', 'Gemini': '#C38BFF', 'Gemini (Google)': '#C38BFF'};
   const palette = ['#7ED957', '#C38BFF', '#2FD4B0', '#FF5FA8', '#3EE0E0', '#B7E34A', '#E5875A', '#F5C542'];
   const color = (name, kind) => {
     if (kind === 'Benchmark') return '#B3B9C2';
@@ -230,6 +230,7 @@ html, body { margin: 0; background: #07101F; }
     const cash = el('span'); cash.append(document.createTextNode('Cash '), el('b', null, money(r.Cash)));
     const sh = el('span'); sh.append(document.createTextNode('Stocks '), el('b', null, money(r['Shares value'])));
     r2.append(cash, sh); c.append(r2);
+    if (r.Note) { const nt = el('div', 'tg-row', r.Note); nt.style.marginTop = '6px'; nt.style.color = 'var(--gold-trim)'; nt.style.fontSize = '13px'; c.append(nt); }
     cards.append(c);
   });
   if (b) {

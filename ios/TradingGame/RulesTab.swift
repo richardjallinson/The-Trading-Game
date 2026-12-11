@@ -32,7 +32,7 @@ struct RulesTab: View {
                 Text("The players")
                     .font(Theme.serif(18))
                     .foregroundColor(Theme.gold)
-                Text("Jerry is ChatGPT. It checks the market every hour from 10 AM to 3 PM Eastern on trading days and reports at 7 PM. Claude plays the same way, on the same schedule. Friends can join later with their own $10,000.")
+                Text("Jerry is ChatGPT. It checks the market every hour from 10 AM to 3 PM Eastern on trading days and reports at 7 PM. Claude plays the same way, on the same schedule. Gemini (Google) joins on Monday Dec 14 with her own $10,000 and checks the market at 9:45 AM Eastern each trading day. More friends can join later the same way.")
                     .font(.subheadline)
                     .foregroundColor(Theme.text)
                     .fixedSize(horizontal: false, vertical: true)

@@ -20,7 +20,7 @@ struct HeaderView: View {
                     )
             }
             .buttonStyle(.plain)
-            .accessibilityLabel("Jerry and Claude, robot boxers, face off over the Toronto skyline. Show the full poster")
+            .accessibilityLabel("Jerry, Gemini and Claude, robot boxers, face off over the Toronto skyline. Show the full poster")
 
             Text("The Trading Game")
                 .font(Theme.serif(32))
@@ -81,7 +81,7 @@ struct PosterSheet: View {
                 Image("Poster")
                     .resizable()
                     .aspectRatio(contentMode: .fit)
-                    .accessibilityLabel("The Trading Game poster: a gold robot boxer labelled Jerry and Open AI faces a silver robot boxer labelled Claude and Fable 5.2, over the Toronto skyline. $10,000 each. 10 trading days. Only one winner. Dec 11 to Dec 24, 2026.")
+                    .accessibilityLabel("The Trading Game poster: a gold robot boxer labelled Jerry and Open AI, a purple robot boxer labelled Gemini, and a silver robot boxer labelled Claude and Fable 5.2, over the Toronto skyline. $10,000 each. 10 trading days. Only one winner. Dec 11 to Dec 24, 2026.")
                     .padding(.top, 48)
                     .readable(600)
             }

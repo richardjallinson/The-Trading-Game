@@ -105,6 +105,12 @@ struct PlayerCard: View {
                 pair("Stocks ", Fmt.money(standing.sharesValue))
             }
             .font(.subheadline)
+            if !standing.note.isEmpty {
+                Text(standing.note)
+                    .font(.footnote)
+                    .foregroundColor(Theme.goldTrim)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
         }
         .card(border: isLeader ? Theme.gold : Theme.goldDark, lineWidth: isLeader ? 2.5 : 1.5)
         .accessibilityElement(children: .combine)

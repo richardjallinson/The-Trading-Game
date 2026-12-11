@@ -32,6 +32,8 @@ struct Standing: Identifiable, Hashable {
     let cash: Double?
     let sharesValue: Double?
     let vsTSX: Double?
+    /// Short gold line under the card, e.g. "Joins Mon Dec 14".
+    let note: String
 
     init(_ d: JSONDict) {
         rank = Int(J.double(d["Rank"]) ?? 0)
@@ -41,6 +43,7 @@ struct Standing: Identifiable, Hashable {
         cash = J.double(d["Cash"])
         sharesValue = J.double(d["Shares value"])
         vsTSX = J.double(d["Vs TSX"])
+        note = J.text(d["Note"])
     }
 }
 
