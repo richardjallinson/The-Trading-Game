@@ -126,7 +126,7 @@ def page(data):
             '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
             '<meta name="theme-color" content="#0A1630">\n<meta name="apple-mobile-web-app-capable" content="yes">\n'
             '<meta name="apple-mobile-web-app-title" content="Trading Game">\n'
-            '<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">\n'
+            '<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">\n'
             '<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">\n'
             '<link rel="manifest" href="manifest.webmanifest">\n'
             '<title>The Trading Game - Bots vs. Bay Street</title>\n<meta name="claude:search" content="A scoreboard for a paper-trading contest on the Toronto Stock Exchange where AI players each start with $10,000. Shows standings, a race chart against the TSX index, each player\'s holdings and a full trade log, in navy and gold with a boxing-robots poster.">\n' + T('style.html') + '\n</head>\n<body>\n'
