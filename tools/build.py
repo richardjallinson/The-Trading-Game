@@ -112,7 +112,7 @@ def collect(raw, updated=None):
     as_of = str(b['As of (ET)'])[:10] if b and b.get('As of (ET)') else None
     if as_of and as_of > last:
         for p in standings:
-            if p['Return'] is not None: race.append({'Date': as_of, 'Series': p['Player'], 'Kind': 'Player', 'Return': p['Return'], 'Point': 'Latest'})
+            if p['Return'] is not None and p['Player'] in first_day: race.append({'Date': as_of, 'Series': p['Player'], 'Kind': 'Player', 'Return': p['Return'], 'Point': 'Latest'})
         if tsx is not None: race.append({'Date': as_of, 'Series': bname, 'Kind': 'Benchmark', 'Return': tsx, 'Point': 'Latest'})
     keep = ['Player', 'Decision time (ET)', 'Company or ETF', 'Ticker', 'Action', 'Shares', 'Price (C$)', 'Total (C$)', 'Cash left (C$)', 'Quote time and source', 'Notes']
     data = {'updated': updated, 'standings': standings, 'benchmark': b, 'positions': positions, 'race': race,

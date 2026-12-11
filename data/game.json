@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:02:00",
+ "updated": "2026-12-11T18:40:00",
  "standings": [
   {
    "Player": "Jerry (ChatGPT)",
@@ -8,16 +8,28 @@
    "Cash": 7390.0,
    "Shares value": 2610.0,
    "Vs TSX": 0.001952897994441316,
+   "Note": "Started Fri Dec 11",
    "Rank": 1
   },
   {
    "Player": "Claude (AI)",
    "Total value": 10000.0,
    "Return": 0.0,
-   "Cash": 86.82,
+   "Cash": 86.81999999999971,
    "Shares value": 9913.18,
    "Vs TSX": 0.001952897994441316,
+   "Note": "Started Fri Dec 11",
    "Rank": 2
+  },
+  {
+   "Player": "Gemini",
+   "Total value": 10000.0,
+   "Return": 0.0,
+   "Cash": 10000.0,
+   "Shares value": 0.0,
+   "Vs TSX": null,
+   "Note": "Joins Mon Dec 14, one trading day after Claude and Jerry",
+   "Rank": 3
   }
  ],
  "benchmark": {
@@ -117,10 +129,10 @@
    "Company or ETF": "Royal Bank of Canada",
    "Ticker": "RY",
    "Action": "Buy",
-   "Shares": 10,
-   "Price (C$)": 261,
-   "Total (C$)": 2610,
-   "Cash left (C$)": 7390,
+   "Shares": 10.0,
+   "Price (C$)": 261.0,
+   "Total (C$)": 2610.0,
+   "Cash left (C$)": 7390.0,
    "Quote time and source": "$261.00 as reported by Jerry. Decided before the market opened on Dec 11; exact minute unknown. Quote time and source not given yet.",
    "Notes": "First trade, from Jerry's report."
   },
@@ -130,7 +142,7 @@
    "Company or ETF": "Shopify",
    "Ticker": "SHOP",
    "Action": "Buy",
-   "Shares": 18,
+   "Shares": 18.0,
    "Price (C$)": 224.26,
    "Total (C$)": 4036.68,
    "Cash left (C$)": 5963.32,
@@ -143,7 +155,7 @@
    "Company or ETF": "Cenovus Energy",
    "Ticker": "CVE",
    "Action": "Buy",
-   "Shares": 80,
+   "Shares": 80.0,
    "Price (C$)": 37.28,
    "Total (C$)": 2982.4,
    "Cash left (C$)": 2980.92,
@@ -156,10 +168,10 @@
    "Company or ETF": "Air Canada",
    "Ticker": "AC",
    "Action": "Buy",
-   "Shares": 110,
+   "Shares": 110.0,
    "Price (C$)": 26.31,
    "Total (C$)": 2894.1,
-   "Cash left (C$)": 86.82,
+   "Cash left (C$)": 86.81999999999971,
    "Quote time and source": "Delayed about 40 min: StockAnalysis TSX data as of 1:08 PM ET, via The Library's Dec 11 midday market update",
    "Notes": "Airlines gain when fuel gets cheaper. Up 8.9% on the day."
   }
