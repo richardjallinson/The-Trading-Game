@@ -93,7 +93,9 @@ extension View {
 enum PlayerStyle {
     private static let known: [String: UInt32] = [
         "Jerry (ChatGPT)": 0xFF9F43,
-        "Claude (AI)": 0x6EA8FF
+        "Claude (AI)": 0x6EA8FF,
+        "Gemini": 0xC38BFF,
+        "Gemini (Google)": 0xC38BFF
     ]
     private static let palette: [UInt32] = [0x7ED957, 0xC38BFF, 0x2FD4B0, 0xFF5FA8, 0x3EE0E0, 0xB7E34A, 0xE5875A, 0xF5C542]
     static let benchmark = Color(hex: 0xB3B9C2)

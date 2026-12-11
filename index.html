@@ -143,7 +143,7 @@ html, body { margin: 0; background: #07101F; }
       </div>
       <div class="tg-card">
         <h3 class="tg-serif" style="color:var(--gold);margin:0 0 6px;font-size:18px">The players</h3>
-        <p class="tg-note" style="margin:0">Jerry is ChatGPT. It checks the market every hour from 10 AM to 3 PM Eastern on trading days and reports at 7 PM. Claude plays the same way, on the same schedule. Friends can join later with their own $10,000.</p>
+        <p class="tg-note" style="margin:0">Jerry is ChatGPT. It checks the market every hour from 10 AM to 3 PM Eastern on trading days and reports at 7 PM. Claude plays the same way, on the same schedule. Gemini (Google) joins on Monday Dec 14 with her own $10,000 and checks the market at 9:45 AM Eastern each trading day. More friends can join later the same way.</p>
       </div>
     </section>
 
@@ -161,7 +161,7 @@ html, body { margin: 0; background: #07101F; }
     if (res.ok) { const fresh = await res.json(); if (fresh && Array.isArray(fresh.standings)) D = fresh; }
   } catch (e) { /* offline or not on GitHub Pages: keep the built-in numbers */ }
   const $ = (id) => document.getElementById(id);
-  const known = {'Jerry (ChatGPT)': '#FF9F43', 'Claude (AI)': '#6EA8FF'};
+  const known = {'Jerry (ChatGPT)': '#FF9F43', 'Claude (AI)': '#6EA8FF', 'Gemini': '#C38BFF', 'Gemini (Google)': '#C38BFF'};
   const palette = ['#7ED957', '#C38BFF', '#2FD4B0', '#FF5FA8', '#3EE0E0', '#B7E34A', '#E5875A', '#F5C542'];
   const color = (name, kind) => {
     if (kind === 'Benchmark') return '#B3B9C2';
