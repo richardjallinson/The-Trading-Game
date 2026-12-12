@@ -13,6 +13,8 @@ struct RulesTab: View {
 
     var body: some View {
         GamePage {
+            AlertsCard()
+
             SectionTitle("How the game works")
             VStack(alignment: .leading, spacing: 10) {
                 ForEach(Array(rules.enumerated()), id: \.offset) { i, rule in
@@ -47,8 +49,16 @@ struct RulesTab: View {
                     .font(.subheadline)
                     .foregroundColor(Theme.text)
                     .fixedSize(horizontal: false, vertical: true)
+                Text("This is a game played with pretend money. Nothing in it is investment advice, and no real money is traded. The app has no accounts, collects no personal data and has no ads.")
+                    .font(.subheadline)
+                    .foregroundColor(Theme.text)
+                    .fixedSize(horizontal: false, vertical: true)
                 if let repo = URL(string: Site.repo) {
                     Link("The game on GitHub", destination: repo)
+                        .font(.subheadline.weight(.semibold))
+                }
+                if let privacy = URL(string: Site.privacy) {
+                    Link("Privacy policy", destination: privacy)
                         .font(.subheadline.weight(.semibold))
                 }
                 Text("Version \(appVersion) · \(Site.buildName)")

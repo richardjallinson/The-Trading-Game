@@ -4,11 +4,12 @@ import SwiftUI
 /// Where the game publishes its numbers. The file is rebuilt from the contest's tracker
 /// after every trade, price check and evening report.
 enum Site {
-    static let game = "https://raw.githubusercontent.com/richardjallinson/The-Trading-Game/main/data/game.json"
+    static let game = GameFeed.url
     static let repo = "https://github.com/richardjallinson/The-Trading-Game"
     static let web = "https://richardjallinson.github.io/The-Trading-Game/"
+    static let privacy = "https://richardjallinson.github.io/The-Trading-Game/privacy.html"
     /// The name of this build, shown in the Rules tab.
-    static let buildName = "v1A"
+    static let buildName = "v1B"
 }
 
 /// Downloads data/game.json, keeps the last good copy for offline use,
@@ -21,21 +22,8 @@ final class DataStore: ObservableObject {
     @Published var lastChecked: Date?
     @Published var hasLoadedOnce = false
 
-    private let session: URLSession = {
-        let c = URLSessionConfiguration.default
-        c.requestCachePolicy = .reloadIgnoringLocalCacheData
-        c.timeoutIntervalForRequest = 20
-        return URLSession(configuration: c)
-    }()
-
-    private var cacheURL: URL? {
-        FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask).first?.appendingPathComponent("game.json")
-    }
-
     init() {
-        if let url = cacheURL, let data = try? Data(contentsOf: url), let g = GameData(data: data) {
-            game = g
-        }
+        if let g = GameFeed.cached() { game = g }
     }
 
     /// Reloads only if the last check is more than two minutes old.
@@ -48,24 +36,18 @@ final class DataStore: ObservableObject {
         guard !isLoading else { return }
         isLoading = true
         defer { isLoading = false; hasLoadedOnce = true; lastChecked = Date() }
-        guard var parts = URLComponents(string: Site.game) else { return }
-        // A changing query value stops a server or phone cache from returning an old copy.
-        parts.queryItems = [URLQueryItem(name: "t", value: String(Int(Date().timeIntervalSince1970)))]
-        guard let url = parts.url else { return }
-        do {
-            let (data, response) = try await session.data(from: url)
-            if let http = response as? HTTPURLResponse, http.statusCode != 200 {
-                lastError = "The scores couldn't be loaded (error \(http.statusCode)). Showing the last saved copy."
-                return
-            }
-            guard let g = GameData(data: data) else {
-                lastError = "The scores file couldn't be read. Showing the last saved copy."
-                return
-            }
+        switch await GameFeed.fetch() {
+        case .success(let g):
             game = g
             lastError = nil
-            if let cache = cacheURL { try? data.write(to: cache, options: .atomic) }
-        } catch {
+            // The person is looking at the app, so new trades count as seen: no alert for them later.
+            _ = Alerts.news(in: g)
+            Alerts.reloadWidgets()
+        case .failure(.http(let code)):
+            lastError = "The scores couldn't be loaded (error \(code)). Showing the last saved copy."
+        case .failure(.unreadable):
+            lastError = "The scores file couldn't be read. Showing the last saved copy."
+        case .failure(.offline):
             lastError = "No connection. Showing the last saved copy."
         }
     }

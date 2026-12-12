@@ -20,7 +20,41 @@
 		1C9D4BFAB1FC2ED7FB530D5D /* TradesTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AC82857A0C36552A4B3943C /* TradesTab.swift */; };
 		7EE033EBD1BFDAEB6386142C /* TradingGameApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D90E44707FEC1B74AF6A3D2C /* TradingGameApp.swift */; };
 		78579F34F510538E27A15302 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0B6845EF9D6D0093A0394C43 /* Assets.xcassets */; };
+		C337D1FEA3B84CFCC325D758 /* Alerts.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1C8B9B0055A6024EF33A728 /* Alerts.swift */; };
+		EA3B44CFD2B37DFC64DEEF19 /* GameFeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7059A282C288F4605A70AAC /* GameFeed.swift */; };
+		3431C91BB86A3E30C4708ABE /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F69FC0444C6B93BCE87EFFBF /* PrivacyInfo.xcprivacy */; };
+		1CB70F7C356E71EA3E4194DD /* BotsWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = F538D73ADDB45A6F56E7DEB7 /* BotsWidget.swift */; };
+		8F697FA302FA1C37C43A6264 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26F1F8CB4F514658C80DFC96 /* Models.swift */; };
+		57743A0EDE78B833FD45A5E5 /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849AD6FA3708E2FEA849B334 /* Formatters.swift */; };
+		F82A2F5E4ACA4E00E6EC3280 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B45066CEFE131AF4ADEF72 /* Theme.swift */; };
+		1D69D0485A0F2ECE85D8D003 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 078FF29EE0E786FC7C044DAD /* Components.swift */; };
+		87898CA08D0AC64714E532A8 /* GameFeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7059A282C288F4605A70AAC /* GameFeed.swift */; };
+		E58922B04954A607FDB4416C /* BotsWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C40DF6054C0CA13EEC3541F9 /* BotsWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		431387EB7262E1CFC79B125E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 792A23021CA546B4A394E8D2;
+			remoteInfo = BotsWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		269605D45C104F12CBCDC8FB /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E58922B04954A607FDB4416C /* BotsWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		7F6D01D6546BCD07518D8398 /* TradingGame.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TradingGame.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -38,10 +72,24 @@
 		6AC82857A0C36552A4B3943C /* TradesTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TradesTab.swift; sourceTree = "<group>"; };
 		D90E44707FEC1B74AF6A3D2C /* TradingGameApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TradingGameApp.swift; sourceTree = "<group>"; };
 		0B6845EF9D6D0093A0394C43 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D1C8B9B0055A6024EF33A728 /* Alerts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Alerts.swift; sourceTree = "<group>"; };
+		A7059A282C288F4605A70AAC /* GameFeed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameFeed.swift; sourceTree = "<group>"; };
+		24097594A5F6758B6E17437F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F69FC0444C6B93BCE87EFFBF /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		F538D73ADDB45A6F56E7DEB7 /* BotsWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BotsWidget.swift; sourceTree = "<group>"; };
+		3CB1E315F95B8065AA98A6D6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C40DF6054C0CA13EEC3541F9 /* BotsWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BotsWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		4F6F5CC3FCCF73F75AE9CCF4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1B0A09E29A394014949B21DB /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -55,6 +103,7 @@
 			isa = PBXGroup;
 			children = (
 				DB0F6F37EBEB6EA094891243 /* TradingGame */,
+				333DB45DE643C0AEB122A353 /* BotsWidget */,
 				86024CAD1E83101D97359D73 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -75,6 +124,10 @@
 				90B45066CEFE131AF4ADEF72 /* Theme.swift */,
 				6AC82857A0C36552A4B3943C /* TradesTab.swift */,
 				D90E44707FEC1B74AF6A3D2C /* TradingGameApp.swift */,
+				D1C8B9B0055A6024EF33A728 /* Alerts.swift */,
+				A7059A282C288F4605A70AAC /* GameFeed.swift */,
+				24097594A5F6758B6E17437F /* Info.plist */,
+				F69FC0444C6B93BCE87EFFBF /* PrivacyInfo.xcprivacy */,
 				0B6845EF9D6D0093A0394C43 /* Assets.xcassets */,
 			);
 			path = TradingGame;
@@ -84,8 +137,18 @@
 			isa = PBXGroup;
 			children = (
 				7F6D01D6546BCD07518D8398 /* TradingGame.app */,
+				C40DF6054C0CA13EEC3541F9 /* BotsWidgetExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		333DB45DE643C0AEB122A353 /* BotsWidget */ = {
+			isa = PBXGroup;
+			children = (
+				F538D73ADDB45A6F56E7DEB7 /* BotsWidget.swift */,
+				3CB1E315F95B8065AA98A6D6 /* Info.plist */,
+			);
+			path = BotsWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -98,15 +161,34 @@
 				F2AB5FB218DA8B84623F4557 /* Sources */,
 				4F6F5CC3FCCF73F75AE9CCF4 /* Frameworks */,
 				55B558C7EF820E6E00E5993B /* Resources */,
+				269605D45C104F12CBCDC8FB /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				2254342BECCEAFBD04538E0A /* PBXTargetDependency */,
 			);
 			name = TradingGame;
 			productName = TradingGame;
 			productReference = 7F6D01D6546BCD07518D8398 /* TradingGame.app */;
 			productType = "com.apple.product-type.application";
+		};
+		792A23021CA546B4A394E8D2 /* BotsWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 780CD04BC28E30B76A5DC681 /* Build configuration list for PBXNativeTarget "BotsWidgetExtension" */;
+			buildPhases = (
+				944E6D35F2155F98209EB4BE /* Sources */,
+				1B0A09E29A394014949B21DB /* Frameworks */,
+				CB0B2C9B402BD409957E04A1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BotsWidgetExtension;
+			productName = BotsWidgetExtension;
+			productReference = C40DF6054C0CA13EEC3541F9 /* BotsWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -119,6 +201,9 @@
 				LastUpgradeCheck = 1500;
 				TargetAttributes = {
 					42AEFBAE01D2DFD981F7DA7D = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					792A23021CA546B4A394E8D2 = {
 						CreatedOnToolsVersion = 15.0;
 					};
 				};
@@ -137,6 +222,7 @@
 			projectRoot = "";
 			targets = (
 				42AEFBAE01D2DFD981F7DA7D /* TradingGame */,
+				792A23021CA546B4A394E8D2 /* BotsWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -147,6 +233,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				78579F34F510538E27A15302 /* Assets.xcassets in Resources */,
+				3431C91BB86A3E30C4708ABE /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB0B2C9B402BD409957E04A1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -170,15 +264,41 @@
 				7A9878E96EBB7BA62C691F8A /* Theme.swift in Sources */,
 				1C9D4BFAB1FC2ED7FB530D5D /* TradesTab.swift in Sources */,
 				7EE033EBD1BFDAEB6386142C /* TradingGameApp.swift in Sources */,
+				C337D1FEA3B84CFCC325D758 /* Alerts.swift in Sources */,
+				EA3B44CFD2B37DFC64DEEF19 /* GameFeed.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		944E6D35F2155F98209EB4BE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1CB70F7C356E71EA3E4194DD /* BotsWidget.swift in Sources */,
+				8F697FA302FA1C37C43A6264 /* Models.swift in Sources */,
+				57743A0EDE78B833FD45A5E5 /* Formatters.swift in Sources */,
+				F82A2F5E4ACA4E00E6EC3280 /* Theme.swift in Sources */,
+				1D69D0485A0F2ECE85D8D003 /* Components.swift in Sources */,
+				87898CA08D0AC64714E532A8 /* GameFeed.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		2254342BECCEAFBD04538E0A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 792A23021CA546B4A394E8D2 /* BotsWidgetExtension */;
+			targetProxy = 431387EB7262E1CFC79B125E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
 		2D53B50AE2273FABAAF8B8FA /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				SWIFT_VERSION = 5.0;
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ENABLE_MODULES = YES;
@@ -209,6 +329,9 @@
 		D4B2141B77146EF47E948847 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				SWIFT_VERSION = 5.0;
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ENABLE_MODULES = YES;
@@ -235,12 +358,13 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6Q528KH5G5;
+				INFOPLIST_FILE = TradingGame/Info.plist;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Bots vs. Bay Street";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -251,12 +375,11 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.richardjallinson.TradingGame;
+				PRODUCT_BUNDLE_IDENTIFIER = com.richardallinson.botsvsbaystreet;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -266,12 +389,13 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6Q528KH5G5;
+				INFOPLIST_FILE = TradingGame/Info.plist;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Bots vs. Bay Street";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -282,12 +406,55 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.richardjallinson.TradingGame;
+				PRODUCT_BUNDLE_IDENTIFIER = com.richardallinson.botsvsbaystreet;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		9F8D5A51533A35551B054F7A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 6Q528KH5G5;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BotsWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Bots vs. Bay Street";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.richardallinson.botsvsbaystreet.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		E34926F244D080E1AAC23195 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 6Q528KH5G5;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BotsWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Bots vs. Bay Street";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.richardallinson.botsvsbaystreet.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
@@ -308,6 +475,15 @@
 			buildConfigurations = (
 				FA7C752E798F561D7D156D98 /* Debug */,
 				22F75101C717335ACF4089A0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		780CD04BC28E30B76A5DC681 /* Build configuration list for PBXNativeTarget "BotsWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9F8D5A51533A35551B054F7A /* Debug */,
+				E34926F244D080E1AAC23195 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

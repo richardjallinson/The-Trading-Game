@@ -1,0 +1,69 @@
+name: iOS app build
+
+# Builds the iPhone app on a Mac to make sure it compiles, then takes
+# App Store screenshots on the 6.9-inch iPhone simulator.
+# Runs only when something under ios/ changes, so score updates don't trigger it.
+on:
+  push:
+    paths:
+      - "ios/**"
+      - ".github/workflows/ios-build.yml"
+  pull_request:
+    paths:
+      - "ios/**"
+      - ".github/workflows/ios-build.yml"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Build for the simulator (no signing)
+        run: |
+          set -o pipefail
+          xcodebuild build \
+            -project ios/TradingGame.xcodeproj \
+            -scheme TradingGame \
+            -configuration Release \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO | tee build.log | grep -E "error:|warning:|BUILD" || true
+          grep -q "BUILD SUCCEEDED" build.log
+
+      - name: Take screenshots on iPhone 16 Pro Max (6.9-inch)
+        run: |
+          set -x
+          APP=$(find build/Build/Products -name "TradingGame.app" -maxdepth 3 | head -1)
+          DEVICE=$(xcrun simctl list devices available | grep -E "iPhone 1[6-9] Pro Max" | head -1 | sed -E 's/.*\(([0-9A-F-]{36})\).*/\1/')
+          xcrun simctl boot "$DEVICE"
+          xcrun simctl bootstatus "$DEVICE" -b
+          xcrun simctl status_bar "$DEVICE" override --time "9:41" --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3
+          xcrun simctl install "$DEVICE" "$APP"
+          mkdir -p screenshots
+          for TAB in scoreboard holdings trades lessons rules; do
+            xcrun simctl terminate "$DEVICE" com.richardallinson.botsvsbaystreet || true
+            xcrun simctl launch "$DEVICE" com.richardallinson.botsvsbaystreet -startTab "$TAB"
+            sleep 12
+            xcrun simctl io "$DEVICE" screenshot "screenshots/$TAB.png"
+          done
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: iphone-6.9-screenshots
+          path: screenshots/
+          if-no-files-found: ignore
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: build-log
+          path: build.log
+          if-no-files-found: ignore
