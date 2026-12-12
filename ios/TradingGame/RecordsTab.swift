@@ -83,11 +83,11 @@ struct StatsCards: View {
             HStack(alignment: .firstTextBaseline) {
                 PlayerDot(name: player)
                 Text(player)
-                    .font(.headline)
+                    .font(.subheadline.weight(.semibold))
                     .foregroundColor(PlayerStyle.color(player))
                 Spacer(minLength: 6)
                 Text(big)
-                    .font(Theme.serif(24))
+                    .font(Theme.serif(22))
                     .foregroundColor(tone.map { PlayerStyle.tone($0) } ?? Theme.text)
                     .lineLimit(1)
                     .minimumScaleFactor(0.6)
@@ -165,7 +165,7 @@ struct HallOfFame: View {
 
             VStack(alignment: .leading, spacing: 6) {
                 Text(current.name + " · " + current.dayLine)
-                    .font(.headline)
+                    .font(.subheadline.weight(.semibold))
                     .foregroundColor(Theme.cream)
                 Text(current.dateRange + ". The winner joins the Hall of Fame.")
                     .font(.subheadline)
@@ -199,7 +199,7 @@ struct HallOfFame: View {
             HStack(spacing: 6) {
                 Text("🏆")
                 Text(r.winner)
-                    .font(.headline)
+                    .font(.subheadline.weight(.semibold))
                     .foregroundColor(PlayerStyle.color(r.winner))
                 Spacer()
                 if let w = r.final.first {

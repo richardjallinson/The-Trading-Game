@@ -55,7 +55,7 @@ struct HoldingsCard: View {
                 VStack(alignment: .leading, spacing: 3) {
                     HStack(alignment: .firstTextBaseline) {
                         Text(p.ticker)
-                            .font(.headline)
+                            .font(.subheadline.weight(.semibold))
                             .foregroundColor(Theme.cream)
                         Text(p.name)
                             .font(.subheadline)
@@ -64,7 +64,7 @@ struct HoldingsCard: View {
                         Spacer(minLength: 6)
                         VStack(alignment: .trailing, spacing: 1) {
                             Text(Fmt.money(p.value))
-                                .font(.headline)
+                                .font(.subheadline.weight(.semibold))
                                 .foregroundColor(Theme.text)
                             if let g = p.gain {
                                 Text((g > 0.004 ? "+" : "") + Fmt.money(g))
@@ -87,7 +87,7 @@ struct HoldingsCard: View {
                     .foregroundColor(Theme.muted)
                 Spacer()
                 Text(Fmt.money(cash))
-                    .font(.headline)
+                    .font(.subheadline.weight(.semibold))
                     .foregroundColor(Theme.text)
             }
         }

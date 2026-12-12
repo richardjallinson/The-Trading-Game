@@ -71,11 +71,11 @@ struct TradeRow: View {
             HStack(alignment: .firstTextBaseline) {
                 Tag(text: trade.action.uppercased(), color: isSell ? Theme.red : Theme.green)
                 Text(headline)
-                    .font(.headline)
+                    .font(.subheadline.weight(.semibold))
                     .foregroundColor(Theme.cream)
                 Spacer(minLength: 6)
                 Text(Fmt.money(trade.total))
-                    .font(.headline)
+                    .font(.subheadline.weight(.semibold))
                     .foregroundColor(Theme.text)
             }
             HStack(spacing: 6) {

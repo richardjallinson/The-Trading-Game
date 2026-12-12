@@ -47,7 +47,7 @@ struct LessonsCard: View {
                 }
                 VStack(alignment: .leading, spacing: 4) {
                     Text(l.lesson)
-                        .font(Theme.serif(16))
+                        .font(Theme.serif(15))
                         .foregroundColor(Theme.cream)
                         .fixedSize(horizontal: false, vertical: true)
                     if !l.evidence.isEmpty {

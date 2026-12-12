@@ -24,7 +24,7 @@ struct HeaderView: View {
             .accessibilityLabel("Jerry, Gemini and Claude, robot boxers, face off over the Toronto skyline. Show the full poster")
 
             Text("Bots vs. Bay Street")
-                .font(Theme.serif(32))
+                .font(Theme.serif(30))
                 .foregroundColor(Theme.gold)
                 .lineLimit(1)
                 .minimumScaleFactor(0.6)

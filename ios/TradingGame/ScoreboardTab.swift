@@ -41,7 +41,7 @@ struct LedeView: View {
     var body: some View {
         if let top = game.standings.first {
             fullText(top)
-                .font(.body)
+                .font(.subheadline)
                 .foregroundColor(Theme.text)
                 .multilineTextAlignment(.center)
                 .frame(maxWidth: .infinity)
@@ -84,7 +84,7 @@ struct PlayerCard: View {
             HStack {
                 PlayerDot(name: standing.player)
                 Text(standing.player)
-                    .font(.headline)
+                    .font(.subheadline.weight(.semibold))
                     .foregroundColor(Theme.cream)
                 Spacer()
                 Text("#\(standing.rank)")
@@ -93,14 +93,14 @@ struct PlayerCard: View {
             }
             HStack(alignment: .firstTextBaseline) {
                 Text(Fmt.money(standing.totalValue))
-                    .font(Theme.serif(34))
+                    .font(Theme.serif(30))
                     .foregroundColor(Theme.text)
                     .lineLimit(1)
                     .minimumScaleFactor(0.6)
                 Spacer(minLength: 8)
                 if let g = gain {
                     Text((g > 0.004 ? "+" : "") + Fmt.money(g))
-                        .font(Theme.serif(22))
+                        .font(Theme.serif(20))
                         .foregroundColor(PlayerStyle.tone(g))
                         .lineLimit(1)
                         .minimumScaleFactor(0.6)
@@ -168,11 +168,11 @@ struct BenchmarkCard: View {
             HStack {
                 PlayerDot(name: "TSX", isBenchmark: true)
                 Text("TSX index (benchmark)")
-                    .font(.headline)
+                    .font(.subheadline.weight(.semibold))
                     .foregroundColor(Theme.cream)
             }
             Text(Fmt.level(benchmark.latest))
-                .font(Theme.serif(34))
+                .font(Theme.serif(30))
                 .foregroundColor(Theme.text)
             HStack(spacing: 10) {
                 Text(Fmt.pct(benchmark.returnPct))

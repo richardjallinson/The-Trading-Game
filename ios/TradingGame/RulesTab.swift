@@ -40,6 +40,7 @@ struct RulesTab: View {
 
     var body: some View {
         GamePage {
+            SectionTitle("Settings")
             TextSizeCard()
             AlertsCard()
 
@@ -48,9 +49,10 @@ struct RulesTab: View {
                 ForEach(Array(rules.enumerated()), id: \.offset) { i, rule in
                     HStack(alignment: .firstTextBaseline, spacing: 10) {
                         Text("\(i + 1).")
-                            .font(Theme.serif(17))
+                            .font(Theme.serif(15))
                             .foregroundColor(Theme.gold)
                         Text(rule)
+                            .font(.subheadline)
                             .foregroundColor(Theme.text)
                             .fixedSize(horizontal: false, vertical: true)
                     }
