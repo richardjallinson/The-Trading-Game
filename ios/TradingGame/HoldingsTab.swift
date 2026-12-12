@@ -41,6 +41,11 @@ struct HoldingsCard: View {
                     .font(Theme.serif(20))
                     .foregroundColor(Theme.gold)
             }
+            if let total = totalGain {
+                (Text("Profit on stocks ").foregroundColor(Theme.muted)
+                 + Text((total > 0.004 ? "+" : "") + Fmt.money(total)).bold().foregroundColor(PlayerStyle.tone(total)))
+                    .font(.subheadline)
+            }
             if positions.isEmpty {
                 Text("No shares yet. All cash." + (note.lowercased().contains("join") ? " " + note + "." : ""))
                     .font(.subheadline)
@@ -57,9 +62,16 @@ struct HoldingsCard: View {
                             .foregroundColor(Theme.muted)
                             .lineLimit(1)
                         Spacer(minLength: 6)
-                        Text(Fmt.money(p.value))
-                            .font(.headline)
-                            .foregroundColor(Theme.text)
+                        VStack(alignment: .trailing, spacing: 1) {
+                            Text(Fmt.money(p.value))
+                                .font(.headline)
+                                .foregroundColor(Theme.text)
+                            if let g = p.gain {
+                                Text((g > 0.004 ? "+" : "") + Fmt.money(g))
+                                    .font(.caption.weight(.semibold))
+                                    .foregroundColor(PlayerStyle.tone(g))
+                            }
+                        }
                     }
                     Text(detail(p))
                         .font(.caption)
@@ -80,6 +92,11 @@ struct HoldingsCard: View {
             }
         }
         .card()
+    }
+
+    private var totalGain: Double? {
+        let g = positions.compactMap(\.gain)
+        return g.isEmpty ? nil : (g.reduce(0, +) * 100).rounded() / 100
     }
 
     private func detail(_ p: Position) -> String {
