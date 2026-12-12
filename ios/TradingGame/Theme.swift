@@ -91,13 +91,21 @@ extension View {
 
 /// One colour per player, the same as on the web page. The TSX is silver and dashed.
 enum PlayerStyle {
-    private static let known: [String: UInt32] = [
+    private static var known: [String: UInt32] = [
         "Jerry (ChatGPT)": 0xFF9F43,
         "Claude (AI)": 0x6EA8FF,
         "Gemini": 0xC38BFF,
-        "Gemini (Google)": 0xC38BFF
+        "Gemini (Google)": 0xC38BFF,
+        "Grok": 0x2FD4B0,
+        "Grok (xAI)": 0x2FD4B0
     ]
-    private static let palette: [UInt32] = [0x7ED957, 0xC38BFF, 0x2FD4B0, 0xFF5FA8, 0x3EE0E0, 0xB7E34A, 0xE5875A, 0xF5C542]
+
+    /// A colour sent in the data for a new player ("#RRGGBB").
+    static func register(_ name: String, hex: String) {
+        let clean = hex.trimmingCharacters(in: .whitespaces).replacingOccurrences(of: "#", with: "")
+        if clean.count == 6, let v = UInt32(clean, radix: 16) { known[name] = v }
+    }
+    private static let palette: [UInt32] = [0x7ED957, 0xFF5FA8, 0x3EE0E0, 0xB7E34A, 0xE5875A, 0xF5C542, 0x2FD4B0, 0xFFD166]
     static let benchmark = Color(hex: 0xB3B9C2)
 
     static func color(_ name: String, isBenchmark: Bool = false) -> Color {

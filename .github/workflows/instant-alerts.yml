@@ -1,0 +1,44 @@
+name: Instant trade alerts
+
+# When the scores file changes, send an instant alert to the iPhone app for each new trade
+# or lead change (through Apple's CloudKit). Does nothing until the CloudKit secrets are added.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/game.json"
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Send one test alert"
+        type: boolean
+        default: true
+
+concurrency:
+  group: instant-alerts
+  cancel-in-progress: false
+
+jobs:
+  alert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - run: pip install --quiet cryptography
+
+      - name: Send alerts
+        env:
+          CLOUDKIT_KEY_ID: ${{ secrets.CLOUDKIT_KEY_ID }}
+          CLOUDKIT_PRIVATE_KEY: ${{ secrets.CLOUDKIT_PRIVATE_KEY }}
+          CLOUDKIT_ENV: ${{ vars.CLOUDKIT_ENV }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python3 tools/push_alerts.py --test
+            exit 0
+          fi
+          BEFORE="${{ github.event.before }}"
+          git show "$BEFORE:data/game.json" > /tmp/old.json 2>/dev/null || echo "{}" > /tmp/old.json
+          python3 tools/push_alerts.py /tmp/old.json data/game.json

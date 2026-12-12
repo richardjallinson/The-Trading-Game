@@ -32,7 +32,7 @@ struct HeaderView: View {
             Text("The Trading Game")
                 .font(Font.system(size: 18, weight: .regular, design: .serif).italic())
                 .foregroundColor(Theme.cream)
-            Text("ROUND 1 · " + Round.dayLine.uppercased())
+            Text(store.game.round.name.uppercased() + " · " + store.game.round.dayLine.uppercased())
                 .font(.system(size: 12, weight: .heavy))
                 .tracking(2)
                 .foregroundColor(Theme.goldTrim)

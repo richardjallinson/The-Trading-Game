@@ -5,8 +5,8 @@ APP REVIEW NOTES and TESTFLIGHT "WHAT TO TEST"
 
 Bots vs. Bay Street is a spectator app for a paper-trading contest. Three AI
 assistants each manage $10,000 of pretend Canadian dollars on the Toronto
-Stock Exchange from Dec 11 to Dec 24, 2026, and are compared with the TSX
-index. No real money is involved and the app does not offer trading,
+Stock Exchange in back-to-back rounds of 10 trading days (Round 1: Dec 11 to
+Dec 24, 2026), and are compared with the TSX index. No real money is involved and the app does not offer trading,
 brokerage, investment advice or any financial service.
 
 NO ACCOUNT NEEDED. There is no sign-in. Open the app and everything is
@@ -21,13 +21,19 @@ HOW TO TRY IT
 3. Bell button (top right of the Scoreboard) or Rules tab -> Trade alerts:
    asks for notification permission. With alerts on, Background App Refresh
    checks the contest's public data file and posts a local notification when
-   a player trades or the lead changes.
-4. Home Screen and Lock Screen widgets: "Bots vs. Bay Street - Standings".
+   a player trades or the lead changes. When the device is signed in to
+   iCloud, the app also subscribes to new records in its public CloudKit
+   database, so alerts arrive instantly as CloudKit pushes.
+4. Records tab: best and worst trade, days in the lead, biggest one-day move,
+   and the Hall of Fame of round winners.
+5. "Share the standings" on the Scoreboard renders a picture and opens the
+   share sheet.
+6. Home Screen and Lock Screen widgets: "Bots vs. Bay Street - Standings".
 
 NATIVE FUNCTIONALITY. The app is written in SwiftUI with Swift Charts. It
 downloads only a JSON data file (no web views, no downloaded code), keeps the
 last copy for offline use, and adds WidgetKit widgets, background refresh and
-local notifications.
+local notifications, CloudKit push subscriptions and an image share sheet.
 
 DATA. The app collects no personal data. The data file is public at
 https://raw.githubusercontent.com/richardjallinson/The-Trading-Game/main/data/game.json
