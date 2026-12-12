@@ -143,6 +143,32 @@ struct Trade: Identifiable, Hashable {
     }
 }
 
+/// One line of daily trash talk ("quotes").
+struct Quote: Identifiable, Hashable {
+    let id: Int
+    let date: String
+    let player: String
+    let text: String
+}
+
+/// What a player learned ("lessons").
+struct Lesson: Identifiable, Hashable {
+    let id: Int
+    let time: String
+    let player: String
+    let lesson: String
+    let evidence: String
+    let action: String
+}
+
+/// A fan's pick for the winner ("picks").
+struct Pick: Identifiable, Hashable {
+    let id: Int
+    let date: String
+    let fan: String
+    let pick: String
+}
+
 /// Everything in data/game.json.
 struct GameData {
     var updated: String = ""
@@ -151,6 +177,9 @@ struct GameData {
     var positions: [Position] = []
     var race: [RacePoint] = []
     var trades: [Trade] = []
+    var quotes: [Quote] = []
+    var lessons: [Lesson] = []
+    var picks: [Pick] = []
 
     init() {}
 
@@ -163,6 +192,28 @@ struct GameData {
         race = J.dicts(root["race"]).compactMap(RacePoint.init)
         trades = J.dicts(root["trades"]).enumerated().map { Trade($0.element, index: $0.offset) }
             .filter { !$0.player.isEmpty && !$0.action.isEmpty }
+        quotes = J.dicts(root["quotes"]).enumerated().map { i, d in
+            Quote(id: i, date: String(J.text(d["Date"]).prefix(10)), player: J.text(d["Player"]), text: J.text(d["Quote"]))
+        }.filter { !$0.text.isEmpty }
+        lessons = J.dicts(root["lessons"]).enumerated().map { i, d in
+            Lesson(id: i, time: J.text(d["Time"]), player: J.text(d["Player"]), lesson: J.text(d["Lesson"]),
+                   evidence: J.text(d["Evidence"]), action: J.text(d["Action"]))
+        }.filter { !$0.lesson.isEmpty }
+        picks = J.dicts(root["picks"]).enumerated().map { i, d in
+            Pick(id: i, date: String(J.text(d["Date"]).prefix(10)), fan: J.text(d["Fan"]), pick: J.text(d["Pick"]))
+        }.filter { !$0.fan.isEmpty && !$0.pick.isEmpty }
+    }
+
+    /// The newest trash-talk line for a player.
+    func latestQuote(_ player: String) -> Quote? {
+        quotes.filter { $0.player == player }.max { a, b in a.date == b.date ? a.id < b.id : a.date < b.date }
+    }
+
+    /// Each fan's latest pick.
+    var latestPicks: [Pick] {
+        var byFan: [String: Pick] = [:]
+        for p in picks.sorted(by: { $0.date == $1.date ? $0.id < $1.id : $0.date < $1.date }) { byFan[p.fan] = p }
+        return byFan.values.sorted { $0.fan < $1.fan }
     }
 
     /// Trades, newest first.

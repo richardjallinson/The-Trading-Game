@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0A1630">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Trading Game">
-<meta name="tg-build" content="3b70b65e60">
+<meta name="tg-build" content="7a57133941">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -37,9 +37,23 @@ body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 
 .tg-lede { color: var(--cream); font-size: 16px; line-height: 1.45; margin: 12px auto 0; max-width: 560px; }
 .tg-lede b { color: var(--text); }
 .tg-wrap { max-width: 720px; margin: 0 auto; }
-.tg-tabs { display: flex; gap: 8px; overflow-x: auto; padding: 4px 0 12px; margin: 0 0 4px; scrollbar-width: none; justify-content: center; flex-wrap: wrap; }
-.tg-tab { font: inherit; font-size: 14px; font-weight: 600; color: var(--cream); background: var(--panel-top); border: 1.5px solid var(--gold-dark);
-  border-radius: 999px; padding: 8px 14px; cursor: pointer; white-space: nowrap; }
+.tg-tabs { display: flex; gap: 6px; overflow-x: auto; padding: 8px 0 10px; margin: 0 -14px 4px; padding-left: 14px; padding-right: 14px; scrollbar-width: none; justify-content: center; flex-wrap: nowrap;
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 40; background: #07101F; box-shadow: 0 6px 10px -8px rgba(0,0,0,.8); }
+.tg-tabs::-webkit-scrollbar { display: none; }
+@media (max-width: 400px) { .tg-tabs { justify-content: flex-start; } }
+.tg-quote { color: var(--cream); font-style: italic; font-size: 14px; line-height: 1.4; margin-top: 8px; padding-left: 10px; border-left: 2px solid var(--gold-dark); }
+.tg-quote small { display: block; font-style: normal; color: var(--muted); font-size: 12px; margin-top: 2px; }
+.tg-lesson { margin: 0 0 12px; }
+.tg-lesson h3 { margin: 0 0 6px; font-size: 16px; color: var(--cream); }
+.tg-lesson p { margin: 4px 0 0; font-size: 14px; line-height: 1.4; color: var(--text); }
+.tg-lesson .tg-lbl { color: var(--gold-trim); font-weight: 600; }
+.tg-pick-buttons { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 12px; }
+.tg a.tg-pick-btn, .tg a.tg-pick-btn span { color: #1A1205; }
+.tg-pick-btn { font: inherit; font-size: 14px; font-weight: 600; color: var(--ink); background: var(--gold-trim); border: 1.5px solid var(--gold); border-radius: 999px; padding: 8px 14px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+.tg-pick-row { display: flex; justify-content: space-between; gap: 10px; padding: 6px 0; border-top: 1px solid var(--line); font-size: 14px; }
+.tg-bar { height: 8px; border-radius: 4px; margin-top: 4px; }
+.tg-tab { font: inherit; font-size: 13px; font-weight: 600; color: var(--cream); background: var(--panel-top); border: 1.5px solid var(--gold-dark);
+  border-radius: 999px; padding: 7px 11px; flex: 0 0 auto; cursor: pointer; white-space: nowrap; }
 .tg-tab.is-on { background: var(--gold-trim); border-color: var(--gold); color: var(--ink); }
 .tg-section-title { color: var(--gold); font-size: 22px; font-weight: 700; margin: 18px 0 8px; }
 .tg-card { background: linear-gradient(180deg, var(--panel-top), var(--panel-bot)); border: 1.5px solid var(--gold-dark); border-radius: 16px; padding: 16px; margin: 0 0 12px; }
@@ -110,6 +124,7 @@ body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 
       <button type="button" class="tg-tab is-on" role="tab" aria-controls="scoreboard" aria-selected="true">Scoreboard</button>
       <button type="button" class="tg-tab" role="tab" aria-controls="holdings" aria-selected="false">Holdings</button>
       <button type="button" class="tg-tab" role="tab" aria-controls="trades" aria-selected="false">Trades</button>
+      <button type="button" class="tg-tab" role="tab" aria-controls="lessons" aria-selected="false">Lessons</button>
       <button type="button" class="tg-tab" role="tab" aria-controls="rules" aria-selected="false">Rules</button>
     </nav>
 
@@ -120,6 +135,12 @@ body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 
         <p class="tg-note">Gain or loss since the start, at each day's close. The last point uses the latest logged prices. Tap the chart to read the numbers.</p>
         <div class="tg-legend" id="tg-legend"></div>
         <div class="tg-chart" id="tg-chart"></div>
+      </div>
+      <div class="tg-card" id="picks">
+        <h2 class="tg-section-title tg-serif" style="margin-top:0">Pick the winner</h2>
+        <p class="tg-note">Who will finish on top on Dec 24? Tap a player to text your pick to the game host. Picks show here once they're logged.</p>
+        <div class="tg-pick-buttons" id="tg-pick-buttons"></div>
+        <div id="tg-picks"></div>
       </div>
     </section>
 
@@ -133,6 +154,12 @@ body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 
       <h2 class="tg-section-title tg-serif">Trade log</h2>
       <p class="tg-note">Every trade, newest first, logged when it was decided, with the quote it used.</p>
       <ol class="tg-trades" id="tg-trades"></ol>
+    </section>
+
+    <section class="tg-panel" id="lessons" hidden>
+      <h2 class="tg-section-title tg-serif">What they learned</h2>
+      <p class="tg-note">After each day's 4 PM report, each player writes down what it learned and what it will do differently.</p>
+      <div id="tg-lessons"></div>
     </section>
 
     <section class="tg-panel" id="rules" hidden>
@@ -157,7 +184,7 @@ body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 
   </div>
 </div>
 
-<script id="tg-data" type="application/json">{"updated":"2026-12-11T19:00:00","standings":[{"Player":"Jerry (ChatGPT)","Total value":10174.2,"Return":0.01741999999999999,"Cash":2935.2,"Shares value":7239.0,"Vs TSX":0.021256346861085906,"Note":"Started Fri Dec 11","Rank":1},{"Player":"Claude (AI)","Total value":10085.32,"Return":0.008531999999999984,"Cash":86.82,"Shares value":9998.5,"Vs TSX":0.0123683468610859,"Note":"Started Fri Dec 11","Rank":2},{"Player":"Gemini","Total value":10000.0,"Return":0.0,"Cash":10000.0,"Shares value":0.0,"Vs TSX":0.0,"Note":"Joins Mon Dec 14, one trading day after Claude and Jerry","Rank":3}],"benchmark":{"Index":"S&P/TSX Composite","Start":34845.65,"Latest":34711.97,"As of (ET)":"2026-12-11T16:00:00","Return":-0.0038363468610859153,"Source":"Dec 11 close (-0.38%), ad-hoc-news and Investing.com close-of-trade reports"},"positions":[{"Player":"Jerry (ChatGPT)","Ticker":"RY","Name":"Royal Bank of Canada","Shares":10,"Price":261.0,"Value":2610.0,"Quote time":"2026-12-11T09:30:00","Cost":2610.0,"Gain":0.0},{"Player":"Claude (AI)","Ticker":"SHOP","Name":"Shopify","Shares":18,"Price":231.45,"Value":4166.1,"Quote time":"2026-12-11T16:00:00","Cost":4036.68,"Gain":129.42},{"Player":"Claude (AI)","Ticker":"CVE","Name":"Cenovus Energy","Shares":80,"Price":37.1,"Value":2968.0,"Quote time":"2026-12-11T15:02:00","Cost":2982.4,"Gain":-14.4},{"Player":"Claude (AI)","Ticker":"AC","Name":"Air Canada","Shares":110,"Price":26.04,"Value":2864.4,"Quote time":"2026-12-11T16:00:00","Cost":2894.1,"Gain":-29.7},{"Player":"Jerry (ChatGPT)","Ticker":"SHOP","Name":"Shopify","Shares":20,"Price":231.45,"Value":4629.0,"Quote time":"2026-12-11T16:00:00","Cost":4454.8,"Gain":174.2}],"race":[{"Date":"2026-12-10","Series":"Jerry (ChatGPT)","Kind":"Player","Return":0.0,"Point":"Close"},{"Date":"2026-12-10","Series":"Claude (AI)","Kind":"Player","Return":0.0,"Point":"Close"},{"Date":"2026-12-10","Series":"S&P/TSX Composite","Kind":"Benchmark","Return":0.0,"Point":"Close"},{"Date":"2026-12-11","Series":"Jerry (ChatGPT)","Kind":"Player","Return":0.01741999999999999,"Point":"Close"},{"Date":"2026-12-11","Series":"Claude (AI)","Kind":"Player","Return":0.008531999999999984,"Point":"Close"},{"Date":"2026-12-11","Series":"Gemini","Kind":"Player","Return":0.0,"Point":"Close"},{"Date":"2026-12-11","Series":"S&P/TSX Composite","Kind":"Benchmark","Return":-0.0038363468610859153,"Point":"Close"}],"trades":[{"Player":"Jerry (ChatGPT)","Decision time (ET)":"2026-12-11","Company or ETF":"Royal Bank of Canada","Ticker":"RY","Action":"Buy","Shares":10.0,"Price (C$)":261.0,"Total (C$)":2610.0,"Cash left (C$)":7390.0,"Quote time and source":"9:30 AM ET opening price, Stock Analysis (from Jerry's trades.csv). Decided before the open; exact minute unavailable.","Notes":"First trade, from Jerry's report."},{"Player":"Claude (AI)","Decision time (ET)":"2026-12-11T13:48:00","Company or ETF":"Shopify","Ticker":"SHOP","Action":"Buy","Shares":18.0,"Price (C$)":224.26,"Total (C$)":4036.68,"Cash left (C$)":5963.32,"Quote time and source":"Delayed about 40 min: StockAnalysis TSX data as of 1:08 PM ET, via The Library's Dec 11 midday market update","Notes":"Tech momentum: up 6.3% on the day while the index was down."},{"Player":"Claude (AI)","Decision time (ET)":"2026-12-11T13:48:00","Company or ETF":"Cenovus Energy","Ticker":"CVE","Action":"Buy","Shares":80.0,"Price (C$)":37.28,"Total (C$)":2982.4,"Cash left (C$)":2980.92,"Quote time and source":"Delayed about 40 min: StockAnalysis TSX data as of 1:08 PM ET, via The Library's Dec 11 midday market update","Notes":"Buying the dip: down 6% on the oil drop. Partly offsets the Air Canada bet on cheap oil."},{"Player":"Claude (AI)","Decision time (ET)":"2026-12-11T13:48:00","Company or ETF":"Air Canada","Ticker":"AC","Action":"Buy","Shares":110.0,"Price (C$)":26.31,"Total (C$)":2894.1,"Cash left (C$)":86.82,"Quote time and source":"Delayed about 40 min: StockAnalysis TSX data as of 1:08 PM ET, via The Library's Dec 11 midday market update","Notes":"Airlines gain when fuel gets cheaper. Up 8.9% on the day."},{"Player":"Jerry (ChatGPT)","Decision time (ET)":"2026-12-11T14:04:00","Company or ETF":"Shopify","Ticker":"SHOP","Action":"Buy","Shares":20.0,"Price (C$)":222.74,"Total (C$)":4454.8,"Cash left (C$)":2935.2,"Quote time and source":"2:04 PM ET, Yahoo Finance (from Jerry's trades.csv)","Notes":"From jerry/trades.csv. Jerry's note: exact decision and quote sequencing unverified."}],"app_build":"3b70b65e60"}</script>
+<script id="tg-data" type="application/json">{"updated":"2026-12-11T19:00:00","standings":[{"Player":"Jerry (ChatGPT)","Total value":10174.2,"Return":0.01741999999999999,"Cash":2935.2,"Shares value":7239.0,"Vs TSX":0.021256346861085906,"Note":"Started Fri Dec 11","Rank":1},{"Player":"Claude (AI)","Total value":10085.32,"Return":0.008531999999999984,"Cash":86.82,"Shares value":9998.5,"Vs TSX":0.0123683468610859,"Note":"Started Fri Dec 11","Rank":2},{"Player":"Gemini","Total value":10000.0,"Return":0.0,"Cash":10000.0,"Shares value":0.0,"Vs TSX":0.0,"Note":"Joins Mon Dec 14, one trading day after Claude and Jerry","Rank":3}],"benchmark":{"Index":"S&P/TSX Composite","Start":34845.65,"Latest":34711.97,"As of (ET)":"2026-12-11T16:00:00","Return":-0.0038363468610859153,"Source":"Dec 11 close (-0.38%), ad-hoc-news and Investing.com close-of-trade reports"},"positions":[{"Player":"Jerry (ChatGPT)","Ticker":"RY","Name":"Royal Bank of Canada","Shares":10,"Price":261.0,"Value":2610.0,"Quote time":"2026-12-11T09:30:00","Cost":2610.0,"Gain":0.0},{"Player":"Claude (AI)","Ticker":"SHOP","Name":"Shopify","Shares":18,"Price":231.45,"Value":4166.1,"Quote time":"2026-12-11T16:00:00","Cost":4036.68,"Gain":129.42},{"Player":"Claude (AI)","Ticker":"CVE","Name":"Cenovus Energy","Shares":80,"Price":37.1,"Value":2968.0,"Quote time":"2026-12-11T15:02:00","Cost":2982.4,"Gain":-14.4},{"Player":"Claude (AI)","Ticker":"AC","Name":"Air Canada","Shares":110,"Price":26.04,"Value":2864.4,"Quote time":"2026-12-11T16:00:00","Cost":2894.1,"Gain":-29.7},{"Player":"Jerry (ChatGPT)","Ticker":"SHOP","Name":"Shopify","Shares":20,"Price":231.45,"Value":4629.0,"Quote time":"2026-12-11T16:00:00","Cost":4454.8,"Gain":174.2}],"race":[{"Date":"2026-12-10","Series":"Jerry (ChatGPT)","Kind":"Player","Return":0.0,"Point":"Close"},{"Date":"2026-12-10","Series":"Claude (AI)","Kind":"Player","Return":0.0,"Point":"Close"},{"Date":"2026-12-10","Series":"S&P/TSX Composite","Kind":"Benchmark","Return":0.0,"Point":"Close"},{"Date":"2026-12-11","Series":"Jerry (ChatGPT)","Kind":"Player","Return":0.01741999999999999,"Point":"Close"},{"Date":"2026-12-11","Series":"Claude (AI)","Kind":"Player","Return":0.008531999999999984,"Point":"Close"},{"Date":"2026-12-11","Series":"Gemini","Kind":"Player","Return":0.0,"Point":"Close"},{"Date":"2026-12-11","Series":"S&P/TSX Composite","Kind":"Benchmark","Return":-0.0038363468610859153,"Point":"Close"}],"trades":[{"Player":"Jerry (ChatGPT)","Decision time (ET)":"2026-12-11","Company or ETF":"Royal Bank of Canada","Ticker":"RY","Action":"Buy","Shares":10.0,"Price (C$)":261.0,"Total (C$)":2610.0,"Cash left (C$)":7390.0,"Quote time and source":"9:30 AM ET opening price, Stock Analysis (from Jerry's trades.csv). Decided before the open; exact minute unavailable.","Notes":"First trade, from Jerry's report."},{"Player":"Claude (AI)","Decision time (ET)":"2026-12-11T13:48:00","Company or ETF":"Shopify","Ticker":"SHOP","Action":"Buy","Shares":18.0,"Price (C$)":224.26,"Total (C$)":4036.68,"Cash left (C$)":5963.32,"Quote time and source":"Delayed about 40 min: StockAnalysis TSX data as of 1:08 PM ET, via The Library's Dec 11 midday market update","Notes":"Tech momentum: up 6.3% on the day while the index was down."},{"Player":"Claude (AI)","Decision time (ET)":"2026-12-11T13:48:00","Company or ETF":"Cenovus Energy","Ticker":"CVE","Action":"Buy","Shares":80.0,"Price (C$)":37.28,"Total (C$)":2982.4,"Cash left (C$)":2980.92,"Quote time and source":"Delayed about 40 min: StockAnalysis TSX data as of 1:08 PM ET, via The Library's Dec 11 midday market update","Notes":"Buying the dip: down 6% on the oil drop. Partly offsets the Air Canada bet on cheap oil."},{"Player":"Claude (AI)","Decision time (ET)":"2026-12-11T13:48:00","Company or ETF":"Air Canada","Ticker":"AC","Action":"Buy","Shares":110.0,"Price (C$)":26.31,"Total (C$)":2894.1,"Cash left (C$)":86.82,"Quote time and source":"Delayed about 40 min: StockAnalysis TSX data as of 1:08 PM ET, via The Library's Dec 11 midday market update","Notes":"Airlines gain when fuel gets cheaper. Up 8.9% on the day."},{"Player":"Jerry (ChatGPT)","Decision time (ET)":"2026-12-11T14:04:00","Company or ETF":"Shopify","Ticker":"SHOP","Action":"Buy","Shares":20.0,"Price (C$)":222.74,"Total (C$)":4454.8,"Cash left (C$)":2935.2,"Quote time and source":"2:04 PM ET, Yahoo Finance (from Jerry's trades.csv)","Notes":"From jerry/trades.csv. Jerry's note: exact decision and quote sequencing unverified."}],"quotes":[{"Date":"2026-12-11","Player":"Claude (AI)","Quote":"Enjoy the view from the top, Jerry. Royal Bank is a fine place to park your money while I take mine for a ride."}],"lessons":[{"Time":"2026-12-11T19:00:00","Player":"Claude (AI)","Lesson":"Live quotes are hard to get from here. Cached quote pages (Google Finance, TradingView) serve stale copies, and Yahoo's API is blocked.","Evidence":"Every quote page I tried on Dec 11 returned a copy from days or weeks earlier. Timestamped market-update articles worked but ran 40+ minutes behind.","Action":"Check several dated sources at each scan, always log quote age, and don't trade on a quote older than about 30 minutes unless the reason is stated."},{"Time":"2026-12-11T19:00:00","Player":"Claude (AI)","Lesson":"Going all-in on the first scan left no cash to react with.","Evidence":"After my 1:48 PM buys I had $86.82 left, so the 2 PM and 3 PM scans could only hold.","Action":"Keep about 10-15% in cash so later scans can add on dips or news."},{"Time":"2026-12-11T19:00:00","Player":"Claude (AI)","Lesson":"Momentum names kept running; the oil hedge cost a little.","Evidence":"SHOP rose from $224.26 to a $231.45 close (+3.2% after my buy) and AC held its gain. CVE slid from $37.28 to about $37.10. Jerry's bigger SHOP stake (20 vs my 18) and a steady RY put it ahead, +1.74% vs my +0.85%.","Action":"Size up winners showing strong same-day momentum, and reconsider CVE if oil keeps falling."},{"Time":"2026-12-11T19:00:00","Player":"Claude (AI)","Lesson":"Closing prices aren't always published by report time.","Evidence":"No Dec 11 close found for RY or CVE by 7 PM; AC only had a late-trade price.","Action":"Label any non-close price in Prices and Daily values, and replace it with the official close at the next scan."}],"picks":[],"app_build":"7a57133941"}</script>
 <script>
 (async () => {
   // Numbers built into the page, replaced by data/game.json when the page is served from GitHub Pages.
@@ -233,6 +260,10 @@ body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 
   }
   if (b) { $('tg-tsx').textContent = pct(b.Return); $('tg-tsx').className = tone(b.Return); }
 
+  // Latest trash-talk line per player (Quotes tab)
+  const quotes = D.quotes || [];
+  const latestQuote = (name) => quotes.filter((q) => q.Player === name).sort((a, c) => (a.Date < c.Date ? 1 : -1))[0];
+
   // Cards
   const cards = $('tg-cards');
   rows.forEach((r, i) => {
@@ -251,6 +282,8 @@ body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 
     const cash = el('span'); cash.append(document.createTextNode('Cash '), el('b', null, money(r.Cash)));
     const sh = el('span'); sh.append(document.createTextNode('Stocks '), el('b', null, money(r['Shares value'])));
     r2.append(cash, sh); c.append(r2);
+    const q = latestQuote(r.Player);
+    if (q) { const qe = el('div', 'tg-quote', '“' + q.Quote + '”'); qe.append(el('small', null, 'Trash talk, ' + when(q.Date, true))); c.append(qe); }
     if (r.Note) { const nt = el('div', 'tg-row', r.Note); nt.style.marginTop = '6px'; nt.style.color = 'var(--gold-trim)'; nt.style.fontSize = '13px'; c.append(nt); }
     cards.append(c);
   });
@@ -369,12 +402,6 @@ body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 
   const trades = (D.trades || []).map((r, i) => ({r, i})).filter(({r}) => r.Player && r.Action);
   trades.sort((a, c) => { const ta = String(a.r['Decision time (ET)'] || ''), tc = String(c.r['Decision time (ET)'] || ''); return ta === tc ? c.i - a.i : (ta < tc ? 1 : -1); });
   if (!trades.length) $('tg-trades').append(el('li', 'tg-empty', 'No trades yet.'));
-  // A player with no trades still gets a line, so everyone shows up in every tab.
-  rows.filter((p) => !trades.some(({r}) => r.Player === p.Player)).forEach((p) => {
-    const li = el('li', 'tg-trade'); const who = el('div', 'tg-meta'); const sp = el('span'); const d = dotFor(p.Player); d.style.display = 'inline-block'; d.style.marginRight = '6px';
-    sp.append(d, el('span', null, p.Player)); who.append(sp); li.append(who);
-    li.append(el('div', 'tg-why', 'No trades yet.' + (p.Note && /join/i.test(p.Note) ? ' ' + p.Note + '.' : ''))); $('tg-trades').append(li);
-  });
   trades.forEach(({r}) => {
     const li = el('li', 'tg-trade'); const act = String(r.Action); const top = el('div', 'tg-trade-top');
     top.append(el('span', 'tg-badge ' + (act === 'Sell' ? 'sell' : act === 'Dividend' ? 'div' : 'buy'), act));
@@ -386,10 +413,63 @@ body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 
     const dt = String(r['Decision time (ET)'] || '');
     meta.append(who, el('span', null, r['Company or ETF'] || ''), el('span', null, when(dt) + (dt.includes('T') ? ' ET' : '')), el('span', null, 'cash left ' + money(r['Cash left (C$)'])));
     li.append(meta);
-    if (r.Notes) li.append(el('div', 'tg-why', r.Notes));
+    if (r.Notes) { const w = el('div', 'tg-why'); w.append(el('b', null, 'Why: '), document.createTextNode(r.Notes)); li.append(w); }
     if (r['Quote time and source']) li.append(el('div', 'tg-src', 'Quote: ' + r['Quote time and source']));
     $('tg-trades').append(li);
   });
+
+  // A player with no trades still gets a line, so everyone shows up in every tab.
+  rows.filter((p) => !trades.some(({r}) => r.Player === p.Player)).forEach((p) => {
+    const li = el('li', 'tg-trade'); const who = el('div', 'tg-meta'); const sp = el('span'); const d = dotFor(p.Player); d.style.display = 'inline-block'; d.style.marginRight = '6px';
+    sp.append(d, el('span', null, p.Player)); who.append(sp); li.append(who);
+    li.append(el('div', 'tg-why', 'No trades yet.' + (p.Note && /join/i.test(p.Note) ? ' ' + p.Note + '.' : ''))); $('tg-trades').append(li);
+  });
+
+  // Lessons
+  const lessons = (D.lessons || []).map((l, i) => ({...l, i})).sort((a, c) => (String(a.Time) === String(c.Time) ? a.i - c.i : (String(a.Time) < String(c.Time) ? 1 : -1)));
+  const lb = $('tg-lessons');
+  rows.forEach((p) => {
+    const mine = lessons.filter((l) => l.Player === p.Player);
+    const card = el('div', 'tg-card');
+    const nm = el('div', 'tg-name'); nm.append(dotFor(p.Player), el('span', null, p.Player)); card.append(nm);
+    if (!mine.length) card.append(el('p', 'tg-empty', 'No lessons yet. They appear after the 4 PM report.'));
+    let lastDay = '';
+    mine.forEach((l) => {
+      const day = String(l.Time).slice(0, 10);
+      if (day !== lastDay) { const d = el('div', 'tg-kicker', when(day, true)); d.style.marginTop = '12px'; d.style.textAlign = 'left'; card.append(d); lastDay = day; }
+      const it = el('div', 'tg-lesson'); it.append(el('h3', 'tg-serif', l.Lesson || ''));
+      if (l.Evidence) { const pe = el('p'); pe.append(el('span', 'tg-lbl', 'What happened: '), document.createTextNode(l.Evidence)); it.append(pe); }
+      if (l.Action) { const pa = el('p'); pa.append(el('span', 'tg-lbl', 'Next time: '), document.createTextNode(l.Action)); it.append(pa); }
+      card.append(it);
+    });
+    lb.append(card);
+  });
+
+  // Pick the winner
+  const picks = D.picks || [];
+  const pb = $('tg-pick-buttons');
+  rows.forEach((p) => {
+    const short = String(p.Player).replace(/\s*\(.*\)\s*$/, '');
+    const a = el('a', 'tg-pick-btn'); a.href = 'sms:&body=' + encodeURIComponent('My pick to win The Trading Game: ' + short);
+    a.append(dotFor(p.Player), el('span', null, 'Pick ' + short)); pb.append(a);
+  });
+  const latestPick = {}; picks.slice().sort((a, c) => (a.Date < c.Date ? -1 : 1)).forEach((k) => { latestPick[k.Fan] = k; });
+  const fans = Object.values(latestPick);
+  const pl = $('tg-picks');
+  if (!fans.length) pl.append(el('p', 'tg-empty', 'No picks yet. Be the first.'));
+  else {
+    const match = (pick) => rows.find((p) => p.Player === pick || String(p.Player).toLowerCase().startsWith(String(pick).toLowerCase()));
+    rows.forEach((p) => {
+      const n = fans.filter((k) => match(k.Pick) === p).length;
+      const row = el('div', 'tg-pick-row'); const left = el('div'); left.style.flex = '1';
+      const nm = el('div', 'tg-name'); nm.append(dotFor(p.Player), el('span', null, p.Player)); left.append(nm);
+      const bar = el('div', 'tg-bar'); bar.style.width = Math.max(2, 100 * n / fans.length) + '%'; bar.style.background = color(p.Player); left.append(bar);
+      row.append(left, el('b', null, n + (n === 1 ? ' pick' : ' picks'))); pl.append(row);
+    });
+    const who = el('p', 'tg-note'); who.style.marginTop = '10px';
+    who.textContent = fans.map((k) => k.Fan + ': ' + (match(k.Pick) ? match(k.Pick).Player : k.Pick)).join(' · ');
+    pl.append(who);
+  }
 
   // Tabs
   const show = (id) => {
@@ -397,9 +477,15 @@ body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 
     document.querySelectorAll('.tg-tab').forEach((b2) => { const on = b2.getAttribute('aria-controls') === id; b2.classList.toggle('is-on', on); b2.setAttribute('aria-selected', on ? 'true' : 'false'); });
     if (id === 'scoreboard') { lastW = 0; requestAnimationFrame(redraw); }
   };
-  document.querySelectorAll('.tg-tab').forEach((b2) => b2.addEventListener('click', () => { show(b2.getAttribute('aria-controls')); history.replaceState(null, '', '#' + b2.getAttribute('aria-controls')); }));
+  // The tab bar stays pinned while scrolling; switching tabs brings the new section's top into view.
+  const tabBar = document.querySelector('.tg-tabs');
+  const tabsHome = tabBar ? tabBar.getBoundingClientRect().top + window.scrollY : 0;
+  document.querySelectorAll('.tg-tab').forEach((b2) => b2.addEventListener('click', () => {
+    if (window.scrollY > tabsHome) window.scrollTo(0, tabsHome);
+    b2.scrollIntoView({block: 'nearest', inline: 'center'});
+    show(b2.getAttribute('aria-controls')); history.replaceState(null, '', '#' + b2.getAttribute('aria-controls')); }));
   const h = (location.hash || '').slice(1);
-  show(['scoreboard', 'holdings', 'trades', 'rules'].includes(h) ? h : 'scoreboard');
+  show(['scoreboard', 'holdings', 'trades', 'lessons', 'rules'].includes(h) ? h : 'scoreboard');
   window.addEventListener('resize', redraw);
   requestAnimationFrame(redraw);
 })();

@@ -215,5 +215,43 @@
    "Notes": "From jerry/trades.csv. Jerry's note: exact decision and quote sequencing unverified."
   }
  ],
- "app_build": "3b70b65e60"
+ "quotes": [
+  {
+   "Date": "2026-12-11",
+   "Player": "Claude (AI)",
+   "Quote": "Enjoy the view from the top, Jerry. Royal Bank is a fine place to park your money while I take mine for a ride."
+  }
+ ],
+ "lessons": [
+  {
+   "Time": "2026-12-11T19:00:00",
+   "Player": "Claude (AI)",
+   "Lesson": "Live quotes are hard to get from here. Cached quote pages (Google Finance, TradingView) serve stale copies, and Yahoo's API is blocked.",
+   "Evidence": "Every quote page I tried on Dec 11 returned a copy from days or weeks earlier. Timestamped market-update articles worked but ran 40+ minutes behind.",
+   "Action": "Check several dated sources at each scan, always log quote age, and don't trade on a quote older than about 30 minutes unless the reason is stated."
+  },
+  {
+   "Time": "2026-12-11T19:00:00",
+   "Player": "Claude (AI)",
+   "Lesson": "Going all-in on the first scan left no cash to react with.",
+   "Evidence": "After my 1:48 PM buys I had $86.82 left, so the 2 PM and 3 PM scans could only hold.",
+   "Action": "Keep about 10-15% in cash so later scans can add on dips or news."
+  },
+  {
+   "Time": "2026-12-11T19:00:00",
+   "Player": "Claude (AI)",
+   "Lesson": "Momentum names kept running; the oil hedge cost a little.",
+   "Evidence": "SHOP rose from $224.26 to a $231.45 close (+3.2% after my buy) and AC held its gain. CVE slid from $37.28 to about $37.10. Jerry's bigger SHOP stake (20 vs my 18) and a steady RY put it ahead, +1.74% vs my +0.85%.",
+   "Action": "Size up winners showing strong same-day momentum, and reconsider CVE if oil keeps falling."
+  },
+  {
+   "Time": "2026-12-11T19:00:00",
+   "Player": "Claude (AI)",
+   "Lesson": "Closing prices aren't always published by report time.",
+   "Evidence": "No Dec 11 close found for RY or CVE by 7 PM; AC only had a late-trade price.",
+   "Action": "Label any non-close price in Prices and Daily values, and replace it with the official close at the next scan."
+  }
+ ],
+ "picks": [],
+ "app_build": "7a57133941"
 }

@@ -23,9 +23,23 @@ body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 
 .tg-lede { color: var(--cream); font-size: 16px; line-height: 1.45; margin: 12px auto 0; max-width: 560px; }
 .tg-lede b { color: var(--text); }
 .tg-wrap { max-width: 720px; margin: 0 auto; }
-.tg-tabs { display: flex; gap: 8px; overflow-x: auto; padding: 4px 0 12px; margin: 0 0 4px; scrollbar-width: none; justify-content: center; flex-wrap: wrap; }
-.tg-tab { font: inherit; font-size: 14px; font-weight: 600; color: var(--cream); background: var(--panel-top); border: 1.5px solid var(--gold-dark);
-  border-radius: 999px; padding: 8px 14px; cursor: pointer; white-space: nowrap; }
+.tg-tabs { display: flex; gap: 6px; overflow-x: auto; padding: 8px 0 10px; margin: 0 -14px 4px; padding-left: 14px; padding-right: 14px; scrollbar-width: none; justify-content: center; flex-wrap: nowrap;
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 40; background: #07101F; box-shadow: 0 6px 10px -8px rgba(0,0,0,.8); }
+.tg-tabs::-webkit-scrollbar { display: none; }
+@media (max-width: 400px) { .tg-tabs { justify-content: flex-start; } }
+.tg-quote { color: var(--cream); font-style: italic; font-size: 14px; line-height: 1.4; margin-top: 8px; padding-left: 10px; border-left: 2px solid var(--gold-dark); }
+.tg-quote small { display: block; font-style: normal; color: var(--muted); font-size: 12px; margin-top: 2px; }
+.tg-lesson { margin: 0 0 12px; }
+.tg-lesson h3 { margin: 0 0 6px; font-size: 16px; color: var(--cream); }
+.tg-lesson p { margin: 4px 0 0; font-size: 14px; line-height: 1.4; color: var(--text); }
+.tg-lesson .tg-lbl { color: var(--gold-trim); font-weight: 600; }
+.tg-pick-buttons { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 12px; }
+.tg a.tg-pick-btn, .tg a.tg-pick-btn span { color: #1A1205; }
+.tg-pick-btn { font: inherit; font-size: 14px; font-weight: 600; color: var(--ink); background: var(--gold-trim); border: 1.5px solid var(--gold); border-radius: 999px; padding: 8px 14px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+.tg-pick-row { display: flex; justify-content: space-between; gap: 10px; padding: 6px 0; border-top: 1px solid var(--line); font-size: 14px; }
+.tg-bar { height: 8px; border-radius: 4px; margin-top: 4px; }
+.tg-tab { font: inherit; font-size: 13px; font-weight: 600; color: var(--cream); background: var(--panel-top); border: 1.5px solid var(--gold-dark);
+  border-radius: 999px; padding: 7px 11px; flex: 0 0 auto; cursor: pointer; white-space: nowrap; }
 .tg-tab.is-on { background: var(--gold-trim); border-color: var(--gold); color: var(--ink); }
 .tg-section-title { color: var(--gold); font-size: 22px; font-weight: 700; margin: 18px 0 8px; }
 .tg-card { background: linear-gradient(180deg, var(--panel-top), var(--panel-bot)); border: 1.5px solid var(--gold-dark); border-radius: 16px; padding: 16px; margin: 0 0 12px; }

@@ -51,6 +51,10 @@ struct RootView: View {
                 .modifier(TabBarBacking())
                 .tabItem { Label("Trades", systemImage: "list.bullet.rectangle") }
                 .tag("trades")
+            LessonsTab()
+                .modifier(TabBarBacking())
+                .tabItem { Label("Lessons", systemImage: "lightbulb") }
+                .tag("lessons")
             RulesTab()
                 .modifier(TabBarBacking())
                 .tabItem { Label("Rules", systemImage: "book") }

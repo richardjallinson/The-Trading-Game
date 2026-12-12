@@ -15,12 +15,13 @@ struct ScoreboardTab: View {
                     .card()
             }
             ForEach(Array(store.game.standings.enumerated()), id: \.element.id) { i, s in
-                PlayerCard(standing: s, isLeader: isLeader(i))
+                PlayerCard(standing: s, isLeader: isLeader(i), quote: store.game.latestQuote(s.player))
             }
             if let b = store.game.benchmark {
                 BenchmarkCard(benchmark: b)
             }
             RaceCard(points: store.game.race, players: store.game.standings.map(\.player))
+            PicksCard(players: store.game.standings.map(\.player), picks: store.game.latestPicks)
         }
     }
 
@@ -75,6 +76,7 @@ struct LedeView: View {
 struct PlayerCard: View {
     let standing: Standing
     let isLeader: Bool
+    var quote: Quote? = nil
 
     var body: some View {
         VStack(alignment: .leading, spacing: 6) {
@@ -115,6 +117,19 @@ struct PlayerCard: View {
                 pair("Stocks ", Fmt.money(standing.sharesValue))
             }
             .font(.subheadline)
+            if let q = quote {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("\u{201C}" + q.text + "\u{201D}")
+                        .font(.subheadline.italic())
+                        .foregroundColor(Theme.cream)
+                        .fixedSize(horizontal: false, vertical: true)
+                    Text("Trash talk, " + Fmt.when(q.date, dateOnly: true))
+                        .font(.caption)
+                        .foregroundColor(Theme.muted)
+                }
+                .padding(.leading, 10)
+                .overlay(alignment: .leading) { Rectangle().fill(Theme.goldDark).frame(width: 2) }
+            }
             if !standing.note.isEmpty {
                 Text(standing.note)
                     .font(.footnote)
@@ -311,5 +326,84 @@ private extension Double {
     func rounded(toPlaces p: Int) -> Double {
         let f = pow(10.0, Double(p))
         return (self * f).rounded() / f
+    }
+}
+
+/// Fans pick who will win. Tapping a player opens Messages with the pick written out.
+struct PicksCard: View {
+    let players: [String]
+    let picks: [Pick]
+
+    private func short(_ name: String) -> String {
+        name.replacingOccurrences(of: #"\s*\(.*\)\s*$"#, with: "", options: .regularExpression)
+    }
+
+    private func match(_ pick: String) -> String? {
+        players.first { $0 == pick || $0.lowercased().hasPrefix(pick.lowercased()) }
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            SectionTitle("Pick the winner")
+            Note("Who will finish on top on Dec 24? Tap a player to text your pick to the game host. Picks show here once they're logged.")
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 8) {
+                    ForEach(players, id: \.self) { name in
+                        if let url = smsURL(name) {
+                            Link(destination: url) {
+                                HStack(spacing: 6) {
+                                    PlayerDot(name: name, size: 8)
+                                    Text("Pick " + short(name))
+                                }
+                                .font(.subheadline.weight(.semibold))
+                                .foregroundColor(Theme.ink)
+                                .padding(.horizontal, 14)
+                                .padding(.vertical, 9)
+                                .background(Capsule().fill(Theme.goldTrim))
+                            }
+                        }
+                    }
+                }
+            }
+            if picks.isEmpty {
+                Text("No picks yet. Be the first.")
+                    .font(.subheadline)
+                    .foregroundColor(Theme.muted)
+            } else {
+                ForEach(players, id: \.self) { name in
+                    let n = picks.filter { match($0.pick) == name }.count
+                    VStack(alignment: .leading, spacing: 4) {
+                        HStack {
+                            PlayerDot(name: name)
+                            Text(name).foregroundColor(Theme.cream)
+                            Spacer()
+                            Text("\(n) " + (n == 1 ? "pick" : "picks")).bold().foregroundColor(Theme.text)
+                        }
+                        .font(.subheadline)
+                        GeometryReader { geo in
+                            Capsule()
+                                .fill(PlayerStyle.color(name))
+                                .frame(width: max(4, geo.size.width * CGFloat(n) / CGFloat(max(picks.count, 1))), height: 8)
+                        }
+                        .frame(height: 8)
+                    }
+                }
+                Text(picks.map { $0.fan + ": " + (match($0.pick) ?? $0.pick) }.joined(separator: " · "))
+                    .font(.caption)
+                    .foregroundColor(Theme.muted)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+        .card()
+    }
+
+    private func smsURL(_ name: String) -> URL? {
+        var parts = URLComponents()
+        parts.scheme = "sms"
+        parts.path = ""
+        parts.queryItems = [URLQueryItem(name: "body", value: "My pick to win The Trading Game: " + short(name))]
+        guard let s = parts.string else { return nil }
+        // Messages expects "sms:&body=..." to open with no recipient filled in.
+        return URL(string: s.replacingOccurrences(of: "sms:?", with: "sms:&"))
     }
 }

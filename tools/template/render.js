@@ -72,6 +72,10 @@
   }
   if (b) { $('tg-tsx').textContent = pct(b.Return); $('tg-tsx').className = tone(b.Return); }
 
+  // Latest trash-talk line per player (Quotes tab)
+  const quotes = D.quotes || [];
+  const latestQuote = (name) => quotes.filter((q) => q.Player === name).sort((a, c) => (a.Date < c.Date ? 1 : -1))[0];
+
   // Cards
   const cards = $('tg-cards');
   rows.forEach((r, i) => {
@@ -90,6 +94,8 @@
     const cash = el('span'); cash.append(document.createTextNode('Cash '), el('b', null, money(r.Cash)));
     const sh = el('span'); sh.append(document.createTextNode('Stocks '), el('b', null, money(r['Shares value'])));
     r2.append(cash, sh); c.append(r2);
+    const q = latestQuote(r.Player);
+    if (q) { const qe = el('div', 'tg-quote', '“' + q.Quote + '”'); qe.append(el('small', null, 'Trash talk, ' + when(q.Date, true))); c.append(qe); }
     if (r.Note) { const nt = el('div', 'tg-row', r.Note); nt.style.marginTop = '6px'; nt.style.color = 'var(--gold-trim)'; nt.style.fontSize = '13px'; c.append(nt); }
     cards.append(c);
   });
@@ -208,12 +214,6 @@
   const trades = (D.trades || []).map((r, i) => ({r, i})).filter(({r}) => r.Player && r.Action);
   trades.sort((a, c) => { const ta = String(a.r['Decision time (ET)'] || ''), tc = String(c.r['Decision time (ET)'] || ''); return ta === tc ? c.i - a.i : (ta < tc ? 1 : -1); });
   if (!trades.length) $('tg-trades').append(el('li', 'tg-empty', 'No trades yet.'));
-  // A player with no trades still gets a line, so everyone shows up in every tab.
-  rows.filter((p) => !trades.some(({r}) => r.Player === p.Player)).forEach((p) => {
-    const li = el('li', 'tg-trade'); const who = el('div', 'tg-meta'); const sp = el('span'); const d = dotFor(p.Player); d.style.display = 'inline-block'; d.style.marginRight = '6px';
-    sp.append(d, el('span', null, p.Player)); who.append(sp); li.append(who);
-    li.append(el('div', 'tg-why', 'No trades yet.' + (p.Note && /join/i.test(p.Note) ? ' ' + p.Note + '.' : ''))); $('tg-trades').append(li);
-  });
   trades.forEach(({r}) => {
     const li = el('li', 'tg-trade'); const act = String(r.Action); const top = el('div', 'tg-trade-top');
     top.append(el('span', 'tg-badge ' + (act === 'Sell' ? 'sell' : act === 'Dividend' ? 'div' : 'buy'), act));
@@ -225,10 +225,63 @@
     const dt = String(r['Decision time (ET)'] || '');
     meta.append(who, el('span', null, r['Company or ETF'] || ''), el('span', null, when(dt) + (dt.includes('T') ? ' ET' : '')), el('span', null, 'cash left ' + money(r['Cash left (C$)'])));
     li.append(meta);
-    if (r.Notes) li.append(el('div', 'tg-why', r.Notes));
+    if (r.Notes) { const w = el('div', 'tg-why'); w.append(el('b', null, 'Why: '), document.createTextNode(r.Notes)); li.append(w); }
     if (r['Quote time and source']) li.append(el('div', 'tg-src', 'Quote: ' + r['Quote time and source']));
     $('tg-trades').append(li);
   });
+
+  // A player with no trades still gets a line, so everyone shows up in every tab.
+  rows.filter((p) => !trades.some(({r}) => r.Player === p.Player)).forEach((p) => {
+    const li = el('li', 'tg-trade'); const who = el('div', 'tg-meta'); const sp = el('span'); const d = dotFor(p.Player); d.style.display = 'inline-block'; d.style.marginRight = '6px';
+    sp.append(d, el('span', null, p.Player)); who.append(sp); li.append(who);
+    li.append(el('div', 'tg-why', 'No trades yet.' + (p.Note && /join/i.test(p.Note) ? ' ' + p.Note + '.' : ''))); $('tg-trades').append(li);
+  });
+
+  // Lessons
+  const lessons = (D.lessons || []).map((l, i) => ({...l, i})).sort((a, c) => (String(a.Time) === String(c.Time) ? a.i - c.i : (String(a.Time) < String(c.Time) ? 1 : -1)));
+  const lb = $('tg-lessons');
+  rows.forEach((p) => {
+    const mine = lessons.filter((l) => l.Player === p.Player);
+    const card = el('div', 'tg-card');
+    const nm = el('div', 'tg-name'); nm.append(dotFor(p.Player), el('span', null, p.Player)); card.append(nm);
+    if (!mine.length) card.append(el('p', 'tg-empty', 'No lessons yet. They appear after the 4 PM report.'));
+    let lastDay = '';
+    mine.forEach((l) => {
+      const day = String(l.Time).slice(0, 10);
+      if (day !== lastDay) { const d = el('div', 'tg-kicker', when(day, true)); d.style.marginTop = '12px'; d.style.textAlign = 'left'; card.append(d); lastDay = day; }
+      const it = el('div', 'tg-lesson'); it.append(el('h3', 'tg-serif', l.Lesson || ''));
+      if (l.Evidence) { const pe = el('p'); pe.append(el('span', 'tg-lbl', 'What happened: '), document.createTextNode(l.Evidence)); it.append(pe); }
+      if (l.Action) { const pa = el('p'); pa.append(el('span', 'tg-lbl', 'Next time: '), document.createTextNode(l.Action)); it.append(pa); }
+      card.append(it);
+    });
+    lb.append(card);
+  });
+
+  // Pick the winner
+  const picks = D.picks || [];
+  const pb = $('tg-pick-buttons');
+  rows.forEach((p) => {
+    const short = String(p.Player).replace(/\s*\(.*\)\s*$/, '');
+    const a = el('a', 'tg-pick-btn'); a.href = 'sms:&body=' + encodeURIComponent('My pick to win The Trading Game: ' + short);
+    a.append(dotFor(p.Player), el('span', null, 'Pick ' + short)); pb.append(a);
+  });
+  const latestPick = {}; picks.slice().sort((a, c) => (a.Date < c.Date ? -1 : 1)).forEach((k) => { latestPick[k.Fan] = k; });
+  const fans = Object.values(latestPick);
+  const pl = $('tg-picks');
+  if (!fans.length) pl.append(el('p', 'tg-empty', 'No picks yet. Be the first.'));
+  else {
+    const match = (pick) => rows.find((p) => p.Player === pick || String(p.Player).toLowerCase().startsWith(String(pick).toLowerCase()));
+    rows.forEach((p) => {
+      const n = fans.filter((k) => match(k.Pick) === p).length;
+      const row = el('div', 'tg-pick-row'); const left = el('div'); left.style.flex = '1';
+      const nm = el('div', 'tg-name'); nm.append(dotFor(p.Player), el('span', null, p.Player)); left.append(nm);
+      const bar = el('div', 'tg-bar'); bar.style.width = Math.max(2, 100 * n / fans.length) + '%'; bar.style.background = color(p.Player); left.append(bar);
+      row.append(left, el('b', null, n + (n === 1 ? ' pick' : ' picks'))); pl.append(row);
+    });
+    const who = el('p', 'tg-note'); who.style.marginTop = '10px';
+    who.textContent = fans.map((k) => k.Fan + ': ' + (match(k.Pick) ? match(k.Pick).Player : k.Pick)).join(' · ');
+    pl.append(who);
+  }
 
   // Tabs
   const show = (id) => {
@@ -236,9 +289,15 @@
     document.querySelectorAll('.tg-tab').forEach((b2) => { const on = b2.getAttribute('aria-controls') === id; b2.classList.toggle('is-on', on); b2.setAttribute('aria-selected', on ? 'true' : 'false'); });
     if (id === 'scoreboard') { lastW = 0; requestAnimationFrame(redraw); }
   };
-  document.querySelectorAll('.tg-tab').forEach((b2) => b2.addEventListener('click', () => { show(b2.getAttribute('aria-controls')); history.replaceState(null, '', '#' + b2.getAttribute('aria-controls')); }));
+  // The tab bar stays pinned while scrolling; switching tabs brings the new section's top into view.
+  const tabBar = document.querySelector('.tg-tabs');
+  const tabsHome = tabBar ? tabBar.getBoundingClientRect().top + window.scrollY : 0;
+  document.querySelectorAll('.tg-tab').forEach((b2) => b2.addEventListener('click', () => {
+    if (window.scrollY > tabsHome) window.scrollTo(0, tabsHome);
+    b2.scrollIntoView({block: 'nearest', inline: 'center'});
+    show(b2.getAttribute('aria-controls')); history.replaceState(null, '', '#' + b2.getAttribute('aria-controls')); }));
   const h = (location.hash || '').slice(1);
-  show(['scoreboard', 'holdings', 'trades', 'rules'].includes(h) ? h : 'scoreboard');
+  show(['scoreboard', 'holdings', 'trades', 'lessons', 'rules'].includes(h) ? h : 'scoreboard');
   window.addEventListener('resize', redraw);
   requestAnimationFrame(redraw);
 })();
