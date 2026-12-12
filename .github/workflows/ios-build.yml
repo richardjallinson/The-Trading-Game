@@ -53,6 +53,11 @@ jobs:
             sleep 12
             xcrun simctl io "$DEVICE" screenshot "screenshots/$TAB.png"
           done
+          # Bottom of the Scoreboard, to check the Pick the winner buttons and the status bar band.
+          xcrun simctl terminate "$DEVICE" com.richardallinson.botsvsbaystreet || true
+          xcrun simctl launch "$DEVICE" com.richardallinson.botsvsbaystreet -startTab scoreboard -scrollToEnd YES
+          sleep 14
+          xcrun simctl io "$DEVICE" screenshot "screenshots/scoreboard-end.png"
 
       - name: Print screenshots into the log (so they can be copied without a download link)
         run: |

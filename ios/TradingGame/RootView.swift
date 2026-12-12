@@ -110,21 +110,31 @@ struct GamePage<Content: View>: View {
     var body: some View {
         ZStack {
             ScreenBackground()
-            ScrollView {
-                VStack(alignment: .leading, spacing: 14) {
-                    content
-                    if let err = store.lastError {
-                        Text(err)
-                            .font(.footnote)
-                            .foregroundColor(Theme.amber)
-                            .frame(maxWidth: .infinity, alignment: .leading)
+            ScrollViewReader { reader in
+                ScrollView {
+                    VStack(alignment: .leading, spacing: 14) {
+                        content
+                        if let err = store.lastError {
+                            Text(err)
+                                .font(.footnote)
+                                .foregroundColor(Theme.amber)
+                                .frame(maxWidth: .infinity, alignment: .leading)
+                        }
+                        Color.clear.frame(height: 1).id("pageEnd")
+                    }
+                    .padding(.horizontal, 16)
+                    .padding(.vertical, 12)
+                    .readable()
+                }
+                .refreshable { await store.refresh() }
+                .task {
+                    // "-scrollToEnd YES" on launch shows the bottom of the page (for screenshots).
+                    if UserDefaults.standard.bool(forKey: "scrollToEnd") {
+                        try? await Task.sleep(nanoseconds: 2_000_000_000)
+                        withAnimation { reader.scrollTo("pageEnd", anchor: .bottom) }
                     }
                 }
-                .padding(.horizontal, 16)
-                .padding(.vertical, 12)
-                .readable()
             }
-            .refreshable { await store.refresh() }
         }
     }
 }
