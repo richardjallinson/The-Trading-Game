@@ -40,6 +40,7 @@ struct RulesTab: View {
 
     var body: some View {
         GamePage {
+            TextSizeCard()
             AlertsCard()
 
             SectionTitle("How the game works")

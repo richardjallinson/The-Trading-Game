@@ -41,6 +41,7 @@ struct TradingGameApp: App {
                 .environmentObject(store)
                 .environmentObject(alerts)
                 .environmentObject(router)
+                .modifier(AppTextSize())
                 .preferredColorScheme(.dark)
                 .tint(Theme.gold)
         }
