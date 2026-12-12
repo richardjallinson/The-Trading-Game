@@ -15,6 +15,7 @@
       <button type="button" class="tg-tab is-on" role="tab" aria-controls="scoreboard" aria-selected="true">Scoreboard</button>
       <button type="button" class="tg-tab" role="tab" aria-controls="holdings" aria-selected="false">Holdings</button>
       <button type="button" class="tg-tab" role="tab" aria-controls="trades" aria-selected="false">Trades</button>
+      <button type="button" class="tg-tab" role="tab" aria-controls="lessons" aria-selected="false">Lessons</button>
       <button type="button" class="tg-tab" role="tab" aria-controls="rules" aria-selected="false">Rules</button>
     </nav>
 
@@ -25,6 +26,12 @@
         <p class="tg-note">Gain or loss since the start, at each day's close. The last point uses the latest logged prices. Tap the chart to read the numbers.</p>
         <div class="tg-legend" id="tg-legend"></div>
         <div class="tg-chart" id="tg-chart"></div>
+      </div>
+      <div class="tg-card" id="picks">
+        <h2 class="tg-section-title tg-serif" style="margin-top:0">Pick the winner</h2>
+        <p class="tg-note">Who will finish on top on Dec 24? Tap a player to text your pick to the game host. Picks show here once they're logged.</p>
+        <div class="tg-pick-buttons" id="tg-pick-buttons"></div>
+        <div id="tg-picks"></div>
       </div>
     </section>
 
@@ -38,6 +45,12 @@
       <h2 class="tg-section-title tg-serif">Trade log</h2>
       <p class="tg-note">Every trade, newest first, logged when it was decided, with the quote it used.</p>
       <ol class="tg-trades" id="tg-trades"></ol>
+    </section>
+
+    <section class="tg-panel" id="lessons" hidden>
+      <h2 class="tg-section-title tg-serif">What they learned</h2>
+      <p class="tg-note">After each day's 4 PM report, each player writes down what it learned and what it will do differently.</p>
+      <div id="tg-lessons"></div>
     </section>
 
     <section class="tg-panel" id="rules" hidden>

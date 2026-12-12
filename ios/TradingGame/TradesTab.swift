@@ -91,7 +91,7 @@ struct TradeRow: View {
                 .font(.caption)
                 .foregroundColor(Theme.muted)
             if !trade.notes.isEmpty {
-                Text(trade.notes)
+                (Text("Why: ").bold() + Text(trade.notes))
                     .font(.footnote)
                     .foregroundColor(Theme.text)
                     .fixedSize(horizontal: false, vertical: true)

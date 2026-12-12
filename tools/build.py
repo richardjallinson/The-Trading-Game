@@ -83,6 +83,16 @@ def collect(raw, updated=None):
     bench = section(sb, lambda r: r[0] == 'Index', ['Index', 'Start', 'Latest', 'As of (ET)', 'Return', 'Source'])
     holds = section(sb, lambda r: r[0] == 'Player' and r[1] == 'Ticker', ['Player', 'Ticker', 'Shares', 'Price', 'Value'])
     trades = table(S.get('Trades', []))
+    # Daily trash talk (Quotes tab: Date, Player, Quote).
+    quotes = [{'Date': str(q.get('Date') or '')[:10], 'Player': q.get('Player'), 'Quote': q.get('Quote')}
+              for q in table(S.get('Quotes', [])) if q.get('Player') and q.get('Quote')]
+    # What each bot learned (Lessons tab). Older rows have no Player column: those are Claude's.
+    lessons = [{'Time': str(l.get('Date/time (ET)') or l.get('Date') or ''), 'Player': l.get('Player') or 'Claude (AI)',
+                'Lesson': l.get('Lesson'), 'Evidence': l.get('Evidence'), 'Action': l.get('Action taken')}
+               for l in table(S.get('Lessons', [])) if l.get('Lesson')]
+    # Fans' picks for the winner (Picks tab: Date, Fan, Pick, Note).
+    picks = [{'Date': str(k.get('Date') or '')[:10], 'Fan': k.get('Fan'), 'Pick': k.get('Pick'), 'Note': k.get('Note')}
+             for k in table(S.get('Picks', [])) if k.get('Fan') and k.get('Pick')]
     prices = {p.get('Ticker'): p for p in table(S.get('Prices', []))}
     hist = table(S.get('Daily values', []))
     b = bench[0] if bench else None
@@ -136,7 +146,8 @@ def collect(raw, updated=None):
         if tsx is not None: race.append({'Date': as_of, 'Series': bname, 'Kind': 'Benchmark', 'Return': tsx, 'Point': 'Latest'})
     keep = ['Player', 'Decision time (ET)', 'Company or ETF', 'Ticker', 'Action', 'Shares', 'Price (C$)', 'Total (C$)', 'Cash left (C$)', 'Quote time and source', 'Notes']
     data = {'updated': updated, 'standings': standings, 'benchmark': b, 'positions': positions, 'race': race,
-            'trades': [{k: t.get(k) for k in keep} for t in trades]}
+            'trades': [{k: t.get(k) for k in keep} for t in trades],
+            'quotes': quotes, 'lessons': lessons, 'picks': picks}
     return data
 
 def page(data):
