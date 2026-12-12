@@ -47,7 +47,7 @@ jobs:
           xcrun simctl status_bar "$DEVICE" override --time "9:41" --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3
           xcrun simctl install "$DEVICE" "$APP"
           mkdir -p screenshots
-          for TAB in scoreboard holdings trades lessons rules; do
+          for TAB in scoreboard records holdings trades lessons rules; do
             xcrun simctl terminate "$DEVICE" com.richardallinson.botsvsbaystreet || true
             xcrun simctl launch "$DEVICE" com.richardallinson.botsvsbaystreet -startTab "$TAB"
             sleep 12
