@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-11T19:00:00",
+ "updated": "2026-12-11T23:35:00",
  "standings": [
   {
    "Player": "Jerry (ChatGPT)",
-   "Total value": 10174.2,
-   "Return": 0.01741999999999999,
+   "Total value": 10187.8,
+   "Return": 0.01878000000000002,
    "Cash": 2935.2,
-   "Shares value": 7239.0,
-   "Vs TSX": 0.021256346861085906,
+   "Shares value": 7252.6,
+   "Vs TSX": 0.022616346861085934,
    "Note": "Started Fri Dec 11",
    "Rank": 1
   },
   {
    "Player": "Claude (AI)",
-   "Total value": 10085.32,
-   "Return": 0.008531999999999984,
+   "Total value": 10066.92,
+   "Return": 0.00669199999999992,
    "Cash": 86.82,
-   "Shares value": 9998.5,
-   "Vs TSX": 0.0123683468610859,
+   "Shares value": 9980.1,
+   "Vs TSX": 0.010528346861085836,
    "Note": "Started Fri Dec 11",
    "Rank": 2
   },
@@ -38,7 +38,7 @@
   "Latest": 34711.97,
   "As of (ET)": "2026-12-11T16:00:00",
   "Return": -0.0038363468610859153,
-  "Source": "Dec 11 close (-0.38%), ad-hoc-news and Investing.com close-of-trade reports"
+  "Source": "Dec 11 close; Yahoo Finance (^GSPTSE), matches ad-hoc-news/Investing.com"
  },
  "positions": [
   {
@@ -46,11 +46,11 @@
    "Ticker": "RY",
    "Name": "Royal Bank of Canada",
    "Shares": 10,
-   "Price": 261.0,
-   "Value": 2610.0,
-   "Quote time": "2026-12-11T09:30:00",
+   "Price": 262.36,
+   "Value": 2623.6,
+   "Quote time": "2026-12-11T16:00:00",
    "Cost": 2610.0,
-   "Gain": 0.0
+   "Gain": 13.6
   },
   {
    "Player": "Claude (AI)",
@@ -68,11 +68,11 @@
    "Ticker": "CVE",
    "Name": "Cenovus Energy",
    "Shares": 80,
-   "Price": 37.1,
-   "Value": 2968.0,
-   "Quote time": "2026-12-11T15:02:00",
+   "Price": 36.87,
+   "Value": 2949.6,
+   "Quote time": "2026-12-11T16:00:00",
    "Cost": 2982.4,
-   "Gain": -14.4
+   "Gain": -32.8
   },
   {
    "Player": "Claude (AI)",
@@ -123,14 +123,14 @@
    "Date": "2026-12-11",
    "Series": "Jerry (ChatGPT)",
    "Kind": "Player",
-   "Return": 0.01741999999999999,
+   "Return": 0.01878000000000002,
    "Point": "Close"
   },
   {
    "Date": "2026-12-11",
    "Series": "Claude (AI)",
    "Kind": "Player",
-   "Return": 0.008531999999999984,
+   "Return": 0.00669199999999992,
    "Point": "Close"
   },
   {
