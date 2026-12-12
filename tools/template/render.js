@@ -68,7 +68,12 @@
     const c = el('article', 'tg-player' + (i === 0 && rows.length > 1 && r['Total value'] !== rows[1]['Total value'] ? ' is-lead' : ''));
     c.append(el('span', 'tg-rank', '#' + r.Rank));
     const nm = el('div', 'tg-name'); nm.append(dotFor(r.Player), el('span', null, r.Player)); c.append(nm);
-    c.append(el('div', 'tg-big tg-serif', money(r['Total value'])));
+    // Dollar gain or loss since the start, to the right of the total.
+    const startV = num(r['Total value']) && num(r.Return) ? +r['Total value'] / (1 + +r.Return) : 10000;
+    const gain = num(r['Total value']) ? Math.round((+r['Total value'] - startV) * 100) / 100 : null;
+    const bigRow = el('div', 'tg-bigrow'); bigRow.append(el('div', 'tg-big tg-serif', money(r['Total value'])));
+    if (gain != null) bigRow.append(el('div', 'tg-gain tg-serif ' + tone(gain), (gain > 0 ? '+' : '') + money(gain)));
+    c.append(bigRow);
     const r1 = el('div', 'tg-row'); const vs = el('span'); vs.append(el('b', tone(r['Vs TSX']), pts(r['Vs TSX'])), document.createTextNode(' vs TSX'));
     r1.append(el('b', tone(r.Return), pct(r.Return)), vs); c.append(r1);
     const r2 = el('div', 'tg-row'); r2.style.marginTop = '6px';
