@@ -401,7 +401,7 @@ struct PicksCard: View {
         var parts = URLComponents()
         parts.scheme = "sms"
         parts.path = ""
-        parts.queryItems = [URLQueryItem(name: "body", value: "My pick to win The Trading Game: " + short(name))]
+        parts.queryItems = [URLQueryItem(name: "body", value: "My pick to win Bots vs. Bay Street: " + short(name))]
         guard let s = parts.string else { return nil }
         // Messages expects "sms:&body=..." to open with no recipient filled in.
         return URL(string: s.replacingOccurrences(of: "sms:?", with: "sms:&"))

@@ -262,7 +262,7 @@
   const pb = $('tg-pick-buttons');
   rows.forEach((p) => {
     const short = String(p.Player).replace(/\s*\(.*\)\s*$/, '');
-    const a = el('a', 'tg-pick-btn'); a.href = 'sms:&body=' + encodeURIComponent('My pick to win The Trading Game: ' + short);
+    const a = el('a', 'tg-pick-btn'); a.href = 'sms:&body=' + encodeURIComponent('My pick to win Bots vs. Bay Street: ' + short);
     a.append(dotFor(p.Player), el('span', null, 'Pick ' + short)); pb.append(a);
   });
   const latestPick = {}; picks.slice().sort((a, c) => (a.Date < c.Date ? -1 : 1)).forEach((k) => { latestPick[k.Fan] = k; });
