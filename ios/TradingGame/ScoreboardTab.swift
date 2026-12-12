@@ -21,6 +21,7 @@ struct ScoreboardTab: View {
                 BenchmarkCard(benchmark: b)
             }
             PriceStatus(game: store.game)
+            TrashTalkCard(game: store.game)
             LateStartNote(standings: store.game.standings)
             ShareStandingsButton(game: store.game)
             RaceCard(points: store.game.race, players: store.game.standings.map(\.player), baseDate: store.game.round.baseDate)
@@ -82,7 +83,7 @@ struct PlayerCard: View {
     var quote: Quote? = nil
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 6) {
+        VStack(alignment: .leading, spacing: 3) {
             HStack {
                 PlayerDot(name: standing.player)
                 Text(standing.player)
@@ -120,25 +121,6 @@ struct PlayerCard: View {
                 pair("Stocks ", Fmt.money(standing.sharesValue))
             }
             .font(Theme.book(.subheadline))
-            if let q = quote {
-                VStack(alignment: .leading, spacing: 2) {
-                    Text("\u{201C}" + q.text + "\u{201D}")
-                        .font(Theme.book(.subheadline, italic: true))
-                        .foregroundColor(Theme.cream)
-                        .fixedSize(horizontal: false, vertical: true)
-                    Text("Trash talk, " + Fmt.when(q.date, dateOnly: true))
-                        .font(Theme.book(.caption))
-                        .foregroundColor(Theme.muted)
-                }
-                .padding(.leading, 10)
-                .overlay(alignment: .leading) { Rectangle().fill(Theme.goldDark).frame(width: 2) }
-            }
-            if !standing.note.isEmpty {
-                Text(standing.note)
-                    .font(Theme.book(.footnote))
-                    .foregroundColor(Theme.goldTrim)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
         }
         .card(border: isLeader ? Theme.gold : Theme.goldDark, lineWidth: isLeader ? 2.5 : 1.5)
         .accessibilityElement(children: .combine)
@@ -496,5 +478,37 @@ struct LateStartNote: View {
         }
         s += " Late joiners start with the same $10,000 and no adjustment."
         return s
+    }
+}
+
+/// Each bot's latest trash-talk line, kept below the scores so the race shows first.
+struct TrashTalkCard: View {
+    let game: GameData
+
+    var body: some View {
+        let lines: [(String, Quote)] = game.standings.compactMap { st in
+            game.latestQuote(st.player).map { (st.player, $0) }
+        }
+        if !lines.isEmpty {
+            VStack(alignment: .leading, spacing: 10) {
+                Text("Trash talk")
+                    .font(Theme.serif(18))
+                    .foregroundColor(Theme.gold)
+                ForEach(lines, id: \.0) { player, q in
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("\u{201C}" + q.text + "\u{201D}")
+                            .font(Theme.book(.subheadline, italic: true))
+                            .foregroundColor(Theme.cream)
+                            .fixedSize(horizontal: false, vertical: true)
+                        Text(player.shortPlayerName + ", " + Fmt.when(q.date, dateOnly: true))
+                            .font(Theme.book(.caption))
+                            .foregroundColor(PlayerStyle.color(player))
+                    }
+                    .padding(.leading, 10)
+                    .overlay(alignment: .leading) { Rectangle().fill(Theme.goldDark).frame(width: 2) }
+                }
+            }
+            .card()
+        }
     }
 }

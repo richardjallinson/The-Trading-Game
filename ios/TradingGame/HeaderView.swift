@@ -15,7 +15,7 @@ struct HeaderView: View {
                     .resizable()
                     .aspectRatio(contentMode: .fill)
                     .frame(maxWidth: .infinity)
-                    .frame(height: 92)
+                    .frame(height: 76)
                     .clipped()
                     .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
                     .overlay(
@@ -32,10 +32,7 @@ struct HeaderView: View {
                 .lineLimit(1)
                 .minimumScaleFactor(0.6)
                 .padding(.top, 2)
-            Text("The Trading Game")
-                .font(Font.custom("TimesNewRomanPS-ItalicMT", fixedSize: 16))
-                .foregroundColor(Theme.cream)
-            Text(store.game.round.name.uppercased() + " · " + store.game.round.dayLine.uppercased())
+            Text("THE TRADING GAME · " + store.game.round.name.uppercased() + " · " + store.game.round.dayLine.uppercased())
                 .font(Theme.serif(12, weight: .heavy))
                 .tracking(2)
                 .foregroundColor(Theme.goldTrim)
@@ -58,7 +55,7 @@ struct HeaderView: View {
                         .font(Theme.book(.body, .semibold))
                         .foregroundColor(alerts.isOn ? Theme.gold : Theme.muted)
                 }
-                .frame(width: 44, height: 44)
+                .frame(width: 44, height: 34)
                 .accessibilityLabel(alerts.isOn ? "Trade alerts on. Turn off" : "Trade alerts off. Turn on")
                 Button {
                     Task { await store.refresh() }
@@ -71,7 +68,7 @@ struct HeaderView: View {
                             .foregroundColor(Theme.gold)
                     }
                 }
-                .frame(width: 44, height: 44)
+                .frame(width: 44, height: 34)
                 .disabled(store.isLoading)
                 .accessibilityLabel("Refresh")
             }
