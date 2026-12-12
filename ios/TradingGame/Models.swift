@@ -36,6 +36,8 @@ struct Standing: Identifiable, Hashable {
     let vsTSX: Double?
     /// Short gold line under the card, e.g. "Joins Mon Dec 14".
     let note: String
+    /// Optional colour for a new player, e.g. "#1DA1F2".
+    let color: String
 
     init(_ d: JSONDict) {
         rank = Int(J.double(d["Rank"]) ?? 0)
@@ -46,6 +48,7 @@ struct Standing: Identifiable, Hashable {
         sharesValue = J.double(d["Shares value"])
         vsTSX = J.double(d["Vs TSX"])
         note = J.text(d["Note"])
+        color = J.text(d["Color"])
     }
 }
 
@@ -182,6 +185,9 @@ struct GameData {
     var quotes: [Quote] = []
     var lessons: [Lesson] = []
     var picks: [Pick] = []
+    /// The round these numbers belong to. game.json may say so under "round";
+    /// otherwise it's the round that includes the last update.
+    var round: RoundInfo = RoundInfo.forDay(Fmt.todayET())
 
     init() {}
 
@@ -189,6 +195,14 @@ struct GameData {
         guard let root = J.object(data) else { return nil }
         updated = J.text(root["updated"])
         standings = J.dicts(root["standings"]).map(Standing.init).filter { !$0.player.isEmpty }
+        for s in standings where !s.color.isEmpty { PlayerStyle.register(s.player, hex: s.color) }
+        if let r = RoundInfo(json: root["round"]) {
+            round = r
+        } else {
+            // Before the "round" field exists, the numbers are Round 1's (or the round of the last update).
+            let day = updated.isEmpty ? Fmt.todayET() : String(updated.prefix(10))
+            round = RoundInfo.forDay(day)
+        }
         if let b = root["benchmark"] as? JSONDict { benchmark = Benchmark(b) }
         positions = J.dicts(root["positions"]).map(Position.init)
         race = J.dicts(root["race"]).compactMap(RacePoint.init)

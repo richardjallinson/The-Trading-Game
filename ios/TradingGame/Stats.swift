@@ -1,0 +1,91 @@
+import Foundation
+
+/// Bragging rights worked out from the round's own numbers. Nothing here changes a score.
+struct RoundStats {
+    struct TradeResult: Hashable {
+        let trade: Trade
+        let latestPrice: Double
+        let gain: Double
+        var pct: Double { trade.price.map { $0 > 0 ? latestPrice / $0 - 1 : 0 } ?? 0 }
+    }
+
+    struct DayMove: Hashable {
+        let player: String
+        let date: String
+        let change: Double   // change in return, e.g. 0.012 = 1.2 points
+    }
+
+    var bestBuy: TradeResult?
+    var worstBuy: TradeResult?
+    var daysInLead: [(player: String, days: Int)] = []
+    var leadDaysCounted = 0
+    var biggestJump: DayMove?
+    var biggestDrop: DayMove?
+    var mostTrades: (player: String, count: Int)?
+
+    init(_ game: GameData) {
+        let players = game.standings.map(\.player)
+
+        // Latest known price for each ticker: holdings first (they carry the newest quote), then later trades.
+        var latest: [String: (time: String, price: Double)] = [:]
+        for t in game.trades {
+            guard let p = t.price, !t.ticker.isEmpty else { continue }
+            if let cur = latest[t.ticker], cur.time > t.decisionTime { continue }
+            latest[t.ticker] = (t.decisionTime, p)
+        }
+        for pos in game.positions {
+            guard let p = pos.price, !pos.ticker.isEmpty else { continue }
+            if let cur = latest[pos.ticker], cur.time > pos.quoteTime { continue }
+            latest[pos.ticker] = (pos.quoteTime, p)
+        }
+
+        // Best and worst buy: how much each purchase has made or lost since, at the latest price.
+        let buys: [TradeResult] = game.trades.compactMap { t in
+            guard t.action.lowercased() == "buy", let price = t.price, let shares = t.shares,
+                  let now = latest[t.ticker]?.price else { return nil }
+            return TradeResult(trade: t, latestPrice: now, gain: (now - price) * shares)
+        }
+        bestBuy = buys.max { $0.gain < $1.gain }
+        worstBuy = buys.min { $0.gain < $1.gain }
+        if let b = bestBuy, let w = worstBuy, b == w, buys.count == 1 { worstBuy = nil }
+
+        // Race points per player per day (players only), after the starting close.
+        var byDay: [String: [String: Double]] = [:]
+        var series: [String: [(String, Double)]] = [:]
+        for p in game.race where !p.isBenchmark {
+            byDay[p.date, default: [:]][p.series] = p.returnPct
+            series[p.series, default: []].append((p.date, p.returnPct))
+        }
+
+        // Days in the lead: the days a player had the best return on their own.
+        var lead: [String: Int] = [:]
+        for (day, returns) in byDay where day > game.round.baseDate {
+            let top = returns.values.max() ?? 0
+            let leaders = returns.filter { $0.value == top }
+            if leaders.count == 1, let who = leaders.first?.key { lead[who, default: 0] += 1 }
+            leadDaysCounted += 1
+        }
+        daysInLead = (players + lead.keys.filter { !players.contains($0) })
+            .map { ($0, lead[$0] ?? 0) }
+            .sorted { $0.1 == $1.1 ? $0.0 < $1.0 : $0.1 > $1.1 }
+            .map { (player: $0.0, days: $0.1) }
+
+        // Biggest one-day jump and drop.
+        var moves: [DayMove] = []
+        for (player, pts) in series {
+            let sorted = pts.sorted { $0.0 < $1.0 }
+            guard sorted.count > 1 else { continue }
+            for i in 1..<sorted.count {
+                moves.append(DayMove(player: player, date: sorted[i].0, change: sorted[i].1 - sorted[i - 1].1))
+            }
+        }
+        biggestJump = moves.filter { $0.change > 0 }.max { $0.change < $1.change }
+        biggestDrop = moves.filter { $0.change < 0 }.min { $0.change < $1.change }
+
+        var counts: [String: Int] = [:]
+        for t in game.trades where ["buy", "sell"].contains(t.action.lowercased()) { counts[t.player, default: 0] += 1 }
+        if let top = counts.max(by: { $0.value == $1.value ? $0.key > $1.key : $0.value < $1.value }) {
+            mostTrades = (top.key, top.value)
+        }
+    }
+}

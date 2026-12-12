@@ -4,6 +4,7 @@ import UserNotifications
 import BackgroundTasks
 import WidgetKit
 import UIKit
+import CloudKit
 
 /// Trade alerts without a server.
 ///
@@ -136,7 +137,8 @@ enum Alerts {
         scheduleBackgroundCheck()
         guard case .success(let game) = await GameFeed.fetch() else { return }
         let messages = news(in: game)
-        await post(messages)
+        // With instant alerts on, the same news already arrived as a push, so don't repeat it.
+        if !InstantAlerts.isActive { await post(messages) }
         reloadWidgets()
     }
 
@@ -160,7 +162,9 @@ final class NotificationRouter: NSObject, ObservableObject, UNUserNotificationCe
     func userNotificationCenter(_ center: UNUserNotificationCenter,
                                 didReceive response: UNNotificationResponse,
                                 withCompletionHandler completionHandler: @escaping () -> Void) {
-        let tab = response.notification.request.content.userInfo["tab"] as? String
+        let info = response.notification.request.content.userInfo
+        // Local alerts carry "tab"; instant (CloudKit) alerts open the trade log.
+        let tab = info["tab"] as? String ?? "trades"
         DispatchQueue.main.async { self.requestedTab = tab }
         completionHandler()
     }
@@ -171,16 +175,20 @@ final class NotificationRouter: NSObject, ObservableObject, UNUserNotificationCe
 final class AlertSettings: ObservableObject {
     @Published var isOn: Bool = Alerts.isEnabled
     @Published var blockedInSettings = false
+    @Published var instant: Bool = InstantAlerts.isActive
 
     func toggle() async {
         if isOn {
             set(false)
+            await InstantAlerts.unsubscribe()
+            instant = false
             return
         }
         if await Alerts.requestPermission() {
             blockedInSettings = false
             set(true)
             Alerts.scheduleBackgroundCheck()
+            instant = await InstantAlerts.subscribe()
         } else {
             blockedInSettings = await Alerts.permissionDenied()
             set(false)
@@ -197,7 +205,10 @@ final class AlertSettings: ObservableObject {
         if isOn, await Alerts.permissionDenied() {
             blockedInSettings = true
             set(false)
+            return
         }
+        // Instant alerts may become available later (signed in to iCloud, or the push setup finished).
+        if isOn && !instant { instant = await InstantAlerts.subscribe() }
     }
 }
 
@@ -221,7 +232,9 @@ struct AlertsCard: View {
                 .labelsHidden()
                 .tint(Theme.goldTrim)
             }
-            Text("Get a notification when a bot buys or sells, or when the lead changes. Your iPhone checks for news in the background, so an alert can arrive a few minutes to an hour or so after the trade is logged.")
+            Text(alerts.isOn && alerts.instant
+                 ? "Instant alerts are on: you'll get a notification within seconds when a bot buys or sells, or when the lead changes."
+                 : "Get a notification when a bot buys or sells, or when the lead changes. Alerts arrive within seconds when instant alerts are available; otherwise your iPhone checks in the background, which can take a few minutes to an hour.")
                 .font(.subheadline)
                 .foregroundColor(Theme.text)
                 .fixedSize(horizontal: false, vertical: true)
@@ -237,5 +250,53 @@ struct AlertsCard: View {
             }
         }
         .card()
+    }
+}
+
+/// Instant trade alerts through Apple's CloudKit, with no server of our own.
+///
+/// The app subscribes to new "Alert" records in the app's public CloudKit database.
+/// When data/game.json changes on GitHub, a GitHub Action writes one "Alert" record per trade
+/// or lead change, and CloudKit pushes it to every subscribed iPhone within seconds.
+/// If the subscription can't be made (no iCloud account, or the setup isn't finished),
+/// the background checks above keep working as before.
+enum InstantAlerts {
+    static let containerID = "iCloud.com.richardallinson.botsvsbaystreet"
+    static let subscriptionID = "trade-alerts"
+    private static let activeKey = "instantAlertsActive"
+
+    static var isActive: Bool {
+        get { UserDefaults.standard.bool(forKey: activeKey) }
+        set { UserDefaults.standard.set(newValue, forKey: activeKey) }
+    }
+
+    private static var database: CKDatabase { CKContainer(identifier: containerID).publicCloudDatabase }
+
+    @MainActor
+    static func subscribe() async -> Bool {
+        UIApplication.shared.registerForRemoteNotifications()
+        let sub = CKQuerySubscription(recordType: "Alert", predicate: NSPredicate(value: true),
+                                      subscriptionID: subscriptionID, options: [.firesOnRecordCreation])
+        let info = CKSubscription.NotificationInfo()
+        // The record's own "title" and "body" become the alert's text.
+        info.titleLocalizationKey = "%1$@"
+        info.titleLocalizationArgs = ["title"]
+        info.alertLocalizationKey = "%1$@"
+        info.alertLocalizationArgs = ["body"]
+        info.soundName = "default"
+        sub.notificationInfo = info
+        do {
+            _ = try await database.save(sub)
+            isActive = true
+        } catch {
+            isActive = false
+        }
+        return isActive
+    }
+
+    static func unsubscribe() async {
+        guard isActive else { return }
+        _ = try? await database.deleteSubscription(withID: subscriptionID)
+        isActive = false
     }
 }

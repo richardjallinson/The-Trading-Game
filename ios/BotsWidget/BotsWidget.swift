@@ -104,7 +104,7 @@ struct StandingsWidgetView: View {
             HStack {
                 title
                 Spacer()
-                Text(Round.dayLine)
+                Text(entry.game.round.name + " · " + entry.game.round.dayLine)
                     .font(.caption2.weight(.heavy))
                     .foregroundColor(Theme.goldTrim)
                     .lineLimit(1)

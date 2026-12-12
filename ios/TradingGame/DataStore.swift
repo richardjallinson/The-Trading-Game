@@ -9,7 +9,7 @@ enum Site {
     static let web = "https://richardjallinson.github.io/The-Trading-Game/"
     static let privacy = "https://richardjallinson.github.io/The-Trading-Game/privacy.html"
     /// The name of this build, shown in the Rules tab.
-    static let buildName = "v1B"
+    static let buildName = "v1C"
 }
 
 /// Downloads data/game.json, keeps the last good copy for offline use,
@@ -21,6 +21,7 @@ final class DataStore: ObservableObject {
     @Published var lastError: String?
     @Published var lastChecked: Date?
     @Published var hasLoadedOnce = false
+    @Published var rounds = RoundsFile()
 
     init() {
         if let g = GameFeed.cached() { game = g }
@@ -36,6 +37,7 @@ final class DataStore: ObservableObject {
         guard !isLoading else { return }
         isLoading = true
         defer { isLoading = false; hasLoadedOnce = true; lastChecked = Date() }
+        if let r = await GameFeed.fetchRounds() { rounds = r }
         switch await GameFeed.fetch() {
         case .success(let g):
             game = g

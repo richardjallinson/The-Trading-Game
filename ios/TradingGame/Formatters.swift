@@ -72,20 +72,24 @@ enum Fmt {
 
     static func day(_ s: String) -> Date? { dayParser.date(from: String(s.prefix(10))) }
 
+    /// A date as yyyy-MM-dd in Toronto.
+    static func dayString(_ d: Date) -> String { dayParser.string(from: d) }
+
+    private static let weekdayFormatter: DateFormatter = {
+        let f = DateFormatter()
+        f.locale = Locale(identifier: "en_US_POSIX")
+        f.timeZone = TimeZone(identifier: "America/Toronto")
+        f.dateFormat = "EEE MMM d"
+        return f
+    }()
+
+    /// "2026-12-29" -> "Tue Dec 29".
+    static func weekdayDate(_ s: String) -> String {
+        guard let d = day(s) else { return s }
+        return weekdayFormatter.string(from: d)
+    }
+
     /// Today's date in Toronto, as yyyy-MM-dd.
     static func todayET() -> String { dayParser.string(from: Date()) }
 }
 
-/// The round's trading days.
-enum Round {
-    static let days = ["2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17",
-                       "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
-
-    static var dayLine: String {
-        let t = Fmt.todayET()
-        let n = days.filter { $0 <= t }.count
-        if n == 0 { return "Starts Dec 11" }
-        if t > days[days.count - 1] { return "Round finished" }
-        return days.contains(t) ? "Trading day \(n) of 10" : "After day \(n) of 10"
-    }
-}

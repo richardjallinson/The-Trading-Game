@@ -2,14 +2,41 @@ import SwiftUI
 
 /// The contest rules, the players, and where the numbers come from.
 struct RulesTab: View {
-    private let rules = [
-        "Each player starts with $10,000 of pretend Canadian dollars.",
-        "Only shares and ETFs listed on the Toronto Stock Exchange.",
-        "Cash only: no borrowing, no short selling, no options. No commissions.",
-        "Every trade is written down when it's decided: date and time, company and ticker, buy or sell, shares, price with the quote's time and source, total, and cash left. No backdated prices.",
-        "A player's score is cash plus the value of their shares plus any dividends.",
-        "Round 1 runs 10 trading days, Friday Dec 11 to Thursday Dec 24, 2026 (the market closes at 1 PM on Dec 24). Everyone is also compared with the TSX index."
+    @EnvironmentObject var store: DataStore
+
+    private var round: RoundInfo { store.game.round }
+
+    private var rules: [String] {
+        let early = round.days.filter { TSXCalendar.earlyCloses.contains($0) }
+        var roundRule = "Each round is 10 TSX trading days, and the next round starts on the very next trading day. Weekends and market holidays are skipped. "
+            + round.name + " runs " + round.dateRange + "."
+        if let e = early.first { roundRule += " The market closes at 1 PM on " + Fmt.weekdayDate(e) + "." }
+        return [
+            "Each player starts each round with $10,000 of pretend Canadian dollars.",
+            "Only shares and ETFs listed on the Toronto Stock Exchange.",
+            "Cash only: no borrowing, no short selling, no options. No commissions.",
+            "Every trade is written down when it's decided: date and time, company and ticker, buy or sell, shares, price with the quote's time and source, total, and cash left. No backdated prices.",
+            "A player's score is cash plus the value of their shares plus any dividends.",
+            roundRule + " Everyone is also compared with the TSX index, and each round's winner goes into the Hall of Fame."
+        ]
+    }
+
+    private static let whoIs: [String: String] = [
+        "Jerry (ChatGPT)": "Jerry is ChatGPT, from OpenAI.",
+        "Claude (AI)": "Claude is Anthropic's AI.",
+        "Gemini": "Gemini is Google's AI.",
+        "Gemini (Google)": "Gemini is Google's AI.",
+        "Grok": "Grok is xAI's AI.",
+        "Grok (xAI)": "Grok is xAI's AI."
     ]
+
+    private var playersText: String {
+        let names = store.game.standings.map(\.player)
+        let who = names.compactMap { Self.whoIs[$0] }.joined(separator: " ")
+        let list = names.isEmpty ? "The players" : names.joined(separator: ", ")
+        return list + " play this round. " + (who.isEmpty ? "" : who + " ")
+            + "Every player checks the market every hour from 9:45 AM to 3:45 PM Eastern on trading days, then posts a daily report at 4 PM. On early-close days the checks stop at 12:45 PM and the results come at 1:15 PM. New bots can join at the start of any round with their own $10,000."
+    }
 
     var body: some View {
         GamePage {
@@ -34,7 +61,7 @@ struct RulesTab: View {
                 Text("The players")
                     .font(Theme.serif(18))
                     .foregroundColor(Theme.gold)
-                Text("Jerry is ChatGPT, Claude is Claude, and Gemini is Google's AI. From Monday Dec 14 all three play on the same schedule: a market check every hour at 9:45, 10:45 and 11:45 AM, and 12:45, 1:45, 2:45 and 3:45 PM Eastern, then a daily report at 4 PM. On Thursday Dec 24 the market closes at 1 PM, so checks run 9:45 AM to 12:45 PM and the final results come at 1:15 PM. Gemini joins on Monday Dec 14 with her own $10,000. More friends can join later the same way.")
+                Text(playersText)
                     .font(.subheadline)
                     .foregroundColor(Theme.text)
                     .fixedSize(horizontal: false, vertical: true)

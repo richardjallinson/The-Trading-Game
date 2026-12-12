@@ -36,7 +36,14 @@ struct RootView: View {
     @EnvironmentObject var router: NotificationRouter
     @Environment(\.scenePhase) private var scenePhase
     /// "-startTab holdings" on launch opens another tab (used to take App Store screenshots).
-    @State private var selection = UserDefaults.standard.string(forKey: "startTab") ?? "scoreboard"
+    @State private var selection: String
+    private let startOnLessons: Bool
+
+    init() {
+        let start = UserDefaults.standard.string(forKey: "startTab") ?? "scoreboard"
+        startOnLessons = start == "lessons"
+        _selection = State(initialValue: start == "lessons" ? "trades" : start)
+    }
 
     private let timer = Timer.publish(every: 300, on: .main, in: .common).autoconnect()
 
@@ -50,14 +57,14 @@ struct RootView: View {
                 .modifier(TabBarBacking())
                 .tabItem { Label("Holdings", systemImage: "briefcase") }
                 .tag("holdings")
-            TradesTab()
+            LogTab(startOnLessons: startOnLessons)
                 .modifier(TabBarBacking())
                 .tabItem { Label("Trades", systemImage: "list.bullet.rectangle") }
                 .tag("trades")
-            LessonsTab()
+            RecordsTab()
                 .modifier(TabBarBacking())
-                .tabItem { Label("Lessons", systemImage: "lightbulb") }
-                .tag("lessons")
+                .tabItem { Label("Records", systemImage: "trophy.circle") }
+                .tag("records")
             RulesTab()
                 .modifier(TabBarBacking())
                 .tabItem { Label("Rules", systemImage: "book") }
@@ -109,5 +116,34 @@ struct GamePage<Content: View>: View {
             }
             .refreshable { await store.refresh() }
         }
+    }
+}
+
+/// Trades and Lessons share a tab: what the bots did, and what they learned from it.
+struct LogTab: View {
+    @State private var showLessons: Bool
+
+    init(startOnLessons: Bool = false) {
+        _showLessons = State(initialValue: startOnLessons)
+    }
+
+    var body: some View {
+        VStack(spacing: 0) {
+            Picker("Show", selection: $showLessons) {
+                Text("Trades").tag(false)
+                Text("Lessons").tag(true)
+            }
+            .pickerStyle(.segmented)
+            .padding(.horizontal, 16)
+            .padding(.top, 8)
+            .padding(.bottom, 4)
+            .readable()
+            if showLessons {
+                LessonsTab()
+            } else {
+                TradesTab()
+            }
+        }
+        .background(Theme.bgTop.ignoresSafeArea())
     }
 }

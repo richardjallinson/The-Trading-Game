@@ -9,6 +9,7 @@ struct ScoreboardTab: View {
         GamePage {
             HeaderView()
             LedeView(game: store.game)
+            ShareStandingsButton(game: store.game)
             if store.game.standings.isEmpty {
                 Text(store.hasLoadedOnce ? "No scores yet." : "Loading the scores…")
                     .foregroundColor(Theme.muted)
@@ -20,8 +21,8 @@ struct ScoreboardTab: View {
             if let b = store.game.benchmark {
                 BenchmarkCard(benchmark: b)
             }
-            RaceCard(points: store.game.race, players: store.game.standings.map(\.player))
-            PicksCard(players: store.game.standings.map(\.player), picks: store.game.latestPicks)
+            RaceCard(points: store.game.race, players: store.game.standings.map(\.player), baseDate: store.game.round.baseDate)
+            PicksCard(players: store.game.standings.map(\.player), picks: store.game.latestPicks, endDay: store.game.round.end)
         }
     }
 
@@ -53,7 +54,7 @@ struct LedeView: View {
         return leadText(top)
             + Text(" The TSX is ")
             + Text(Fmt.pct(b.returnPct)).bold().foregroundColor(PlayerStyle.tone(b.returnPct))
-            + Text(" since the Dec 10 close.")
+            + Text(" since the " + Fmt.when(game.round.baseDate, dateOnly: true) + " close.")
     }
 
     private func leadText(_ top: Standing) -> Text {
@@ -206,6 +207,8 @@ struct RaceCard: View {
     let points: [RacePoint]
     /// Everyone on the scoreboard, so a player who hasn't started yet is still in the legend.
     var players: [String] = []
+    /// The close the round is measured from, shown as "Start".
+    var baseDate: String = "2026-12-10"
 
     private var sorted: [RacePoint] {
         points.sorted { $0.date == $1.date ? $0.series < $1.series : $0.date < $1.date }
@@ -233,7 +236,7 @@ struct RaceCard: View {
     }
 
     private func label(_ date: String) -> String {
-        date <= "2026-12-10" ? "Start" : Fmt.when(date, dateOnly: true)
+        date <= baseDate ? "Start" : Fmt.when(date, dateOnly: true)
     }
 
     private func isBench(_ name: String) -> Bool {
@@ -262,7 +265,7 @@ struct RaceCard: View {
             ForEach(seriesNames, id: \.self) { name in
                 HStack(spacing: 6) {
                     PlayerDot(name: name, isBenchmark: isBench(name), size: 9)
-                    Text(isBench(name) ? "TSX" : name + (isWaiting(name) ? " (starts Dec 14)" : ""))
+                    Text(isBench(name) ? "TSX" : name + (isWaiting(name) ? " (not started yet)" : ""))
                         .font(.caption)
                         .foregroundColor(Theme.cream)
                 }
@@ -333,6 +336,7 @@ private extension Double {
 struct PicksCard: View {
     let players: [String]
     let picks: [Pick]
+    var endDay: String = "2026-12-24"
 
     private func short(_ name: String) -> String {
         name.replacingOccurrences(of: #"\s*\(.*\)\s*$"#, with: "", options: .regularExpression)
@@ -345,7 +349,7 @@ struct PicksCard: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             SectionTitle("Pick the winner")
-            Note("Who will finish on top on Dec 24? Tap a player to text your pick to the game host. Picks show here once they're logged.")
+            Note("Who will finish on top on " + Fmt.weekdayDate(endDay) + "? Tap a player to text your pick to the game host. Picks show here once they're logged.")
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack(spacing: 8) {
                     ForEach(players, id: \.self) { name in
