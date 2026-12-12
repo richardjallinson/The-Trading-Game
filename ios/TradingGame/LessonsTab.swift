@@ -45,24 +45,50 @@ struct LessonsCard: View {
                         .foregroundColor(Theme.goldTrim)
                         .padding(.top, 4)
                 }
-                VStack(alignment: .leading, spacing: 4) {
-                    Text(l.lesson)
-                        .font(Theme.serif(15))
-                        .foregroundColor(Theme.cream)
-                        .fixedSize(horizontal: false, vertical: true)
-                    if !l.evidence.isEmpty {
-                        (Text("What happened: ").bold().foregroundColor(Theme.goldTrim) + Text(l.evidence).foregroundColor(Theme.text))
-                            .font(Theme.book(.footnote))
-                            .fixedSize(horizontal: false, vertical: true)
-                    }
-                    if !l.action.isEmpty {
-                        (Text("Next time: ").bold().foregroundColor(Theme.goldTrim) + Text(l.action).foregroundColor(Theme.text))
-                            .font(Theme.book(.footnote))
-                            .fixedSize(horizontal: false, vertical: true)
-                    }
-                }
+                LessonRow(lesson: l)
             }
         }
         .card()
+    }
+}
+
+/// One lesson in three short parts. Long parts are cut to two lines with "Read more".
+struct LessonRow: View {
+    let lesson: Lesson
+    @State private var expanded = false
+
+    private var parts: [(String, String)] {
+        [("What happened", lesson.evidence), ("What it learned", lesson.lesson), ("Next time", lesson.action)]
+            .filter { !$0.1.isEmpty }
+    }
+    private var isLong: Bool { parts.contains { $0.1.count > 90 } }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            ForEach(parts, id: \.0) { label, text in
+                VStack(alignment: .leading, spacing: 1) {
+                    Text(label.uppercased())
+                        .font(.caption2.weight(.semibold))
+                        .tracking(0.8)
+                        .foregroundColor(Theme.goldTrim)
+                    Text(text)
+                        .font(Theme.book(.subheadline))
+                        .foregroundColor(label == "What it learned" ? Theme.cream : Theme.text)
+                        .lineLimit(expanded ? nil : 2)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+            }
+            if isLong {
+                Button(expanded ? "Show less" : "Read more") {
+                    withAnimation(.easeInOut(duration: 0.2)) { expanded.toggle() }
+                }
+                .font(Theme.book(.footnote, .semibold))
+                .foregroundColor(Theme.gold)
+            }
+        }
+        .padding(10)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(Theme.inset.opacity(0.6))
+        .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
     }
 }

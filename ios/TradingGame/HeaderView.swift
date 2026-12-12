@@ -7,13 +7,16 @@ struct HeaderView: View {
     @State private var showPoster = false
 
     var body: some View {
-        VStack(spacing: 6) {
+        VStack(spacing: 3) {
             Button {
                 showPoster = true
             } label: {
                 Image("Banner")
                     .resizable()
-                    .aspectRatio(900.0 / 298.0, contentMode: .fit)
+                    .aspectRatio(contentMode: .fill)
+                    .frame(maxWidth: .infinity)
+                    .frame(height: 92)
+                    .clipped()
                     .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
                     .overlay(
                         RoundedRectangle(cornerRadius: 14, style: .continuous)
@@ -24,13 +27,13 @@ struct HeaderView: View {
             .accessibilityLabel("Jerry, Gemini and Claude, robot boxers, face off over the Toronto skyline. Show the full poster")
 
             Text("Bots vs. Bay Street")
-                .font(Theme.serif(30))
+                .font(Theme.serif(26))
                 .foregroundColor(Theme.gold)
                 .lineLimit(1)
                 .minimumScaleFactor(0.6)
-                .padding(.top, 4)
+                .padding(.top, 2)
             Text("The Trading Game")
-                .font(Font.custom("TimesNewRomanPS-ItalicMT", fixedSize: 20))
+                .font(Font.custom("TimesNewRomanPS-ItalicMT", fixedSize: 16))
                 .foregroundColor(Theme.cream)
             Text(store.game.round.name.uppercased() + " · " + store.game.round.dayLine.uppercased())
                 .font(Theme.serif(12, weight: .heavy))

@@ -26,7 +26,7 @@ enum Theme {
     static let goldDark = Color(hex: 0x8A6F33)
     static let cream = Color(hex: 0xF3EDE0)
     static let text = Color(hex: 0xE4E7EC)
-    static let muted = Color(hex: 0xB3B9C2)
+    static let muted = Color(hex: 0xC8CED6)
     static let ink = Color(hex: 0x1A1205)
 
     static let link = Color(hex: 0x6EA8FF)
@@ -41,8 +41,20 @@ enum Theme {
         Font.custom(timesName(weight: weight, italic: false), fixedSize: size)
     }
 
-    /// Body text in Times New Roman that still follows the Text size setting.
+    /// Titles and headings stay in Times New Roman; body text, notes and labels use the
+    /// iPhone system font, which is clearer at small sizes. Both follow the Text size setting.
     static func book(_ style: Font.TextStyle = .body, _ weight: Font.Weight = .regular, italic: Bool = false) -> Font {
+        switch style {
+        case .largeTitle, .title, .title2, .title3, .headline:
+            return times(style, weight, italic: italic)
+        default:
+            let f = Font.system(style).weight(weight)
+            return italic ? f.italic() : f
+        }
+    }
+
+    /// Times New Roman at the matching text-style size.
+    static func times(_ style: Font.TextStyle = .body, _ weight: Font.Weight = .regular, italic: Bool = false) -> Font {
         let size: CGFloat
         switch style {
         case .largeTitle: size = 32

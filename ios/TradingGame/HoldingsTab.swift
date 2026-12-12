@@ -102,7 +102,11 @@ struct HoldingsCard: View {
     private func detail(_ p: Position) -> String {
         var s = Fmt.shares(p.shares) + " shares at " + Fmt.money(p.price)
         if !p.quoteTime.isEmpty {
-            s += " · quote " + Fmt.when(p.quoteTime) + (p.quoteTime.contains("T") ? " ET" : "")
+            if QuoteKind.isClose(p.quoteTime) {
+                s += " · close " + Fmt.when(p.quoteTime, dateOnly: true)
+            } else {
+                s += " · earlier quote " + Fmt.when(p.quoteTime) + (p.quoteTime.contains("T") ? " ET" : "")
+            }
         }
         return s
     }
