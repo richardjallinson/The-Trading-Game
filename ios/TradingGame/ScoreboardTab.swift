@@ -85,7 +85,7 @@ struct PlayerCard: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 3) {
             HStack {
-                PlayerDot(name: standing.player)
+                PlayerAvatar(name: standing.player)
                 Text(standing.player)
                     .font(Theme.book(.subheadline, .semibold))
                     .foregroundColor(Theme.cream)
@@ -509,6 +509,27 @@ struct TrashTalkCard: View {
                 }
             }
             .card()
+        }
+    }
+}
+
+/// A player's picture in a ring of their colour, when the app has one; otherwise their dot.
+struct PlayerAvatar: View {
+    let name: String
+    var size: CGFloat = 38
+
+    var body: some View {
+        let key = "Avatar-" + name.shortPlayerName.lowercased()
+        if UIImage(named: key) != nil {
+            Image(key)
+                .resizable()
+                .scaledToFill()
+                .frame(width: size, height: size)
+                .clipShape(Circle())
+                .overlay(Circle().stroke(PlayerStyle.color(name), lineWidth: 2))
+                .accessibilityLabel(name + " picture")
+        } else {
+            PlayerDot(name: name)
         }
     }
 }
