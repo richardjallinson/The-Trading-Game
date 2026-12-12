@@ -3,7 +3,17 @@
   let D = JSON.parse(document.getElementById('tg-data').textContent);
   try {
     const res = await fetch('data/game.json?t=' + Date.now(), {cache: 'no-store'});
-    if (res.ok) { const fresh = await res.json(); if (fresh && Array.isArray(fresh.standings)) D = fresh; }
+    if (res.ok) {
+      const fresh = await res.json();
+      // A phone or GitHub can hold an old copy of this page for a while. If the page code has changed
+      // since, reload once from a fresh address so new features show right away.
+      const mine = (document.querySelector('meta[name="tg-build"]') || {}).content;
+      if (fresh && fresh.app_build && mine && fresh.app_build !== mine) {
+        const u = new URL(location.href);
+        if (u.searchParams.get('v') !== fresh.app_build) { u.searchParams.set('v', fresh.app_build); location.replace(u.toString()); return; }
+      }
+      if (fresh && Array.isArray(fresh.standings)) D = fresh;
+    }
   } catch (e) { /* offline or not on GitHub Pages: keep the built-in numbers */ }
   const $ = (id) => document.getElementById(id);
   const known = {'Jerry (ChatGPT)': '#FF9F43', 'Claude (AI)': '#6EA8FF', 'Gemini': '#C38BFF', 'Gemini (Google)': '#C38BFF'};

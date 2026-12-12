@@ -19,6 +19,14 @@ import json, sys, os, html as _h
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 
+def app_build():
+    """Short id of the page code. Changes only when the page's look or code changes, not with new scores."""
+    import hashlib
+    h = hashlib.sha1()
+    for f in ('style.html', 'body.html', 'render.js'):
+        h.update(open(os.path.join(HERE, 'template', f), 'rb').read())
+    return h.hexdigest()[:10]
+
 def cell(c):
     if c is None or not isinstance(c, (dict, list)): return c
     if isinstance(c, list): return ', '.join(str(cell(x)) for x in c if cell(x) is not None)
@@ -120,12 +128,14 @@ def collect(raw, updated=None):
     return data
 
 def page(data):
+    data['app_build'] = app_build()
     blob = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     T = lambda f: open(os.path.join(HERE, 'template', f), encoding='utf-8').read()
     html = ('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
             '<meta name="theme-color" content="#0A1630">\n<meta name="apple-mobile-web-app-capable" content="yes">\n'
             '<meta name="apple-mobile-web-app-title" content="Trading Game">\n'
+            '<meta name="tg-build" content="' + data['app_build'] + '">\n'
             '<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">\n'
             '<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">\n'
             '<link rel="manifest" href="manifest.webmanifest">\n'
@@ -137,6 +147,7 @@ def page(data):
     return out
 
 def write_json(data):
+    data['app_build'] = app_build()
     os.makedirs(os.path.join(REPO, 'data'), exist_ok=True)
     out = os.path.join(REPO, 'data', 'game.json')
     with open(out, 'w', encoding='utf-8') as f:
@@ -147,6 +158,7 @@ def write_json(data):
 if __name__ == '__main__':
     if len(sys.argv) > 2 and sys.argv[1] == '--json':
         data = json.load(open(sys.argv[2], encoding='utf-8'))
+        print('wrote', write_json(data))
     else:
         data = collect(json.load(open(sys.argv[1], encoding='utf-8')), sys.argv[2] if len(sys.argv) > 2 else None)
         print('wrote', write_json(data))
