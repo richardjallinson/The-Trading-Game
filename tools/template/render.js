@@ -183,6 +183,13 @@
     const cash = el('div', 'tg-row'); cash.append(document.createTextNode('Cash '), el('b', null, money(p.Cash)));
     head.append(nm, cash); card.append(head);
     const mine = pos.filter((r) => r.Player === p.Player);
+    const gains = mine.filter((r) => num(r.Gain));
+    if (gains.length) {
+      const g = Math.round(gains.reduce((a, r) => a + +r.Gain, 0) * 100) / 100;
+      const gl = el('div', 'tg-row'); gl.style.marginTop = '2px';
+      gl.append(document.createTextNode('Profit on stocks '), el('b', tone(g), (g > 0 ? '+' : '') + money(g)));
+      card.append(gl);
+    }
     if (!mine.length) { card.append(el('p', 'tg-empty', 'No stocks yet. All cash.' + (p.Note && /join/i.test(p.Note) ? ' ' + p.Note + '.' : ''))); $('tg-positions').append(card); return; }
     const wrapT = el('div', 'tg-table-wrap'); const tb = el('table', 'tg-table');
     const hr = el('tr'); ['Stock', 'Shares', 'Price', 'Value'].forEach((h) => hr.append(el('th', null, h)));
@@ -190,7 +197,9 @@
     mine.forEach((r) => {
       const tr = el('tr'); const c1 = el('td'); c1.append(el('b', null, r.Ticker), el('span', 'tg-small', r.Name || ''));
       const c3 = el('td', null, money(r.Price)); if (r['Quote time']) c3.append(el('span', 'tg-small', when(r['Quote time'])));
-      tr.append(c1, el('td', null, String(r.Shares)), c3, el('td', null, money(r.Value))); body.append(tr);
+      const c4 = el('td', null, money(r.Value));
+      if (num(r.Gain)) c4.append(el('span', 'tg-small ' + tone(r.Gain), (+r.Gain > 0 ? '+' : '') + money(r.Gain)));
+      tr.append(c1, el('td', null, String(r.Shares)), c3, c4); body.append(tr);
     });
     tb.append(body); wrapT.append(tb); card.append(wrapT); $('tg-positions').append(card);
   });

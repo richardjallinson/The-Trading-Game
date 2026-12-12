@@ -5,7 +5,10 @@ html, body { margin: 0; background: #07101F; }
   --up: #5FD08A; --down: #FF7B6E; --ink: #1A1205;
   background: linear-gradient(180deg, var(--navy-top), var(--navy)); color: var(--text);
   font-family: -apple-system, BlinkMacSystemFont, var(--font-anthropic-sans), system-ui, sans-serif;
-  padding: 18px 14px 28px; min-height: 100%; box-sizing: border-box; font-variant-numeric: tabular-nums; }
+  padding: calc(18px + env(safe-area-inset-top, 0px)) calc(14px + env(safe-area-inset-right, 0px)) calc(28px + env(safe-area-inset-bottom, 0px)) calc(14px + env(safe-area-inset-left, 0px)); min-height: 100%; box-sizing: border-box; font-variant-numeric: tabular-nums; }
+/* Solid band behind the iPhone status bar, so scrolled content never sits under the clock. */
+body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: env(safe-area-inset-top, 0px); background: #07101F; z-index: 50; pointer-events: none; }
+.tg-small.tg-up { color: var(--up); font-weight: 600; } .tg-small.tg-down { color: var(--down); font-weight: 600; }
 .tg *, .tg *::before, .tg *::after { box-sizing: border-box; }
 .tg-serif { font-family: ui-serif, "New York", Georgia, var(--font-anthropic-serif), serif; }
 .tg-head { text-align: center; margin: 0 auto 14px; max-width: 720px; }

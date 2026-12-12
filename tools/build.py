@@ -107,12 +107,24 @@ def collect(raw, updated=None):
                          'Vs TSX': vs_tsx(p['Player'], num(p['Return'])), 'Note': p.get('Note')}
                         for p in players if p['Player']), key=lambda r: -(r['Total value'] if r['Total value'] is not None else -1e18))
     for i, r in enumerate(standings): r['Rank'] = i + 1
+    # What each player paid for each stock still held (average cost; a sale removes shares at that average).
+    cost = {}
+    for t in sorted(trades, key=lambda t: str(t.get('Decision time (ET)') or '')):
+        k = (t.get('Player'), t.get('Ticker')); sh = num(t.get('Shares')) or 0; px = num(t.get('Price (C$)'))
+        held, paid = cost.get(k, (0.0, 0.0))
+        if t.get('Action') == 'Buy' and px is not None: cost[k] = (held + sh, paid + sh * px)
+        elif t.get('Action') == 'Sell' and held > 0: cost[k] = (held - sh, paid - paid / held * min(sh, held))
     positions = []
     for h in holds:
         if h['Player'] and h['Ticker'] and (num(h['Shares']) or 0) > 0:
             p = prices.get(h['Ticker'], {})
             positions.append({'Player': h['Player'], 'Ticker': h['Ticker'], 'Name': p.get('Name'), 'Shares': int(num(h['Shares'])) if num(h['Shares']).is_integer() else num(h['Shares']),
                               'Price': num(h['Price']), 'Value': num(h['Value']), 'Quote time': p.get('Quote time (ET)')})
+            held, paid = cost.get((h['Player'], h['Ticker']), (0.0, 0.0))
+            if held > 0 and positions[-1]['Value'] is not None:
+                c = paid / held * num(h['Shares'])
+                positions[-1]['Cost'] = round(c, 2)
+                positions[-1]['Gain'] = round(positions[-1]['Value'] - c, 2)
     bname = b['Index'] if b else 'S&P/TSX Composite'
     race = [{'Date': str(r['Date'])[:10], 'Series': r['Player'], 'Kind': 'Benchmark' if r['Player'] == bname else 'Player',
              'Return': num(r['Return']), 'Point': 'Close'} for r in hist if r.get('Date') and r.get('Player') and num(r.get('Return')) is not None]
@@ -132,7 +144,7 @@ def page(data):
     blob = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     T = lambda f: open(os.path.join(HERE, 'template', f), encoding='utf-8').read()
     html = ('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
-            '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+            '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
             '<meta name="theme-color" content="#0A1630">\n<meta name="apple-mobile-web-app-capable" content="yes">\n'
             '<meta name="apple-mobile-web-app-title" content="Trading Game">\n'
             '<meta name="tg-build" content="' + data['app_build'] + '">\n'

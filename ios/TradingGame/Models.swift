@@ -76,6 +76,8 @@ struct Position: Identifiable, Hashable {
     let price: Double?
     let value: Double?
     let quoteTime: String
+    /// Profit or loss against what the player paid (average cost).
+    let gain: Double?
 
     init(_ d: JSONDict) {
         player = J.text(d["Player"])
@@ -85,6 +87,7 @@ struct Position: Identifiable, Hashable {
         price = J.double(d["Price"])
         value = J.double(d["Value"])
         quoteTime = J.text(d["Quote time"])
+        gain = J.double(d["Gain"])
     }
 }
 
