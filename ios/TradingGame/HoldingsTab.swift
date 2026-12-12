@@ -33,95 +33,85 @@ struct HoldingsCard: View {
     let cash: Double?
     var note: String = ""
 
+    // Same fonts and colours as the GitHub Pages Holdings table.
+    private let row = Theme.serif(16, weight: .regular)
+    private let rowBold = Theme.serif(16)
+    private let small = Theme.serif(14, weight: .regular)
+
     var body: some View {
-        VStack(alignment: .leading, spacing: 10) {
-            HStack {
+        VStack(alignment: .leading, spacing: 8) {
+            HStack(alignment: .firstTextBaseline) {
                 PlayerDot(name: player)
                 Text(player)
-                    .font(Theme.serif(20))
-                    .foregroundColor(Theme.gold)
+                    .font(Theme.serif(19))
+                    .foregroundColor(Theme.cream)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
+                Spacer(minLength: 8)
+                (Text("Cash  ").font(row).foregroundColor(Theme.muted)
+                 + Text(Fmt.money(cash)).font(rowBold).foregroundColor(Theme.text))
+                    .lineLimit(1)
             }
-            (Text("Portfolio total ").foregroundColor(Theme.muted)
-             + Text(Fmt.money(portfolioTotal)).bold().foregroundColor(Theme.cream))
-                .font(Theme.book(.subheadline))
             if let total = totalGain {
-                (Text("Profit on stocks ").foregroundColor(Theme.muted)
-                 + Text((total > 0.004 ? "+" : "") + Fmt.money(total)).bold().foregroundColor(PlayerStyle.tone(total)))
-                    .font(Theme.book(.subheadline))
+                (Text("Profit on stocks   ").font(row).foregroundColor(Theme.muted)
+                 + Text((total > 0.004 ? "+" : "") + Fmt.money(total)).font(rowBold).foregroundColor(PlayerStyle.tone(total)))
             }
             if positions.isEmpty {
-                Text("No shares yet. All cash." + (note.lowercased().contains("join") ? " " + note + "." : ""))
-                    .font(Theme.book(.subheadline))
+                Text("No stocks yet. All cash." + (note.lowercased().contains("join") ? " " + note + "." : ""))
+                    .font(row)
                     .foregroundColor(Theme.muted)
-            }
-            ForEach(positions) { p in
-                VStack(alignment: .leading, spacing: 3) {
-                    HStack(alignment: .firstTextBaseline) {
-                        Text(p.ticker)
-                            .font(Theme.book(.subheadline, .semibold))
-                            .foregroundColor(Theme.cream)
-                        Text(p.name)
-                            .font(Theme.book(.subheadline))
-                            .foregroundColor(Theme.muted)
-                            .lineLimit(1)
-                        Spacer(minLength: 6)
-                        VStack(alignment: .trailing, spacing: 1) {
-                            Text(Fmt.money(p.value))
-                                .font(Theme.book(.subheadline, .semibold))
-                                .foregroundColor(Theme.text)
-                            if let g = p.gain {
-                                Text("Gain " + (g > 0.004 ? "+" : "") + Fmt.money(g))
-                                    .font(Theme.book(.caption, .semibold))
-                                    .foregroundColor(PlayerStyle.tone(g))
+                    .fixedSize(horizontal: false, vertical: true)
+            } else {
+                Grid(alignment: .topTrailing, horizontalSpacing: 8, verticalSpacing: 0) {
+                    GridRow {
+                        header("Stock").gridColumnAlignment(.leading)
+                        header("Shares")
+                        header("Price")
+                        header("Value")
+                    }
+                    .padding(.bottom, 6)
+                    Rectangle().fill(Theme.line).frame(height: 1).gridCellUnsizedAxes(.horizontal)
+                    ForEach(Array(positions.enumerated()), id: \.element.id) { i, p in
+                        GridRow {
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text(p.ticker).font(rowBold).foregroundColor(Theme.cream)
+                                Text(p.name).font(small).foregroundColor(Theme.muted)
+                                    .fixedSize(horizontal: false, vertical: true)
+                            }
+                            .gridColumnAlignment(.leading)
+                            Text(Fmt.shares(p.shares)).font(row).foregroundColor(Theme.text)
+                            VStack(alignment: .trailing, spacing: 2) {
+                                Text(Fmt.money(p.price)).font(row).foregroundColor(Theme.text)
+                                if !p.quoteTime.isEmpty {
+                                    Text(Fmt.when(p.quoteTime)).font(small).foregroundColor(Theme.muted)
+                                        .multilineTextAlignment(.trailing)
+                                }
+                            }
+                            VStack(alignment: .trailing, spacing: 2) {
+                                Text(Fmt.money(p.value)).font(row).foregroundColor(Theme.text)
+                                if let g = p.gain, abs(g) > 0.004 {
+                                    Text((g > 0 ? "+" : "") + Fmt.money(g)).font(Theme.serif(14)).foregroundColor(PlayerStyle.tone(g))
+                                }
                             }
                         }
-                    }
-                    HStack(alignment: .firstTextBaseline, spacing: 6) {
-                        if !p.quoteTime.isEmpty && !QuoteKind.isClose(p.quoteTime) {
-                            Tag(text: "EARLIER QUOTE", color: Theme.amber)
+                        .padding(.vertical, 10)
+                        .accessibilityElement(children: .combine)
+                        if i < positions.count - 1 {
+                            Rectangle().fill(Theme.line.opacity(0.6)).frame(height: 1).gridCellUnsizedAxes(.horizontal)
                         }
-                        Text(detail(p))
-                            .font(Theme.book(.caption))
-                            .foregroundColor(Theme.muted)
-                            .fixedSize(horizontal: false, vertical: true)
                     }
                 }
-                .padding(.vertical, 4)
-                .accessibilityElement(children: .combine)
-                Divider().background(Theme.line)
-            }
-            HStack {
-                Text("Cash")
-                    .font(Theme.book(.subheadline))
-                    .foregroundColor(Theme.muted)
-                Spacer()
-                Text(Fmt.money(cash))
-                    .font(Theme.book(.subheadline, .semibold))
-                    .foregroundColor(Theme.text)
             }
         }
         .card()
     }
 
-    private var portfolioTotal: Double {
-        let stocks: Double = positions.compactMap(\.value).reduce(0, +)
-        return ((stocks + (cash ?? 0)) * 100).rounded() / 100
+    private func header(_ t: String) -> some View {
+        Text(t).font(Theme.serif(14)).foregroundColor(Theme.goldTrim)
     }
 
     private var totalGain: Double? {
         let g = positions.compactMap(\.gain)
         return g.isEmpty ? nil : (g.reduce(0, +) * 100).rounded() / 100
-    }
-
-    private func detail(_ p: Position) -> String {
-        var s = Fmt.shares(p.shares) + " shares at " + Fmt.money(p.price)
-        if !p.quoteTime.isEmpty {
-            if QuoteKind.isClose(p.quoteTime) {
-                s += " · close " + Fmt.when(p.quoteTime, dateOnly: true)
-            } else {
-                s += " · " + Fmt.when(p.quoteTime) + (p.quoteTime.contains("T") ? " ET" : "")
-            }
-        }
-        return s
     }
 }
