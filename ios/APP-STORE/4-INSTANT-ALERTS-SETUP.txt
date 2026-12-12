@@ -68,7 +68,7 @@ STEP 5 — TEST
    Development side), open it and tap the bell so it turns gold.
 2. GitHub -> Actions tab -> "Instant trade alerts" -> Run workflow -> Run.
 3. Within a few seconds your iPhone shows "Instant alerts are working."
-   The Rules tab's Trade alerts card also says "Instant alerts are on".
+   The Settings tab's Trade alerts card also says "Instant alerts are on".
 
 Testing from an Xcode build instead? In GitHub: Settings -> Secrets and variables ->
 Actions -> Variables tab -> New variable: CLOUDKIT_ENV = development. Delete it again
