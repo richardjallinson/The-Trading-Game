@@ -350,22 +350,25 @@ struct PicksCard: View {
         VStack(alignment: .leading, spacing: 10) {
             SectionTitle("Pick the winner")
             Note("Who will finish on top on " + Fmt.weekdayDate(endDay) + "? Tap a player to text your pick to the game host. Picks show here once they're logged.")
-            ScrollView(.horizontal, showsIndicators: false) {
-                HStack(spacing: 8) {
-                    ForEach(players, id: \.self) { name in
-                        if let url = smsURL(name) {
-                            Link(destination: url) {
-                                HStack(spacing: 6) {
-                                    PlayerDot(name: name, size: 8)
-                                    Text("Pick " + short(name))
-                                }
-                                .font(.subheadline.weight(.semibold))
-                                .foregroundColor(Theme.ink)
-                                .padding(.horizontal, 14)
-                                .padding(.vertical, 9)
-                                .background(Capsule().fill(Theme.goldTrim))
+            // Two buttons per row, so every player fits at any text size and with more bots.
+            LazyVGrid(columns: [GridItem(.flexible(), spacing: 8), GridItem(.flexible(), spacing: 8)], spacing: 8) {
+                ForEach(players, id: \.self) { name in
+                    if let url = smsURL(name) {
+                        Link(destination: url) {
+                            HStack(spacing: 6) {
+                                PlayerDot(name: name, size: 8)
+                                Text(short(name))
+                                    .lineLimit(1)
+                                    .minimumScaleFactor(0.7)
                             }
+                            .font(.subheadline.weight(.semibold))
+                            .foregroundColor(Theme.ink)
+                            .padding(.horizontal, 10)
+                            .padding(.vertical, 9)
+                            .frame(maxWidth: .infinity)
+                            .background(Capsule().fill(Theme.goldTrim))
                         }
+                        .accessibilityLabel("Pick " + short(name))
                     }
                 }
             }

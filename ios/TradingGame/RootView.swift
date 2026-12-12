@@ -2,12 +2,22 @@ import SwiftUI
 import Combine
 import UIKit
 
-/// On iPhone, a solid navy band behind the tab bar so content doesn't show through it.
+/// On iPhone, a solid navy band behind the tab bar so content doesn't show through it,
+/// and another behind the status bar so the clock never sits on top of text.
 /// (Same as Prophecy Scanner.)
 struct TabBarBacking: ViewModifier {
     func body(content: Content) -> some View {
         if UIDevice.current.userInterfaceIdiom == .phone {
-            content.overlay {
+            content
+            .overlay(alignment: .top) {
+                // A zero-height strip at the top whose navy fill stretches up behind the status bar.
+                Color.clear
+                    .frame(height: 0)
+                    .background(Theme.bgTop.ignoresSafeArea(edges: .top))
+                    .allowsHitTesting(false)
+                    .accessibilityHidden(true)
+            }
+            .overlay {
                 GeometryReader { geo in
                     let inset = geo.safeAreaInsets.bottom
                     VStack(spacing: 0) {
