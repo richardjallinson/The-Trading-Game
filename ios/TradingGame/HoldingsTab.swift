@@ -52,6 +52,8 @@ struct HoldingsCard: View {
                  + Text(Fmt.money(cash)).font(rowBold).foregroundColor(Theme.text))
                     .lineLimit(1)
             }
+            (Text("Portfolio total   ").font(row).foregroundColor(Theme.muted)
+             + Text(Fmt.money(portfolioTotal)).font(rowBold).foregroundColor(Theme.cream))
             if let total = totalGain {
                 (Text("Profit on stocks   ").font(row).foregroundColor(Theme.muted)
                  + Text((total > 0.004 ? "+" : "") + Fmt.money(total)).font(rowBold).foregroundColor(PlayerStyle.tone(total)))
@@ -85,12 +87,21 @@ struct HoldingsCard: View {
                                 if !p.quoteTime.isEmpty {
                                     Text(Fmt.when(p.quoteTime)).font(small).foregroundColor(Theme.muted)
                                         .multilineTextAlignment(.trailing)
+                                    if !QuoteKind.isClose(p.quoteTime) {
+                                        Text("EARLIER QUOTE")
+                                            .font(Theme.serif(11))
+                                            .tracking(0.5)
+                                            .foregroundColor(Theme.amber)
+                                            .padding(.horizontal, 6)
+                                            .padding(.vertical, 2)
+                                            .overlay(Capsule().stroke(Theme.amber.opacity(0.7), lineWidth: 1))
+                                    }
                                 }
                             }
                             VStack(alignment: .trailing, spacing: 2) {
                                 Text(Fmt.money(p.value)).font(row).foregroundColor(Theme.text)
-                                if let g = p.gain, abs(g) > 0.004 {
-                                    Text((g > 0 ? "+" : "") + Fmt.money(g)).font(Theme.serif(14)).foregroundColor(PlayerStyle.tone(g))
+                                if let g = p.gain {
+                                    Text("Gain " + (g > 0.004 ? "+" : "") + Fmt.money(g)).font(Theme.serif(14)).foregroundColor(PlayerStyle.tone(g))
                                 }
                             }
                         }
@@ -108,6 +119,11 @@ struct HoldingsCard: View {
 
     private func header(_ t: String) -> some View {
         Text(t).font(Theme.serif(14)).foregroundColor(Theme.goldTrim)
+    }
+
+    private var portfolioTotal: Double {
+        let stocks: Double = positions.compactMap(\.value).reduce(0, +)
+        return ((stocks + (cash ?? 0)) * 100).rounded() / 100
     }
 
     private var totalGain: Double? {
