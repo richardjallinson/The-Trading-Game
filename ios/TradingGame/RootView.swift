@@ -32,8 +32,11 @@ struct TabBarBacking: ViewModifier {
 /// and every five minutes while it's open.
 struct RootView: View {
     @EnvironmentObject var store: DataStore
+    @EnvironmentObject var alerts: AlertSettings
+    @EnvironmentObject var router: NotificationRouter
     @Environment(\.scenePhase) private var scenePhase
-    @State private var selection = "scoreboard"
+    /// "-startTab holdings" on launch opens another tab (used to take App Store screenshots).
+    @State private var selection = UserDefaults.standard.string(forKey: "startTab") ?? "scoreboard"
 
     private let timer = Timer.publish(every: 300, on: .main, in: .common).autoconnect()
 
@@ -62,7 +65,15 @@ struct RootView: View {
         }
         .task { await store.refreshIfStale() }
         .onChange(of: scenePhase) { phase in
-            if phase == .active { Task { await store.refreshIfStale() } }
+            if phase == .active {
+                Task {
+                    await store.refreshIfStale()
+                    await alerts.recheck()
+                }
+            }
+        }
+        .onReceive(router.$requestedTab) { tab in
+            if let tab { selection = tab; router.requestedTab = nil }
         }
         .onReceive(timer) { _ in
             if scenePhase == .active { Task { await store.refresh() } }

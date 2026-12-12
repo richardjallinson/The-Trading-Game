@@ -3,6 +3,7 @@ import SwiftUI
 /// The face-off banner (tap for the full poster), the title, and the "updated" line with a refresh button.
 struct HeaderView: View {
     @EnvironmentObject var store: DataStore
+    @EnvironmentObject var alerts: AlertSettings
     @State private var showPoster = false
 
     var body: some View {
@@ -47,6 +48,15 @@ struct HeaderView: View {
                     .font(.footnote)
                     .foregroundColor(Theme.muted)
                 Spacer(minLength: 4)
+                Button {
+                    Task { await alerts.toggle() }
+                } label: {
+                    Image(systemName: alerts.isOn ? "bell.fill" : "bell.slash")
+                        .font(.body.weight(.semibold))
+                        .foregroundColor(alerts.isOn ? Theme.gold : Theme.muted)
+                }
+                .frame(width: 44, height: 44)
+                .accessibilityLabel(alerts.isOn ? "Trade alerts on. Turn off" : "Trade alerts off. Turn on")
                 Button {
                     Task { await store.refresh() }
                 } label: {

@@ -1,0 +1,217 @@
+import WidgetKit
+import SwiftUI
+
+/// Home Screen and Lock Screen widgets with the live standings.
+/// The widget downloads data/game.json itself about every 30 minutes (iOS may stretch that).
+
+struct StandingsEntry: TimelineEntry {
+    let date: Date
+    let game: GameData
+    let isPlaceholder: Bool
+}
+
+struct StandingsProvider: TimelineProvider {
+    func placeholder(in context: Context) -> StandingsEntry {
+        StandingsEntry(date: Date(), game: GameFeed.cached() ?? GameData(), isPlaceholder: true)
+    }
+
+    func getSnapshot(in context: Context, completion: @escaping (StandingsEntry) -> Void) {
+        if let cached = GameFeed.cached() {
+            completion(StandingsEntry(date: Date(), game: cached, isPlaceholder: false))
+            return
+        }
+        Task {
+            let game = (try? await GameFeed.fetch().get()) ?? GameData()
+            completion(StandingsEntry(date: Date(), game: game, isPlaceholder: false))
+        }
+    }
+
+    func getTimeline(in context: Context, completion: @escaping (Timeline<StandingsEntry>) -> Void) {
+        Task {
+            let game = (try? await GameFeed.fetch().get()) ?? GameFeed.cached() ?? GameData()
+            let entry = StandingsEntry(date: Date(), game: game, isPlaceholder: false)
+            let next = Date(timeIntervalSinceNow: 30 * 60)
+            completion(Timeline(entries: [entry], policy: .after(next)))
+        }
+    }
+}
+
+// MARK: Views
+
+struct StandingsWidgetView: View {
+    @Environment(\.widgetFamily) private var family
+    let entry: StandingsEntry
+
+    private var rows: [Standing] { entry.game.standings }
+
+    var body: some View {
+        switch family {
+        case .accessoryInline:
+            inline
+        case .accessoryRectangular:
+            rectangular
+        case .systemMedium:
+            medium
+        default:
+            small
+        }
+    }
+
+    private var emptyText: some View {
+        Text("Scores appear after the first update.")
+            .font(.caption)
+            .foregroundColor(Theme.muted)
+    }
+
+    private var title: some View {
+        Text("Bots vs. Bay Street")
+            .font(Theme.serif(13))
+            .foregroundColor(Theme.gold)
+            .lineLimit(1)
+            .minimumScaleFactor(0.7)
+    }
+
+    private var small: some View {
+        VStack(alignment: .leading, spacing: 5) {
+            title
+            if rows.isEmpty { emptyText }
+            ForEach(rows.prefix(4)) { s in
+                HStack(spacing: 5) {
+                    PlayerDot(name: s.player, size: 7)
+                    Text(s.player.shortPlayerName)
+                        .font(.caption.weight(.semibold))
+                        .foregroundColor(Theme.cream)
+                        .lineLimit(1)
+                    Spacer(minLength: 2)
+                    Text(Fmt.pct(s.returnPct))
+                        .font(.caption.weight(.bold))
+                        .foregroundColor(PlayerStyle.tone(s.returnPct))
+                        .lineLimit(1)
+                }
+            }
+            Spacer(minLength: 0)
+            if let b = entry.game.benchmark {
+                Text("TSX " + Fmt.pct(b.returnPct))
+                    .font(.caption2)
+                    .foregroundColor(Theme.muted)
+            }
+        }
+        .widgetBackground()
+    }
+
+    private var medium: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack {
+                title
+                Spacer()
+                Text(Round.dayLine)
+                    .font(.caption2.weight(.heavy))
+                    .foregroundColor(Theme.goldTrim)
+                    .lineLimit(1)
+            }
+            if rows.isEmpty { emptyText }
+            ForEach(rows.prefix(4)) { s in
+                HStack(spacing: 6) {
+                    Text("#\(s.rank)")
+                        .font(Theme.serif(12))
+                        .foregroundColor(Theme.goldTrim)
+                        .frame(width: 22, alignment: .leading)
+                    PlayerDot(name: s.player, size: 8)
+                    Text(s.player)
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundColor(Theme.cream)
+                        .lineLimit(1)
+                    Spacer(minLength: 4)
+                    Text(Fmt.money(s.totalValue))
+                        .font(.subheadline)
+                        .foregroundColor(Theme.text)
+                        .lineLimit(1)
+                    Text(Fmt.pct(s.returnPct))
+                        .font(.subheadline.weight(.bold))
+                        .foregroundColor(PlayerStyle.tone(s.returnPct))
+                        .frame(width: 62, alignment: .trailing)
+                        .lineLimit(1)
+                }
+            }
+            Spacer(minLength: 0)
+            HStack {
+                if let b = entry.game.benchmark {
+                    Text("TSX " + Fmt.pct(b.returnPct))
+                }
+                Spacer()
+                if !entry.game.updated.isEmpty {
+                    Text("Updated " + Fmt.when(entry.game.updated) + " ET")
+                }
+            }
+            .font(.caption2)
+            .foregroundColor(Theme.muted)
+        }
+        .widgetBackground()
+    }
+
+    private var rectangular: some View {
+        VStack(alignment: .leading, spacing: 1) {
+            Text("Bots vs. Bay Street")
+                .font(.caption2.weight(.bold))
+                .widgetAccentable()
+            if rows.isEmpty {
+                Text("No scores yet").font(.caption)
+            }
+            ForEach(rows.prefix(3)) { s in
+                HStack {
+                    Text(s.player.shortPlayerName)
+                    Spacer(minLength: 2)
+                    Text(Fmt.pct(s.returnPct))
+                }
+                .font(.caption)
+                .lineLimit(1)
+            }
+        }
+        .widgetBackground(accessory: true)
+    }
+
+    private var inline: some View {
+        Group {
+            if let top = rows.first {
+                Text(top.player.shortPlayerName + " leads " + Fmt.pct(top.returnPct))
+            } else {
+                Text("Bots vs. Bay Street")
+            }
+        }
+        .widgetBackground(accessory: true)
+    }
+}
+
+private extension View {
+    /// Navy background on iOS 17 and later (required there), and on iOS 16.
+    @ViewBuilder
+    func widgetBackground(accessory: Bool = false) -> some View {
+        let navy = LinearGradient(colors: [Theme.bgTop, Theme.bg], startPoint: .top, endPoint: .bottom)
+        if #available(iOSApplicationExtension 17.0, *) {
+            if accessory {
+                containerBackground(for: .widget) { Color.clear }
+            } else {
+                containerBackground(for: .widget) { navy }
+            }
+        } else {
+            if accessory {
+                self
+            } else {
+                padding().frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading).background(navy)
+            }
+        }
+    }
+}
+
+@main
+struct StandingsWidget: Widget {
+    var body: some WidgetConfiguration {
+        StaticConfiguration(kind: "Standings", provider: StandingsProvider()) { entry in
+            StandingsWidgetView(entry: entry)
+                .environment(\.colorScheme, .dark)
+        }
+        .configurationDisplayName("Standings")
+        .description("Who's winning Bots vs. Bay Street, with each player's gain or loss and the TSX.")
+        .supportedFamilies([.systemSmall, .systemMedium, .accessoryRectangular, .accessoryInline])
+    }
+}

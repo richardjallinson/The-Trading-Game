@@ -1,11 +1,17 @@
 import SwiftUI
 import UIKit
+import UserNotifications
 
 @main
 struct TradingGameApp: App {
     @StateObject private var store = DataStore()
+    @StateObject private var alerts = AlertSettings()
+    @ObservedObject private var router = NotificationRouter.shared
+    @Environment(\.scenePhase) private var scenePhase
 
     init() {
+        UNUserNotificationCenter.current().delegate = NotificationRouter.shared
+
         let tab = UITabBarAppearance()
         tab.configureWithOpaqueBackground()
         tab.backgroundColor = UIColor(Theme.bar)
@@ -33,8 +39,17 @@ struct TradingGameApp: App {
         WindowGroup {
             RootView()
                 .environmentObject(store)
+                .environmentObject(alerts)
+                .environmentObject(router)
                 .preferredColorScheme(.dark)
                 .tint(Theme.gold)
+        }
+        .onChange(of: scenePhase) { phase in
+            // Each time the app goes to the background, ask iOS for the next check.
+            if phase == .background && Alerts.isEnabled { Alerts.scheduleBackgroundCheck() }
+        }
+        .backgroundTask(.appRefresh(Alerts.refreshTaskID)) {
+            await Alerts.backgroundCheck()
         }
     }
 }
