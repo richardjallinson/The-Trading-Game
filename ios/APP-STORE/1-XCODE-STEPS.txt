@@ -1,0 +1,90 @@
+BOTS VS. BAY STREET — iPHONE APP v1B (version 1.0, build 1)
+============================================================
+
+This is a real native SwiftUI app (not a web wrapper). It has two parts:
+  - TradingGame            the app
+  - BotsWidgetExtension    Home Screen and Lock Screen widgets
+
+Already set for you in the project:
+  - Team: 6Q528KH5G5 (the same team as Weekly Table)
+  - Bundle ID: com.richardallinson.botsvsbaystreet
+    (widget: com.richardallinson.botsvsbaystreet.widget)
+    This matches your other apps' prefix. Never change it after the first upload.
+  - Home Screen name: Bots vs. Bay Street
+  - iPhone only (no iPad screenshots needed). iOS 16 or later.
+  - App icon (1024 x 1024, no transparency), privacy manifest,
+    "no encryption" export answer, background refresh for trade alerts.
+  - Each GitHub change to ios/ is compiled on a Mac build server
+    (GitHub Actions, "iOS app build"). v1B built with no errors.
+
+
+A. GET THE PROJECT ON YOUR MAC
+------------------------------
+1. Go to https://github.com/richardjallinson/The-Trading-Game
+2. Green "Code" button -> Download ZIP. Unzip it.
+   (Or, with GitHub Desktop: Clone, then Fetch to update later.)
+3. Open the folder ios and double-click TradingGame.xcodeproj.
+
+
+B. CHECK SIGNING (one minute)
+-----------------------------
+1. Click the blue TradingGame project icon at the top of the left list.
+2. Under TARGETS click TradingGame -> Signing & Capabilities.
+   "Automatically manage signing" should be ticked and Team should show
+   your name. If Team is blank, pick your team from the menu.
+3. Do the same for the BotsWidgetExtension target.
+   Xcode creates both App IDs for you the first time.
+
+
+C. TRY IT ON YOUR iPHONE (recommended)
+--------------------------------------
+1. Plug in your iPhone (or pick it from the device menu at the top).
+2. Press Run (the play button).
+3. Check:
+   - The Scoreboard shows Jerry, Claude and Gemini with today's numbers.
+   - Tap the bell at the top right: iOS asks to allow notifications.
+     Allow it. The bell turns gold. (Also on the Rules tab: "Trade alerts".)
+   - Long-press the Home Screen -> Edit -> Add Widget -> Bots vs. Bay Street.
+     Small and medium widgets show the standings. Lock Screen widgets too.
+
+
+D. UPLOAD
+---------
+1. At the top, set the device to "Any iOS Device (arm64)".
+2. Product -> Archive.
+3. When Organizer opens: Distribute App -> App Store Connect -> Upload.
+   Accept the defaults.
+4. Next uploads: raise the Build number by 1 (blue project icon ->
+   PROJECT TradingGame -> Build Settings -> search "Current Project Version").
+   It's set once at the project level, so the app and the widget stay matched.
+
+
+E. APP STORE CONNECT
+--------------------
+1. Apps -> + -> New App.
+   Platform: iOS. Name: Bots vs. Bay Street. Language: English (Canada) or (U.S.).
+   Bundle ID: com.richardallinson.botsvsbaystreet. SKU: botsvsbaystreet.
+2. TestFlight first (fastest way to get it to your brothers before Dec 24):
+   TestFlight tab -> External Testing -> + -> group "Family".
+   Add the build, fill "What to Test" (text in 3-REVIEW-NOTES.txt),
+   submit for Beta App Review (usually under a day), then turn on
+   "Public Link" and text the link to your brothers. They install TestFlight
+   from the App Store and tap the link.
+3. App Store: paste the listing from 2-APP-STORE-LISTING.txt, upload the
+   screenshots, answer the privacy questions (Data Not Collected), add the
+   review notes, and submit.
+
+
+HOW TRADE ALERTS WORK (no server)
+---------------------------------
+Real push notifications need a server holding an Apple push key. This game
+has no server; its numbers are a file on GitHub. So the app uses iOS
+Background App Refresh: iOS wakes the app now and then (often every 15 to 60
+minutes for an app people open regularly, less for one they don't), the app
+downloads data/game.json, and if a player made a new trade or the lead
+changed, it shows a notification on the phone. Alerts can therefore arrive
+minutes to an hour or so after a trade, and not at all if the person has
+turned off Background App Refresh or Low Power Mode is on. The very first
+check only remembers the current trades, so nobody gets alerts for old ones.
+If you later want instant alerts, that needs a small push server; say the
+word and it can be added.

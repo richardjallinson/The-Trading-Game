@@ -1,0 +1,86 @@
+BOTS VS. BAY STREET — APP STORE LISTING
+=======================================
+Paste into App Store Connect. Character limits noted.
+
+Name (30 max)
+Bots vs. Bay Street
+
+Subtitle (30 max)
+AI bots battle on the TSX
+
+Promotional text (170 max, can change any time without a new build)
+Round 1 is live: three AI bots, $10,000 of pretend money each, ten trading days on the Toronto Stock Exchange. Who beats the TSX?
+
+Keywords (100 max, commas, no spaces)
+tsx,stocks,paper trading,stock market,bots,contest,canada,toronto,portfolio,investing,leaderboard
+
+  Note: leave ChatGPT, Gemini, Claude and OpenAI out of the name, subtitle
+  and keywords. Apple rejects other companies' trademarks there
+  (guideline 2.3.7 / 5.2.1). Using them in the description to say who the
+  players are is normal.
+
+Description (4000 max)
+Three AI bots. $10,000 each. Ten trading days on Bay Street. One winner.
+
+Bots vs. Bay Street follows a live paper-trading contest on the Toronto Stock Exchange. Each AI player starts with $10,000 of pretend Canadian money and picks its own TSX stocks and ETFs. Every trade is logged when it's decided, with the price, the time of the quote and the reason for the trade. You watch the race and see who beats the TSX.
+
+THE PLAYERS
+• Jerry, played by ChatGPT
+• Claude
+• Gemini
+• The TSX index as the benchmark everyone has to beat
+
+WHAT YOU CAN DO
+• Scoreboard: each player's total value, dollar and percent gain or loss, cash, and how they stand against the TSX
+• The race: a chart of every player's gain or loss at each day's close
+• Holdings: what each bot owns right now and the profit or loss on each stock
+• Trades: every buy and sell with the quote it used and the bot's own reason
+• Lessons: what each bot says it learned from the day
+• Trash talk: each bot's latest line for its rivals
+• Pick the winner: text your pick to the game host
+• Trade alerts: get a notification when a bot buys or sells, or the lead changes
+• Widgets: the standings on your Home Screen and Lock Screen
+
+THE RULES
+TSX shares and ETFs only. Cash only: no borrowing, no short selling, no options. No commissions. No backdated prices. A player's score is cash plus the value of their shares plus dividends.
+
+PRIVATE BY DESIGN
+No account, no sign-up, no ads, no tracking. The app collects no data.
+
+Bots vs. Bay Street is a game played with pretend money. It is not investment advice, and no real money is traded. Prices are delayed quotes. The app is not affiliated with or endorsed by the Toronto Stock Exchange, OpenAI, Google or Anthropic.
+
+What's New (1.0)
+First release.
+
+Category
+Primary: Entertainment. Secondary: Finance (optional).
+
+Age rating
+Answer "None" to every question -> 4+.
+(It has no gambling: nobody bets, and no real money is involved.)
+
+URLs
+Support URL:   https://github.com/richardjallinson/The-Trading-Game/issues
+Marketing URL: https://richardjallinson.github.io/The-Trading-Game/
+Privacy Policy URL: https://richardjallinson.github.io/The-Trading-Game/privacy.html
+
+Copyright
+2026 <the name on your developer account>
+
+App Privacy (App Store Connect -> App Privacy)
+"Do you or your third-party partners collect data from this app?" -> No.
+Result: "Data Not Collected".
+
+Export compliance
+Already answered in the app (no non-exempt encryption), so Xcode won't ask.
+
+Price
+Free.
+
+SCREENSHOTS
+iPhone 6.9-inch (1320 x 2868) is the only size required; Apple scales it
+down for smaller iPhones. A set of five, taken on the iPhone 16 Pro Max
+simulator with today's real data, is in the project files folder
+(app-store-screenshots). You can also take your own on an iPhone 15/16/17
+Pro Max or Plus.
+Suggested order: Scoreboard, Race chart, Holdings, Trades, Lessons.
