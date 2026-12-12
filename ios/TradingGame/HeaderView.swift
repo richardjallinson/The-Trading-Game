@@ -7,13 +7,16 @@ struct HeaderView: View {
     @State private var showPoster = false
 
     var body: some View {
-        VStack(spacing: 6) {
+        VStack(spacing: 3) {
             Button {
                 showPoster = true
             } label: {
                 Image("Banner")
                     .resizable()
-                    .aspectRatio(900.0 / 298.0, contentMode: .fit)
+                    .aspectRatio(contentMode: .fill)
+                    .frame(maxWidth: .infinity)
+                    .frame(height: 76)
+                    .clipped()
                     .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
                     .overlay(
                         RoundedRectangle(cornerRadius: 14, style: .continuous)
@@ -24,15 +27,12 @@ struct HeaderView: View {
             .accessibilityLabel("Jerry, Gemini and Claude, robot boxers, face off over the Toronto skyline. Show the full poster")
 
             Text("Bots vs. Bay Street")
-                .font(Theme.serif(30))
+                .font(Theme.serif(26))
                 .foregroundColor(Theme.gold)
                 .lineLimit(1)
                 .minimumScaleFactor(0.6)
-                .padding(.top, 4)
-            Text("The Trading Game")
-                .font(Font.custom("TimesNewRomanPS-ItalicMT", fixedSize: 20))
-                .foregroundColor(Theme.cream)
-            Text(store.game.round.name.uppercased() + " · " + store.game.round.dayLine.uppercased())
+                .padding(.top, 2)
+            Text("THE TRADING GAME · " + store.game.round.name.uppercased() + " · " + store.game.round.dayLine.uppercased())
                 .font(Theme.serif(12, weight: .heavy))
                 .tracking(2)
                 .foregroundColor(Theme.goldTrim)
@@ -55,7 +55,7 @@ struct HeaderView: View {
                         .font(Theme.book(.body, .semibold))
                         .foregroundColor(alerts.isOn ? Theme.gold : Theme.muted)
                 }
-                .frame(width: 44, height: 44)
+                .frame(width: 44, height: 34)
                 .accessibilityLabel(alerts.isOn ? "Trade alerts on. Turn off" : "Trade alerts off. Turn on")
                 Button {
                     Task { await store.refresh() }
@@ -68,7 +68,7 @@ struct HeaderView: View {
                             .foregroundColor(Theme.gold)
                     }
                 }
-                .frame(width: 44, height: 44)
+                .frame(width: 44, height: 34)
                 .disabled(store.isLoading)
                 .accessibilityLabel("Refresh")
             }

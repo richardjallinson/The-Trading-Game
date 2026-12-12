@@ -9,7 +9,6 @@ struct ScoreboardTab: View {
         GamePage {
             HeaderView()
             LedeView(game: store.game)
-            ShareStandingsButton(game: store.game)
             if store.game.standings.isEmpty {
                 Text(store.hasLoadedOnce ? "No scores yet." : "Loading the scores…")
                     .foregroundColor(Theme.muted)
@@ -21,6 +20,10 @@ struct ScoreboardTab: View {
             if let b = store.game.benchmark {
                 BenchmarkCard(benchmark: b)
             }
+            PriceStatus(game: store.game)
+            TrashTalkCard(game: store.game)
+            LateStartNote(standings: store.game.standings)
+            ShareStandingsButton(game: store.game)
             RaceCard(points: store.game.race, players: store.game.standings.map(\.player), baseDate: store.game.round.baseDate)
             PicksCard(players: store.game.standings.map(\.player), picks: store.game.latestPicks, endDay: store.game.round.end)
         }
@@ -80,7 +83,7 @@ struct PlayerCard: View {
     var quote: Quote? = nil
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 6) {
+        VStack(alignment: .leading, spacing: 3) {
             HStack {
                 PlayerDot(name: standing.player)
                 Text(standing.player)
@@ -118,25 +121,6 @@ struct PlayerCard: View {
                 pair("Stocks ", Fmt.money(standing.sharesValue))
             }
             .font(Theme.book(.subheadline))
-            if let q = quote {
-                VStack(alignment: .leading, spacing: 2) {
-                    Text("\u{201C}" + q.text + "\u{201D}")
-                        .font(Theme.book(.subheadline, italic: true))
-                        .foregroundColor(Theme.cream)
-                        .fixedSize(horizontal: false, vertical: true)
-                    Text("Trash talk, " + Fmt.when(q.date, dateOnly: true))
-                        .font(Theme.book(.caption))
-                        .foregroundColor(Theme.muted)
-                }
-                .padding(.leading, 10)
-                .overlay(alignment: .leading) { Rectangle().fill(Theme.goldDark).frame(width: 2) }
-            }
-            if !standing.note.isEmpty {
-                Text(standing.note)
-                    .font(Theme.book(.footnote))
-                    .foregroundColor(Theme.goldTrim)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
         }
         .card(border: isLeader ? Theme.gold : Theme.goldDark, lineWidth: isLeader ? 2.5 : 1.5)
         .accessibilityElement(children: .combine)
@@ -349,7 +333,7 @@ struct PicksCard: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             SectionTitle("Pick the winner")
-            Note("Who will finish on top on " + Fmt.weekdayDate(endDay) + "? Tap a player to text your pick to the game host. Picks show here once they're logged.")
+            Note("Who will finish on top on " + Fmt.weekdayDate(endDay) + "? Tapping a name opens a text message to Richard with your pick. Nothing is recorded until he logs it; then it shows here.")
             // Two buttons per row, so every player fits at any text size and with more bots.
             LazyVGrid(columns: [GridItem(.flexible(), spacing: 8), GridItem(.flexible(), spacing: 8)], spacing: 8) {
                 ForEach(players, id: \.self) { name in
@@ -412,5 +396,119 @@ struct PicksCard: View {
         guard let s = parts.string else { return nil }
         // Messages expects "sms:&body=..." to open with no recipient filled in.
         return URL(string: s.replacingOccurrences(of: "sms:?", with: "sms:&"))
+    }
+}
+
+/// How fresh the prices are: the spread of quote times behind the scores.
+struct PriceStatus: View {
+    let game: GameData
+
+    var body: some View {
+        let times = game.positions.map(\.quoteTime).filter { !$0.isEmpty }.sorted()
+        if let first = times.first, let last = times.last {
+            let closes = times.filter { QuoteKind.isClose($0) }.count
+            VStack(alignment: .leading, spacing: 4) {
+                Label("Latest available prices", systemImage: "clock")
+                    .font(Theme.book(.footnote, .semibold))
+                    .foregroundColor(Theme.cream)
+                Text(detail(first: first, last: last, closes: closes, count: times.count))
+                    .font(Theme.book(.footnote))
+                    .foregroundColor(Theme.muted)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .padding(12)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(Theme.inset.opacity(0.6))
+            .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
+        }
+    }
+
+    private func detail(first: String, last: String, closes: Int, count: Int) -> String {
+        let updated: String = game.updated.isEmpty ? "—" : Fmt.when(game.updated) + " ET"
+        var s: String = "Last portfolio update " + updated + ". "
+        if first == last {
+            s += "All quotes from " + Fmt.when(first) + " ET"
+        } else {
+            s += "Quotes range from " + Fmt.when(first) + " to " + Fmt.when(last) + " ET, so some are delayed"
+        }
+        if closes == count {
+            s += "; all are official closing prices."
+        } else if closes > 0 {
+            s += "; \(closes) of \(count) are official closing prices, the rest earlier quotes."
+        } else {
+            s += "; none are official closes yet."
+        }
+        return s + " Holdings shows each stock's quote time."
+    }
+}
+
+enum QuoteKind {
+    /// A quote stamped at or after the 4 PM close (1 PM on early-close days) is the official close.
+    static func isClose(_ t: String) -> Bool {
+        let parts = t.split(whereSeparator: { $0 == "T" || $0 == " " })
+        guard parts.count > 1 else { return false }
+        let hm = parts[1].prefix(5)
+        let day = String(t.prefix(10))
+        let closeAt = TSXCalendar.earlyCloses.contains(day) ? "13:00" : "16:00"
+        return hm >= closeAt
+    }
+}
+
+/// Explains players who joined after Day 1.
+struct LateStartNote: View {
+    let standings: [Standing]
+
+    var body: some View {
+        let late = standings.filter { $0.note.lowercased().contains("join") }
+        let onTime = standings.filter { !$0.note.lowercased().contains("join") }.map(\.player.shortPlayerName)
+        if !late.isEmpty {
+            Note(text(late: late, onTime: onTime))
+        }
+    }
+
+    private func text(late: [Standing], onTime: [String]) -> String {
+        var parts: [String] = []
+        for p in late {
+            let note: String = p.note.trimmingCharacters(in: .punctuationCharacters)
+            parts.append(p.player.shortPlayerName + ": " + note + ".")
+        }
+        var s: String = parts.joined(separator: " ")
+        if !onTime.isEmpty {
+            s += " " + onTime.joined(separator: " and ") + " started on Day 1."
+        }
+        s += " Late joiners start with the same $10,000 and no adjustment."
+        return s
+    }
+}
+
+/// Each bot's latest trash-talk line, kept below the scores so the race shows first.
+struct TrashTalkCard: View {
+    let game: GameData
+
+    var body: some View {
+        let lines: [(String, Quote)] = game.standings.compactMap { st in
+            game.latestQuote(st.player).map { (st.player, $0) }
+        }
+        if !lines.isEmpty {
+            VStack(alignment: .leading, spacing: 10) {
+                Text("Trash talk")
+                    .font(Theme.serif(18))
+                    .foregroundColor(Theme.gold)
+                ForEach(lines, id: \.0) { player, q in
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("\u{201C}" + q.text + "\u{201D}")
+                            .font(Theme.book(.subheadline, italic: true))
+                            .foregroundColor(Theme.cream)
+                            .fixedSize(horizontal: false, vertical: true)
+                        Text(player.shortPlayerName + ", " + Fmt.when(q.date, dateOnly: true))
+                            .font(Theme.book(.caption))
+                            .foregroundColor(PlayerStyle.color(player))
+                    }
+                    .padding(.leading, 10)
+                    .overlay(alignment: .leading) { Rectangle().fill(Theme.goldDark).frame(width: 2) }
+                }
+            }
+            .card()
+        }
     }
 }

@@ -2,11 +2,22 @@ import Foundation
 
 /// Bragging rights worked out from the round's own numbers. Nothing here changes a score.
 struct RoundStats {
+    /// One purchase and what it has made: locked-in profit on shares already sold,
+    /// plus the paper gain on shares still held at the latest price.
     struct TradeResult: Hashable {
         let trade: Trade
         let latestPrice: Double
-        let gain: Double
-        var pct: Double { trade.price.map { $0 > 0 ? latestPrice / $0 - 1 : 0 } ?? 0 }
+        let soldShares: Double
+        let soldValue: Double      // money received for the sold shares
+        let heldShares: Double
+        let realized: Double
+        let unrealized: Double
+        var gain: Double { realized + unrealized }
+        var pct: Double {
+            guard let p = trade.price, let n = trade.shares, p > 0, n > 0 else { return 0 }
+            return gain / (p * n)
+        }
+        var allSold: Bool { heldShares < 0.0001 }
     }
 
     struct DayMove: Hashable {
@@ -39,11 +50,48 @@ struct RoundStats {
             latest[pos.ticker] = (pos.quoteTime, p)
         }
 
-        // Best and worst buy: how much each purchase has made or lost since, at the latest price.
-        let buys: [TradeResult] = game.trades.compactMap { t in
-            guard t.action.lowercased() == "buy", let price = t.price, let shares = t.shares,
-                  let now = latest[t.ticker]?.price else { return nil }
-            return TradeResult(trade: t, latestPrice: now, gain: (now - price) * shares)
+        // Best and worst buy. Sales are matched to that player's earlier buys of the same
+        // ticker, oldest first, so a finished sale keeps its real profit and only shares
+        // still held move with the latest price.
+        var buys: [TradeResult] = []
+        let ordered = game.trades.enumerated().sorted { a, b in
+            a.element.decisionTime == b.element.decisionTime ? a.offset < b.offset : a.element.decisionTime < b.element.decisionTime
+        }.map(\.element)
+        var lots: [String: [(index: Int, left: Double)]] = [:]
+        var sold: [Int: (shares: Double, value: Double)] = [:]
+        var bought: [Trade] = []
+        for t in ordered {
+            guard let price = t.price, let shares = t.shares, shares > 0, !t.ticker.isEmpty else { continue }
+            let key = t.player + "|" + t.ticker
+            switch t.action.lowercased() {
+            case "buy":
+                lots[key, default: []].append((bought.count, shares))
+                bought.append(t)
+            case "sell":
+                var toSell = shares
+                var queue = lots[key] ?? []
+                var i = 0
+                while toSell > 0.0001, i < queue.count {
+                    let take = min(toSell, queue[i].left)
+                    queue[i].left -= take
+                    toSell -= take
+                    let prev = sold[queue[i].index] ?? (0, 0)
+                    sold[queue[i].index] = (prev.shares + take, prev.value + take * price)
+                    i += 1
+                }
+                lots[key] = queue.filter { $0.left > 0.0001 }
+            default:
+                break
+            }
+        }
+        for (i, t) in bought.enumerated() {
+            guard let price = t.price, let shares = t.shares else { continue }
+            let s = sold[i] ?? (0, 0)
+            let held = max(0, shares - s.shares)
+            let now = latest[t.ticker]?.price ?? price
+            buys.append(TradeResult(trade: t, latestPrice: now, soldShares: s.shares, soldValue: s.value,
+                                    heldShares: held, realized: s.value - s.shares * price,
+                                    unrealized: held * (now - price)))
         }
         bestBuy = buys.max { $0.gain < $1.gain }
         worstBuy = buys.min { $0.gain < $1.gain }

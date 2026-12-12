@@ -24,6 +24,11 @@ enum Fmt {
         return (v < 0 ? "\u{2212}$" : "$") + fixed(v)
     }
 
+    /// "+$12.40" or "−$3.10".
+    static func signedMoney(_ v: Double) -> String {
+        (v > 0.004 ? "+" : "") + money(v)
+    }
+
     static func level(_ v: Double?) -> String {
         guard let v = v else { return "—" }
         return fixed(v)
