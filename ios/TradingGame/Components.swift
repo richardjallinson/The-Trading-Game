@@ -25,7 +25,7 @@ struct Chip: View {
     var body: some View {
         Button(action: action) {
             Text(title)
-                .font(.subheadline.weight(.semibold))
+                .font(Theme.book(.subheadline, .semibold))
                 .foregroundColor(selected ? Theme.ink : Theme.cream)
                 .padding(.horizontal, 14)
                 .padding(.vertical, 9)
@@ -44,7 +44,7 @@ struct Tag: View {
 
     var body: some View {
         Text(text)
-            .font(.caption.weight(.semibold))
+            .font(Theme.book(.caption, .semibold))
             .foregroundColor(color)
             .padding(.horizontal, 8)
             .padding(.vertical, 3)
@@ -73,7 +73,7 @@ struct Note: View {
     init(_ text: String) { self.text = text }
     var body: some View {
         Text(text)
-            .font(.footnote)
+            .font(Theme.book(.footnote))
             .foregroundColor(Theme.muted)
             .frame(maxWidth: .infinity, alignment: .leading)
             .fixedSize(horizontal: false, vertical: true)

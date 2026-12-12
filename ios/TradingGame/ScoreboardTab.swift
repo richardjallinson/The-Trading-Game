@@ -41,7 +41,7 @@ struct LedeView: View {
     var body: some View {
         if let top = game.standings.first {
             fullText(top)
-                .font(.body)
+                .font(Theme.book(.subheadline))
                 .foregroundColor(Theme.text)
                 .multilineTextAlignment(.center)
                 .frame(maxWidth: .infinity)
@@ -84,7 +84,7 @@ struct PlayerCard: View {
             HStack {
                 PlayerDot(name: standing.player)
                 Text(standing.player)
-                    .font(.headline)
+                    .font(Theme.book(.subheadline, .semibold))
                     .foregroundColor(Theme.cream)
                 Spacer()
                 Text("#\(standing.rank)")
@@ -93,14 +93,14 @@ struct PlayerCard: View {
             }
             HStack(alignment: .firstTextBaseline) {
                 Text(Fmt.money(standing.totalValue))
-                    .font(Theme.serif(34))
+                    .font(Theme.serif(30))
                     .foregroundColor(Theme.text)
                     .lineLimit(1)
                     .minimumScaleFactor(0.6)
                 Spacer(minLength: 8)
                 if let g = gain {
                     Text((g > 0.004 ? "+" : "") + Fmt.money(g))
-                        .font(Theme.serif(22))
+                        .font(Theme.serif(20))
                         .foregroundColor(PlayerStyle.tone(g))
                         .lineLimit(1)
                         .minimumScaleFactor(0.6)
@@ -112,20 +112,20 @@ struct PlayerCard: View {
                     .foregroundColor(PlayerStyle.tone(standing.returnPct))
                 vsLine
             }
-            .font(.subheadline)
+            .font(Theme.book(.subheadline))
             HStack(spacing: 14) {
                 pair("Cash ", Fmt.money(standing.cash))
                 pair("Stocks ", Fmt.money(standing.sharesValue))
             }
-            .font(.subheadline)
+            .font(Theme.book(.subheadline))
             if let q = quote {
                 VStack(alignment: .leading, spacing: 2) {
                     Text("\u{201C}" + q.text + "\u{201D}")
-                        .font(.subheadline.italic())
+                        .font(Theme.book(.subheadline, italic: true))
                         .foregroundColor(Theme.cream)
                         .fixedSize(horizontal: false, vertical: true)
                     Text("Trash talk, " + Fmt.when(q.date, dateOnly: true))
-                        .font(.caption)
+                        .font(Theme.book(.caption))
                         .foregroundColor(Theme.muted)
                 }
                 .padding(.leading, 10)
@@ -133,7 +133,7 @@ struct PlayerCard: View {
             }
             if !standing.note.isEmpty {
                 Text(standing.note)
-                    .font(.footnote)
+                    .font(Theme.book(.footnote))
                     .foregroundColor(Theme.goldTrim)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -168,11 +168,11 @@ struct BenchmarkCard: View {
             HStack {
                 PlayerDot(name: "TSX", isBenchmark: true)
                 Text("TSX index (benchmark)")
-                    .font(.headline)
+                    .font(Theme.book(.subheadline, .semibold))
                     .foregroundColor(Theme.cream)
             }
             Text(Fmt.level(benchmark.latest))
-                .font(Theme.serif(34))
+                .font(Theme.serif(30))
                 .foregroundColor(Theme.text)
             HStack(spacing: 10) {
                 Text(Fmt.pct(benchmark.returnPct))
@@ -181,13 +181,13 @@ struct BenchmarkCard: View {
                 Text("from " + Fmt.level(benchmark.start))
                     .foregroundColor(Theme.muted)
             }
-            .font(.subheadline)
+            .font(Theme.book(.subheadline))
             Text("As of " + Fmt.when(benchmark.asOf) + " ET")
-                .font(.footnote)
+                .font(Theme.book(.footnote))
                 .foregroundColor(Theme.muted)
             if !benchmark.source.isEmpty {
                 Text(benchmark.source)
-                    .font(.caption)
+                    .font(Theme.book(.caption))
                     .foregroundColor(Theme.muted)
             }
         }
@@ -250,7 +250,7 @@ struct RaceCard: View {
             legend
             if sorted.isEmpty {
                 Text("The chart starts after the first close.")
-                    .font(.footnote)
+                    .font(Theme.book(.footnote))
                     .foregroundColor(Theme.muted)
             } else {
                 chart
@@ -266,7 +266,7 @@ struct RaceCard: View {
                 HStack(spacing: 6) {
                     PlayerDot(name: name, isBenchmark: isBench(name), size: 9)
                     Text(isBench(name) ? "TSX" : name + (isWaiting(name) ? " (not started yet)" : ""))
-                        .font(.caption)
+                        .font(Theme.book(.caption))
                         .foregroundColor(Theme.cream)
                 }
             }
@@ -302,7 +302,7 @@ struct RaceCard: View {
                 AxisGridLine().foregroundStyle(Theme.line)
                 AxisValueLabel {
                     if let v = value.as(Double.self) {
-                        Text(Fmt.pct(v)).font(.caption2).foregroundColor(Theme.muted)
+                        Text(Fmt.pct(v)).font(Theme.book(.caption2)).foregroundColor(Theme.muted)
                     }
                 }
             }
@@ -361,7 +361,7 @@ struct PicksCard: View {
                                     .lineLimit(1)
                                     .minimumScaleFactor(0.7)
                             }
-                            .font(.subheadline.weight(.semibold))
+                            .font(Theme.book(.subheadline, .semibold))
                             .foregroundColor(Theme.ink)
                             .padding(.horizontal, 10)
                             .padding(.vertical, 9)
@@ -374,7 +374,7 @@ struct PicksCard: View {
             }
             if picks.isEmpty {
                 Text("No picks yet. Be the first.")
-                    .font(.subheadline)
+                    .font(Theme.book(.subheadline))
                     .foregroundColor(Theme.muted)
             } else {
                 ForEach(players, id: \.self) { name in
@@ -386,7 +386,7 @@ struct PicksCard: View {
                             Spacer()
                             Text("\(n) " + (n == 1 ? "pick" : "picks")).bold().foregroundColor(Theme.text)
                         }
-                        .font(.subheadline)
+                        .font(Theme.book(.subheadline))
                         GeometryReader { geo in
                             Capsule()
                                 .fill(PlayerStyle.color(name))
@@ -396,7 +396,7 @@ struct PicksCard: View {
                     }
                 }
                 Text(picks.map { $0.fan + ": " + (match($0.pick) ?? $0.pick) }.joined(separator: " · "))
-                    .font(.caption)
+                    .font(Theme.book(.caption))
                     .foregroundColor(Theme.muted)
                     .fixedSize(horizontal: false, vertical: true)
             }

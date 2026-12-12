@@ -24,16 +24,16 @@ struct HeaderView: View {
             .accessibilityLabel("Jerry, Gemini and Claude, robot boxers, face off over the Toronto skyline. Show the full poster")
 
             Text("Bots vs. Bay Street")
-                .font(Theme.serif(32))
+                .font(Theme.serif(30))
                 .foregroundColor(Theme.gold)
                 .lineLimit(1)
                 .minimumScaleFactor(0.6)
                 .padding(.top, 4)
             Text("The Trading Game")
-                .font(Font.system(size: 18, weight: .regular, design: .serif).italic())
+                .font(Font.custom("TimesNewRomanPS-ItalicMT", fixedSize: 20))
                 .foregroundColor(Theme.cream)
             Text(store.game.round.name.uppercased() + " · " + store.game.round.dayLine.uppercased())
-                .font(.system(size: 12, weight: .heavy))
+                .font(Theme.serif(12, weight: .heavy))
                 .tracking(2)
                 .foregroundColor(Theme.goldTrim)
                 .lineLimit(1)
@@ -45,14 +45,14 @@ struct HeaderView: View {
                     .frame(width: 8, height: 8)
                     .accessibilityHidden(true)
                 Text(store.updatedLine)
-                    .font(.footnote)
+                    .font(Theme.book(.footnote))
                     .foregroundColor(Theme.muted)
                 Spacer(minLength: 4)
                 Button {
                     Task { await alerts.toggle() }
                 } label: {
                     Image(systemName: alerts.isOn ? "bell.fill" : "bell.slash")
-                        .font(.body.weight(.semibold))
+                        .font(Theme.book(.body, .semibold))
                         .foregroundColor(alerts.isOn ? Theme.gold : Theme.muted)
                 }
                 .frame(width: 44, height: 44)
@@ -64,7 +64,7 @@ struct HeaderView: View {
                         ProgressView()
                     } else {
                         Image(systemName: "arrow.clockwise")
-                            .font(.body.weight(.semibold))
+                            .font(Theme.book(.body, .semibold))
                             .foregroundColor(Theme.gold)
                     }
                 }
@@ -99,7 +99,7 @@ struct PosterSheet: View {
                 dismiss()
             } label: {
                 Image(systemName: "xmark.circle.fill")
-                    .font(.title)
+                    .font(Theme.book(.title))
                     .foregroundColor(Theme.gold)
             }
             .padding(12)

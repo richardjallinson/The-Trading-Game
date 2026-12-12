@@ -49,9 +49,9 @@ struct TradesTab: View {
                         PlayerDot(name: s.player, size: 8)
                         Text(s.player).foregroundColor(PlayerStyle.color(s.player))
                     }
-                    .font(.caption)
+                    .font(Theme.book(.caption))
                     Text("No trades yet." + (s.note.lowercased().contains("join") ? " " + s.note + "." : ""))
-                        .font(.footnote)
+                        .font(Theme.book(.footnote))
                         .foregroundColor(Theme.text)
                         .fixedSize(horizontal: false, vertical: true)
                 }
@@ -71,11 +71,11 @@ struct TradeRow: View {
             HStack(alignment: .firstTextBaseline) {
                 Tag(text: trade.action.uppercased(), color: isSell ? Theme.red : Theme.green)
                 Text(headline)
-                    .font(.headline)
+                    .font(Theme.book(.subheadline, .semibold))
                     .foregroundColor(Theme.cream)
                 Spacer(minLength: 6)
                 Text(Fmt.money(trade.total))
-                    .font(.headline)
+                    .font(Theme.book(.subheadline, .semibold))
                     .foregroundColor(Theme.text)
             }
             HStack(spacing: 6) {
@@ -86,19 +86,19 @@ struct TradeRow: View {
                 Text(time)
                     .foregroundColor(Theme.muted)
             }
-            .font(.caption)
+            .font(Theme.book(.caption))
             Text(trade.company + " · cash left " + Fmt.money(trade.cashLeft))
-                .font(.caption)
+                .font(Theme.book(.caption))
                 .foregroundColor(Theme.muted)
             if !trade.notes.isEmpty {
                 (Text("Why: ").bold() + Text(trade.notes))
-                    .font(.footnote)
+                    .font(Theme.book(.footnote))
                     .foregroundColor(Theme.text)
                     .fixedSize(horizontal: false, vertical: true)
             }
             if !trade.quote.isEmpty {
                 Text("Quote: " + trade.quote)
-                    .font(.caption)
+                    .font(Theme.book(.caption))
                     .foregroundColor(Theme.muted)
                     .fixedSize(horizontal: false, vertical: true)
             }

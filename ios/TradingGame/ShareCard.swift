@@ -16,7 +16,7 @@ struct ShareCardView: View {
                 .font(Theme.serif(30))
                 .foregroundColor(Theme.gold)
             Text(game.round.name.uppercased() + " · " + game.round.dayLine.uppercased())
-                .font(.system(size: 12, weight: .heavy))
+                .font(Theme.serif(12, weight: .heavy))
                 .tracking(2)
                 .foregroundColor(Theme.goldTrim)
 
@@ -29,17 +29,17 @@ struct ShareCardView: View {
                             .frame(width: 30, alignment: .leading)
                         PlayerDot(name: s.player, size: 10)
                         Text(s.player)
-                            .font(.system(size: 17, weight: .semibold))
+                            .font(Theme.serif(17, weight: .semibold))
                             .foregroundColor(Theme.cream)
                             .lineLimit(1)
                             .minimumScaleFactor(0.7)
                         Spacer(minLength: 4)
                         VStack(alignment: .trailing, spacing: 0) {
                             Text(Fmt.money(s.totalValue))
-                                .font(.system(size: 16, weight: .bold))
+                                .font(Theme.serif(16, weight: .bold))
                                 .foregroundColor(Theme.text)
                             Text(Fmt.pct(s.returnPct))
-                                .font(.system(size: 13, weight: .bold))
+                                .font(Theme.serif(13, weight: .bold))
                                 .foregroundColor(PlayerStyle.tone(s.returnPct))
                         }
                     }
@@ -56,14 +56,14 @@ struct ShareCardView: View {
                         Spacer()
                         Text(Fmt.pct(b.returnPct)).bold().foregroundColor(PlayerStyle.tone(b.returnPct))
                     }
-                    .font(.system(size: 15))
+                    .font(Theme.serif(15, weight: .regular))
                     .padding(.horizontal, 12)
                 }
             }
 
             Spacer(minLength: 0)
             Text((game.updated.isEmpty ? "" : "As of " + Fmt.when(game.updated) + " ET · ") + "$10,000 of pretend money each")
-                .font(.system(size: 12))
+                .font(Theme.serif(12, weight: .regular))
                 .foregroundColor(Theme.muted)
         }
         .padding(22)
@@ -85,7 +85,7 @@ struct ShareStandingsButton: View {
             image = renderer.uiImage
         } label: {
             Label("Share the standings", systemImage: "square.and.arrow.up")
-                .font(.subheadline.weight(.semibold))
+                .font(Theme.book(.subheadline, .semibold))
                 .foregroundColor(Theme.ink)
                 .padding(.horizontal, 16)
                 .padding(.vertical, 10)

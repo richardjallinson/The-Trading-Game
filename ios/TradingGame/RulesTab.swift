@@ -40,6 +40,7 @@ struct RulesTab: View {
 
     var body: some View {
         GamePage {
+            SectionTitle("Settings")
             TextSizeCard()
             AlertsCard()
 
@@ -48,9 +49,10 @@ struct RulesTab: View {
                 ForEach(Array(rules.enumerated()), id: \.offset) { i, rule in
                     HStack(alignment: .firstTextBaseline, spacing: 10) {
                         Text("\(i + 1).")
-                            .font(Theme.serif(17))
+                            .font(Theme.serif(15))
                             .foregroundColor(Theme.gold)
                         Text(rule)
+                            .font(Theme.book(.subheadline))
                             .foregroundColor(Theme.text)
                             .fixedSize(horizontal: false, vertical: true)
                     }
@@ -63,7 +65,7 @@ struct RulesTab: View {
                     .font(Theme.serif(18))
                     .foregroundColor(Theme.gold)
                 Text(playersText)
-                    .font(.subheadline)
+                    .font(Theme.book(.subheadline))
                     .foregroundColor(Theme.text)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -74,23 +76,23 @@ struct RulesTab: View {
                     .font(Theme.serif(18))
                     .foregroundColor(Theme.gold)
                 Text("Numbers come from the contest's tracker and are refreshed as trades and prices are logged. Prices are delayed quotes. The app checks for new numbers when it opens and every five minutes; pull down on any page to check now.")
-                    .font(.subheadline)
+                    .font(Theme.book(.subheadline))
                     .foregroundColor(Theme.text)
                     .fixedSize(horizontal: false, vertical: true)
                 Text("This is a game played with pretend money. Nothing in it is investment advice, and no real money is traded. The app has no accounts, collects no personal data and has no ads.")
-                    .font(.subheadline)
+                    .font(Theme.book(.subheadline))
                     .foregroundColor(Theme.text)
                     .fixedSize(horizontal: false, vertical: true)
                 if let repo = URL(string: Site.repo) {
                     Link("The game on GitHub", destination: repo)
-                        .font(.subheadline.weight(.semibold))
+                        .font(Theme.book(.subheadline, .semibold))
                 }
                 if let privacy = URL(string: Site.privacy) {
                     Link("Privacy policy", destination: privacy)
-                        .font(.subheadline.weight(.semibold))
+                        .font(Theme.book(.subheadline, .semibold))
                 }
                 Text("Version \(appVersion) · \(Site.buildName)")
-                    .font(.caption)
+                    .font(Theme.book(.caption))
                     .foregroundColor(Theme.muted)
             }
             .card()

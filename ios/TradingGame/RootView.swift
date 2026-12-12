@@ -50,7 +50,9 @@ struct RootView: View {
     private let startOnLessons: Bool
 
     init() {
-        let start = UserDefaults.standard.string(forKey: "startTab") ?? "scoreboard"
+        // "-startTab" on launch (screenshots) wins; otherwise the tab chosen in Settings.
+        let start = UserDefaults.standard.string(forKey: "startTab")
+            ?? UserDefaults.standard.string(forKey: DisplayPrefsKeys.openTab) ?? "scoreboard"
         startOnLessons = start == "lessons"
         _selection = State(initialValue: start == "lessons" ? "trades" : start)
     }
@@ -77,7 +79,7 @@ struct RootView: View {
                 .tag("records")
             RulesTab()
                 .modifier(TabBarBacking())
-                .tabItem { Label("Rules", systemImage: "book") }
+                .tabItem { Label("Settings", systemImage: "gearshape") }
                 .tag("rules")
         }
         .task { await store.refreshIfStale() }
@@ -116,7 +118,7 @@ struct GamePage<Content: View>: View {
                         content
                         if let err = store.lastError {
                             Text(err)
-                                .font(.footnote)
+                                .font(Theme.book(.footnote))
                                 .foregroundColor(Theme.amber)
                                 .frame(maxWidth: .infinity, alignment: .leading)
                         }

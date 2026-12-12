@@ -44,37 +44,37 @@ struct HoldingsCard: View {
             if let total = totalGain {
                 (Text("Profit on stocks ").foregroundColor(Theme.muted)
                  + Text((total > 0.004 ? "+" : "") + Fmt.money(total)).bold().foregroundColor(PlayerStyle.tone(total)))
-                    .font(.subheadline)
+                    .font(Theme.book(.subheadline))
             }
             if positions.isEmpty {
                 Text("No shares yet. All cash." + (note.lowercased().contains("join") ? " " + note + "." : ""))
-                    .font(.subheadline)
+                    .font(Theme.book(.subheadline))
                     .foregroundColor(Theme.muted)
             }
             ForEach(positions) { p in
                 VStack(alignment: .leading, spacing: 3) {
                     HStack(alignment: .firstTextBaseline) {
                         Text(p.ticker)
-                            .font(.headline)
+                            .font(Theme.book(.subheadline, .semibold))
                             .foregroundColor(Theme.cream)
                         Text(p.name)
-                            .font(.subheadline)
+                            .font(Theme.book(.subheadline))
                             .foregroundColor(Theme.muted)
                             .lineLimit(1)
                         Spacer(minLength: 6)
                         VStack(alignment: .trailing, spacing: 1) {
                             Text(Fmt.money(p.value))
-                                .font(.headline)
+                                .font(Theme.book(.subheadline, .semibold))
                                 .foregroundColor(Theme.text)
                             if let g = p.gain {
                                 Text((g > 0.004 ? "+" : "") + Fmt.money(g))
-                                    .font(.caption.weight(.semibold))
+                                    .font(Theme.book(.caption, .semibold))
                                     .foregroundColor(PlayerStyle.tone(g))
                             }
                         }
                     }
                     Text(detail(p))
-                        .font(.caption)
+                        .font(Theme.book(.caption))
                         .foregroundColor(Theme.muted)
                 }
                 .padding(.vertical, 4)
@@ -83,11 +83,11 @@ struct HoldingsCard: View {
             }
             HStack {
                 Text("Cash")
-                    .font(.subheadline)
+                    .font(Theme.book(.subheadline))
                     .foregroundColor(Theme.muted)
                 Spacer()
                 Text(Fmt.money(cash))
-                    .font(.headline)
+                    .font(Theme.book(.subheadline, .semibold))
                     .foregroundColor(Theme.text)
             }
         }

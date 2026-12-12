@@ -76,25 +76,25 @@ struct StatsCards: View {
             HStack(spacing: 6) {
                 Image(systemName: icon).foregroundColor(Theme.gold)
                 Text(title.uppercased())
-                    .font(.caption.weight(.heavy))
+                    .font(Theme.book(.caption, .heavy))
                     .tracking(1.5)
                     .foregroundColor(Theme.goldTrim)
             }
             HStack(alignment: .firstTextBaseline) {
                 PlayerDot(name: player)
                 Text(player)
-                    .font(.headline)
+                    .font(Theme.book(.subheadline, .semibold))
                     .foregroundColor(PlayerStyle.color(player))
                 Spacer(minLength: 6)
                 Text(big)
-                    .font(Theme.serif(24))
+                    .font(Theme.serif(22))
                     .foregroundColor(tone.map { PlayerStyle.tone($0) } ?? Theme.text)
                     .lineLimit(1)
                     .minimumScaleFactor(0.6)
             }
             if let detail {
                 Text(detail)
-                    .font(.footnote)
+                    .font(Theme.book(.footnote))
                     .foregroundColor(Theme.muted)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -108,7 +108,7 @@ struct StatsCards: View {
             HStack(spacing: 6) {
                 Image(systemName: "crown.fill").foregroundColor(Theme.gold)
                 Text("DAYS IN THE LEAD")
-                    .font(.caption.weight(.heavy))
+                    .font(Theme.book(.caption, .heavy))
                     .tracking(1.5)
                     .foregroundColor(Theme.goldTrim)
             }
@@ -121,7 +121,7 @@ struct StatsCards: View {
                         .bold()
                         .foregroundColor(row.days > 0 ? Theme.text : Theme.muted)
                 }
-                .font(.subheadline)
+                .font(Theme.book(.subheadline))
             }
             Note("Counted at each day's close. A tied day counts for nobody.")
         }
@@ -152,7 +152,7 @@ struct HallOfFame: View {
                             Text(String(repeating: "🏆", count: min(t.wins, 6)) + (t.wins > 6 ? " \(t.wins)" : ""))
                                 .accessibilityLabel("\(t.wins) " + (t.wins == 1 ? "title" : "titles"))
                         }
-                        .font(.subheadline)
+                        .font(Theme.book(.subheadline))
                     }
                 }
                 .card(border: Theme.gold, lineWidth: 2)
@@ -165,18 +165,18 @@ struct HallOfFame: View {
 
             VStack(alignment: .leading, spacing: 6) {
                 Text(current.name + " · " + current.dayLine)
-                    .font(.headline)
+                    .font(Theme.book(.subheadline, .semibold))
                     .foregroundColor(Theme.cream)
                 Text(current.dateRange + ". The winner joins the Hall of Fame.")
-                    .font(.subheadline)
+                    .font(Theme.book(.subheadline))
                     .foregroundColor(Theme.text)
                     .fixedSize(horizontal: false, vertical: true)
                 Text(next.name + " starts " + Fmt.weekdayDate(next.start) + " and runs to " + Fmt.weekdayDate(next.end) + ", " + String(next.end.prefix(4)) + ".")
-                    .font(.footnote)
+                    .font(Theme.book(.footnote))
                     .foregroundColor(Theme.muted)
                 if !rounds.note.isEmpty {
                     Text(rounds.note)
-                        .font(.footnote)
+                        .font(Theme.book(.footnote))
                         .foregroundColor(Theme.goldTrim)
                         .fixedSize(horizontal: false, vertical: true)
                 }
@@ -193,13 +193,13 @@ struct HallOfFame: View {
                     .foregroundColor(Theme.gold)
                 Spacer()
                 Text(Fmt.when(r.start, dateOnly: true) + " to " + Fmt.when(r.end, dateOnly: true))
-                    .font(.caption)
+                    .font(Theme.book(.caption))
                     .foregroundColor(Theme.muted)
             }
             HStack(spacing: 6) {
                 Text("🏆")
                 Text(r.winner)
-                    .font(.headline)
+                    .font(Theme.book(.subheadline, .semibold))
                     .foregroundColor(PlayerStyle.color(r.winner))
                 Spacer()
                 if let w = r.final.first {
@@ -213,16 +213,16 @@ struct HallOfFame: View {
                     Spacer()
                     Text(Fmt.pct(s.returnPct)).foregroundColor(PlayerStyle.tone(s.returnPct))
                 }
-                .font(.subheadline)
+                .font(Theme.book(.subheadline))
             }
             if let b = r.benchmarkReturn {
                 Text("TSX " + Fmt.pct(b))
-                    .font(.caption)
+                    .font(Theme.book(.caption))
                     .foregroundColor(Theme.muted)
             }
             if !r.file.isEmpty {
                 Text("Tap for the round's records")
-                    .font(.caption.weight(.semibold))
+                    .font(Theme.book(.caption, .semibold))
                     .foregroundColor(Theme.goldTrim)
             }
         }

@@ -59,7 +59,7 @@ struct StandingsWidgetView: View {
 
     private var emptyText: some View {
         Text("Scores appear after the first update.")
-            .font(.caption)
+            .font(Theme.book(.caption))
             .foregroundColor(Theme.muted)
     }
 
@@ -79,12 +79,12 @@ struct StandingsWidgetView: View {
                 HStack(spacing: 5) {
                     PlayerDot(name: s.player, size: 7)
                     Text(s.player.shortPlayerName)
-                        .font(.caption.weight(.semibold))
+                        .font(Theme.book(.caption, .semibold))
                         .foregroundColor(Theme.cream)
                         .lineLimit(1)
                     Spacer(minLength: 2)
                     Text(Fmt.pct(s.returnPct))
-                        .font(.caption.weight(.bold))
+                        .font(Theme.book(.caption, .bold))
                         .foregroundColor(PlayerStyle.tone(s.returnPct))
                         .lineLimit(1)
                 }
@@ -92,7 +92,7 @@ struct StandingsWidgetView: View {
             Spacer(minLength: 0)
             if let b = entry.game.benchmark {
                 Text("TSX " + Fmt.pct(b.returnPct))
-                    .font(.caption2)
+                    .font(Theme.book(.caption2))
                     .foregroundColor(Theme.muted)
             }
         }
@@ -105,7 +105,7 @@ struct StandingsWidgetView: View {
                 title
                 Spacer()
                 Text(entry.game.round.name + " · " + entry.game.round.dayLine)
-                    .font(.caption2.weight(.heavy))
+                    .font(Theme.book(.caption2, .heavy))
                     .foregroundColor(Theme.goldTrim)
                     .lineLimit(1)
             }
@@ -118,16 +118,16 @@ struct StandingsWidgetView: View {
                         .frame(width: 22, alignment: .leading)
                     PlayerDot(name: s.player, size: 8)
                     Text(s.player)
-                        .font(.subheadline.weight(.semibold))
+                        .font(Theme.book(.subheadline, .semibold))
                         .foregroundColor(Theme.cream)
                         .lineLimit(1)
                     Spacer(minLength: 4)
                     Text(Fmt.money(s.totalValue))
-                        .font(.subheadline)
+                        .font(Theme.book(.subheadline))
                         .foregroundColor(Theme.text)
                         .lineLimit(1)
                     Text(Fmt.pct(s.returnPct))
-                        .font(.subheadline.weight(.bold))
+                        .font(Theme.book(.subheadline, .bold))
                         .foregroundColor(PlayerStyle.tone(s.returnPct))
                         .frame(width: 62, alignment: .trailing)
                         .lineLimit(1)
@@ -143,7 +143,7 @@ struct StandingsWidgetView: View {
                     Text("Updated " + Fmt.when(entry.game.updated) + " ET")
                 }
             }
-            .font(.caption2)
+            .font(Theme.book(.caption2))
             .foregroundColor(Theme.muted)
         }
         .widgetBackground()
@@ -152,10 +152,10 @@ struct StandingsWidgetView: View {
     private var rectangular: some View {
         VStack(alignment: .leading, spacing: 1) {
             Text("Bots vs. Bay Street")
-                .font(.caption2.weight(.bold))
+                .font(Theme.book(.caption2, .bold))
                 .widgetAccentable()
             if rows.isEmpty {
-                Text("No scores yet").font(.caption)
+                Text("No scores yet").font(Theme.book(.caption))
             }
             ForEach(rows.prefix(3)) { s in
                 HStack {
@@ -163,7 +163,7 @@ struct StandingsWidgetView: View {
                     Spacer(minLength: 2)
                     Text(Fmt.pct(s.returnPct))
                 }
-                .font(.caption)
+                .font(Theme.book(.caption))
                 .lineLimit(1)
             }
         }
