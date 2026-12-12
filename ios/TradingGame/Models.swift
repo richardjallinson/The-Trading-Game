@@ -11,7 +11,9 @@ enum J {
         (value as? [Any])?.compactMap { $0 as? JSONDict } ?? []
     }
     static func double(_ value: Any?) -> Double? {
-        if let n = value as? NSNumber, !(value is Bool) { return n.doubleValue }
+        // JSON true/false also arrive as NSNumber; skip those. (Checking "is Bool" would wrongly
+        // skip the numbers 0 and 1 too, which made rank 1 show as #0.)
+        if let n = value as? NSNumber, CFGetTypeID(n) != CFBooleanGetTypeID() { return n.doubleValue }
         if let s = value as? String { return Double(s.replacingOccurrences(of: ",", with: "")) }
         return nil
     }
