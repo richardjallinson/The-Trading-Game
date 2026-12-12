@@ -88,11 +88,21 @@ struct PlayerCard: View {
                     .font(Theme.serif(16))
                     .foregroundColor(Theme.goldTrim)
             }
-            Text(Fmt.money(standing.totalValue))
-                .font(Theme.serif(34))
-                .foregroundColor(Theme.text)
-                .lineLimit(1)
-                .minimumScaleFactor(0.6)
+            HStack(alignment: .firstTextBaseline) {
+                Text(Fmt.money(standing.totalValue))
+                    .font(Theme.serif(34))
+                    .foregroundColor(Theme.text)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.6)
+                Spacer(minLength: 8)
+                if let g = gain {
+                    Text((g > 0.004 ? "+" : "") + Fmt.money(g))
+                        .font(Theme.serif(22))
+                        .foregroundColor(PlayerStyle.tone(g))
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.6)
+                }
+            }
             HStack(spacing: 10) {
                 Text(Fmt.pct(standing.returnPct))
                     .bold()
@@ -114,6 +124,13 @@ struct PlayerCard: View {
         }
         .card(border: isLeader ? Theme.gold : Theme.goldDark, lineWidth: isLeader ? 2.5 : 1.5)
         .accessibilityElement(children: .combine)
+    }
+
+    /// Dollar gain or loss since the start.
+    private var gain: Double? {
+        guard let total = standing.totalValue else { return nil }
+        let start = standing.returnPct.map { total / (1 + $0) } ?? 10_000
+        return (total - start * 1).rounded(toPlaces: 2)
     }
 
     private var vsLine: Text {
@@ -287,5 +304,12 @@ struct RaceCard: View {
             guard let last = sorted.last(where: { $0.series == name }) else { return nil }
             return (isBench(name) ? "TSX" : name) + " " + Fmt.pct(last.returnPct)
         }.joined(separator: ", ")
+    }
+}
+
+private extension Double {
+    func rounded(toPlaces p: Int) -> Double {
+        let f = pow(10.0, Double(p))
+        return (self * f).rounded() / f
     }
 }
