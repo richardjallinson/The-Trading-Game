@@ -479,9 +479,21 @@ struct LateStartNote: View {
         let late = standings.filter { $0.note.lowercased().contains("join") }
         let onTime = standings.filter { !$0.note.lowercased().contains("join") }.map(\.player.shortPlayerName)
         if !late.isEmpty {
-            Note(late.map { $0.player.shortPlayerName + ": " + $0.note.trimmingCharacters(in: .punctuationCharacters) + "." }.joined(separator: " ")
-                 + (onTime.isEmpty ? "" : " " + onTime.joined(separator: " and ") + " started on Day 1.")
-                 + " Late joiners start with the same $10,000 and no adjustment.")
+            Note(text(late: late, onTime: onTime))
         }
+    }
+
+    private func text(late: [Standing], onTime: [String]) -> String {
+        var parts: [String] = []
+        for p in late {
+            let note: String = p.note.trimmingCharacters(in: .punctuationCharacters)
+            parts.append(p.player.shortPlayerName + ": " + note + ".")
+        }
+        var s: String = parts.joined(separator: " ")
+        if !onTime.isEmpty {
+            s += " " + onTime.joined(separator: " and ") + " started on Day 1."
+        }
+        s += " Late joiners start with the same $10,000 and no adjustment."
+        return s
     }
 }
