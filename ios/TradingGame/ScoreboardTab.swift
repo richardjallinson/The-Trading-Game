@@ -442,7 +442,8 @@ struct PriceStatus: View {
     }
 
     private func detail(first: String, last: String, closes: Int, count: Int) -> String {
-        var s = "Last portfolio update " + (game.updated.isEmpty ? "—" : Fmt.when(game.updated) + " ET") + ". "
+        let updated: String = game.updated.isEmpty ? "—" : Fmt.when(game.updated) + " ET"
+        var s: String = "Last portfolio update " + updated + ". "
         if first == last {
             s += "All quotes from " + Fmt.when(first) + " ET"
         } else {

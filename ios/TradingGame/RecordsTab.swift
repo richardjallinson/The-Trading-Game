@@ -56,12 +56,12 @@ struct StatsCards: View {
 
     private func tradeCard(title: String, icon: String, result r: RoundStats.TradeResult) -> some View {
         let t = r.trade
-        var detail = "Bought " + Fmt.shares(t.shares) + " " + t.ticker + " at " + Fmt.money(t.price)
+        var detail: String = "Bought " + Fmt.shares(t.shares) + " " + t.ticker + " at " + Fmt.money(t.price)
             + " on " + Fmt.when(t.decisionTime, dateOnly: true) + "."
         if r.soldShares > 0.0001 {
             let avg = r.soldValue / r.soldShares
-            detail += (r.allSold ? " Sold all at " : " Sold " + Fmt.shares(r.soldShares) + " at ")
-                + Fmt.money(avg) + ": " + Fmt.signedMoney(r.realized) + " locked in."
+            let lead: String = r.allSold ? " Sold all at " : " Sold " + Fmt.shares(r.soldShares) + " at "
+            detail += lead + Fmt.money(avg) + ": " + Fmt.signedMoney(r.realized) + " locked in."
         }
         if !r.allSold {
             detail += " Still holding " + Fmt.shares(r.heldShares) + ", now " + Fmt.money(r.latestPrice)
