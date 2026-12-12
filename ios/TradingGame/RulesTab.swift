@@ -14,7 +14,8 @@ struct RulesTab: View {
         return [
             "Each player starts each round with $10,000 of pretend Canadian dollars.",
             "Only shares and ETFs listed on the Toronto Stock Exchange.",
-            "Cash only: no borrowing, no short selling, no options. No commissions.",
+            "Cash only: no borrowing (margin), no short selling of shares, no options. No commissions.",
+            "TSX-listed 2x leveraged and inverse ETFs are allowed (from Dec 12), such as HOU/HOD for crude oil and HNU/HND for natural gas.",
             "Every trade is written down when it's decided: date and time, company and ticker, buy or sell, shares, price with the quote's time and source, total, and cash left. No backdated prices.",
             "A player's score is cash plus the value of their shares plus any dividends.",
             roundRule + " Everyone is also compared with the TSX index, and each round's winner goes into the Hall of Fame."
