@@ -44,13 +44,7 @@ enum Theme {
     /// Titles and headings stay in Times New Roman; body text, notes and labels use the
     /// iPhone system font, which is clearer at small sizes. Both follow the Text size setting.
     static func book(_ style: Font.TextStyle = .body, _ weight: Font.Weight = .regular, italic: Bool = false) -> Font {
-        switch style {
-        case .largeTitle, .title, .title2, .title3, .headline:
-            return times(style, weight, italic: italic)
-        default:
-            let f = Font.system(style).weight(weight)
-            return italic ? f.italic() : f
-        }
+        times(style, weight, italic: italic)
     }
 
     /// Times New Roman at the matching text-style size.

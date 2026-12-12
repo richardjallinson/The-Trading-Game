@@ -9,7 +9,7 @@ enum Site {
     static let web = "https://richardjallinson.github.io/The-Trading-Game/"
     static let privacy = "https://richardjallinson.github.io/The-Trading-Game/privacy.html"
     /// The name of this build, shown in the Rules tab.
-    static let buildName = "v1H"
+    static let buildName = "v1J"
 }
 
 /// Downloads data/game.json, keeps the last good copy for offline use,
