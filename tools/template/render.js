@@ -41,6 +41,8 @@
   };
   const tone = (x) => !num(x) ? 'tg-flat' : +x > 0 ? 'tg-up' : +x < 0 ? 'tg-down' : 'tg-flat';
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const AVATARS = { gemini: 'avatar-gemini.jpg', jerry: 'avatar-jerry.jpg', claude: 'avatar-claude.jpg' };
+  const avatarFor = (name) => { const k = String(name || '').split(' ')[0].toLowerCase(); if (!AVATARS[k]) return null; const i = el('img', 'tg-avatar'); i.src = AVATARS[k]; i.alt = name + ' picture'; i.style.borderColor = color(name); return i; };
   const dotFor = (name, kind) => { const d = el('span', 'tg-dot'); d.style.background = color(name, kind); return d; };
   const days = ['2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18', '2026-12-21', '2026-12-22', '2026-12-23', '2026-12-24'];
 
@@ -81,7 +83,7 @@
   rows.forEach((r, i) => {
     const c = el('article', 'tg-player' + (i === 0 && rows.length > 1 && r['Total value'] !== rows[1]['Total value'] ? ' is-lead' : ''));
     c.append(el('span', 'tg-rank', '#' + r.Rank));
-    const nm = el('div', 'tg-name'); nm.append(dotFor(r.Player), el('span', null, r.Player)); c.append(nm);
+    const nm = el('div', 'tg-name'); nm.append(avatarFor(r.Player) || dotFor(r.Player), el('span', null, r.Player)); c.append(nm);
     // Dollar gain or loss since the start, to the right of the total.
     const startV = num(r['Total value']) && num(r.Return) ? +r['Total value'] / (1 + +r.Return) : 10000;
     const gain = num(r['Total value']) ? Math.round((+r['Total value'] - startV) * 100) / 100 : null;
