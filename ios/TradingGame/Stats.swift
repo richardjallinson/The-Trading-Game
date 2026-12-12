@@ -65,10 +65,12 @@ struct RoundStats {
             if leaders.count == 1, let who = leaders.first?.key { lead[who, default: 0] += 1 }
             leadDaysCounted += 1
         }
-        daysInLead = (players + lead.keys.filter { !players.contains($0) })
-            .map { ($0, lead[$0] ?? 0) }
-            .sorted { $0.1 == $1.1 ? $0.0 < $1.0 : $0.1 > $1.1 }
-            .map { (player: $0.0, days: $0.1) }
+        var everyone: [String] = players
+        for name in lead.keys where !everyone.contains(name) { everyone.append(name) }
+        var rows: [(player: String, days: Int)] = []
+        for name in everyone { rows.append((player: name, days: lead[name] ?? 0)) }
+        rows.sort { a, b in a.days == b.days ? a.player < b.player : a.days > b.days }
+        daysInLead = rows
 
         // Biggest one-day jump and drop.
         var moves: [DayMove] = []
