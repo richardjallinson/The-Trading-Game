@@ -34,13 +34,13 @@ struct LessonsCard: View {
             }
             if lessons.isEmpty {
                 Text("No lessons yet. They appear after the 4 PM report.")
-                    .font(.subheadline)
+                    .font(Theme.book(.subheadline))
                     .foregroundColor(Theme.muted)
             }
             ForEach(Array(lessons.enumerated()), id: \.element.id) { i, l in
                 if i == 0 || String(lessons[i - 1].time.prefix(10)) != String(l.time.prefix(10)) {
                     Text(Fmt.when(String(l.time.prefix(10)), dateOnly: true).uppercased())
-                        .font(.system(size: 12, weight: .heavy))
+                        .font(Theme.serif(12, weight: .heavy))
                         .tracking(1.5)
                         .foregroundColor(Theme.goldTrim)
                         .padding(.top, 4)
@@ -52,12 +52,12 @@ struct LessonsCard: View {
                         .fixedSize(horizontal: false, vertical: true)
                     if !l.evidence.isEmpty {
                         (Text("What happened: ").bold().foregroundColor(Theme.goldTrim) + Text(l.evidence).foregroundColor(Theme.text))
-                            .font(.footnote)
+                            .font(Theme.book(.footnote))
                             .fixedSize(horizontal: false, vertical: true)
                     }
                     if !l.action.isEmpty {
                         (Text("Next time: ").bold().foregroundColor(Theme.goldTrim) + Text(l.action).foregroundColor(Theme.text))
-                            .font(.footnote)
+                            .font(Theme.book(.footnote))
                             .fixedSize(horizontal: false, vertical: true)
                     }
                 }

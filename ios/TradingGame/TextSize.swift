@@ -10,7 +10,6 @@ enum DisplayPrefsKeys {
 /// Applies the chosen text size and font to everything under it.
 struct AppTextSize: ViewModifier {
     @AppStorage(DisplayPrefsKeys.textSize) private var textSize = "m"
-    @AppStorage(DisplayPrefsKeys.fontStyle) private var fontStyle = "sans"
 
     private var chosenSize: DynamicTypeSize {
         switch textSize {
@@ -22,20 +21,12 @@ struct AppTextSize: ViewModifier {
     }
 
     func body(content: Content) -> some View {
+        // Times New Roman by default, like the web page; text styles still scale with the size chosen.
+        let styled = content.font(Theme.book(.body))
         if textSize == "sys" {
-            styled(content)
+            styled
         } else {
-            styled(content).dynamicTypeSize(chosenSize)
-        }
-    }
-
-    @ViewBuilder
-    private func styled(_ content: Content) -> some View {
-        if #available(iOS 16.1, *) {
-            // nil leaves each text its own design, so the serif titles stay serif on "Standard".
-            content.fontDesign(fontStyle == "serif" ? .serif : nil)
-        } else {
-            content
+            styled.dynamicTypeSize(chosenSize)
         }
     }
 }
@@ -43,7 +34,6 @@ struct AppTextSize: ViewModifier {
 /// The Display card at the top of the Settings tab.
 struct TextSizeCard: View {
     @AppStorage(DisplayPrefsKeys.textSize) private var textSize = "m"
-    @AppStorage(DisplayPrefsKeys.fontStyle) private var fontStyle = "sans"
     @AppStorage(DisplayPrefsKeys.openTab) private var openTab = "scoreboard"
 
     var body: some View {
@@ -55,7 +45,7 @@ struct TextSizeCard: View {
                     .foregroundColor(Theme.gold)
             }
             Text("Text size")
-                .font(.subheadline.weight(.semibold))
+                .font(Theme.book(.subheadline, .semibold))
                 .foregroundColor(Theme.cream)
             Picker("Text size", selection: $textSize) {
                 Text("iPhone").tag("sys")
@@ -66,19 +56,11 @@ struct TextSizeCard: View {
             }
             .pickerStyle(.segmented)
             Text("\u{201C}iPhone\u{201D} follows the text size set in the iPhone\u{2019}s own Settings.")
-                .font(.footnote)
+                .font(Theme.book(.footnote))
                 .foregroundColor(Theme.muted)
                 .fixedSize(horizontal: false, vertical: true)
-            Text("Font")
-                .font(.subheadline.weight(.semibold))
-                .foregroundColor(Theme.cream)
-            Picker("Font", selection: $fontStyle) {
-                Text("Standard").tag("sans")
-                Text("Serif (book style)").tag("serif")
-            }
-            .pickerStyle(.segmented)
             Text("Open the app on")
-                .font(.subheadline.weight(.semibold))
+                .font(Theme.book(.subheadline, .semibold))
                 .foregroundColor(Theme.cream)
             Picker("Open the app on", selection: $openTab) {
                 Text("Scores").tag("scoreboard")
@@ -89,10 +71,9 @@ struct TextSizeCard: View {
             .pickerStyle(.segmented)
             Button("Reset display settings") {
                 textSize = "m"
-                fontStyle = "sans"
                 openTab = "scoreboard"
             }
-            .font(.subheadline.weight(.semibold))
+            .font(Theme.book(.subheadline, .semibold))
             .frame(minHeight: 44, alignment: .leading)
         }
         .card()

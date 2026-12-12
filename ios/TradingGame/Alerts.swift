@@ -235,17 +235,17 @@ struct AlertsCard: View {
             Text(alerts.isOn && alerts.instant
                  ? "Instant alerts are on: you'll get a notification within seconds when a bot buys or sells, or when the lead changes."
                  : "Get a notification when a bot buys or sells, or when the lead changes. Alerts arrive within seconds when instant alerts are available; otherwise your iPhone checks in the background, which can take a few minutes to an hour.")
-                .font(.subheadline)
+                .font(Theme.book(.subheadline))
                 .foregroundColor(Theme.text)
                 .fixedSize(horizontal: false, vertical: true)
             if alerts.blockedInSettings {
                 Text("Notifications are turned off for this app. Turn them on in Settings, then try again.")
-                    .font(.footnote)
+                    .font(Theme.book(.footnote))
                     .foregroundColor(Theme.amber)
                     .fixedSize(horizontal: false, vertical: true)
                 if let url = URL(string: UIApplication.openSettingsURLString) {
                     Link("Open Settings", destination: url)
-                        .font(.subheadline.weight(.semibold))
+                        .font(Theme.book(.subheadline, .semibold))
                 }
             }
         }

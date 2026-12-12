@@ -118,7 +118,7 @@ struct GamePage<Content: View>: View {
                         content
                         if let err = store.lastError {
                             Text(err)
-                                .font(.footnote)
+                                .font(Theme.book(.footnote))
                                 .foregroundColor(Theme.amber)
                                 .frame(maxWidth: .infinity, alignment: .leading)
                         }

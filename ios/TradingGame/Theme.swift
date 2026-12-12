@@ -36,8 +36,39 @@ enum Theme {
     static let red = Color(hex: 0xFF7B6E)
     static let amber = Color(hex: 0xE3A91C)
 
+    /// Headings and big numbers: Times New Roman, the same book face the web page shows on iPhone.
     static func serif(_ size: CGFloat, weight: Font.Weight = .bold) -> Font {
-        Font.system(size: size, weight: weight, design: .serif)
+        Font.custom(timesName(weight: weight, italic: false), fixedSize: size)
+    }
+
+    /// Body text in Times New Roman that still follows the Text size setting.
+    static func book(_ style: Font.TextStyle = .body, _ weight: Font.Weight = .regular, italic: Bool = false) -> Font {
+        let size: CGFloat
+        switch style {
+        case .largeTitle: size = 32
+        case .title: size = 26
+        case .title2: size = 22
+        case .title3: size = 20
+        case .headline: size = 17
+        case .subheadline: size = 16
+        case .callout: size = 16
+        case .footnote: size = 14
+        case .caption: size = 13
+        case .caption2: size = 12
+        default: size = 17
+        }
+        let w: Font.Weight = style == .headline && weight == .regular ? .semibold : weight
+        return Font.custom(timesName(weight: w, italic: italic), size: size, relativeTo: style)
+    }
+
+    private static func timesName(weight: Font.Weight, italic: Bool) -> String {
+        let bold = [Font.Weight.semibold, .bold, .heavy, .black].contains(weight)
+        switch (bold, italic) {
+        case (true, true): return "TimesNewRomanPS-BoldItalicMT"
+        case (true, false): return "TimesNewRomanPS-BoldMT"
+        case (false, true): return "TimesNewRomanPS-ItalicMT"
+        default: return "TimesNewRomanPSMT"
+        }
     }
 }
 
