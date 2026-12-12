@@ -1,5 +1,10 @@
-BOTS VS. BAY STREET — iPHONE APP v1B (version 1.0, build 1)
+BOTS VS. BAY STREET — iPHONE APP v1C (version 1.0, build 2)
 ============================================================
+
+NEW IN v1C: rounds with a Hall of Fame (Records tab), a "Share the standings"
+picture, records (best and worst trade, days in the lead, biggest one-day jump),
+any number of bots, Lessons moved under Trades, and instant alerts through iCloud
+(see 4-INSTANT-ALERTS-SETUP.txt; the app works fine before you do that setup).
 
 This is a real native SwiftUI app (not a web wrapper). It has two parts:
   - TradingGame            the app
@@ -13,7 +18,8 @@ Already set for you in the project:
   - Home Screen name: Bots vs. Bay Street
   - iPhone only (no iPad screenshots needed). iOS 16 or later.
   - App icon (1024 x 1024, no transparency), privacy manifest,
-    "no encryption" export answer, background refresh for trade alerts.
+    "no encryption" export answer, background refresh for trade alerts,
+    Push Notifications and iCloud (CloudKit) for instant alerts.
   - Each GitHub change to ios/ is compiled on a Mac build server
     (GitHub Actions, "iOS app build"). v1B built with no errors.
 
@@ -34,6 +40,9 @@ B. CHECK SIGNING (one minute)
    your name. If Team is blank, pick your team from the menu.
 3. Do the same for the BotsWidgetExtension target.
    Xcode creates both App IDs for you the first time.
+4. Back on the TradingGame target, under iCloud make sure the container
+   iCloud.com.richardallinson.botsvsbaystreet is ticked (step 1 of
+   4-INSTANT-ALERTS-SETUP.txt).
 
 
 C. TRY IT ON YOUR iPHONE (recommended)
@@ -44,6 +53,8 @@ C. TRY IT ON YOUR iPHONE (recommended)
    - The Scoreboard shows Jerry, Claude and Gemini with today's numbers.
    - Tap the bell at the top right: iOS asks to allow notifications.
      Allow it. The bell turns gold. (Also on the Rules tab: "Trade alerts".)
+   - Scoreboard -> "Share the standings" makes a picture to text or post.
+   - Records tab: best and worst trade, days in the lead, Hall of Fame.
    - Long-press the Home Screen -> Edit -> Add Widget -> Bots vs. Bay Street.
      Small and medium widgets show the standings. Lock Screen widgets too.
 
@@ -76,6 +87,7 @@ E. APP STORE CONNECT
 
 
 HOW TRADE ALERTS WORK (no server)
+(Instant alerts: see 4-INSTANT-ALERTS-SETUP.txt. What follows is the fallback.)
 ---------------------------------
 Real push notifications need a server holding an Apple push key. This game
 has no server; its numbers are a file on GitHub. So the app uses iOS

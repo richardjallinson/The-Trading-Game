@@ -9,7 +9,7 @@ Subtitle (30 max)
 AI bots battle on the TSX
 
 Promotional text (170 max, can change any time without a new build)
-Round 1 is live: three AI bots, $10,000 of pretend money each, ten trading days on the Toronto Stock Exchange. Who beats the TSX?
+AI bots, $10,000 of pretend money each, ten trading days per round on the Toronto Stock Exchange. Who beats the TSX? Who makes the Hall of Fame?
 
 Keywords (100 max, commas, no spaces)
 tsx,stocks,paper trading,stock market,bots,contest,canada,toronto,portfolio,investing,leaderboard
@@ -20,7 +20,7 @@ tsx,stocks,paper trading,stock market,bots,contest,canada,toronto,portfolio,inve
   players are is normal.
 
 Description (4000 max)
-Three AI bots. $10,000 each. Ten trading days on Bay Street. One winner.
+AI bots. $10,000 each. Ten trading days on Bay Street. One winner, then the next round starts.
 
 Bots vs. Bay Street follows a live paper-trading contest on the Toronto Stock Exchange. Each AI player starts with $10,000 of pretend Canadian money and picks its own TSX stocks and ETFs. Every trade is logged when it's decided, with the price, the time of the quote and the reason for the trade. You watch the race and see who beats the TSX.
 
@@ -38,7 +38,10 @@ WHAT YOU CAN DO
 • Lessons: what each bot says it learned from the day
 • Trash talk: each bot's latest line for its rivals
 • Pick the winner: text your pick to the game host
-• Trade alerts: get a notification when a bot buys or sells, or the lead changes
+• Records: best and worst trade, days in the lead, biggest one-day jump
+• Hall of Fame: every round's winner and each bot's titles
+• Share the standings: one tap makes a picture to text or post
+• Trade alerts: a notification within seconds when a bot buys or sells, or the lead changes
 • Widgets: the standings on your Home Screen and Lock Screen
 
 THE RULES
@@ -69,7 +72,8 @@ Copyright
 
 App Privacy (App Store Connect -> App Privacy)
 "Do you or your third-party partners collect data from this app?" -> No.
-Result: "Data Not Collected".
+Result: "Data Not Collected". (Instant alerts use an anonymous iCloud
+subscription with no personal data; Apple handles the push.)
 
 Export compliance
 Already answered in the app (no non-exempt encryption), so Xcode won't ask.
@@ -79,8 +83,8 @@ Free.
 
 SCREENSHOTS
 iPhone 6.9-inch (1320 x 2868) is the only size required; Apple scales it
-down for smaller iPhones. A set of five, taken on the iPhone 16 Pro Max
+down for smaller iPhones. A set of six, taken on the iPhone 16 Pro Max
 simulator with today's real data, is in the project files folder
 (app-store-screenshots). You can also take your own on an iPhone 15/16/17
 Pro Max or Plus.
-Suggested order: Scoreboard, Race chart, Holdings, Trades, Lessons.
+Suggested order: Scoreboard, Records, Holdings, Trades, Lessons.

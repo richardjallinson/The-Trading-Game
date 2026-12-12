@@ -1,0 +1,78 @@
+BOTS VS. BAY STREET — TURN ON INSTANT ALERTS (about 15 minutes, once)
+=====================================================================
+
+WHY: Without this, trade alerts still work, but your iPhone only checks now and then
+(minutes to an hour late). With this, every alert arrives within seconds.
+
+HOW IT WORKS (no server, no new accounts): when the scores file on GitHub changes,
+a GitHub Action writes a short "Alert" note into the app's iCloud database (Apple's
+CloudKit, free). iCloud instantly pushes it to every iPhone that turned on alerts.
+Until you finish these steps the Action just says "not set up yet" and does nothing.
+
+
+STEP 1 — XCODE: CHECK THE TWO NEW CAPABILITIES
+----------------------------------------------
+1. Open ios/TradingGame.xcodeproj. Blue project icon -> TARGETS -> TradingGame
+   -> Signing & Capabilities.
+2. You'll see "Push Notifications" and "iCloud" already listed.
+3. Under iCloud, "CloudKit" is ticked. In Containers, make sure this one is ticked:
+       iCloud.com.richardallinson.botsvsbaystreet
+   If it's missing or red, click + under Containers, type exactly that name, OK,
+   and tick it. (Xcode creates it in your Apple account.)
+
+
+STEP 2 — CLOUDKIT CONSOLE: MAKE THE "ALERT" RECORD TYPE
+-------------------------------------------------------
+1. Go to https://icloud.developer.apple.com and sign in. Click CloudKit Database.
+2. At the top, pick the container iCloud.com.richardallinson.botsvsbaystreet.
+   Make sure the environment switch says Development.
+3. Left side: Schema -> Record Types -> + (New Type). Name: Alert. Save.
+4. With Alert selected, add three fields (+ Add Field), all type String:
+       title     body     tab
+   Save.
+5. Left side: Schema -> Indexes -> pick Alert -> + Add Basic Index:
+       Field: recordName   Index type: QUERYABLE
+   Save.
+6. Left side, at the bottom: "Deploy Schema Changes..." -> Deploy.
+   (This copies Alert to Production, which TestFlight and App Store builds use.)
+
+
+STEP 3 — CLOUDKIT CONSOLE: MAKE A KEY FOR GITHUB
+------------------------------------------------
+1. On your Mac, open Terminal and paste these two lines, one at a time:
+       cd ~/Desktop && openssl ecparam -name prime256v1 -genkey -noout -out eckey.pem
+       openssl ec -in eckey.pem -pubout
+   The second line prints a public key between "-----BEGIN PUBLIC KEY-----" and
+   "-----END PUBLIC KEY-----". Copy the lines in between.
+2. CloudKit Console: same container -> Tokens & Keys (or Settings) ->
+   Server-to-Server Keys -> + . Name: GitHub alerts. Paste the public key. Save.
+3. It shows a Key ID (a long code of letters and numbers). Copy it.
+
+
+STEP 4 — GITHUB: ADD TWO SECRETS
+--------------------------------
+1. Go to https://github.com/richardjallinson/The-Trading-Game -> Settings ->
+   Secrets and variables -> Actions -> New repository secret.
+2. Name: CLOUDKIT_KEY_ID      Secret: the Key ID from step 3. Add secret.
+3. New repository secret again.
+   Name: CLOUDKIT_PRIVATE_KEY
+   Secret: everything in eckey.pem. To see it: in Terminal type
+       open -e ~/Desktop/eckey.pem
+   then select all, copy, paste (include the BEGIN and END lines). Add secret.
+4. Keep eckey.pem private (don't email or upload it). You can delete it now.
+
+
+STEP 5 — TEST
+-------------
+1. Install the app from TestFlight (not from Xcode: Xcode builds use iCloud's
+   Development side), open it and tap the bell so it turns gold.
+2. GitHub -> Actions tab -> "Instant trade alerts" -> Run workflow -> Run.
+3. Within a few seconds your iPhone shows "Instant alerts are working."
+   The Rules tab's Trade alerts card also says "Instant alerts are on".
+
+Testing from an Xcode build instead? In GitHub: Settings -> Secrets and variables ->
+Actions -> Variables tab -> New variable: CLOUDKIT_ENV = development. Delete it again
+afterwards so real alerts go to TestFlight and App Store users.
+
+Note: each iPhone needs to be signed in to iCloud for instant alerts. Anyone who
+isn't still gets the slower background alerts.
