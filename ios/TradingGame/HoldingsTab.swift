@@ -41,6 +41,9 @@ struct HoldingsCard: View {
                     .font(Theme.serif(20))
                     .foregroundColor(Theme.gold)
             }
+            (Text("Portfolio total ").foregroundColor(Theme.muted)
+             + Text(Fmt.money(portfolioTotal)).bold().foregroundColor(Theme.cream))
+                .font(Theme.book(.subheadline))
             if let total = totalGain {
                 (Text("Profit on stocks ").foregroundColor(Theme.muted)
                  + Text((total > 0.004 ? "+" : "") + Fmt.money(total)).bold().foregroundColor(PlayerStyle.tone(total)))
@@ -67,15 +70,21 @@ struct HoldingsCard: View {
                                 .font(Theme.book(.subheadline, .semibold))
                                 .foregroundColor(Theme.text)
                             if let g = p.gain {
-                                Text((g > 0.004 ? "+" : "") + Fmt.money(g))
+                                Text("Gain " + (g > 0.004 ? "+" : "") + Fmt.money(g))
                                     .font(Theme.book(.caption, .semibold))
                                     .foregroundColor(PlayerStyle.tone(g))
                             }
                         }
                     }
-                    Text(detail(p))
-                        .font(Theme.book(.caption))
-                        .foregroundColor(Theme.muted)
+                    HStack(alignment: .firstTextBaseline, spacing: 6) {
+                        if !p.quoteTime.isEmpty && !QuoteKind.isClose(p.quoteTime) {
+                            Tag(text: "EARLIER QUOTE", color: Theme.amber)
+                        }
+                        Text(detail(p))
+                            .font(Theme.book(.caption))
+                            .foregroundColor(Theme.muted)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
                 }
                 .padding(.vertical, 4)
                 .accessibilityElement(children: .combine)
@@ -94,6 +103,11 @@ struct HoldingsCard: View {
         .card()
     }
 
+    private var portfolioTotal: Double {
+        let stocks: Double = positions.compactMap(\.value).reduce(0, +)
+        return ((stocks + (cash ?? 0)) * 100).rounded() / 100
+    }
+
     private var totalGain: Double? {
         let g = positions.compactMap(\.gain)
         return g.isEmpty ? nil : (g.reduce(0, +) * 100).rounded() / 100
@@ -105,7 +119,7 @@ struct HoldingsCard: View {
             if QuoteKind.isClose(p.quoteTime) {
                 s += " · close " + Fmt.when(p.quoteTime, dateOnly: true)
             } else {
-                s += " · earlier quote " + Fmt.when(p.quoteTime) + (p.quoteTime.contains("T") ? " ET" : "")
+                s += " · " + Fmt.when(p.quoteTime) + (p.quoteTime.contains("T") ? " ET" : "")
             }
         }
         return s

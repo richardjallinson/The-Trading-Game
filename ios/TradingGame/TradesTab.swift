@@ -63,6 +63,7 @@ struct TradesTab: View {
 
 struct TradeRow: View {
     let trade: Trade
+    @State private var showQuote = false
 
     private var isSell: Bool { trade.action.lowercased() == "sell" }
 
@@ -97,10 +98,20 @@ struct TradeRow: View {
                     .fixedSize(horizontal: false, vertical: true)
             }
             if !trade.quote.isEmpty {
-                Text("Quote: " + trade.quote)
-                    .font(Theme.book(.caption))
+                Button {
+                    withAnimation(.easeInOut(duration: 0.2)) { showQuote.toggle() }
+                } label: {
+                    HStack(alignment: .firstTextBaseline, spacing: 4) {
+                        Image(systemName: showQuote ? "chevron.down" : "chevron.right")
+                            .font(.caption2.weight(.semibold))
+                        Text("Quote: " + trade.quote)
+                            .font(Theme.book(.caption))
+                            .multilineTextAlignment(.leading)
+                            .lineLimit(showQuote ? nil : 1)
+                    }
                     .foregroundColor(Theme.muted)
-                    .fixedSize(horizontal: false, vertical: true)
+                }
+                .buttonStyle(.plain)
             }
         }
         .card()
