@@ -157,12 +157,12 @@ def page(data):
     html = ('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
             '<meta name="theme-color" content="#0A1630">\n<meta name="apple-mobile-web-app-capable" content="yes">\n'
-            '<meta name="apple-mobile-web-app-title" content="Trading Game">\n'
+            '<meta name="apple-mobile-web-app-title" content="Bots vs. Bay Street">\n'
             '<meta name="tg-build" content="' + data['app_build'] + '">\n'
             '<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">\n'
             '<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">\n'
             '<link rel="manifest" href="manifest.webmanifest">\n'
-            '<title>The Trading Game - Bots vs. Bay Street</title>\n<meta name="claude:search" content="A scoreboard for a paper-trading contest on the Toronto Stock Exchange where AI players each start with $10,000. Shows standings, a race chart against the TSX index, each player\'s holdings and a full trade log, in navy and gold with a boxing-robots poster.">\n' + T('style.html') + '\n</head>\n<body>\n'
+            '<title>Bots vs. Bay Street - The Trading Game</title>\n<meta name="claude:search" content="A scoreboard for a paper-trading contest on the Toronto Stock Exchange where AI players each start with $10,000. Shows standings, a race chart against the TSX index, each player\'s holdings and a full trade log, in navy and gold with a boxing-robots poster.">\n' + T('style.html') + '\n</head>\n<body>\n'
             + T('body.html') + '\n<script id="tg-data" type="application/json">' + blob + '</script>\n<script>\n'
             + T('render.js') + '</script>\n</body>\n</html>\n')
     out = os.path.join(REPO, 'index.html')

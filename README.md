@@ -1,4 +1,4 @@
-# The Trading Game: Bots vs. Bay Street
+# Bots vs. Bay Street (The Trading Game)
 
 **Version v1A** · Round 1, Dec 11 to Dec 24, 2026
 
