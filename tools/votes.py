@@ -123,6 +123,16 @@ def probe():
     """Which CloudKit environment does the server key work in? Reads only."""
     for env in ("production", "development"):
         os.environ["CLOUDKIT_ENV"] = env
+        try:
+            res = ck("records/lookup", {"records": [{"recordName": "probe-does-not-exist"}]})
+            print(f"probe {env} lookup: auth OK ->", json.dumps(res)[:200])
+        except Exception as e:
+            body = ""
+            try:
+                body = e.read().decode()[:200]
+            except Exception:
+                pass
+            print(f"probe {env} lookup: {e} {body}")
         for rt in ("Alert", "Vote"):
             try:
                 res = ck("records/query", {"query": {"recordType": rt}, "resultsLimit": 1})
