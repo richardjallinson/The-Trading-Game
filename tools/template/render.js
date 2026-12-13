@@ -285,24 +285,56 @@
     pl.append(who);
   }
 
+  // Radar: what the bots are doing (data from the referee's "radar" block; tolerate it being missing).
+  {
+    const R = (D.radar && typeof D.radar === 'object') ? D.radar : {};
+    const arr = (x) => Array.isArray(x) ? x : [];
+    const empty = (id, text) => { const b = $(id); if (b) { b.textContent = ''; b.append(el('p', 'tg-empty', text)); } };
+    const short = (n) => String(n || '').split(' ')[0];
+    const who = (names) => { const w = el('div', 'tg-rwho'); arr(names).forEach((n) => { const sp = el('span'); sp.append(dotFor(n), document.createTextNode(short(n))); w.append(sp); }); return w; };
+    const head = (ticker, name, right, rightCls) => { const t = el('div', 'tg-rtop'); const l = el('span'); l.append(el('b', null, ticker || '')); if (name) l.append(el('span', 'tg-small', name)); t.append(l); if (right != null) t.append(el('b', rightCls || null, right)); return t; };
+    if (R.Updated) $('tg-radar-upd').textContent = 'Updated ' + when(R.Updated) + ' ET.';
+    const crowd = arr(R.Crowd);
+    if (!crowd.length) empty('tg-radar-crowd', 'No stock is owned by two bots yet.');
+    else { const b = $('tg-radar-crowd'); crowd.forEach((c) => { const r = el('div', 'tg-rrow'); const t = head(c.Ticker, c.Name, (c.Count || arr(c.Holders).length) + ' bots'); if (c['New today']) t.firstChild.firstChild.after(el('span', 'tg-new', 'NEW')); r.append(t, who(c.Holders)); b.append(r); }); }
+    const best = arr(R['Best calls']);
+    if (!best.length) empty('tg-radar-best', 'Best calls show up once the referee has priced the trades.');
+    else { const b = $('tg-radar-best'); best.forEach((c) => { const r = el('div', 'tg-rrow'); r.append(head(c.Ticker, c.Name, pct(c['Gain %']), tone(c['Gain %'])));
+      const w = who([c.Player]); w.append(el('span', null, 'Bought at ' + money(c['Bought at']) + (c.Status === 'Sold' ? ', sold at ' : ', now ') + money(c.Now) + ' (' + (num(c.Gain) && +c.Gain >= 0 ? '+' : '') + money(c.Gain) + ')')); r.append(w);
+      if (c.Why) r.append(el('div', 'tg-rwhy', 'Why: ' + c.Why)); b.append(r); }); }
+    const watch = arr(R.Watching);
+    if (!watch.length) empty('tg-radar-watch', 'Watch lists arrive Monday.');
+    else { const b = $('tg-radar-watch'); const by = {}; watch.forEach((w) => { (by[w.Player] = by[w.Player] || []).push(w); });
+      Object.keys(by).forEach((p) => { const h = el('div', 'tg-rplayer'); h.append(dotFor(p), document.createTextNode(' ' + p)); h.style.display = 'flex'; h.style.alignItems = 'center'; h.style.gap = '6px'; b.append(h);
+        by[p].forEach((w) => { const r = el('div', 'tg-rrow'); r.append(head(w.Ticker, w.Name)); if (w.Reason) r.append(el('div', 'tg-rwhy', w.Reason)); b.append(r); }); }); }
+    const hot = arr(R['Hot this week']);
+    if (!hot.length) empty('tg-radar-hot', 'No trades yet this week.');
+    else { const b = $('tg-radar-hot'); hot.forEach((c) => { const r = el('div', 'tg-rrow'); const n = +c.Trades || 0;
+      r.append(head(c.Ticker, c.Name, n + (n === 1 ? ' trade' : ' trades'))); const w = who(c.Players); w.append(el('span', null, (c.Buys || 0) + ' bought · ' + (c.Sells || 0) + ' sold')); r.append(w); b.append(r); }); }
+  }
+
   // Tabs
   const show = (id) => {
     document.querySelectorAll('.tg-panel').forEach((s) => { s.hidden = s.id !== id; });
     document.querySelectorAll('.tg-tab').forEach((b2) => { const on = b2.getAttribute('aria-controls') === id; b2.classList.toggle('is-on', on); b2.setAttribute('aria-selected', on ? 'true' : 'false'); });
     if (id === 'scoreboard') { lastW = 0; requestAnimationFrame(redraw); }
+    const cog = $('tg-cog'); if (cog) cog.classList.toggle('is-on', id === 'rules');
   };
   // The tab bar stays pinned while scrolling; switching tabs brings the new section's top into view.
   const tabBar = document.querySelector('.tg-tabs');
   const tabsHome = tabBar ? tabBar.getBoundingClientRect().top + window.scrollY : 0;
+  const openRules = () => { show('rules'); history.replaceState(null, '', '#rules'); window.scrollTo(0, tabsHome); };
   document.querySelectorAll('.tg-tab').forEach((b2) => b2.addEventListener('click', () => {
     if (window.scrollY > tabsHome) window.scrollTo(0, tabsHome);
     b2.scrollIntoView({block: 'nearest', inline: 'center'});
     show(b2.getAttribute('aria-controls')); history.replaceState(null, '', '#' + b2.getAttribute('aria-controls')); }));
   document.querySelectorAll('.tg-how').forEach((a) => a.addEventListener('click', (e) => {
-    e.preventDefault(); const t = document.querySelector('.tg-tab[aria-controls="rules"]'); if (t) t.click(); window.scrollTo(0, tabsHome);
+    e.preventDefault(); openRules();
   }));
+  $('tg-cog').addEventListener('click', () => { const on = !document.getElementById('rules').hidden; if (on) { show('scoreboard'); history.replaceState(null, '', '#scoreboard'); } else openRules(); });
+  $('tg-refresh').addEventListener('click', () => { const b = $('tg-refresh'); b.classList.add('is-spin'); const u = new URL(location.href); u.searchParams.set('r', Date.now()); location.replace(u.toString()); });
   const h = (location.hash || '').slice(1);
-  show(['scoreboard', 'holdings', 'trades', 'lessons', 'rules'].includes(h) ? h : 'scoreboard');
+  show(['scoreboard', 'holdings', 'trades', 'radar', 'lessons', 'rules'].includes(h) ? h : 'scoreboard');
   window.addEventListener('resize', redraw);
   requestAnimationFrame(redraw);
 })();
