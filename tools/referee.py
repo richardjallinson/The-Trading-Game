@@ -1,0 +1,343 @@
+#!/usr/bin/env python3
+"""The referee: keeps data/game.json up to date on its own, with no chat session running.
+
+Runs from the GitHub Action .github/workflows/referee.yml on every TSX trading day:
+  python3 -I tools/referee.py scan     after each hourly scan (9:50 AM to 3:50 PM ET)
+  python3 -I tools/referee.py close    after the close (4:10 PM ET; 1:10 PM on early-close days)
+Add --dry to print what would change without writing.
+
+What it does each run:
+ 1. Picks up new trades the bots wrote to their own files (see BOT_FILES), checks each one
+    (real TSX symbol, enough cash or shares, price close to the referee's own quote, not
+    backdated) and adds the good ones to game.json. A rejected row is listed in
+    data/referee-log.json with the reason; it is never added.
+ 2. Re-prices every holding and the S&P/TSX Composite from Yahoo Finance (TMX as a
+    fallback), with the quote time.
+ 3. Recomputes each player's total, return, return vs the TSX and rank.
+ 4. Adds today's point to the race chart ("Latest" during the day, "Close" after the close).
+ 5. After the close, marks any player whose 4 PM report hasn't come in with
+    "Report": "No report yet" (and says so in the Note), so a missed report never looks
+    like current data.
+
+Field names and order in game.json stay as they are (the iPhone app and instant alerts
+read them). New fields are only added: standings "Report", top-level "referee".
+"""
+import csv, io, json, os, sys, urllib.request
+from datetime import datetime, date, timedelta
+from zoneinfo import ZoneInfo
+
+ET = ZoneInfo("America/Toronto")
+HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.dirname(HERE)
+GAME = os.path.join(REPO, "data", "game.json")
+LOG = os.path.join(REPO, "data", "referee-log.json")
+UA = {"User-Agent": "Mozilla/5.0"}
+INDEX = "S&P/TSX Composite"
+START_CASH = 10000.0
+
+# Each bot's own trade and daily files (Jerry's format, see jerry/README or JERRY-FILES.md).
+BOT_FILES = {
+    "Jerry (ChatGPT)": ("jerry/trades.csv", "jerry/daily.csv"),
+    "Gemini": ("bots/gemini/trades.csv", "bots/gemini/daily.csv"),
+    "Grok": ("bots/grok/trades.csv", "bots/grok/daily.csv"),
+    "Claude (AI)": ("bots/claude/trades.csv", "bots/claude/daily.csv"),
+}
+
+# TSX closed (2026-2027). Early close 1 PM ET on Dec 24 and Dec 31? Only Dec 24 is early in 2026.
+HOLIDAYS = {"2026-12-25", "2026-12-28", "2027-01-01", "2027-02-15", "2027-03-26", "2027-05-24",
+            "2027-07-01", "2027-08-02", "2027-09-06", "2027-10-11", "2027-12-27", "2027-12-28"}
+EARLY_CLOSE = {"2026-12-24": 13, "2027-12-24": 13}
+
+PRICE_TOLERANCE = 0.03   # a bot's price must be within 3% of the referee's quote
+
+
+def now_et():
+    return datetime.now(ET)
+
+
+def trading_day(d):
+    return d.weekday() < 5 and d.isoformat() not in HOLIDAYS
+
+
+def close_hour(d):
+    return EARLY_CLOSE.get(d.isoformat(), 16)
+
+
+# ---------------------------------------------------------------- quotes
+def yahoo(sym):
+    ysym = sym if sym.startswith("^") else sym.replace(".", "-") + ".TO"
+    url = "https://query1.finance.yahoo.com/v8/finance/chart/" + urllib.request.quote(ysym) + "?interval=1d&range=5d"
+    r = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20))["chart"]["result"][0]
+    m = r["meta"]
+    return {"price": m.get("regularMarketPrice"), "time": datetime.fromtimestamp(m["regularMarketTime"], ET),
+            "name": m.get("longName") or m.get("shortName"), "source": "Yahoo Finance"}
+
+
+def tmx(sym):
+    q = {"operationName": "getQuoteBySymbol", "variables": {"symbol": sym, "locale": "en"},
+         "query": "query getQuoteBySymbol($symbol: String, $locale: String) { getQuoteBySymbol(symbol: $symbol, locale: $locale) { price name } }"}
+    req = urllib.request.Request("https://app-money.tmx.com/graphql", data=json.dumps(q).encode(),
+                                 headers={**UA, "Content-Type": "application/json", "Origin": "https://money.tmx.com",
+                                          "Referer": "https://money.tmx.com/"})
+    d = json.load(urllib.request.urlopen(req, timeout=20))["data"]["getQuoteBySymbol"]
+    if not d or d.get("price") is None:
+        raise ValueError("no TMX quote")
+    return {"price": d["price"], "time": now_et() - timedelta(minutes=15), "name": d.get("name"), "source": "TMX Money (time approx.)"}
+
+
+_cache = {}
+
+
+def quote(sym):
+    if sym in _cache:
+        return _cache[sym]
+    q = None
+    for f in (yahoo, tmx):
+        if f is tmx and sym.startswith("^"):
+            continue
+        try:
+            q = f(sym)
+            if q and q.get("price"):
+                break
+        except Exception:
+            q = None
+    _cache[sym] = q
+    return q
+
+
+# ---------------------------------------------------------------- helpers
+def iso(dt):
+    return dt.strftime("%Y-%m-%dT%H:%M:%S")
+
+
+def r2(x):
+    return round(float(x) + 0.0, 2)
+
+
+def parse_time(s):
+    s = (s or "").strip().replace("T", " ")
+    for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M", "%Y-%m-%d"):
+        try:
+            return datetime.strptime(s[:19], fmt).replace(tzinfo=ET)
+        except ValueError:
+            pass
+    return None
+
+
+def read_csv(rel):
+    p = os.path.join(REPO, rel)
+    if not os.path.exists(p):
+        return []
+    with open(p, newline="", encoding="utf-8") as f:
+        return [r for r in csv.DictReader(f) if any((v or "").strip() for v in r.values())]
+
+
+def num(s):
+    try:
+        return float(str(s).replace(",", "").replace("$", "").strip())
+    except (TypeError, ValueError):
+        return None
+
+
+def same_trade(t, player, ticker, action, shares, price):
+    return (t.get("Player") == player and str(t.get("Ticker", "")).upper() == ticker and t.get("Action") == action
+            and abs(float(t.get("Shares") or 0) - shares) < 1e-6 and abs(float(t.get("Price (C$)") or 0) - price) < 0.006)
+
+
+# ---------------------------------------------------------------- step 1: new trades
+def ingest(game, log, today):
+    added = []
+    for player, (tfile, _) in BOT_FILES.items():
+        row_of = next((s for s in game["standings"] if s["Player"] == player), None)
+        if row_of is None:
+            continue
+        for r in read_csv(tfile):
+            ticker = (r.get("ticker") or "").strip().upper().replace(".TO", "")
+            action = (r.get("action") or "").strip().capitalize()
+            shares = num(r.get("shares")) or 0.0
+            price = num(r.get("price_cad"))
+            if action not in ("Buy", "Sell") or not ticker or shares <= 0 or price is None:
+                continue
+            if any(same_trade(t, player, ticker, action, shares, price) for t in game["trades"]):
+                continue
+            key = f"{player}|{ticker}|{action}|{shares}|{price}|{r.get('decision_time_et')}"
+            if any(x.get("key") == key for x in log["rejected"]):
+                continue
+
+            def reject(why):
+                log["rejected"].append({"key": key, "player": player, "row": r, "reason": why, "at": iso(now_et())})
+
+            when = parse_time(r.get("decision_time_et"))
+            if when is None:
+                reject("no decision time"); continue
+            last = max((parse_time(t.get("Decision time (ET)")) for t in game["trades"] if t.get("Player") == player
+                        and parse_time(t.get("Decision time (ET)"))), default=None)
+            if last and when < last:
+                reject("decision time is earlier than the player's last logged trade (backdated)"); continue
+            if when > now_et() + timedelta(minutes=5):
+                reject("decision time is in the future"); continue
+            q = quote(ticker)
+            if not q:
+                reject("not a TSX symbol the referee can quote"); continue
+            # Only a same-day trade can be price-checked against the live quote.
+            if when.date() == today and abs(price - q["price"]) / q["price"] > PRICE_TOLERANCE:
+                reject(f"price {price} is more than {int(PRICE_TOLERANCE*100)}% from the referee's quote {q['price']} ({q['source']})")
+                continue
+            total = r2(shares * price)
+            held = sum(p["Shares"] for p in game["positions"] if p["Player"] == player and p["Ticker"] == ticker)
+            if action == "Buy" and total > row_of["Cash"] + 0.005:
+                reject(f"not enough cash (${row_of['Cash']:.2f} left, trade costs ${total:.2f})"); continue
+            if action == "Sell" and shares > held + 1e-6:
+                reject(f"sells {shares:g} shares but holds {held:g} (no short selling)"); continue
+
+            # Apply it.
+            name = (r.get("company") or "").strip() or q.get("name") or ticker
+            row_of["Cash"] = r2(row_of["Cash"] + (total if action == "Sell" else -total))
+            pos = next((p for p in game["positions"] if p["Player"] == player and p["Ticker"] == ticker), None)
+            if action == "Buy":
+                if pos:
+                    pos["Shares"] += shares; pos["Cost"] = r2(pos["Cost"] + total)
+                else:
+                    game["positions"].append({"Player": player, "Ticker": ticker, "Name": name, "Shares": shares,
+                                              "Price": price, "Value": total, "Quote time": iso(when), "Cost": total, "Gain": 0.0})
+            else:
+                avg = pos["Cost"] / pos["Shares"]
+                pos["Shares"] -= shares; pos["Cost"] = r2(avg * pos["Shares"])
+                if pos["Shares"] < 1e-6:
+                    game["positions"].remove(pos)
+            qt = (r.get("quote_time_et") or "").strip()
+            src = (r.get("quote_source") or "").strip()
+            game["trades"].append({
+                "Player": player, "Decision time (ET)": iso(when), "Company or ETF": name, "Ticker": ticker,
+                "Action": action, "Shares": shares, "Price (C$)": price, "Total (C$)": total,
+                "Cash left (C$)": row_of["Cash"],
+                "Quote time and source": ", ".join(x for x in (qt, src) if x) or "not given",
+                "Notes": (r.get("notes") or "").strip()})
+            added.append(f"{player}: {action} {shares:g} {ticker} @ {price}")
+    return added
+
+
+# ---------------------------------------------------------------- step 1b: API bots' 4 PM quote and lesson
+def merge_reports(game):
+    for player, (tfile, _) in BOT_FILES.items():
+        p = os.path.join(REPO, os.path.dirname(tfile), "reports.jsonl")
+        if not os.path.exists(p):
+            continue
+        for line in open(p, encoding="utf-8"):
+            try:
+                r = json.loads(line)
+            except ValueError:
+                continue
+            if r.get("Quote") and not any(q.get("Player") == player and str(q.get("Date", ""))[:10] == r["Date"]
+                                          for q in game.setdefault("quotes", [])):
+                game["quotes"].append({"Date": r["Date"], "Player": player, "Quote": r["Quote"]})
+            if r.get("Lesson") and not any(l.get("Player") == player and l.get("Lesson") == r["Lesson"]
+                                           for l in game.setdefault("lessons", [])):
+                game["lessons"].append({"Time": r["Time"], "Player": player, "Lesson": r["Lesson"],
+                                        "Evidence": r.get("Evidence", ""), "Action": r.get("Action", "")})
+
+
+# ---------------------------------------------------------------- step 2-4: prices, totals, race
+def reprice(game, mode, today):
+    missing = []
+    for p in game["positions"]:
+        q = quote(p["Ticker"])
+        if not q:
+            missing.append(p["Ticker"]); continue
+        p["Price"] = r2(q["price"]); p["Value"] = r2(p["Shares"] * q["price"])
+        p["Quote time"] = iso(q["time"]); p["Gain"] = r2(p["Value"] - p["Cost"])
+    b = game["benchmark"]
+    q = quote("^GSPTSE")
+    if q:
+        b["Latest"] = q["price"]; b["As of (ET)"] = iso(q["time"])
+        b["Return"] = q["price"] / b["Start"] - 1; b["Source"] = f"{q['source']} (^GSPTSE)"
+    else:
+        missing.append("^GSPTSE")
+    for s in game["standings"]:
+        sv = r2(sum(p["Value"] for p in game["positions"] if p["Player"] == s["Player"]))
+        s["Shares value"] = sv
+        s["Total value"] = r2(s["Cash"] + sv + float(s.get("Dividends") or 0))
+        s["Return"] = s["Total value"] / START_CASH - 1
+        s["Vs TSX"] = s["Return"] - b["Return"]
+    order = sorted(game["standings"], key=lambda s: -s["Total value"])
+    for i, s in enumerate(order):
+        s["Rank"] = i + 1
+    game["standings"] = order
+
+    # Race chart: one point per series for today. "Latest" intraday, "Close" after the close.
+    point = "Close" if mode == "close" else "Latest"
+    d = today.isoformat()
+    game["race"] = [r for r in game["race"] if not (r["Date"] == d)] + \
+        [{"Date": d, "Series": s["Player"], "Kind": "Player", "Return": s["Return"], "Point": point} for s in order] + \
+        [{"Date": d, "Series": INDEX, "Kind": "Benchmark", "Return": b["Return"], "Point": point}]
+    # Drop old "Latest" points from earlier days that never got a close.
+    game["race"] = [r for r in game["race"] if r["Date"] == d or r.get("Point") != "Latest"]
+    return missing
+
+
+# ---------------------------------------------------------------- step 5: report status
+def report_status(game, mode, today):
+    d = today.isoformat()
+    for s in game["standings"]:
+        p = s["Player"]
+        has_quote = any(q.get("Player") == p and str(q.get("Date", ""))[:10] == d for q in game.get("quotes", []))
+        daily = BOT_FILES.get(p, (None, None))[1]
+        has_daily = bool(daily) and any((r.get("date") or "").strip()[:10] == d for r in read_csv(daily))
+        note = s.get("Note") or ""
+        note = note.replace(" · No report yet today", "").replace("No report yet today", "").strip(" ·")
+        if mode != "close":
+            s["Report"] = "Due 4 PM"
+        elif has_quote or has_daily:
+            s["Report"] = "In"
+        else:
+            s["Report"] = "No report yet"
+            note = (note + " · " if note else "") + "No report yet today"
+        s["Note"] = note
+
+
+def main():
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    dry = "--dry" in sys.argv
+    force = "--force" in sys.argv
+    mode = args[0] if args else "scan"
+    now = now_et(); today = now.date()
+    if not trading_day(today) and not force:
+        print(f"{today} is not a TSX trading day; nothing to do."); return 0
+    if not force:
+        if mode == "scan" and (now.hour, now.minute) < (9, 45):
+            print("Before the first scan; nothing to do."); return 0
+        if mode == "scan" and now.hour >= close_hour(today):
+            mode = "close"
+        if mode == "close" and now.hour < close_hour(today):
+            print("Market still open; close run skipped."); return 0
+    game = json.load(open(GAME, encoding="utf-8"))
+    log = json.load(open(LOG, encoding="utf-8")) if os.path.exists(LOG) else {"rejected": []}
+    before = json.dumps(game, sort_keys=True)
+    nrej = len(log["rejected"])
+
+    added = ingest(game, log, today)
+    merge_reports(game)
+    missing = reprice(game, mode, today)
+    report_status(game, mode, today)
+    game["updated"] = iso(now)
+    game["referee"] = {"Last run (ET)": iso(now), "Mode": mode,
+                       "Missing quotes": missing, "Trades added": added}
+
+    print(f"Mode {mode}, {iso(now)} ET. Trades added: {added or 'none'}. Missing quotes: {missing or 'none'}.")
+    for x in log["rejected"][nrej:]:
+        print(f"  REJECTED {x['player']} {x['row'].get('action')} {x['row'].get('shares')} {x['row'].get('ticker')}: {x['reason']}")
+    for s in game["standings"]:
+        print(f"  {s['Rank']}. {s['Player']}: ${s['Total value']:,.2f} ({s['Return']*100:+.2f}%), report: {s.get('Report')}")
+    if dry:
+        print("(dry run, nothing written)"); return 0
+    if json.dumps(game, sort_keys=True) != before:
+        with open(GAME, "w", encoding="utf-8") as f:
+            json.dump(game, f, indent=1, ensure_ascii=False); f.write("\n")
+    if len(log["rejected"]) != nrej:
+        with open(LOG, "w", encoding="utf-8") as f:
+            json.dump(log, f, indent=1, ensure_ascii=False); f.write("\n")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
