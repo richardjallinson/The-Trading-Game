@@ -41,12 +41,17 @@ jobs:
         with:
           fetch-depth: 0
 
+      - run: pip install --quiet cryptography
+
       - name: Bots take their turn, then the referee scores
         id: save
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          CLOUDKIT_KEY_ID: ${{ secrets.CLOUDKIT_KEY_ID }}
+          CLOUDKIT_PRIVATE_KEY: ${{ secrets.CLOUDKIT_PRIVATE_KEY }}
+          CLOUDKIT_ENV: ${{ vars.CLOUDKIT_ENV }}
           GROK_MODEL: ${{ vars.GROK_MODEL }}
         run: |
           MODE="${{ github.event.inputs.mode || 'scan' }}"
