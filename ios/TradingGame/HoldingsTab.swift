@@ -66,7 +66,9 @@ struct HoldingsCard: View {
             } else {
                 Grid(alignment: .topTrailing, horizontalSpacing: 8, verticalSpacing: 0) {
                     GridRow {
-                        header("Stock").gridColumnAlignment(.leading)
+                        header("Stock")
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .gridColumnAlignment(.leading)
                         header("Shares")
                         header("Price")
                         header("Value")
@@ -80,6 +82,7 @@ struct HoldingsCard: View {
                                 Text(p.name).font(small).foregroundColor(Theme.muted)
                                     .fixedSize(horizontal: false, vertical: true)
                             }
+                            .frame(maxWidth: .infinity, alignment: .leading)
                             .gridColumnAlignment(.leading)
                             Text(Fmt.shares(p.shares)).font(row).foregroundColor(Theme.text)
                             VStack(alignment: .trailing, spacing: 2) {

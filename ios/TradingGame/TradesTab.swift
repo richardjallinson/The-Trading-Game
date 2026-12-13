@@ -6,7 +6,7 @@ struct TradesTab: View {
     @State private var filter = "All"
 
     private var players: [String] {
-        var names: [String] = []
+        var names: [String] = store.game.standings.map(\.player)
         for t in store.game.trades where !names.contains(t.player) { names.append(t.player) }
         return names
     }
