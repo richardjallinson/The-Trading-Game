@@ -25,6 +25,14 @@ enum Alerts {
         set { defaults.set(newValue, forKey: enabledKey) }
     }
 
+    /// The separate "two or more bots own the same stock" switch. On unless turned off.
+    private static let crowdKey = "crowdAlertsEnabled"
+    private static let seenCrowdKey = "seenCrowd"
+    static var crowdEnabled: Bool {
+        get { defaults.object(forKey: crowdKey) as? Bool ?? true }
+        set { defaults.set(newValue, forKey: crowdKey) }
+    }
+
     struct Message {
         let id: String
         let title: String
@@ -43,6 +51,10 @@ enum Alerts {
         let leader = soleLeader(game)
         let oldLeader = defaults.string(forKey: leaderKey)
         if let leader { defaults.set(leader.player, forKey: leaderKey) }
+
+        let crowd = crowdNow(game)
+        let oldCrowd = defaults.stringArray(forKey: seenCrowdKey)
+        defaults.set(Array(crowd.keys), forKey: seenCrowdKey)
 
         guard let oldCounts else { return [] }
 
@@ -74,7 +86,30 @@ enum Alerts {
                     + " (" + Fmt.pct(leader.returnPct) + "), passing " + oldLeader.shortPlayerName + ".",
                 tab: "scoreboard"))
         }
+        if let oldCrowd {
+            for (ticker, holders) in crowd.sorted(by: { $0.key < $1.key }) where !oldCrowd.contains(ticker) {
+                let names = holders.map(\.shortPlayerName)
+                out.append(Message(id: "crowd-\(ticker)-\(game.updated)",
+                                   title: "Crowd favourite: " + ticker,
+                                   body: names.joined(separator: ", ") + " now all own " + ticker + ".",
+                                   tab: "radar"))
+            }
+        }
         return out
+    }
+
+    /// Tickers that two or more players own right now, with who owns them.
+    private static func crowdNow(_ game: GameData) -> [String: [String]] {
+        if !game.radar.crowd.isEmpty {
+            var out: [String: [String]] = [:]
+            for c in game.radar.crowd { out[c.ticker] = c.holders }
+            return out
+        }
+        var holders: [String: [String]] = [:]
+        for p in game.positions where (p.shares ?? 0) > 0 && !p.ticker.isEmpty {
+            if !(holders[p.ticker]?.contains(p.player) ?? false) { holders[p.ticker, default: []].append(p.player) }
+        }
+        return holders.filter { $0.value.count > 1 }
     }
 
     private static func soleLeader(_ game: GameData) -> Standing? {
@@ -112,7 +147,7 @@ enum Alerts {
     static func post(_ messages: [Message]) async {
         guard isEnabled, !messages.isEmpty else { return }
         let center = UNUserNotificationCenter.current()
-        for m in messages {
+        for m in messages where m.tab != "radar" || crowdEnabled {
             let content = UNMutableNotificationContent()
             content.title = m.title
             content.body = m.body
@@ -152,6 +187,8 @@ final class NotificationRouter: NSObject, ObservableObject, UNUserNotificationCe
     static let shared = NotificationRouter()
 
     @Published var requestedTab: String?
+    /// Settings opens as a sheet from the gold cog in the header.
+    @Published var showSettings = false
 
     func userNotificationCenter(_ center: UNUserNotificationCenter,
                                 willPresent notification: UNNotification,
@@ -164,7 +201,11 @@ final class NotificationRouter: NSObject, ObservableObject, UNUserNotificationCe
                                 withCompletionHandler completionHandler: @escaping () -> Void) {
         let info = response.notification.request.content.userInfo
         // Local alerts carry "tab"; instant (CloudKit) alerts open the trade log.
-        let tab = info["tab"] as? String ?? "trades"
+        var tab = info["tab"] as? String ?? "trades"
+        if let ck = CKNotification(fromRemoteNotificationDictionary: info) as? CKQueryNotification,
+           let t = ck.recordFields?["tab"] as? String, !t.isEmpty {
+            tab = t
+        }
         DispatchQueue.main.async { self.requestedTab = tab }
         completionHandler()
     }
@@ -176,6 +217,13 @@ final class AlertSettings: ObservableObject {
     @Published var isOn: Bool = Alerts.isEnabled
     @Published var blockedInSettings = false
     @Published var instant: Bool = InstantAlerts.isActive
+    @Published var crowdOn: Bool = Alerts.crowdEnabled
+
+    func setCrowd(_ on: Bool) async {
+        Alerts.crowdEnabled = on
+        crowdOn = on
+        if isOn { await InstantAlerts.updateCrowd() }
+    }
 
     func toggle() async {
         if isOn {
@@ -238,6 +286,28 @@ struct AlertsCard: View {
                 .font(Theme.book(.subheadline))
                 .foregroundColor(Theme.text)
                 .fixedSize(horizontal: false, vertical: true)
+            Divider().background(Theme.line)
+            HStack {
+                Image(systemName: "person.3.fill").foregroundColor(Theme.gold)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Crowd favourite alerts")
+                        .font(Theme.book(.subheadline, .semibold))
+                        .foregroundColor(Theme.cream)
+                    Text("When two or more bots end up owning the same stock.")
+                        .font(Theme.book(.footnote))
+                        .foregroundColor(Theme.muted)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                Spacer()
+                Toggle("Crowd favourite alerts", isOn: Binding(
+                    get: { alerts.crowdOn },
+                    set: { v in Task { await alerts.setCrowd(v) } }
+                ))
+                .labelsHidden()
+                .tint(Theme.goldTrim)
+                .disabled(!alerts.isOn)
+            }
+            .opacity(alerts.isOn ? 1 : 0.55)
             if alerts.blockedInSettings {
                 Text("Notifications are turned off for this app. Turn them on in Settings, then try again.")
                     .font(Theme.book(.footnote))
@@ -272,31 +342,65 @@ enum InstantAlerts {
 
     private static var database: CKDatabase { CKContainer(identifier: containerID).publicCloudDatabase }
 
-    @MainActor
-    static func subscribe() async -> Bool {
-        UIApplication.shared.registerForRemoteNotifications()
-        let sub = CKQuerySubscription(recordType: "Alert", predicate: NSPredicate(value: true),
-                                      subscriptionID: subscriptionID, options: [.firesOnRecordCreation])
+    /// Trade and lead alerts (tab "trades") and crowd-favourite alerts (tab "radar") have their own
+    /// subscriptions, so the crowd switch works on its own. If CloudKit can't filter on "tab" yet
+    /// (the field needs a Queryable index), one catch-all subscription is used as before.
+    static let crowdSubscriptionID = "crowd-alerts"
+    static let filteredTradesID = "trade-alerts-trades"
+    private static let filteredKey = "instantAlertsFiltered"
+
+    private static func makeSubscription(id: String, predicate: NSPredicate) -> CKQuerySubscription {
+        let sub = CKQuerySubscription(recordType: "Alert", predicate: predicate,
+                                      subscriptionID: id, options: [.firesOnRecordCreation])
         let info = CKSubscription.NotificationInfo()
         // The record's own "title" and "body" become the alert's text.
         info.titleLocalizationKey = "%1$@"
         info.titleLocalizationArgs = ["title"]
         info.alertLocalizationKey = "%1$@"
         info.alertLocalizationArgs = ["body"]
+        info.desiredKeys = ["tab"]
         info.soundName = "default"
         sub.notificationInfo = info
+        return sub
+    }
+
+    @MainActor
+    static func subscribe() async -> Bool {
+        UIApplication.shared.registerForRemoteNotifications()
         do {
-            _ = try await database.save(sub)
+            _ = try await database.save(makeSubscription(id: filteredTradesID, predicate: NSPredicate(format: "tab == %@", "trades")))
+            _ = try? await database.deleteSubscription(withID: subscriptionID)
+            UserDefaults.standard.set(true, forKey: filteredKey)
             isActive = true
         } catch {
-            isActive = false
+            // Filtering isn't available yet: one subscription for every alert, as before.
+            UserDefaults.standard.set(false, forKey: filteredKey)
+            do {
+                _ = try await database.save(makeSubscription(id: subscriptionID, predicate: NSPredicate(value: true)))
+                isActive = true
+            } catch {
+                isActive = false
+            }
         }
+        if isActive { await updateCrowd() }
         return isActive
+    }
+
+    /// Adds or removes the crowd-favourite subscription to match the switch.
+    static func updateCrowd() async {
+        guard UserDefaults.standard.bool(forKey: filteredKey) else { return }
+        if Alerts.crowdEnabled {
+            _ = try? await database.save(makeSubscription(id: crowdSubscriptionID, predicate: NSPredicate(format: "tab == %@", "radar")))
+        } else {
+            _ = try? await database.deleteSubscription(withID: crowdSubscriptionID)
+        }
     }
 
     static func unsubscribe() async {
         guard isActive else { return }
-        _ = try? await database.deleteSubscription(withID: subscriptionID)
+        for id in [subscriptionID, filteredTradesID, crowdSubscriptionID] {
+            _ = try? await database.deleteSubscription(withID: id)
+        }
         isActive = false
     }
 }

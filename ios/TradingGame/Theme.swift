@@ -11,34 +11,101 @@ extension Color {
 }
 
 /// The navy, gold, cream and silver palette, the same as Prophecy Scanner and the Trading Game web page.
+/// One complete look for the app: colours and fonts. Every screen and feature is the same in all four.
+struct Palette {
+    let id: String
+    let name: String
+    let blurb: String
+    let isLight: Bool
+    let sky, bgTop, bg, bar, panelTop, panelBottom, inset, line: UInt32
+    let gold, goldTrim, goldDark, cream, text, muted, ink: UInt32
+    let link, source, blue, green, red, amber: UInt32
+    /// PostScript names for regular, bold, italic, bold italic. nil = the iPhone system font.
+    let fonts: [String]?
+    var monospaced: Bool = false
+
+    static let bayStreet = Palette(id: "bay", name: "Bay Street", blurb: "Navy and gold, Times",
+        isLight: false,
+        sky: 0x020F25, bgTop: 0x0A1630, bg: 0x07101F, bar: 0x081326, panelTop: 0x132546, panelBottom: 0x0C1830,
+        inset: 0x0F2142, line: 0x2B3D5E, gold: 0xF5C542, goldTrim: 0xC9A24A, goldDark: 0x8A6F33,
+        cream: 0xF3EDE0, text: 0xE4E7EC, muted: 0xC8CED6, ink: 0x1A1205,
+        link: 0x6EA8FF, source: 0xE8857A, blue: 0x4C86F5, green: 0x5FD08A, red: 0xFF7B6E, amber: 0xE3A91C,
+        fonts: ["TimesNewRomanPSMT", "TimesNewRomanPS-BoldMT", "TimesNewRomanPS-ItalicMT", "TimesNewRomanPS-BoldItalicMT"])
+
+    static let midnight = Palette(id: "midnight", name: "Midnight", blurb: "Charcoal and amber, Georgia",
+        isLight: false,
+        sky: 0x0E0F11, bgTop: 0x1A1C20, bg: 0x121316, bar: 0x16171A, panelTop: 0x24272C, panelBottom: 0x1B1D21,
+        inset: 0x2A2D33, line: 0x3A3E46, gold: 0xF0A93B, goldTrim: 0xD49A3A, goldDark: 0x6B5A3A,
+        cream: 0xECE6DA, text: 0xDADDE2, muted: 0x9CA3AE, ink: 0x1A1205,
+        link: 0x7AB0FF, source: 0xE8857A, blue: 0x5B8FF0, green: 0x63CF8C, red: 0xFF7B6E, amber: 0xF0A93B,
+        fonts: ["Georgia", "Georgia-Bold", "Georgia-Italic", "Georgia-BoldItalic"])
+
+    static let daylight = Palette(id: "daylight", name: "Daylight", blurb: "White and dark gold, clean",
+        isLight: true,
+        sky: 0xFFFFFF, bgTop: 0xFFFFFF, bg: 0xF3F4F7, bar: 0xFFFFFF, panelTop: 0xFFFFFF, panelBottom: 0xF7F8FA,
+        inset: 0xEEF0F3, line: 0xD5DAE1, gold: 0x9A6B00, goldTrim: 0xB8860B, goldDark: 0xD9C48E,
+        cream: 0x1A1F2B, text: 0x222833, muted: 0x5B6472, ink: 0xFFFFFF,
+        link: 0x1F6FEB, source: 0xB8463D, blue: 0x2F6FDE, green: 0x1E8E4E, red: 0xC8372D, amber: 0xB7791F,
+        fonts: nil)
+
+    static let terminal = Palette(id: "terminal", name: "Terminal", blurb: "Black and green, like a trading desk",
+        isLight: false,
+        sky: 0x000000, bgTop: 0x050805, bg: 0x000000, bar: 0x050805, panelTop: 0x0B120B, panelBottom: 0x060A06,
+        inset: 0x0F1A0F, line: 0x1F3A1F, gold: 0x39FF7A, goldTrim: 0x2FD36A, goldDark: 0x1E6B3A,
+        cream: 0xC8FFD8, text: 0xB9F5C9, muted: 0x6FAF85, ink: 0x001A08,
+        link: 0x5FD7FF, source: 0xFF8F6B, blue: 0x5FA8FF, green: 0x39FF7A, red: 0xFF5F56, amber: 0xFFC857,
+        fonts: ["Menlo-Regular", "Menlo-Bold", "Menlo-Italic", "Menlo-BoldItalic"], monospaced: true)
+
+    static let all: [Palette] = [.bayStreet, .midnight, .daylight, .terminal]
+    static let key = "appearance"
+
+    static var current: Palette {
+        let id = UserDefaults.standard.string(forKey: key) ?? "bay"
+        return all.first { $0.id == id } ?? .bayStreet
+    }
+}
+
+/// The colours and fonts of the chosen look (Settings > Appearance). Bay Street is the default.
 enum Theme {
-    static let sky = Color(hex: 0x020F25)        // top of the Jerusalem photograph
-    static let bgTop = Color(hex: 0x0A1630)
-    static let bg = Color(hex: 0x07101F)
-    static let bar = Color(hex: 0x081326)
-    static let panelTop = Color(hex: 0x132546)
-    static let panelBottom = Color(hex: 0x0C1830)
-    static let inset = Color(hex: 0x0F2142)
-    static let line = Color(hex: 0x2B3D5E)
+    static var p: Palette { Palette.current }
+    static var sky: Color { Color(hex: p.sky) }
+    static var bgTop: Color { Color(hex: p.bgTop) }
+    static var bg: Color { Color(hex: p.bg) }
+    static var bar: Color { Color(hex: p.bar) }
+    static var panelTop: Color { Color(hex: p.panelTop) }
+    static var panelBottom: Color { Color(hex: p.panelBottom) }
+    static var inset: Color { Color(hex: p.inset) }
+    static var line: Color { Color(hex: p.line) }
 
-    static let gold = Color(hex: 0xF5C542)
-    static let goldTrim = Color(hex: 0xC9A24A)
-    static let goldDark = Color(hex: 0x8A6F33)
-    static let cream = Color(hex: 0xF3EDE0)
-    static let text = Color(hex: 0xE4E7EC)
-    static let muted = Color(hex: 0xC8CED6)
-    static let ink = Color(hex: 0x1A1205)
+    static var gold: Color { Color(hex: p.gold) }
+    static var goldTrim: Color { Color(hex: p.goldTrim) }
+    static var goldDark: Color { Color(hex: p.goldDark) }
+    static var cream: Color { Color(hex: p.cream) }
+    static var text: Color { Color(hex: p.text) }
+    static var muted: Color { Color(hex: p.muted) }
+    static var ink: Color { Color(hex: p.ink) }
 
-    static let link = Color(hex: 0x6EA8FF)
-    static let source = Color(hex: 0xE8857A)     // news source names, as on the website
-    static let blue = Color(hex: 0x4C86F5)
-    static let green = Color(hex: 0x5FD08A)
-    static let red = Color(hex: 0xFF7B6E)
-    static let amber = Color(hex: 0xE3A91C)
+    static var link: Color { Color(hex: p.link) }
+    static var source: Color { Color(hex: p.source) }
+    static var blue: Color { Color(hex: p.blue) }
+    static var green: Color { Color(hex: p.green) }
+    static var red: Color { Color(hex: p.red) }
+    static var amber: Color { Color(hex: p.amber) }
+    static var colorScheme: ColorScheme { p.isLight ? .light : .dark }
+
 
     /// Headings and big numbers: Times New Roman, the same book face the web page shows on iPhone.
     static func serif(_ size: CGFloat, weight: Font.Weight = .bold) -> Font {
-        Font.custom(timesName(weight: weight, italic: false), fixedSize: size)
+        guard let name = fontName(weight: weight, italic: false) else {
+            return Font.system(size: size, weight: weight, design: p.monospaced ? .monospaced : .default)
+        }
+        return Font.custom(name, fixedSize: p.monospaced ? size * 0.86 : size)
+    }
+
+    /// Italic heading font of the current look.
+    static func serifItalic(_ size: CGFloat) -> Font {
+        guard let name = fontName(weight: .regular, italic: true) else { return Font.system(size: size).italic() }
+        return Font.custom(name, fixedSize: p.monospaced ? size * 0.86 : size)
     }
 
     /// Titles and headings stay in Times New Roman; body text, notes and labels use the
@@ -64,16 +131,21 @@ enum Theme {
         default: size = 17
         }
         let w: Font.Weight = style == .headline && weight == .regular ? .semibold : weight
-        return Font.custom(timesName(weight: w, italic: italic), size: size, relativeTo: style)
+        guard let name = fontName(weight: w, italic: italic) else {
+            let f = Font.system(style).weight(w)
+            return italic ? f.italic() : f
+        }
+        return Font.custom(name, size: p.monospaced ? size * 0.86 : size, relativeTo: style)
     }
 
-    private static func timesName(weight: Font.Weight, italic: Bool) -> String {
+    private static func fontName(weight: Font.Weight, italic: Bool) -> String? {
+        guard let f = p.fonts, f.count == 4 else { return nil }
         let bold = [Font.Weight.semibold, .bold, .heavy, .black].contains(weight)
         switch (bold, italic) {
-        case (true, true): return "TimesNewRomanPS-BoldItalicMT"
-        case (true, false): return "TimesNewRomanPS-BoldMT"
-        case (false, true): return "TimesNewRomanPS-ItalicMT"
-        default: return "TimesNewRomanPSMT"
+        case (true, true): return f[3]
+        case (true, false): return f[1]
+        case (false, true): return f[2]
+        default: return f[0]
         }
     }
 }
