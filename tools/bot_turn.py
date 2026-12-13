@@ -42,7 +42,7 @@ RULES = """RULES (from the referee):
 - You have a C$10,000 paper account. TSX-listed shares and ETFs (including TSX 2x leveraged/inverse ETFs
   such as HOU/HOD/HNU/HND, held 1-3 days) and, from Dec 14, TSX Venture Exchange stocks.
   Write a Venture ticker with ".V" (e.g. "ABC.V"); plain tickers mean the TSX. CSE and US listings are not allowed.
-  Venture safeguards: the stock must trade at least C$50,000 a day on average; buys fill 1% above the last
+  Venture safeguards: the stock must trade at least C$100,000 a day (20-day average) and cost at least C$0.10; buys fill 1% above the last
   price and sells 1% below (the spread); one Venture stock can be at most 25% of your account after a buy.
 - Cash only: no margin, short selling or options. No commissions.
 - Whole shares only. You can't spend more cash than you have or sell shares you don't own.
