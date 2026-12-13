@@ -145,7 +145,9 @@ def same_trade(t, player, ticker, action, shares, price):
 
 
 # ---------------------------------------------------------------- step 1: new trades
-def ingest(game, log, today):
+def ingest(game, log, today, accepted=None):
+    """accepted: when given (tracker rebuilds), only re-add rows the referee already accepted
+    into that earlier list of trades, without new checks or log entries."""
     added = []
     for player, (tfile, _) in BOT_FILES.items():
         row_of = next((s for s in game["standings"] if s["Player"] == player), None)
@@ -159,6 +161,8 @@ def ingest(game, log, today):
             if action not in ("Buy", "Sell") or not ticker or shares <= 0 or price is None:
                 continue
             if any(same_trade(t, player, ticker, action, shares, price) for t in game["trades"]):
+                continue
+            if accepted is not None and not any(same_trade(t, player, ticker, action, shares, price) for t in accepted):
                 continue
             key = f"{player}|{ticker}|{action}|{shares}|{price}|{r.get('decision_time_et')}"
             if any(x.get("key") == key for x in log["rejected"]):
@@ -180,7 +184,7 @@ def ingest(game, log, today):
             if not q:
                 reject("not a TSX symbol the referee can quote"); continue
             # Only a same-day trade can be price-checked against the live quote.
-            if when.date() == today and abs(price - q["price"]) / q["price"] > PRICE_TOLERANCE:
+            if accepted is None and when.date() == today and abs(price - q["price"]) / q["price"] > PRICE_TOLERANCE:
                 reject(f"price {price} is more than {int(PRICE_TOLERANCE*100)}% from the referee's quote {q['price']} ({q['source']})")
                 continue
             total = r2(shares * price)
@@ -218,6 +222,22 @@ def ingest(game, log, today):
 
 
 # ---------------------------------------------------------------- step 1b: API bots' 4 PM quote and lesson
+def keep_bot_rows(game, old):
+    """For tools/build.py: a game.json rebuilt from the tracker keeps the bot trades, quotes,
+    lessons and report status the referee already published, until the tracker catches up."""
+    log = {"rejected": []}
+    ingest(game, log, now_et().date(), accepted=old.get("trades", []))
+    merge_reports(game)
+    for s in game["standings"]:
+        o = next((x for x in old.get("standings", []) if x["Player"] == s["Player"]), {})
+        if "Report" in o and "Report" not in s:
+            s["Report"] = o["Report"]
+    if any(t.get("Player") for t in game["trades"]):
+        totals(game)
+    if "referee" in old:
+        game.setdefault("referee", old["referee"])
+
+
 def merge_reports(game):
     for player, (tfile, _) in BOT_FILES.items():
         p = os.path.join(REPO, os.path.dirname(tfile), "reports.jsonl")
@@ -238,6 +258,22 @@ def merge_reports(game):
 
 
 # ---------------------------------------------------------------- step 2-4: prices, totals, race
+def totals(game):
+    b = game["benchmark"]
+    for s in game["standings"]:
+        sv = r2(sum(p["Value"] for p in game["positions"] if p["Player"] == s["Player"]))
+        s["Shares value"] = sv
+        s["Total value"] = r2(s["Cash"] + sv + float(s.get("Dividends") or 0))
+        s["Return"] = s["Total value"] / START_CASH - 1
+        s["Vs TSX"] = s["Return"] - b["Return"]
+    order = sorted(game["standings"], key=lambda s: -s["Total value"])
+    for i, s in enumerate(order):
+        s["Rank"] = i + 1
+    game["standings"] = order
+
+    return order
+
+
 def reprice(game, mode, today):
     missing = []
     for p in game["positions"]:
@@ -253,16 +289,7 @@ def reprice(game, mode, today):
         b["Return"] = q["price"] / b["Start"] - 1; b["Source"] = f"{q['source']} (^GSPTSE)"
     else:
         missing.append("^GSPTSE")
-    for s in game["standings"]:
-        sv = r2(sum(p["Value"] for p in game["positions"] if p["Player"] == s["Player"]))
-        s["Shares value"] = sv
-        s["Total value"] = r2(s["Cash"] + sv + float(s.get("Dividends") or 0))
-        s["Return"] = s["Total value"] / START_CASH - 1
-        s["Vs TSX"] = s["Return"] - b["Return"]
-    order = sorted(game["standings"], key=lambda s: -s["Total value"])
-    for i, s in enumerate(order):
-        s["Rank"] = i + 1
-    game["standings"] = order
+    order = totals(game)
 
     # Race chart: one point per series for today. "Latest" intraday, "Close" after the close.
     point = "Close" if mode == "close" else "Latest"
