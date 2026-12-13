@@ -298,6 +298,9 @@
     if (window.scrollY > tabsHome) window.scrollTo(0, tabsHome);
     b2.scrollIntoView({block: 'nearest', inline: 'center'});
     show(b2.getAttribute('aria-controls')); history.replaceState(null, '', '#' + b2.getAttribute('aria-controls')); }));
+  document.querySelectorAll('.tg-how').forEach((a) => a.addEventListener('click', (e) => {
+    e.preventDefault(); const t = document.querySelector('.tg-tab[aria-controls="rules"]'); if (t) t.click(); window.scrollTo(0, tabsHome);
+  }));
   const h = (location.hash || '').slice(1);
   show(['scoreboard', 'holdings', 'trades', 'lessons', 'rules'].includes(h) ? h : 'scoreboard');
   window.addEventListener('resize', redraw);

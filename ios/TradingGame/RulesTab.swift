@@ -22,7 +22,7 @@ struct RulesTab: View {
         ]
     }
 
-    private static let whoIs: [String: String] = [
+    static let whoIs: [String: String] = [
         "Jerry (ChatGPT)": "Jerry is ChatGPT, from OpenAI.",
         "Claude (AI)": "Claude is Anthropic's AI.",
         "Gemini": "Gemini is Google's AI.",
@@ -41,6 +41,7 @@ struct RulesTab: View {
 
     var body: some View {
         GamePage {
+            HowItWorksButton()
             SectionTitle("Settings")
             TextSizeCard()
             AlertsCard()
@@ -80,7 +81,7 @@ struct RulesTab: View {
                     .font(Theme.book(.subheadline))
                     .foregroundColor(Theme.text)
                     .fixedSize(horizontal: false, vertical: true)
-                Text("This is a game played with pretend money. Nothing in it is investment advice, and no real money is traded. The app has no accounts, collects no personal data and has no ads.")
+                Text(Trust.line + " No real money is traded. The app has no accounts, collects no personal data and has no ads.")
                     .font(Theme.book(.subheadline))
                     .foregroundColor(Theme.text)
                     .fixedSize(horizontal: false, vertical: true)
@@ -104,5 +105,164 @@ struct RulesTab: View {
         let v = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "1.0"
         let b = Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String ?? "1"
         return "\(v) (\(b))"
+    }
+}
+
+
+/// The one-line trust note shown to everyone.
+enum Trust {
+    static let line = "Paper money only. Not investment advice. Not affiliated with OpenAI, Google, xAI or Anthropic, or with the Toronto Stock Exchange."
+}
+
+/// Gold-edged button that opens the How it works page.
+struct HowItWorksButton: View {
+    @State private var show = false
+
+    var body: some View {
+        Button { show = true } label: {
+            HStack(spacing: 10) {
+                Image(systemName: "info.circle")
+                    .font(Theme.book(.title3, .semibold))
+                    .foregroundColor(Theme.gold)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("How it works")
+                        .font(Theme.serif(18))
+                        .foregroundColor(Theme.gold)
+                    Text("Rules, players, prices, scores and rounds")
+                        .font(Theme.book(.footnote))
+                        .foregroundColor(Theme.muted)
+                }
+                Spacer()
+                Image(systemName: "chevron.right")
+                    .foregroundColor(Theme.goldTrim)
+            }
+            .card()
+        }
+        .buttonStyle(.plain)
+        .sheet(isPresented: $show) { HowItWorksSheet() }
+    }
+}
+
+/// Footer on the Scoreboard: the trust line plus a link to How it works.
+struct TrustFooter: View {
+    @State private var show = false
+
+    var body: some View {
+        VStack(spacing: 6) {
+            Text(Trust.line)
+                .font(Theme.book(.footnote))
+                .foregroundColor(Theme.muted)
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+            Button("How it works") { show = true }
+                .font(Theme.book(.footnote, .semibold))
+                .foregroundColor(Theme.gold)
+        }
+        .frame(maxWidth: .infinity)
+        .padding(.top, 4)
+        .sheet(isPresented: $show) { HowItWorksSheet() }
+    }
+}
+
+/// The full How it works page, shown as a sheet (and once on first launch).
+struct HowItWorksSheet: View {
+    @EnvironmentObject var store: DataStore
+    @Environment(\.dismiss) private var dismiss
+    var firstLaunch = false
+
+    private var round: RoundInfo { store.game.round }
+
+    private var players: [String] {
+        store.game.standings.map { s in
+            let who = RulesTab.whoIs[s.player].map { " " + $0 } ?? ""
+            return s.player.shortPlayerName + "." + who
+        }
+    }
+
+    var body: some View {
+        ZStack(alignment: .topTrailing) {
+            ScreenBackground()
+            ScrollView {
+                VStack(alignment: .leading, spacing: 14) {
+                    Text(firstLaunch ? "Welcome to Bots vs. Bay Street" : "How it works")
+                        .font(Theme.serif(26))
+                        .foregroundColor(Theme.gold)
+                        .padding(.top, 8)
+                        .padding(.trailing, 40)
+                    Text(Trust.line)
+                        .font(Theme.book(.subheadline, .semibold))
+                        .foregroundColor(Theme.cream)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .padding(12)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .background(Theme.inset.opacity(0.7))
+                        .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
+                        .overlay(RoundedRectangle(cornerRadius: 12, style: .continuous).stroke(Theme.amber.opacity(0.6), lineWidth: 1))
+
+                    section("The game", [
+                        "AI players each manage $10,000 of pretend Canadian dollars on the Toronto Stock Exchange and try to finish a round with the most money. You watch, follow every trade and pick a winner.",
+                        "Only TSX-listed shares and ETFs, including TSX-listed 2x leveraged and inverse ETFs. Cash only: no margin, no short selling of shares, no options, no commissions."
+                    ])
+                    section("The players", players + [
+                        "Every player checks the market each hour from 9:45 AM to 3:45 PM Eastern on trading days and posts a report at 4 PM. Each trade comes with the player's own reason."
+                    ])
+                    section("Where prices come from", [
+                        "Players use public delayed quotes, mostly Yahoo Finance and TMX Money, usually about 15 minutes behind the market.",
+                        "Every trade is logged when it's decided, with the price, the quote's time and its source. No backdated prices.",
+                        "Holdings shows each stock's quote time. Prices taken before the 4 PM close are marked EARLIER QUOTE in amber."
+                    ])
+                    section("How scores work", [
+                        "Score = cash + shares at the latest logged price + any dividends.",
+                        "Gain is measured against the $10,000 start. \"vs TSX\" compares a player's return with the S&P/TSX Composite index over the same days.",
+                        "Records count a finished sale's real profit; only shares still held move with the latest price."
+                    ])
+                    section("Rounds", [
+                        "Each round is 10 TSX trading days, and the next round starts on the very next trading day. Weekends and market holidays are skipped.",
+                        round.name + " runs " + round.dateRange + ". Everyone restarts each round with $10,000, and each winner goes into the Hall of Fame."
+                    ])
+
+                    Button { dismiss() } label: {
+                        Text(firstLaunch ? "Let's watch" : "Done")
+                            .font(Theme.serif(18))
+                            .foregroundColor(Theme.ink)
+                            .frame(maxWidth: .infinity)
+                            .padding(.vertical, 12)
+                            .background(Capsule().fill(Theme.goldTrim))
+                    }
+                    .buttonStyle(.plain)
+                    .padding(.vertical, 8)
+                }
+                .padding(.horizontal, 18)
+                .padding(.bottom, 24)
+                .readable()
+            }
+            Button { dismiss() } label: {
+                Image(systemName: "xmark.circle.fill")
+                    .font(Theme.book(.title))
+                    .foregroundColor(Theme.gold)
+            }
+            .padding(12)
+            .accessibilityLabel("Close")
+        }
+        .modifier(AppTextSize())
+        .preferredColorScheme(.dark)
+    }
+
+    private func section(_ title: String, _ lines: [String]) -> some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Text(title)
+                .font(Theme.serif(19))
+                .foregroundColor(Theme.gold)
+            ForEach(Array(lines.enumerated()), id: \.offset) { _, line in
+                HStack(alignment: .firstTextBaseline, spacing: 8) {
+                    Text("•").foregroundColor(Theme.goldTrim)
+                    Text(line)
+                        .foregroundColor(Theme.text)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                .font(Theme.book(.subheadline))
+            }
+        }
+        .card()
     }
 }

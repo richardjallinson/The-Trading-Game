@@ -26,6 +26,7 @@ struct ScoreboardTab: View {
             ShareStandingsButton(game: store.game)
             RaceCard(points: store.game.race, players: store.game.standings.map(\.player), baseDate: store.game.round.baseDate)
             PicksCard(players: store.game.standings.map(\.player), picks: store.game.latestPicks, endDay: store.game.round.end)
+            TrustFooter()
         }
     }
 
