@@ -48,7 +48,42 @@ HOLIDAYS = {"2026-12-25", "2026-12-28", "2027-01-01", "2027-02-15", "2027-03-26"
             "2027-07-01", "2027-08-02", "2027-09-06", "2027-10-11", "2027-12-27", "2027-12-28"}
 EARLY_CLOSE = {"2026-12-24": 13, "2027-12-24": 13}
 
-PRICE_TOLERANCE = 0.03   # a bot's price must be within 3% of the referee's quote
+PRICE_TOLERANCE = 0.03   # a bot's price must be within 3% of the referee's fill price
+
+# TSX Venture Exchange (allowed from Mon Dec 14, 2026). CSE and other exchanges are not allowed.
+VENTURE_MIN_DOLLAR_VOLUME = 50000.0   # 20-day average traded value, C$ per day
+VENTURE_SPREAD = 0.01                 # no free bid/ask feed: buys fill 1% above the last price, sells 1% below
+VENTURE_MAX_SHARE = 0.25              # one Venture stock can be at most 25% of the account, right after a buy
+
+
+def px(x):
+    """Prices: cents for normal stocks, a tenth of a cent under $1 (Venture penny stocks)."""
+    x = float(x)
+    return round(x, 3 if x < 1 else 2)
+
+
+def fill_price(q, ticker, action):
+    p = float(q["price"])
+    if is_venture(ticker):
+        p *= (1 + VENTURE_SPREAD) if action == "Buy" else (1 - VENTURE_SPREAD)
+    return px(p)
+
+
+def venture_problem(game, player, ticker, action, shares, price, q):
+    """Reason a Venture buy breaks the safeguards, or None."""
+    if not is_venture(ticker) or action != "Buy":
+        return None
+    dv = q.get("dollar_volume")
+    if dv is None or dv < VENTURE_MIN_DOLLAR_VOLUME:
+        return (f"too thinly traded for the game: about ${dv or 0:,.0f} a day changes hands "
+                f"(minimum ${VENTURE_MIN_DOLLAR_VOLUME:,.0f})")
+    me = next(s for s in game["standings"] if s["Player"] == player)
+    held = sum(p["Value"] for p in game["positions"] if p["Player"] == player and p["Ticker"] == ticker)
+    after = held + shares * price
+    if after > VENTURE_MAX_SHARE * me["Total value"] + 0.01:
+        return (f"would make {ticker} {after / me['Total value'] * 100:.0f}% of the account "
+                f"(Venture limit {int(VENTURE_MAX_SHARE * 100)}% per stock)")
+    return None
 
 
 def now_et():
@@ -64,25 +99,64 @@ def close_hour(d):
 
 
 # ---------------------------------------------------------------- quotes
+def norm_ticker(t):
+    """'ABC', 'ABC.TO', 'TSX:ABC' -> 'ABC' (TSX).  'ABC.V', 'TSXV:ABC', 'CVE:ABC' -> 'ABC.V' (TSX Venture)."""
+    t = str(t or "").strip().upper().replace(" ", "")
+    for pre in ("TSXV:", "TSX-V:", "CVE:", "V:"):
+        if t.startswith(pre):
+            return t[len(pre):] + ".V"
+    for pre in ("TSX:", "TO:"):
+        if t.startswith(pre):
+            t = t[len(pre):]
+    if t.endswith(".TO"):
+        t = t[:-3]
+    return t
+
+
+def is_venture(ticker):
+    return ticker.endswith(".V")
+
+
 def yahoo(sym):
-    ysym = sym if sym.startswith("^") else sym.replace(".", "-") + ".TO"
-    url = "https://query1.finance.yahoo.com/v8/finance/chart/" + urllib.request.quote(ysym) + "?interval=1d&range=5d"
+    if sym.startswith("^"):
+        ysym = sym
+    elif is_venture(sym):
+        ysym = sym[:-2].replace(".", "-") + ".V"
+    else:
+        ysym = sym.replace(".", "-") + ".TO"
+    url = "https://query1.finance.yahoo.com/v8/finance/chart/" + urllib.request.quote(ysym) + "?interval=1d&range=1mo"
     r = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20))["chart"]["result"][0]
     m = r["meta"]
+    exch = (m.get("fullExchangeName") or m.get("exchangeName") or "").upper()
+    if not sym.startswith("^"):
+        want = ("TSXV", "VAN") if is_venture(sym) else ("TORONTO", "TOR")
+        if not any(w in exch for w in want):
+            raise ValueError(f"{ysym} trades on {exch or 'an unknown exchange'}")
+    qd = (r.get("indicators", {}).get("quote") or [{}])[0]
+    pairs = [(c, v) for c, v in zip(qd.get("close") or [], qd.get("volume") or []) if c and v is not None][-20:]
+    dollar_vol = sum(c * v for c, v in pairs) / len(pairs) if pairs else None
     return {"price": m.get("regularMarketPrice"), "time": datetime.fromtimestamp(m["regularMarketTime"], ET),
-            "name": m.get("longName") or m.get("shortName"), "source": "Yahoo Finance"}
+            "name": m.get("longName") or m.get("shortName"), "source": "Yahoo Finance",
+            "exchange": "TSX Venture" if is_venture(sym) else "TSX", "dollar_volume": dollar_vol}
 
 
 def tmx(sym):
-    q = {"operationName": "getQuoteBySymbol", "variables": {"symbol": sym, "locale": "en"},
-         "query": "query getQuoteBySymbol($symbol: String, $locale: String) { getQuoteBySymbol(symbol: $symbol, locale: $locale) { price name } }"}
+    base = sym[:-2] if is_venture(sym) else sym
+    q = {"operationName": "getQuoteBySymbol", "variables": {"symbol": base, "locale": "en"},
+         "query": "query getQuoteBySymbol($symbol: String, $locale: String) { getQuoteBySymbol(symbol: $symbol, locale: $locale) { price name exchangeName averageVolume30D } }"}
     req = urllib.request.Request("https://app-money.tmx.com/graphql", data=json.dumps(q).encode(),
                                  headers={**UA, "Content-Type": "application/json", "Origin": "https://money.tmx.com",
                                           "Referer": "https://money.tmx.com/"})
     d = json.load(urllib.request.urlopen(req, timeout=20))["data"]["getQuoteBySymbol"]
     if not d or d.get("price") is None:
         raise ValueError("no TMX quote")
-    return {"price": d["price"], "time": now_et() - timedelta(minutes=15), "name": d.get("name"), "source": "TMX Money (time approx.)"}
+    ex = (d.get("exchangeName") or "")
+    if ("Venture" in ex) != is_venture(sym):
+        raise ValueError(f"{base} is listed on {ex}")
+    av = d.get("averageVolume30D")
+    return {"price": d["price"], "time": now_et() - timedelta(minutes=15), "name": d.get("name"),
+            "source": "TMX Money (time approx.)", "exchange": "TSX Venture" if is_venture(sym) else "TSX",
+            "dollar_volume": (av * d["price"]) if av else None}
 
 
 _cache = {}
@@ -154,7 +228,7 @@ def ingest(game, log, today, accepted=None):
         if row_of is None:
             continue
         for r in read_csv(tfile):
-            ticker = (r.get("ticker") or "").strip().upper().replace(".TO", "")
+            ticker = norm_ticker(r.get("ticker"))
             action = (r.get("action") or "").strip().capitalize()
             shares = num(r.get("shares")) or 0.0
             price = num(r.get("price_cad"))
@@ -182,11 +256,16 @@ def ingest(game, log, today, accepted=None):
                 reject("decision time is in the future"); continue
             q = quote(ticker)
             if not q:
-                reject("not a TSX symbol the referee can quote"); continue
+                reject("not a TSX or TSX Venture symbol the referee can quote (CSE and other exchanges aren't allowed)"); continue
             # Only a same-day trade can be price-checked against the live quote.
-            if accepted is None and when.date() == today and abs(price - q["price"]) / q["price"] > PRICE_TOLERANCE:
-                reject(f"price {price} is more than {int(PRICE_TOLERANCE*100)}% from the referee's quote {q['price']} ({q['source']})")
+            ref = fill_price(q, ticker, action)
+            if accepted is None and when.date() == today and abs(price - ref) / ref > PRICE_TOLERANCE:
+                reject(f"price {price} is more than {int(PRICE_TOLERANCE*100)}% from the referee's fill price {ref} ({q['source']})")
                 continue
+            if accepted is None:
+                vp = venture_problem(game, player, ticker, action, shares, price, q)
+                if vp:
+                    reject(vp); continue
             total = r2(shares * price)
             held = sum(p["Shares"] for p in game["positions"] if p["Player"] == player and p["Ticker"] == ticker)
             if action == "Buy" and total > row_of["Cash"] + 0.005:
@@ -280,7 +359,7 @@ def reprice(game, mode, today):
         q = quote(p["Ticker"])
         if not q:
             missing.append(p["Ticker"]); continue
-        p["Price"] = r2(q["price"]); p["Value"] = r2(p["Shares"] * q["price"])
+        p["Price"] = px(q["price"]); p["Value"] = r2(p["Shares"] * q["price"])
         p["Quote time"] = iso(q["time"]); p["Gain"] = r2(p["Value"] - p["Cost"])
     b = game["benchmark"]
     q = quote("^GSPTSE")
