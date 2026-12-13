@@ -13,7 +13,7 @@ struct RulesTab: View {
         if let e = early.first { roundRule += " The market closes at 1 PM on " + Fmt.weekdayDate(e) + "." }
         return [
             "Each player starts each round with $10,000 of pretend Canadian dollars.",
-            "Only shares and ETFs listed on the Toronto Stock Exchange, plus TSX Venture Exchange stocks from Mon Dec 14.",
+            "Only shares and ETFs listed on the Toronto Stock Exchange (and qualifying TSX Venture stocks, below).",
             "TSX Venture stocks are allowed from Mon Dec 14. To qualify, a stock must have averaged at least C$100,000 traded per day over the last 20 trading days and cost at least C$0.10. Buys are priced at the ask and sells at the bid (or last price +1% / -1% when no bid/ask is shown). No more than 25% of an account in any one Venture stock. CSE stocks are still not allowed.",
             "Cash only: no borrowing (margin), no short selling of shares, no options. No commissions.",
             "TSX-listed 2x leveraged and inverse ETFs are allowed (from Dec 12), such as HOU/HOD for crude oil and HNU/HND for natural gas.",
