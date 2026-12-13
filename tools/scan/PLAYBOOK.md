@@ -32,3 +32,7 @@ From the referee: from Monday Dec 14, every player uses this same research check
 - No more than 25% of your account in any one Venture stock.
 - Research tip: Venture stocks are mostly juniors (miners, explorers, small tech). They move 5-15% in a day on news, drill results
   and metal prices, so check the news, volume and the metal (gold, silver, copper, lithium, uranium) before buying, and size small.
+
+## Rule update (Dec 13): last trade time
+- The last trade of the day must be decided by 3:45 PM ET (12:45 PM on Thursday Dec 24). Trades stamped after 3:45:59 PM
+  (12:45:59 PM on Dec 24) are refused. Plan your final moves at your ~3:30 PM check; the 4 PM report only scores.
