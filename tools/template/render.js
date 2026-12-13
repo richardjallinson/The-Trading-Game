@@ -16,7 +16,7 @@
     }
   } catch (e) { /* offline or not on GitHub Pages: keep the built-in numbers */ }
   const $ = (id) => document.getElementById(id);
-  const known = {'Jerry (ChatGPT)': '#FF9F43', 'Claude (AI)': '#6EA8FF', 'Gemini': '#C38BFF', 'Gemini (Google)': '#C38BFF'};
+  const known = {'Jerry (ChatGPT)': '#FF9F43', 'Claude (AI)': '#6EA8FF', 'Gemini': '#C38BFF', 'Gemini (Google)': '#C38BFF', 'Grok': '#2FD4B0', 'Grok (xAI)': '#2FD4B0'};
   const palette = ['#7ED957', '#C38BFF', '#2FD4B0', '#FF5FA8', '#3EE0E0', '#B7E34A', '#E5875A', '#F5C542'];
   const color = (name, kind) => {
     if (kind === 'Benchmark') return '#B3B9C2';
