@@ -512,6 +512,8 @@ def report_status(game, mode, today):
 
 def update_votes(game, now):
     try:
+        if HERE not in sys.path:
+            sys.path.insert(0, HERE)     # python -I leaves the script's folder off the path
         import votes
         votes.update(game, now)
     except Exception as e:
