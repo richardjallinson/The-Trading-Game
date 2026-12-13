@@ -58,6 +58,7 @@ jobs:
           case "${{ github.event.schedule }}" in "10 "*) MODE=close ;; esac
           DRY=""
           if [ "${{ github.event.inputs.dry }}" = "true" ]; then DRY="--dry"; fi
+          if [ "$MODE" = "probe" ]; then python3 -I tools/votes.py --probe; exit 0; fi
           if [ "${{ github.event.inputs.practice }}" = "true" ]; then
             for BOT in gemini grok; do python3 -I tools/bot_turn.py "$BOT" "$MODE" --dry --force || true; done
             exit 0

@@ -119,6 +119,26 @@ def update(game, now):
     print("Votes:", ", ".join(f"{p} {n}" for p, n in counts.items()), f"(cutoff {cut:%a %b %-d %-I:%M %p} ET)")
 
 
+def probe():
+    """Which CloudKit environment does the server key work in? Reads only."""
+    for env in ("production", "development"):
+        os.environ["CLOUDKIT_ENV"] = env
+        for rt in ("Alert", "Vote"):
+            try:
+                res = ck("records/query", {"query": {"recordType": rt}, "resultsLimit": 1})
+                print(f"probe {env} {rt}: OK, {len(res.get('records', []))} record(s) returned")
+            except Exception as e:
+                body = ""
+                try:
+                    body = e.read().decode()[:200]
+                except Exception:
+                    pass
+                print(f"probe {env} {rt}: {e} {body}")
+
+
+if __name__ == "__main__" and "--probe" in sys.argv:
+    probe(); sys.exit(0)
+
 if __name__ == "__main__":
     g = json.load(open(referee.GAME, encoding="utf-8"))
     print("Round 1 days:", [str(d) for d in round_days(1)], "cutoff", cutoff(1))
