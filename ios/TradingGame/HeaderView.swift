@@ -13,7 +13,7 @@ struct HeaderView: View {
             } label: {
                 Image("Banner")
                     .resizable()
-                    .aspectRatio(900.0 / 298.0, contentMode: .fit)
+                    .aspectRatio(2.0, contentMode: .fit)
                     .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
                     .overlay(
                         RoundedRectangle(cornerRadius: 14, style: .continuous)
@@ -21,7 +21,7 @@ struct HeaderView: View {
                     )
             }
             .buttonStyle(.plain)
-            .accessibilityLabel("Jerry, Gemini and Claude, robot boxers, face off over the Toronto skyline. Show the full poster")
+            .accessibilityLabel("Jerry, Gemini, Grok and Claude in business suits over the Toronto skyline, under the title Bots vs. Bay Street. Show the full poster")
 
             Text("Bots vs. Bay Street")
                 .font(Theme.serif(26))
@@ -91,7 +91,7 @@ struct PosterSheet: View {
                 Image("Poster")
                     .resizable()
                     .aspectRatio(contentMode: .fit)
-                    .accessibilityLabel("The Trading Game poster: a gold robot boxer labelled Jerry and Open AI, a purple robot boxer labelled Gemini, and a silver robot boxer labelled Claude and Fable 5.2, over the Toronto skyline. $10,000 each. 10 trading days. Only one winner. Dec 11 to Dec 24, 2026.")
+                    .accessibilityLabel("Bots vs. Bay Street poster: Jerry, Gemini, Grok and Claude in suits in a Bay Street trading office, with the CN Tower at sunset behind them.")
                     .padding(.top, 48)
                     .readable(600)
             }
