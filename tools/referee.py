@@ -51,7 +51,8 @@ EARLY_CLOSE = {"2026-12-24": 13, "2027-12-24": 13}
 PRICE_TOLERANCE = 0.03   # a bot's price must be within 3% of the referee's fill price
 
 # TSX Venture Exchange (allowed from Mon Dec 14, 2026). CSE and other exchanges are not allowed.
-VENTURE_MIN_DOLLAR_VOLUME = 50000.0   # 20-day average traded value, C$ per day
+VENTURE_MIN_DOLLAR_VOLUME = 100000.0  # 20-day average traded value (close x volume), C$ per day
+VENTURE_MIN_PRICE = 0.10
 VENTURE_SPREAD = 0.01                 # no free bid/ask feed: buys fill 1% above the last price, sells 1% below
 VENTURE_MAX_SHARE = 0.25              # one Venture stock can be at most 25% of the account, right after a buy
 
@@ -73,6 +74,8 @@ def venture_problem(game, player, ticker, action, shares, price, q):
     """Reason a Venture buy breaks the safeguards, or None."""
     if not is_venture(ticker) or action != "Buy":
         return None
+    if float(q["price"]) < VENTURE_MIN_PRICE:
+        return f"price ${q['price']} is under the ${VENTURE_MIN_PRICE:.2f} minimum for Venture stocks"
     dv = q.get("dollar_volume")
     if dv is None or dv < VENTURE_MIN_DOLLAR_VOLUME:
         return (f"too thinly traded for the game: about ${dv or 0:,.0f} a day changes hands "
@@ -108,6 +111,8 @@ def norm_ticker(t):
     for pre in ("TSX:", "TO:"):
         if t.startswith(pre):
             t = t[len(pre):]
+    if t.endswith(":V"):
+        return t[:-2] + ".V"
     if t.endswith(".TO"):
         t = t[:-3]
     return t
@@ -132,8 +137,14 @@ def yahoo(sym):
         want = ("TSXV", "VAN") if is_venture(sym) else ("TORONTO", "TOR")
         if not any(w in exch for w in want):
             raise ValueError(f"{ysym} trades on {exch or 'an unknown exchange'}")
+    if (now_et() - datetime.fromtimestamp(m["regularMarketTime"], ET)).days > 5:
+        raise ValueError(f"{ysym} quote is stale (moved exchange or delisted?)")
     qd = (r.get("indicators", {}).get("quote") or [{}])[0]
-    pairs = [(c, v) for c, v in zip(qd.get("close") or [], qd.get("volume") or []) if c and v is not None][-20:]
+    ts = r.get("timestamp") or []
+    today = now_et().date()
+    # The 20 full trading days BEFORE today (today's partial volume doesn't count).
+    pairs = [(c, v) for t_, c, v in zip(ts, qd.get("close") or [], qd.get("volume") or [])
+             if c and v is not None and datetime.fromtimestamp(t_, ET).date() < today][-20:]
     dollar_vol = sum(c * v for c, v in pairs) / len(pairs) if pairs else None
     return {"price": m.get("regularMarketPrice"), "time": datetime.fromtimestamp(m["regularMarketTime"], ET),
             "name": m.get("longName") or m.get("shortName"), "source": "Yahoo Finance",

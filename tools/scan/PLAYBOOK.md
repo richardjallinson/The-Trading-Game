@@ -24,3 +24,11 @@ From the referee: from Monday Dec 14, every player uses this same research check
 11. Risk: know each holding's normal daily swing (ATR). A stop about 2x that below your price is a sensible exit; don't let one
     position sink the account. Leveraged ETFs: short holds (1-3 days), smaller size.
 12. Before any trade, record the quote with its time and source (delayed ~15 min is fine; say so).
+
+## Rule update (Dec 13): TSX Venture allowed from Mon Dec 14
+- TSX Venture (TSXV) stocks are allowed for every player. CSE is still not allowed.
+- Only buy a Venture stock that averaged at least C$100,000 traded per day over the last 20 trading days, at C$0.10 or more.
+- Venture buys are priced at the ask and sells at the bid (last price +1% / -1% if no bid/ask is shown; say which in the log).
+- No more than 25% of your account in any one Venture stock.
+- Research tip: Venture stocks are mostly juniors (miners, explorers, small tech). They move 5-15% in a day on news, drill results
+  and metal prices, so check the news, volume and the metal (gold, silver, copper, lithium, uranium) before buying, and size small.
