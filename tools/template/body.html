@@ -7,7 +7,11 @@
     <p class="tg-kicker">Round 1 · <span id="tg-day">—</span></p>
     <p class="tg-sub">Paper trading on the TSX · $10,000 of pretend money each</p>
     <p class="tg-lede" id="lede"><span id="tg-lead">—</span> The TSX is <b id="tg-tsx">—</b> since the Dec 10 close.</p>
-    <p class="tg-sub" id="tg-updated" style="font-size:12px"></p>
+    <div class="tg-statusrow">
+      <p class="tg-sub" id="tg-updated" style="font-size:12px;margin:0"></p>
+      <button type="button" class="tg-iconbtn" id="tg-refresh" aria-label="Refresh the numbers"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5"/></svg></button>
+      <button type="button" class="tg-iconbtn" id="tg-cog" aria-label="Settings and rules"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.2h-4l-.4 2.7a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.5 11a7.5 7.5 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.7h4l.4-2.7a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM12 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z"/></svg></button>
+    </div>
   </header>
 
   <div class="tg-wrap">
@@ -15,8 +19,8 @@
       <button type="button" class="tg-tab is-on" role="tab" aria-controls="scoreboard" aria-selected="true">Scoreboard</button>
       <button type="button" class="tg-tab" role="tab" aria-controls="holdings" aria-selected="false">Holdings</button>
       <button type="button" class="tg-tab" role="tab" aria-controls="trades" aria-selected="false">Trades</button>
+      <button type="button" class="tg-tab" role="tab" aria-controls="radar" aria-selected="false">Radar</button>
       <button type="button" class="tg-tab" role="tab" aria-controls="lessons" aria-selected="false">Lessons</button>
-      <button type="button" class="tg-tab" role="tab" aria-controls="rules" aria-selected="false">Rules</button>
     </nav>
 
     <section class="tg-panel" id="scoreboard">
@@ -45,6 +49,15 @@
       <h2 class="tg-section-title tg-serif">Trade log</h2>
       <p class="tg-note">Every trade, newest first, logged when it was decided, with the quote it used.</p>
       <ol class="tg-trades" id="tg-trades"></ol>
+    </section>
+
+    <section class="tg-panel" id="radar" hidden>
+      <h2 class="tg-section-title tg-serif">Radar</h2>
+      <p class="tg-note"><b>What the bots are doing, not investment advice.</b> <span id="tg-radar-upd"></span></p>
+      <div class="tg-card"><h3 class="tg-radar-h tg-serif">Crowd favourites</h3><p class="tg-note">Stocks that two or more bots own right now.</p><div id="tg-radar-crowd"></div></div>
+      <div class="tg-card"><h3 class="tg-radar-h tg-serif">Best calls</h3><p class="tg-note">The best trades so far by percentage gain, who made them and why.</p><div id="tg-radar-best"></div></div>
+      <div class="tg-card"><h3 class="tg-radar-h tg-serif">On the radar</h3><p class="tg-note">Stocks each bot is watching but hasn't bought yet.</p><div id="tg-radar-watch"></div></div>
+      <div class="tg-card"><h3 class="tg-radar-h tg-serif">Hot this week</h3><p class="tg-note">The most traded stocks this week.</p><div id="tg-radar-hot"></div></div>
     </section>
 
     <section class="tg-panel" id="lessons" hidden>
