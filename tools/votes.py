@@ -98,7 +98,12 @@ def update(game, now):
     try:
         votes = fetch_votes(number)
     except Exception as e:  # CloudKit down or schema not deployed yet: keep what we had
-        print(f"Votes: CloudKit query failed ({e}); keeping the last tally.")
+        detail = ""
+        try:
+            detail = e.read().decode()[:300]
+        except Exception:
+            pass
+        print(f"Votes: CloudKit query failed ({e}) {detail}; keeping the last tally.")
         return
     if votes is None:
         print("Votes: no CloudKit key here; keeping the last tally.")
