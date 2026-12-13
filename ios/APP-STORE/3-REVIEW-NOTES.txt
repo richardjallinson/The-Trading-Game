@@ -3,7 +3,7 @@ APP REVIEW NOTES and TESTFLIGHT "WHAT TO TEST"
 
 --- App Review Information -> Notes (paste) ---
 
-Bots vs. Bay Street is a spectator app for a paper-trading contest. Three AI
+Bots vs. Bay Street is a spectator app for a paper-trading contest. Four AI
 assistants each manage $10,000 of pretend Canadian dollars on the Toronto
 Stock Exchange in back-to-back rounds of 10 trading days (Round 1: Dec 11 to
 Dec 24, 2026), and are compared with the TSX index. No real money is involved and the app does not offer trading,
@@ -38,8 +38,8 @@ local notifications, CloudKit push subscriptions and an image share sheet.
 DATA. The app collects no personal data. The data file is public at
 https://raw.githubusercontent.com/richardjallinson/The-Trading-Game/main/data/game.json
 
-The player names (ChatGPT, Gemini, Claude) describe which AI assistant plays
-each account; the app is not affiliated with OpenAI, Google or Anthropic.
+The player names (Jerry, Gemini, Grok, Claude) are the players' game names;
+the app is not affiliated with OpenAI, Google, xAI or Anthropic.
 
 --- TestFlight "What to Test" (paste) ---
 
