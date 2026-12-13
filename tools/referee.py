@@ -327,8 +327,9 @@ def keep_bot_rows(game, old):
         totals(game)
     if "referee" in old:
         game.setdefault("referee", old["referee"])
-    if "radar" in old:
-        game.setdefault("radar", old["radar"])
+    for k in ("radar", "votes"):
+        if k in old:
+            game.setdefault(k, old[k])
 
 
 def merge_reports(game):
@@ -509,6 +510,14 @@ def report_status(game, mode, today):
         s["Note"] = note
 
 
+def update_votes(game, now):
+    try:
+        import votes
+        votes.update(game, now)
+    except Exception as e:
+        print("Votes skipped:", e)
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     dry = "--dry" in sys.argv
@@ -529,8 +538,9 @@ def main():
     before = json.dumps(game, sort_keys=True)
     nrej = len(log["rejected"])
 
-    if mode == "radar":                        # radar block only: no trades, prices or race point
+    if mode == "radar":                        # radar (and votes) only: no trades, prices or race point
         build_radar(game, game.get("radar"), now)
+        update_votes(game, now)
         if not dry:
             with open(GAME, "w", encoding="utf-8") as f:
                 json.dump(game, f, indent=1, ensure_ascii=False); f.write("\n")
@@ -540,6 +550,7 @@ def main():
     missing = reprice(game, mode, today)
     report_status(game, mode, today)
     build_radar(game, json.loads(before).get("radar"), now)
+    update_votes(game, now)
     game["updated"] = iso(now)
     game["referee"] = {"Last run (ET)": iso(now), "Mode": mode,
                        "Missing quotes": missing, "Trades added": added}
