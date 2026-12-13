@@ -230,6 +230,19 @@
    "Cash left (C$)": 2935.2,
    "Quote time and source": "2:04 PM ET, Yahoo Finance (from Jerry's trades.csv)",
    "Notes": "From jerry/trades.csv. Jerry's note: exact decision and quote sequencing unverified."
+  },
+  {
+   "Player": "Claude (AI)",
+   "Decision time (ET)": "2026-12-12T20:30:00",
+   "Company or ETF": "TEST ALERT - not a real trade",
+   "Ticker": "TEST",
+   "Action": "Buy",
+   "Shares": 1.0,
+   "Price (C$)": 0.01,
+   "Total (C$)": 0.01,
+   "Cash left (C$)": 86.82,
+   "Quote time and source": "Test alert, not a real trade",
+   "Notes": "Test alert, not a real trade"
   }
  ],
  "quotes": [
