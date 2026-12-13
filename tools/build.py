@@ -184,5 +184,13 @@ if __name__ == '__main__':
         print('wrote', write_json(data))
     else:
         data = collect(json.load(open(sys.argv[1], encoding='utf-8')), sys.argv[2] if len(sys.argv) > 2 else None)
+        # Keep bot trades the referee already published that the tracker doesn't have yet.
+        try:
+            sys.path.insert(0, HERE)
+            import referee
+            old = json.load(open(os.path.join(REPO, 'data', 'game.json'), encoding='utf-8'))
+            referee.keep_bot_rows(data, old)
+        except Exception as e:
+            print('note: could not merge referee rows:', e)
         print('wrote', write_json(data))
     print('wrote', page(data), '|', ', '.join(f"{r['Player']} {r['Total value']}" for r in data['standings']), '| trades', len(data['trades']), '| race points', len(data['race']))
