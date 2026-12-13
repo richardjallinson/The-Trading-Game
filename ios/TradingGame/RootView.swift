@@ -57,7 +57,9 @@ struct RootView: View {
         let start = UserDefaults.standard.string(forKey: "startTab")
             ?? UserDefaults.standard.string(forKey: DisplayPrefsKeys.openTab) ?? "scoreboard"
         startOnLessons = start == "lessons"
-        _selection = State(initialValue: start == "lessons" ? "trades" : start)
+        // Settings is no longer a tab: "rules" opens the Scoreboard with Settings on top.
+        if start == "rules" { NotificationRouter.shared.showSettings = true }
+        _selection = State(initialValue: start == "lessons" ? "trades" : (start == "rules" ? "scoreboard" : start))
     }
 
     private let timer = Timer.publish(every: 300, on: .main, in: .common).autoconnect()
@@ -76,17 +78,22 @@ struct RootView: View {
                 .modifier(TabBarBacking())
                 .tabItem { Label("Trades", systemImage: "list.bullet.rectangle") }
                 .tag("trades")
+            RadarTab()
+                .modifier(TabBarBacking())
+                .tabItem { Label("Radar", systemImage: "scope") }
+                .tag("radar")
             RecordsTab()
                 .modifier(TabBarBacking())
                 .tabItem { Label("Records", systemImage: "trophy.circle") }
                 .tag("records")
-            RulesTab()
-                .modifier(TabBarBacking())
-                .tabItem { Label("Settings", systemImage: "gearshape") }
-                .tag("rules")
+        }
+        .sheet(isPresented: $router.showSettings) {
+            SettingsSheet()
+                .environmentObject(store)
+                .environmentObject(alerts)
         }
         .task {
-            if !seenHowItWorks && UserDefaults.standard.string(forKey: "startTab") == nil {
+            if !seenHowItWorks && UserDefaults.standard.string(forKey: "startTab") == nil && !router.showSettings {
                 showWelcome = true
             }
             await store.refreshIfStale()
@@ -104,7 +111,10 @@ struct RootView: View {
             }
         }
         .onReceive(router.$requestedTab) { tab in
-            if let tab { selection = tab; router.requestedTab = nil }
+            if let tab {
+                if tab == "rules" { router.showSettings = true } else { selection = tab }
+                router.requestedTab = nil
+            }
         }
         .onReceive(timer) { _ in
             if scenePhase == .active { Task { await store.refresh() } }

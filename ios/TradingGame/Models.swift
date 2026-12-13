@@ -185,6 +185,8 @@ struct GameData {
     var quotes: [Quote] = []
     var lessons: [Lesson] = []
     var picks: [Pick] = []
+    /// What the bots are doing together and watching ("radar"; may be missing).
+    var radar = Radar()
     /// The round these numbers belong to. game.json may say so under "round";
     /// otherwise it's the round that includes the last update.
     var round: RoundInfo = RoundInfo.forDay(Fmt.todayET())
@@ -215,6 +217,7 @@ struct GameData {
             Lesson(id: i, time: J.text(d["Time"]), player: J.text(d["Player"]), lesson: J.text(d["Lesson"]),
                    evidence: J.text(d["Evidence"]), action: J.text(d["Action"]))
         }.filter { !$0.lesson.isEmpty }
+        if let r = root["radar"] as? JSONDict { radar = Radar(r) }
         picks = J.dicts(root["picks"]).enumerated().map { i, d in
             Pick(id: i, date: String(J.text(d["Date"]).prefix(10)), fan: J.text(d["Fan"]), pick: J.text(d["Pick"]))
         }.filter { !$0.fan.isEmpty && !$0.pick.isEmpty }
@@ -237,5 +240,57 @@ struct GameData {
         trades.sorted { a, b in
             a.decisionTime == b.decisionTime ? a.id > b.id : a.decisionTime > b.decisionTime
         }
+    }
+}
+
+
+/// The Radar tab's data (data/game.json "radar", written by the referee). Every list may be empty.
+struct Radar {
+    struct Crowd: Identifiable, Hashable {
+        var id: String { ticker }
+        let ticker: String, name: String, holders: [String], since: String, isNew: Bool
+    }
+    struct Call: Identifiable, Hashable {
+        let id: Int
+        let player: String, ticker: String, name: String
+        let boughtAt: Double?, now: Double?, gain: Double?, gainPct: Double?, status: String, why: String
+    }
+    struct Watch: Identifiable, Hashable {
+        let id: Int
+        let player: String, ticker: String, name: String, reason: String, asOf: String
+    }
+    struct Hot: Identifiable, Hashable {
+        var id: String { ticker }
+        let ticker: String, name: String, trades: Int, buys: Int, sells: Int, players: [String]
+    }
+
+    var updated = ""
+    var crowd: [Crowd] = []
+    var calls: [Call] = []
+    var watching: [Watch] = []
+    var hot: [Hot] = []
+
+    init() {}
+
+    init(_ d: JSONDict) {
+        updated = J.text(d["Updated"])
+        let names: (Any?) -> [String] = { ($0 as? [Any])?.map { J.text($0) }.filter { !$0.isEmpty } ?? [] }
+        crowd = J.dicts(d["Crowd"]).map {
+            Crowd(ticker: J.text($0["Ticker"]), name: J.text($0["Name"]), holders: names($0["Holders"]),
+                  since: J.text($0["Since"]), isNew: ($0["New today"] as? Bool) ?? false)
+        }.filter { !$0.ticker.isEmpty }
+        calls = J.dicts(d["Best calls"]).enumerated().map { i, c in
+            Call(id: i, player: J.text(c["Player"]), ticker: J.text(c["Ticker"]), name: J.text(c["Name"]),
+                 boughtAt: J.double(c["Bought at"]), now: J.double(c["Now"]), gain: J.double(c["Gain"]),
+                 gainPct: J.double(c["Gain %"]), status: J.text(c["Status"]), why: J.text(c["Why"]))
+        }.filter { !$0.ticker.isEmpty }
+        watching = J.dicts(d["Watching"]).enumerated().map { i, w in
+            Watch(id: i, player: J.text(w["Player"]), ticker: J.text(w["Ticker"]), name: J.text(w["Name"]),
+                  reason: J.text(w["Reason"]), asOf: J.text(w["As of"]))
+        }.filter { !$0.ticker.isEmpty }
+        hot = J.dicts(d["Hot this week"]).map {
+            Hot(ticker: J.text($0["Ticker"]), name: J.text($0["Name"]), trades: Int(J.double($0["Trades"]) ?? 0),
+                buys: Int(J.double($0["Buys"]) ?? 0), sells: Int(J.double($0["Sells"]) ?? 0), players: names($0["Players"]))
+        }.filter { !$0.ticker.isEmpty }
     }
 }

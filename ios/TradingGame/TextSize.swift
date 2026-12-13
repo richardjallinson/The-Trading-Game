@@ -66,6 +66,7 @@ struct TextSizeCard: View {
                 Text("Scores").tag("scoreboard")
                 Text("Holdings").tag("holdings")
                 Text("Trades").tag("trades")
+                Text("Radar").tag("radar")
                 Text("Records").tag("records")
             }
             .pickerStyle(.segmented)

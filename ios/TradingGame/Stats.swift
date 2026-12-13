@@ -26,6 +26,7 @@ struct RoundStats {
         let change: Double   // change in return, e.g. 0.012 = 1.2 points
     }
 
+    var allBuys: [TradeResult] = []
     var bestBuy: TradeResult?
     var worstBuy: TradeResult?
     var daysInLead: [(player: String, days: Int)] = []
@@ -93,6 +94,7 @@ struct RoundStats {
                                     heldShares: held, realized: s.value - s.shares * price,
                                     unrealized: held * (now - price)))
         }
+        allBuys = buys
         bestBuy = buys.max { $0.gain < $1.gain }
         worstBuy = buys.min { $0.gain < $1.gain }
         if let b = bestBuy, let w = worstBuy, b == w, buys.count == 1 { worstBuy = nil }

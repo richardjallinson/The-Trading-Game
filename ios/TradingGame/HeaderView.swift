@@ -30,7 +30,7 @@ struct HeaderView: View {
                 .minimumScaleFactor(0.6)
                 .padding(.top, 2)
             Text("The Trading Game")
-                .font(Font.custom("TimesNewRomanPS-ItalicMT", fixedSize: 18))
+                .font(Theme.serifItalic(18))
                 .foregroundColor(Theme.cream)
             Text(store.game.round.name.uppercased() + " · " + store.game.round.dayLine.uppercased())
                 .font(Theme.serif(12, weight: .heavy))
@@ -57,6 +57,15 @@ struct HeaderView: View {
                 }
                 .frame(width: 44, height: 34)
                 .accessibilityLabel(alerts.isOn ? "Trade alerts on. Turn off" : "Trade alerts off. Turn on")
+                Button {
+                    NotificationRouter.shared.showSettings = true
+                } label: {
+                    Image(systemName: "gearshape.fill")
+                        .font(Theme.book(.body, .semibold))
+                        .foregroundColor(Theme.gold)
+                }
+                .frame(width: 44, height: 44)
+                .accessibilityLabel("Settings")
                 Button {
                     Task { await store.refresh() }
                 } label: {
@@ -105,6 +114,6 @@ struct PosterSheet: View {
             .padding(12)
             .accessibilityLabel("Close")
         }
-        .preferredColorScheme(.dark)
+        .preferredColorScheme(Theme.colorScheme)
     }
 }

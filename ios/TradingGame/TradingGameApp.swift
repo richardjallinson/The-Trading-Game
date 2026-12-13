@@ -8,10 +8,40 @@ struct TradingGameApp: App {
     @StateObject private var alerts = AlertSettings()
     @ObservedObject private var router = NotificationRouter.shared
     @Environment(\.scenePhase) private var scenePhase
+    @AppStorage(Palette.key) private var appearance = "bay"
 
     init() {
         UNUserNotificationCenter.current().delegate = NotificationRouter.shared
 
+        Theme.applyUIKit()
+    }
+
+    var body: some Scene {
+        WindowGroup {
+            RootView()
+                .environmentObject(store)
+                .environmentObject(alerts)
+                .environmentObject(router)
+                .modifier(AppTextSize())
+                .preferredColorScheme(Theme.colorScheme)
+                .tint(Theme.gold)
+                // Changing the look rebuilds every screen in the new colours and fonts.
+                .id(appearance)
+                .onChange(of: appearance) { _ in Theme.applyUIKit() }
+        }
+        .onChange(of: scenePhase) { phase in
+            // Each time the app goes to the background, ask iOS for the next check.
+            if phase == .background && Alerts.isEnabled { Alerts.scheduleBackgroundCheck() }
+        }
+        .backgroundTask(.appRefresh(Alerts.refreshTaskID)) {
+            await Alerts.backgroundCheck()
+        }
+    }
+}
+
+extension Theme {
+    /// Tab bar and navigation bar colours for the current look.
+    static func applyUIKit() {
         let tab = UITabBarAppearance()
         tab.configureWithOpaqueBackground()
         tab.backgroundColor = UIColor(Theme.bar)
@@ -33,24 +63,5 @@ struct TradingGameApp: App {
         UINavigationBar.appearance().standardAppearance = nav
         UINavigationBar.appearance().scrollEdgeAppearance = nav
         UINavigationBar.appearance().compactAppearance = nav
-    }
-
-    var body: some Scene {
-        WindowGroup {
-            RootView()
-                .environmentObject(store)
-                .environmentObject(alerts)
-                .environmentObject(router)
-                .modifier(AppTextSize())
-                .preferredColorScheme(.dark)
-                .tint(Theme.gold)
-        }
-        .onChange(of: scenePhase) { phase in
-            // Each time the app goes to the background, ask iOS for the next check.
-            if phase == .background && Alerts.isEnabled { Alerts.scheduleBackgroundCheck() }
-        }
-        .backgroundTask(.appRefresh(Alerts.refreshTaskID)) {
-            await Alerts.backgroundCheck()
-        }
     }
 }

@@ -44,6 +44,7 @@ struct RulesTab: View {
         GamePage {
             HowItWorksButton()
             SectionTitle("Settings")
+            AppearanceCard()
             TextSizeCard()
             AlertsCard()
 
@@ -247,7 +248,7 @@ struct HowItWorksSheet: View {
             .accessibilityLabel("Close")
         }
         .modifier(AppTextSize())
-        .preferredColorScheme(.dark)
+        .preferredColorScheme(Theme.colorScheme)
     }
 
     private func section(_ title: String, _ lines: [String]) -> some View {
@@ -266,5 +267,115 @@ struct HowItWorksSheet: View {
             }
         }
         .card()
+    }
+}
+
+
+/// Settings, opened from the gold cog beside the bell and refresh buttons.
+struct SettingsSheet: View {
+    @Environment(\.dismiss) private var dismiss
+
+    var body: some View {
+        ZStack(alignment: .topTrailing) {
+            RulesTab()
+            Button { dismiss() } label: {
+                Image(systemName: "xmark.circle.fill")
+                    .font(Theme.book(.title))
+                    .foregroundColor(Theme.gold)
+            }
+            .padding(12)
+            .accessibilityLabel("Close settings")
+        }
+        .modifier(AppTextSize())
+        .preferredColorScheme(Theme.colorScheme)
+    }
+}
+
+
+/// Settings > Appearance: four looks for the whole app. Only colours and fonts change.
+struct AppearanceCard: View {
+    @AppStorage(Palette.key) private var appearance = "bay"
+    private let columns = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Text("Appearance")
+                .font(Theme.serif(18))
+                .foregroundColor(Theme.gold)
+            Text("Pick a look for the whole app. Every page and feature stays the same.")
+                .font(Theme.book(.caption))
+                .foregroundColor(Theme.muted)
+                .fixedSize(horizontal: false, vertical: true)
+            LazyVGrid(columns: columns, spacing: 10) {
+                ForEach(Palette.all, id: \.id) { look in
+                    Button { choose(look) } label: {
+                        AppearancePreview(look: look, selected: look.id == appearance)
+                    }
+                    .buttonStyle(.plain)
+                }
+            }
+        }
+        .card()
+    }
+
+    private func choose(_ look: Palette) {
+        guard look.id != appearance else { return }
+        NotificationRouter.shared.showSettings = false
+        appearance = look.id
+        // The app redraws in the new look, which closes Settings; open it again.
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) {
+            NotificationRouter.shared.showSettings = true
+        }
+    }
+}
+
+/// A small tile drawn in a look's own colours and fonts.
+struct AppearancePreview: View {
+    let look: Palette
+    let selected: Bool
+
+    private func font(_ size: CGFloat, bold: Bool) -> Font {
+        if let f = look.fonts {
+            return .custom(bold ? f[1] : f[0], size: look.monospaced ? size * 0.86 : size)
+        }
+        return .system(size: size, weight: bold ? .bold : .regular)
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 4) {
+            HStack {
+                Text(look.name)
+                    .font(font(15, bold: true))
+                    .foregroundColor(Color(hex: look.gold))
+                Spacer(minLength: 4)
+                if selected {
+                    Image(systemName: "checkmark.circle.fill")
+                        .foregroundColor(Color(hex: look.gold))
+                }
+            }
+            Text("$10,174.20")
+                .font(font(17, bold: true))
+                .foregroundColor(Color(hex: look.cream))
+            Text("+1.74%  vs TSX")
+                .font(font(11, bold: false))
+                .foregroundColor(Color(hex: look.green))
+            Text(look.blurb)
+                .font(.system(size: 10))
+                .foregroundColor(Color(hex: look.muted))
+                .lineLimit(2)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .padding(10)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(
+            LinearGradient(colors: [Color(hex: look.panelTop), Color(hex: look.panelBottom)],
+                           startPoint: .top, endPoint: .bottom)
+        )
+        .clipShape(RoundedRectangle(cornerRadius: 12))
+        .overlay(
+            RoundedRectangle(cornerRadius: 12)
+                .stroke(selected ? Color(hex: look.gold) : Color(hex: look.line), lineWidth: selected ? 2 : 1)
+        )
+        .accessibilityLabel(look.name + (selected ? ", selected" : ""))
     }
 }
