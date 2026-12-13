@@ -174,6 +174,24 @@ struct Pick: Identifiable, Hashable {
     let pick: String
 }
 
+/// "votes": the referee's copy of the in-app Pick the winner tally.
+struct VoteTally: Hashable {
+    var round: Int = 0
+    var total: Int = 0
+    var counts: [String: Int] = [:]
+
+    init() {}
+
+    init(_ d: JSONDict) {
+        round = Int(J.double(d["Round"]) ?? 0)
+        total = Int(J.double(d["Total"]) ?? 0)
+        for c in J.dicts(d["Counts"]) {
+            let name = J.text(c["Player"])
+            if !name.isEmpty { counts[name] = Int(J.double(c["Votes"]) ?? 0) }
+        }
+    }
+}
+
 /// Everything in data/game.json.
 struct GameData {
     var updated: String = ""
@@ -185,6 +203,8 @@ struct GameData {
     var quotes: [Quote] = []
     var lessons: [Lesson] = []
     var picks: [Pick] = []
+    /// In-app vote counts the referee copied from iCloud ("votes"; may be missing).
+    var votes = VoteTally()
     /// What the bots are doing together and watching ("radar"; may be missing).
     var radar = Radar()
     /// The round these numbers belong to. game.json may say so under "round";
@@ -218,6 +238,7 @@ struct GameData {
                    evidence: J.text(d["Evidence"]), action: J.text(d["Action"]))
         }.filter { !$0.lesson.isEmpty }
         if let r = root["radar"] as? JSONDict { radar = Radar(r) }
+        if let v = root["votes"] as? JSONDict { votes = VoteTally(v) }
         picks = J.dicts(root["picks"]).enumerated().map { i, d in
             Pick(id: i, date: String(J.text(d["Date"]).prefix(10)), fan: J.text(d["Fan"]), pick: J.text(d["Pick"]))
         }.filter { !$0.fan.isEmpty && !$0.pick.isEmpty }

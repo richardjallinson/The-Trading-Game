@@ -245,6 +245,17 @@ struct PastRoundSheet: View {
     @Environment(\.dismiss) private var dismiss
     @State private var game: GameData?
     @State private var failed = false
+    @State private var votes: [String: Int]?
+
+    /// How many fans picked the winner in the in-app vote.
+    private var fanLine: String? {
+        guard let v = votes else { return nil }
+        let total = v.values.reduce(0, +)
+        guard total > 0 else { return nil }
+        let right = v[round.winner] ?? 0
+        let who = round.winner.replacingOccurrences(of: #"\s*\(.*\)\s*$"#, with: "", options: .regularExpression)
+        return "🎯 \(right) of \(total) " + (total == 1 ? "fan" : "fans") + " picked " + who + " to win."
+    }
 
     var body: some View {
         NavigationView {
@@ -252,6 +263,12 @@ struct PastRoundSheet: View {
                 ScreenBackground()
                 ScrollView {
                     VStack(alignment: .leading, spacing: 14) {
+                        if let fans = fanLine {
+                            Text(fans)
+                                .font(Theme.book(.subheadline, .semibold))
+                                .foregroundColor(Theme.gold)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
                         if let game {
                             ForEach(game.standings) { s in
                                 PlayerCard(standing: s, isLeader: s.player == round.winner, quote: game.latestQuote(s.player))
@@ -280,6 +297,7 @@ struct PastRoundSheet: View {
         }
         .preferredColorScheme(Theme.colorScheme)
         .task {
+            if votes == nil { votes = try? await Votes.counts(round: round.number) }
             if game == nil, !round.file.isEmpty {
                 game = await GameFeed.fetchArchive(round.file)
                 failed = game == nil

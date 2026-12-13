@@ -1,5 +1,6 @@
 import SwiftUI
 import Charts
+import CloudKit
 
 /// Standings, the TSX benchmark and the race chart.
 struct ScoreboardTab: View {
@@ -25,7 +26,7 @@ struct ScoreboardTab: View {
             LateStartNote(standings: store.game.standings)
             ShareStandingsButton(game: store.game)
             RaceCard(points: store.game.race, players: store.game.standings.map(\.player), baseDate: store.game.round.baseDate)
-            PicksCard(players: store.game.standings.map(\.player), picks: store.game.latestPicks, endDay: store.game.round.end)
+            PicksCard(players: store.game.standings.map(\.player), picks: store.game.latestPicks, round: store.game.round, tally: store.game.votes)
             TrustFooter()
         }
     }
@@ -320,8 +321,13 @@ private extension Double {
 /// Fans pick who will win. Tapping a player opens Messages with the pick written out.
 struct PicksCard: View {
     let players: [String]
+    /// Picks that were texted in earlier and logged by hand; they still count.
     let picks: [Pick]
-    var endDay: String = "2026-12-24"
+    let round: RoundInfo
+    var tally = VoteTally()
+
+    @StateObject private var votes = VoteStore()
+    @State private var now = Date()
 
     private func short(_ name: String) -> String {
         name.replacingOccurrences(of: #"\s*\(.*\)\s*$"#, with: "", options: .regularExpression)
@@ -331,39 +337,73 @@ struct PicksCard: View {
         players.first { $0 == pick || $0.lowercased().hasPrefix(pick.lowercased()) }
     }
 
+    private var cutoff: Date? { Votes.cutoff(round) }
+    private var isOpen: Bool { cutoff.map { now < $0 } ?? false }
+
+    /// In-app votes (live from iCloud, or the referee's copy) plus any picks logged by hand.
+    private func count(_ name: String) -> Int {
+        let live = votes.loaded ? (votes.counts[name] ?? 0) : (tally.round == round.number ? (tally.counts[name] ?? 0) : 0)
+        return live + picks.filter { match($0.pick) == name }.count
+    }
+
+    private var total: Int { players.reduce(0) { $0 + count($1) } }
+
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             SectionTitle("Pick the winner")
-            Note("Who will finish on top on " + Fmt.weekdayDate(endDay) + "? Tapping a name opens a text message to Richard with your pick. Nothing is recorded until he logs it; then it shows here.")
-            // Two buttons per row, so every player fits at any text size and with more bots.
-            LazyVGrid(columns: [GridItem(.flexible(), spacing: 8), GridItem(.flexible(), spacing: 8)], spacing: 8) {
-                ForEach(players, id: \.self) { name in
-                    if let url = smsURL(name) {
-                        Link(destination: url) {
+            Note(noteText)
+            if isOpen {
+                LazyVGrid(columns: [GridItem(.flexible(), spacing: 8), GridItem(.flexible(), spacing: 8)], spacing: 8) {
+                    ForEach(players, id: \.self) { name in
+                        let mine = votes.myPick == name
+                        Button {
+                            Task { await votes.vote(name, round: round.number) }
+                        } label: {
                             HStack(spacing: 6) {
-                                PlayerDot(name: name, size: 8)
+                                if mine { Image(systemName: "checkmark.circle.fill") } else { PlayerDot(name: name, size: 8) }
                                 Text(short(name))
                                     .lineLimit(1)
                                     .minimumScaleFactor(0.7)
                             }
                             .font(Theme.book(.subheadline, .semibold))
-                            .foregroundColor(Theme.ink)
+                            .foregroundColor(mine ? Theme.ink : Theme.cream)
                             .padding(.horizontal, 10)
                             .padding(.vertical, 9)
                             .frame(maxWidth: .infinity)
-                            .background(Capsule().fill(Theme.goldTrim))
+                            .background(Capsule().fill(mine ? Theme.gold : Theme.inset))
+                            .overlay(Capsule().stroke(Theme.goldTrim, lineWidth: 1))
                         }
-                        .accessibilityLabel("Pick " + short(name))
+                        .buttonStyle(.plain)
+                        .disabled(votes.saving)
+                        .accessibilityLabel("Pick " + short(name) + (mine ? ", your pick" : ""))
                     }
                 }
+            } else {
+                Label("Picks closed", systemImage: "lock.fill")
+                    .font(Theme.book(.subheadline, .semibold))
+                    .foregroundColor(Theme.gold)
             }
-            if picks.isEmpty {
-                Text("No picks yet. Be the first.")
+            if let mine = votes.myPick {
+                Text("Your pick: " + short(mine) + (isOpen ? ". Tap another name to change it." : "."))
+                    .font(Theme.book(.footnote, .semibold))
+                    .foregroundColor(Theme.gold)
+            }
+            if let problem = votes.problem {
+                Text(problem)
+                    .font(Theme.book(.footnote))
+                    .foregroundColor(Theme.amber)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            if total == 0 {
+                Text(isOpen ? "No picks yet. Be the first." : "No picks this round.")
                     .font(Theme.book(.subheadline))
                     .foregroundColor(Theme.muted)
             } else {
+                Text(players.map { short($0) + " \(count($0))" }.joined(separator: " · "))
+                    .font(Theme.book(.subheadline, .semibold))
+                    .foregroundColor(Theme.cream)
                 ForEach(players, id: \.self) { name in
-                    let n = picks.filter { match($0.pick) == name }.count
+                    let n = count(name)
                     VStack(alignment: .leading, spacing: 4) {
                         HStack {
                             PlayerDot(name: name)
@@ -375,28 +415,125 @@ struct PicksCard: View {
                         GeometryReader { geo in
                             Capsule()
                                 .fill(PlayerStyle.color(name))
-                                .frame(width: max(4, geo.size.width * CGFloat(n) / CGFloat(max(picks.count, 1))), height: 8)
+                                .frame(width: max(4, geo.size.width * CGFloat(n) / CGFloat(max(total, 1))), height: 8)
                         }
                         .frame(height: 8)
                     }
                 }
-                Text(picks.map { $0.fan + ": " + (match($0.pick) ?? $0.pick) }.joined(separator: " · "))
-                    .font(Theme.book(.caption))
-                    .foregroundColor(Theme.muted)
-                    .fixedSize(horizontal: false, vertical: true)
             }
         }
         .card()
+        .task(id: round.number) {
+            now = Date()
+            await votes.load(round: round.number)
+        }
     }
 
-    private func smsURL(_ name: String) -> URL? {
-        var parts = URLComponents()
-        parts.scheme = "sms"
-        parts.path = ""
-        parts.queryItems = [URLQueryItem(name: "body", value: "My pick to win Bots vs. Bay Street: " + short(name))]
-        guard let s = parts.string else { return nil }
-        // Messages expects "sms:&body=..." to open with no recipient filled in.
-        return URL(string: s.replacingOccurrences(of: "sms:?", with: "sms:&"))
+    private var noteText: String {
+        let when = cutoff.map { Votes.cutoffText($0) } ?? ""
+        if isOpen {
+            return "Who will finish on top on " + Fmt.weekdayDate(round.end) + "? Tap a name to vote. One pick per Apple ID, and you can change it until " + when + "."
+        }
+        return "Voting for " + round.name + " closed " + when + ". Votes reset when the next round starts."
+    }
+}
+
+/// In-app votes, kept in the app's public iCloud database.
+/// Record type "Vote": round (Int64), pick (String, the full standings name).
+/// Record name "vote-r<round>-<user record name>", so each Apple ID has one vote per round.
+enum Votes {
+    static var database: CKDatabase { CKContainer(identifier: InstantAlerts.containerID).publicCloudDatabase }
+
+    /// The end of Day 3 of the round, 4 PM Eastern.
+    static func cutoff(_ round: RoundInfo) -> Date? {
+        guard round.days.count >= 3 else { return nil }
+        let f = DateFormatter()
+        f.locale = Locale(identifier: "en_US_POSIX")
+        f.timeZone = TimeZone(identifier: "America/Toronto")
+        f.dateFormat = "yyyy-MM-dd HH:mm"
+        return f.date(from: round.days[2] + " 16:00")
+    }
+
+    static func cutoffText(_ d: Date) -> String {
+        let f = DateFormatter()
+        f.locale = Locale(identifier: "en_US")
+        f.timeZone = TimeZone(identifier: "America/Toronto")
+        f.dateFormat = "EEE MMM d 'at' h:mm a 'ET'"
+        return f.string(from: d)
+    }
+
+    static func recordID(round: Int) async throws -> CKRecord.ID {
+        let me = try await CKContainer(identifier: InstantAlerts.containerID).userRecordID()
+        return CKRecord.ID(recordName: "vote-r\(round)-" + me.recordName)
+    }
+
+    /// Every vote for a round, counted by player.
+    static func counts(round: Int) async throws -> [String: Int] {
+        let query = CKQuery(recordType: "Vote", predicate: NSPredicate(format: "round == %d", round))
+        var counts: [String: Int] = [:]
+        var cursor: CKQueryOperation.Cursor?
+        var first = true
+        repeat {
+            let page: (matchResults: [(CKRecord.ID, Result<CKRecord, Error>)], queryCursor: CKQueryOperation.Cursor?)
+            if first {
+                page = try await database.records(matching: query, desiredKeys: ["pick"], resultsLimit: 200)
+                first = false
+            } else if let c = cursor {
+                page = try await database.records(continuingMatchFrom: c, desiredKeys: ["pick"], resultsLimit: 200)
+            } else { break }
+            for (_, result) in page.matchResults {
+                if case .success(let r) = result, let pick = r["pick"] as? String, !pick.isEmpty {
+                    counts[pick, default: 0] += 1
+                }
+            }
+            cursor = page.queryCursor
+        } while cursor != nil
+        return counts
+    }
+}
+
+@MainActor
+final class VoteStore: ObservableObject {
+    @Published var counts: [String: Int] = [:]
+    @Published var loaded = false
+    @Published var myPick: String?
+    @Published var saving = false
+    @Published var problem: String?
+
+    func load(round: Int) async {
+        if let c = try? await Votes.counts(round: round) {
+            counts = c
+            loaded = true
+        }
+        if let id = try? await Votes.recordID(round: round),
+           let record = try? await Votes.database.record(for: id) {
+            myPick = record["pick"] as? String
+        }
+    }
+
+    func vote(_ player: String, round: Int) async {
+        guard myPick != player else { return }
+        saving = true
+        defer { saving = false }
+        do {
+            let id = try await Votes.recordID(round: round)
+            let record = (try? await Votes.database.record(for: id)) ?? CKRecord(recordType: "Vote", recordID: id)
+            let old = record["pick"] as? String
+            record["round"] = round as CKRecordValue
+            record["pick"] = player as CKRecordValue
+            let result = try await Votes.database.modifyRecords(saving: [record], deleting: [], savePolicy: .allKeys)
+            if let r = result.saveResults[id], case .failure(let e) = r { throw e }
+            if loaded {
+                if let old, old != player { counts[old] = max(0, (counts[old] ?? 1) - 1) }
+                counts[player, default: 0] += 1
+            }
+            myPick = player
+            problem = nil
+        } catch let e as CKError where e.code == .notAuthenticated {
+            problem = "Sign in to iCloud in the iPhone's Settings to vote. One vote per Apple ID keeps it fair."
+        } catch {
+            problem = "Couldn't save your pick just now. Check your connection and try again."
+        }
     }
 }
 
