@@ -4,6 +4,7 @@
 Runs from the GitHub Action .github/workflows/referee.yml on every TSX trading day:
   python3 -I tools/referee.py scan     after each hourly scan (9:50 AM to 3:50 PM ET)
   python3 -I tools/referee.py close    after the close (4:10 PM ET; 1:10 PM on early-close days)
+  python3 -I tools/referee.py radar    rebuild only the "radar" block (any day)
 Add --dry to print what would change without writing.
 
 What it does each run:
@@ -326,6 +327,8 @@ def keep_bot_rows(game, old):
         totals(game)
     if "referee" in old:
         game.setdefault("referee", old["referee"])
+    if "radar" in old:
+        game.setdefault("radar", old["radar"])
 
 
 def merge_reports(game):
@@ -392,6 +395,100 @@ def reprice(game, mode, today):
     return missing
 
 
+# ---------------------------------------------------------------- step 6: radar (spec: RADAR-SPEC.md)
+WATCH_FILES = {"Jerry (ChatGPT)": "jerry/watchlist.csv", "Gemini": "bots/gemini/watchlist.csv",
+               "Grok": "bots/grok/watchlist.csv", "Claude (AI)": "bots/claude/watchlist.csv"}
+
+
+def build_radar(game, old_radar, now):
+    today = now.date()
+    names = {}
+    for t in game["trades"]:
+        names.setdefault(t.get("Ticker"), t.get("Company or ETF"))
+    for p in game["positions"]:
+        names[p["Ticker"]] = p.get("Name") or names.get(p["Ticker"])
+    order = [s["Player"] for s in game["standings"]]
+
+    # Crowd favourites
+    holders = {}
+    for p in game["positions"]:
+        if p["Shares"] > 0:
+            holders.setdefault(p["Ticker"], [])
+            if p["Player"] not in holders[p["Ticker"]]:
+                holders[p["Ticker"]].append(p["Player"])
+    old_crowd = {c["Ticker"]: c for c in (old_radar or {}).get("Crowd", [])}
+    crowd = []
+    for tk, who in holders.items():
+        if len(who) < 2:
+            continue
+        since = old_crowd.get(tk, {}).get("Since")
+        if not since and old_radar is None:    # first radar ever: date the overlap began, from the buys
+            firsts = [min((str(t.get("Decision time (ET)"))[:10] for t in game["trades"]
+                           if t.get("Player") == pl and t.get("Ticker") == tk and t.get("Action") == "Buy"), default="")
+                      for pl in who]
+            since = max(firsts) or None
+        since = since or today.isoformat()
+        crowd.append({"Ticker": tk, "Name": names.get(tk) or tk, "Holders": sorted(who, key=order.index),
+                      "Count": len(who), "Since": since, "New today": since == today.isoformat()})
+    crowd.sort(key=lambda c: (c["Since"], c["Count"]), reverse=True)
+    alerted = list((old_radar or {}).get("Crowd alerted", []))
+    # Every stock that is (or was) a crowd favourite; push_alerts.py fires for ones not in the OLD list.
+    alerted = sorted(set(alerted) | {c["Ticker"] for c in crowd})
+
+    # Best calls: each buy, priced now (still held) or at its sale (sold)
+    price_now = {(p["Player"], p["Ticker"]): p["Price"] for p in game["positions"]}
+    calls = []
+    for t in game["trades"]:
+        if t.get("Action") != "Buy":
+            continue
+        pl, tk, buy = t["Player"], t["Ticker"], float(t.get("Price (C$)") or 0)
+        if buy <= 0:
+            continue
+        sale = next((x for x in game["trades"] if x.get("Player") == pl and x.get("Ticker") == tk
+                     and x.get("Action") == "Sell" and str(x.get("Decision time (ET)")) > str(t.get("Decision time (ET)"))), None)
+        if (pl, tk) in price_now and not sale:
+            now_p, status = price_now[(pl, tk)], "Open"
+        elif sale:
+            now_p, status = float(sale.get("Price (C$)") or 0), "Sold"
+        else:
+            continue
+        sh = float(t.get("Shares") or 0)
+        calls.append({"Player": pl, "Ticker": tk, "Name": t.get("Company or ETF") or tk, "Bought at": buy,
+                      "Now": now_p, "Gain": r2((now_p - buy) * sh), "Gain %": now_p / buy - 1,
+                      "Status": status, "Why": t.get("Notes", "")})
+    calls.sort(key=lambda c: -c["Gain %"])
+
+    # Watching
+    watching = []
+    for pl, f in WATCH_FILES.items():
+        if pl not in order:
+            continue
+        for r in read_csv(f)[:5]:
+            tk = norm_ticker(r.get("ticker"))
+            if not tk:
+                continue
+            when = parse_time(f"{(r.get('date') or '').strip()} {(r.get('time_et') or '').strip()}")
+            watching.append({"Player": pl, "Ticker": tk, "Name": (r.get("name") or "").strip() or tk,
+                             "Reason": (r.get("reason") or "").strip(), "As of": iso(when) if when else ""})
+
+    # Hot this week (Mon-Fri of the current week)
+    monday = today - timedelta(days=today.weekday())
+    hot = {}
+    for t in game["trades"]:
+        d = parse_time(t.get("Decision time (ET)"))
+        if not d or d.date() < monday or t.get("Action") not in ("Buy", "Sell"):
+            continue
+        h = hot.setdefault(t["Ticker"], {"Ticker": t["Ticker"], "Name": t.get("Company or ETF") or t["Ticker"],
+                                         "Trades": 0, "Buys": 0, "Sells": 0, "Players": []})
+        h["Trades"] += 1; h["Buys" if t["Action"] == "Buy" else "Sells"] += 1
+        if t["Player"] not in h["Players"]:
+            h["Players"].append(t["Player"])
+    hot_list = sorted(hot.values(), key=lambda h: (-h["Trades"], -len(h["Players"])))[:5]
+
+    game["radar"] = {"Updated": iso(now), "Crowd": crowd, "Best calls": calls[:5], "Watching": watching,
+                     "Hot this week": hot_list, "Crowd alerted": alerted}
+
+
 # ---------------------------------------------------------------- step 5: report status
 def report_status(game, mode, today):
     d = today.isoformat()
@@ -418,7 +515,7 @@ def main():
     force = "--force" in sys.argv
     mode = args[0] if args else "scan"
     now = now_et(); today = now.date()
-    if not trading_day(today) and not force:
+    if not trading_day(today) and not force and mode != "radar":
         print(f"{today} is not a TSX trading day; nothing to do."); return 0
     if not force:
         if mode == "scan" and (now.hour, now.minute) < (9, 45):
@@ -432,10 +529,17 @@ def main():
     before = json.dumps(game, sort_keys=True)
     nrej = len(log["rejected"])
 
+    if mode == "radar":                        # radar block only: no trades, prices or race point
+        build_radar(game, game.get("radar"), now)
+        if not dry:
+            with open(GAME, "w", encoding="utf-8") as f:
+                json.dump(game, f, indent=1, ensure_ascii=False); f.write("\n")
+        print(json.dumps(game["radar"], indent=1)[:600]); return 0
     added = ingest(game, log, today)
     merge_reports(game)
     missing = reprice(game, mode, today)
     report_status(game, mode, today)
+    build_radar(game, json.loads(before).get("radar"), now)
     game["updated"] = iso(now)
     game["referee"] = {"Last run (ET)": iso(now), "Mode": mode,
                        "Missing quotes": missing, "Trades added": added}

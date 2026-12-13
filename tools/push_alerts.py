@@ -93,6 +93,21 @@ def news(old, new):
             if t.get("Notes"):
                 body += " Why: " + str(t["Notes"])
             out.append((f"{short(t['Player'])} {'sold' if sell else 'bought'} {what}", body))
+    # Crowd favourite: a stock held by 2+ players for the first time (fires once per stock).
+    # Skipped when the old file has no radar yet, so a rebuild never replays old overlaps.
+    if "radar" in old and "radar" in new:
+        done = set(old["radar"].get("Crowd alerted", []))
+        for c in new["radar"].get("Crowd", []):
+            if c["Ticker"] in done:
+                continue
+            done.add(c["Ticker"])
+            buyers = [t for t in fresh if t.get("Ticker") == c["Ticker"] and str(t.get("Action", "")).lower().startswith("b")]
+            newest = short(buyers[-1]["Player"]) if buyers else short(c["Holders"][-1])
+            others = [short(h) for h in c["Holders"] if short(h) != newest]
+            who = " and ".join([", ".join(others[:-1]), others[-1]] if len(others) > 2 else others)
+            out.append((f"Crowd favourite: {c['Ticker']}",
+                        f"{newest} just bought {c.get('Name') or c['Ticker']}. {who} own{'s' if len(others) == 1 else ''} it too.",
+                        "radar"))
     a, b = sole_leader(old), sole_leader(new)
     if a and b and a.get("Player") != b.get("Player"):
         out.append((f"{short(b['Player'])} takes the lead",
@@ -114,8 +129,8 @@ def send(alerts):
     key = serialization.load_pem_private_key(pem.encode(), password=None)
     subpath = f"/database/1/{CONTAINER}/{env}/public/records/modify"
     ops = [{"operationType": "create", "record": {"recordType": "Alert", "fields": {
-        "title": {"value": title[:120]}, "body": {"value": body[:500]}, "tab": {"value": "trades"}}}}
-        for title, body in alerts]
+        "title": {"value": a[0][:120]}, "body": {"value": a[1][:500]}, "tab": {"value": a[2] if len(a) > 2 else "trades"}}}}
+        for a in alerts]
     payload = json.dumps({"operations": ops}).encode()
     date = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     body_hash = base64.b64encode(hashlib.sha256(payload).digest()).decode()
@@ -150,8 +165,8 @@ def main():
             print("No previous game.json to compare with. Nothing sent.")
             return
         alerts = news(old, new)
-    for t, b in alerts:
-        print("ALERT:", t, "|", b)
+    for a in alerts:
+        print("ALERT:", " | ".join(a))
     if alerts:
         send(alerts)
     else:

@@ -23,10 +23,11 @@ body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 
 .tg-lede { color: var(--cream); font-size: 16px; line-height: 1.45; margin: 12px auto 0; max-width: 560px; }
 .tg-lede b { color: var(--text); }
 .tg-wrap { max-width: 720px; margin: 0 auto; }
-.tg-tabs { display: flex; gap: 6px; overflow-x: auto; padding: 8px 0 10px; margin: 0 -14px 4px; padding-left: 14px; padding-right: 14px; scrollbar-width: none; justify-content: center; flex-wrap: nowrap;
+.tg-tabs { display: flex; gap: 6px; padding: 8px 0 10px; margin: 0 -14px 4px; padding-left: 10px; padding-right: 10px; justify-content: center; flex-wrap: wrap;
   position: sticky; top: env(safe-area-inset-top, 0px); z-index: 40; background: #07101F; box-shadow: 0 6px 10px -8px rgba(0,0,0,.8); }
 .tg-tabs::-webkit-scrollbar { display: none; }
-@media (max-width: 400px) { .tg-tabs { justify-content: flex-start; } }
+@media (max-width: 430px) { .tg-tabs { gap: 4px; flex-wrap: nowrap; } .tg-tab { flex: 1 1 auto; min-width: 0; padding: 7px 3px; font-size: 12px; } }
+@media (max-width: 350px) { .tg-tabs { flex-wrap: wrap; } .tg-tab { flex: 0 0 auto; padding: 7px 10px; } }
 .tg-quote { color: var(--cream); font-style: italic; font-size: 14px; line-height: 1.4; margin-top: 8px; padding-left: 10px; border-left: 2px solid var(--gold-dark); }
 .tg-quote small { display: block; font-style: normal; color: var(--muted); font-size: 12px; margin-top: 2px; }
 .tg-lesson { margin: 0 0 12px; }
@@ -51,6 +52,23 @@ body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 
 .tg-rank { position: absolute; top: 12px; right: 14px; font-size: 12px; font-weight: 700; color: var(--gold-trim); }
 .tg-name { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 16px; color: var(--cream); margin-right: 40px; }
 .tg-avatar { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; border: 2px solid; flex: none; }
+.tg-statusrow { display: flex; align-items: center; justify-content: center; gap: 6px; margin: 8px 0 0; }
+.tg-statusrow .tg-sub { flex: 0 1 auto; }
+.tg-iconbtn { background: none; border: 0; color: var(--gold); padding: 6px; margin: 0; cursor: pointer; line-height: 0; border-radius: 999px; }
+.tg-iconbtn:active { opacity: .6; }
+.tg-iconbtn.is-on { background: rgba(245,197,66,.15); }
+.tg-iconbtn.is-spin svg { animation: tg-spin .8s linear infinite; }
+@keyframes tg-spin { to { transform: rotate(360deg); } }
+.tg-radar-h { color: var(--gold); font-size: 18px; margin: 0 0 4px; }
+.tg-rrow { padding: 10px 0; border-top: 1px solid var(--line); }
+.tg-rrow:first-child { border-top: 0; padding-top: 2px; }
+.tg-rtop { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; color: var(--cream); font-size: 15px; }
+.tg-rtop .tg-small { margin-left: 6px; }
+.tg-rwhy { color: var(--text); font-size: 14px; line-height: 1.4; margin-top: 4px; }
+.tg-rwho { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 4px; font-size: 13px; color: var(--muted); }
+.tg-rwho span { display: inline-flex; align-items: center; gap: 5px; }
+.tg-new { display: inline-block; font-size: 10px; font-weight: 800; letter-spacing: .06em; color: #1A1205; background: var(--gold); border-radius: 4px; padding: 1px 5px; margin-left: 6px; vertical-align: 2px; }
+.tg-rplayer { color: var(--gold-trim); font-size: 13px; font-weight: 700; margin: 10px 0 2px; }
 .tg-dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
 .tg-bigrow { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
 .tg-gain { font-size: 22px; font-weight: 700; }
