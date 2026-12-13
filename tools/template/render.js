@@ -259,30 +259,36 @@
     lb.append(card);
   });
 
-  // Pick the winner
-  const picks = D.picks || [];
-  const pb = $('tg-pick-buttons');
-  rows.forEach((p) => {
-    const short = String(p.Player).replace(/\s*\(.*\)\s*$/, '');
-    const a = el('a', 'tg-pick-btn'); a.href = 'sms:&body=' + encodeURIComponent('My pick to win Bots vs. Bay Street: ' + short);
-    a.append(dotFor(p.Player), el('span', null, 'Pick ' + short)); pb.append(a);
-  });
-  const latestPick = {}; picks.slice().sort((a, c) => (a.Date < c.Date ? -1 : 1)).forEach((k) => { latestPick[k.Fan] = k; });
-  const fans = Object.values(latestPick);
-  const pl = $('tg-picks');
-  if (!fans.length) pl.append(el('p', 'tg-empty', 'No picks yet. Be the first.'));
-  else {
+  // Pick the winner: votes cast in the iPhone app (game.json "votes"), plus any texted picks logged earlier.
+  {
+    const V = (D.votes && typeof D.votes === 'object') ? D.votes : {};
+    const cutoff = V['Cutoff (ET)'] || '2026-12-15T16:00:00';
+    const nowET = new Intl.DateTimeFormat('sv-SE', {timeZone: 'America/Toronto', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false}).format(new Date()).replace(' ', 'T');
+    const open = typeof V.Open === 'boolean' ? V.Open && nowET < cutoff : nowET < cutoff;
+    const cm = String(cutoff).match(/^(\d{4})-(\d{2})-(\d{2})/);
+    const wd = cm ? ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][new Date(Date.UTC(+cm[1], +cm[2] - 1, +cm[3])).getUTCDay()] + ' ' : '';
+    $('tg-pick-close').textContent = open ? 'Picks close ' + wd + when(cutoff).replace(':00 ', ' ') + ' ET' : 'Picks closed';
+    const counts = {};
+    (Array.isArray(V.Counts) ? V.Counts : []).forEach((c) => { if (c && c.Player != null) counts[c.Player] = (counts[c.Player] || 0) + (+c.Votes || 0); });
     const match = (pick) => rows.find((p) => p.Player === pick || String(p.Player).toLowerCase().startsWith(String(pick).toLowerCase()));
-    rows.forEach((p) => {
-      const n = fans.filter((k) => match(k.Pick) === p).length;
-      const row = el('div', 'tg-pick-row'); const left = el('div'); left.style.flex = '1';
-      const nm = el('div', 'tg-name'); nm.append(dotFor(p.Player), el('span', null, p.Player)); left.append(nm);
-      const bar = el('div', 'tg-bar'); bar.style.width = Math.max(2, 100 * n / fans.length) + '%'; bar.style.background = color(p.Player); left.append(bar);
-      row.append(left, el('b', null, n + (n === 1 ? ' pick' : ' picks'))); pl.append(row);
-    });
-    const who = el('p', 'tg-note'); who.style.marginTop = '10px';
-    who.textContent = fans.map((k) => k.Fan + ': ' + (match(k.Pick) ? match(k.Pick).Player : k.Pick)).join(' · ');
-    pl.append(who);
+    const latestPick = {}; (D.picks || []).slice().sort((a, c) => (a.Date < c.Date ? -1 : 1)).forEach((k) => { latestPick[k.Fan] = k; });
+    const fans = Object.values(latestPick);
+    fans.forEach((k) => { const m = match(k.Pick); if (m) counts[m.Player] = (counts[m.Player] || 0) + 1; });
+    const total = rows.reduce((t, p) => t + (counts[p.Player] || 0), 0);
+    const pl = $('tg-picks');
+    if (!total) pl.append(el('p', 'tg-empty', open ? 'No votes yet. Be the first, in the iPhone app.' : 'No votes were cast.'));
+    else {
+      rows.forEach((p) => {
+        const n = counts[p.Player] || 0;
+        const row = el('div', 'tg-pick-row'); const left = el('div'); left.style.flex = '1';
+        const nm = el('div', 'tg-name'); nm.append(dotFor(p.Player), el('span', null, p.Player)); left.append(nm);
+        const bar = el('div', 'tg-bar'); bar.style.width = Math.max(2, 100 * n / total) + '%'; bar.style.background = color(p.Player); left.append(bar);
+        row.append(left, el('b', null, n + (n === 1 ? ' vote' : ' votes'))); pl.append(row);
+      });
+      const t = el('p', 'tg-note'); t.style.marginTop = '10px';
+      t.textContent = total + (total === 1 ? ' vote' : ' votes') + ' so far' + (V.Updated ? ', updated ' + when(V.Updated) + ' ET' : '') + '.';
+      pl.append(t);
+    }
   }
 
   // Radar: what the bots are doing (data from the referee's "radar" block; tolerate it being missing).
