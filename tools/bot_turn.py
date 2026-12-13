@@ -66,9 +66,11 @@ def now_et():
     return datetime.now(ET)
 
 
-def ask_gemini(model, key, prompt):
+def ask_gemini(model, key, prompt, search=True):
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-    body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "tools": [{"google_search": {}}]}
+    body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}]}
+    if search:
+        body["tools"] = [{"google_search": {}}]
     req = urllib.request.Request(url, data=json.dumps(body).encode(),
                                  headers={"Content-Type": "application/json", "x-goog-api-key": key})
     r = json.load(urllib.request.urlopen(req, timeout=300))
@@ -76,8 +78,10 @@ def ask_gemini(model, key, prompt):
     return "".join(p.get("text", "") for p in parts), r.get("usageMetadata")
 
 
-def ask_grok(model, key, prompt):
-    body = {"model": model, "input": [{"role": "user", "content": prompt}], "tools": [{"type": "web_search"}]}
+def ask_grok(model, key, prompt, search=True):
+    body = {"model": model, "input": [{"role": "user", "content": prompt}]}
+    if search:
+        body["tools"] = [{"type": "web_search"}]
     req = urllib.request.Request("https://api.x.ai/v1/responses", data=json.dumps(body).encode(),
                                  headers={"Content-Type": "application/json", "Authorization": "Bearer " + key})
     r = json.load(urllib.request.urlopen(req, timeout=300))
@@ -133,7 +137,8 @@ def build_prompt(player, game, scan_text, mode, now):
     if lessons:
         lines += ["", "YOUR EARLIER LESSONS (read these first):"] + [f"  - {l.get('Lesson')} -> {l.get('Action')}" for l in lessons]
     lines += ["", "MARKET PACKET (same for every player):", scan_text, "",
-              "Use web search for news on the big movers, your holdings and today's events.", "",
+              "Use web search for news on the big movers, your holdings and today's events: at most 3 searches this turn "
+              "(the referee pays for each one), so pick the ones that matter most.", "",
               (ASK_REPORT if mode == "report" else ASK_SCAN.format(when=now.strftime("%-I:%M %p")))]
     return "\n".join(lines), me, mine
 
@@ -170,7 +175,7 @@ def main():
     prompt, me, mine = build_prompt(player, game, scan_text, mode, now)
     ask = ask_gemini if bot == "gemini" else ask_grok
     try:
-        text, usage = ask(model, key, prompt)
+        text, usage = ask(model, key, prompt, search=(mode != "report"))
         ans = parse_json(text)
     except Exception as e:
         print(f"{player}: no usable answer ({e}). Nothing traded."); return 0
