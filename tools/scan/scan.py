@@ -50,8 +50,15 @@ def fetch(ysym):
     return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20))["chart"]["result"][0]
 
 
+def ysym(sym):
+    """TSX tickers as-is (CCL.B), TSX Venture tickers end in :V (HSTR:V)."""
+    if sym.endswith(":V"):
+        return sym[:-2].replace(".", "-") + ".V"
+    return sym.replace(".", "-") + ".TO"
+
+
 def tmx_div(sym):
-    q = {"operationName": "getQuoteBySymbol", "variables": {"symbol": sym, "locale": "en"},
+    q = {"operationName": "getQuoteBySymbol", "variables": {"symbol": sym.replace(":V", ""), "locale": "en"},
          "query": "query getQuoteBySymbol($symbol: String, $locale: String) { getQuoteBySymbol(symbol: $symbol, locale: $locale) { dividendAmount dividendFrequency exDividendDate dividendPayDate } }"}
     try:
         req = urllib.request.Request("https://app-money.tmx.com/graphql", data=json.dumps(q).encode(),
@@ -67,6 +74,8 @@ def analyse(sym, ysym):
         m = r["meta"]
         p = m["regularMarketPrice"]
         t = datetime.fromtimestamp(m["regularMarketTime"], ET)
+        if (datetime.now(ET) - t).days > 5:
+            return {"sym": sym, "err": f"stale quote from {t:%Y-%m-%d} (delisted or moved exchange?)"}
         q = r["indicators"]["quote"][0]
         days = [datetime.fromtimestamp(x, ET).date() for x in r["timestamp"]]
         hist = [(d, c, v) for d, c, v in zip(days, q["close"], q["volume"]) if c is not None]
@@ -87,6 +96,8 @@ def analyse(sym, ysym):
         d = {"sym": sym, "p": p, "t": t.strftime("%m-%d %H:%M"),
              "day": (p / prev - 1) * 100 if prev else None, "d5": pct(5), "d20": pct(20),
              "ma": (p / ma20 - 1) * 100 if ma20 else None, "rvol": rvol, "hi": (p / hi - 1) * 100}
+        vv20 = [(c_ or 0) * (v_ or 0) for _, c_, v_ in past[-20:]]
+        d["dollar_vol"] = sum(vv20) / len(vv20) if vv20 else 0
         hl = [(hh, ll, cc) for hh, ll, cc in zip(q["high"], q["low"], q["close"]) if None not in (hh, ll, cc)]
         trs = [max(hl[i][0] - hl[i][1], abs(hl[i][0] - hl[i - 1][2]), abs(hl[i][1] - hl[i - 1][2])) for i in range(1, len(hl))]
         d["atr"] = sum(trs[-14:]) / 14 if len(trs) >= 14 else None
@@ -151,7 +162,7 @@ HDR = f"{'ticker':7} {'price':>9} {'day%':>6} {'5d%':>6} {'20d%':>6} {'vsMA20':>
 
 with ThreadPoolExecutor(16) as ex:
     drv = list(ex.map(lambda a: (a[1], analyse(a[0], a[0])), DRIVERS))
-    rows = list(ex.map(lambda s: analyse(s, s.replace(".", "-") + ".TO"), tickers))
+    rows = list(ex.map(lambda s: analyse(s, ysym(s)), tickers))
 
     divs = dict(zip(tickers, ex.map(tmx_div, tickers)))
 tsx = dict(drv)["TSX index"]
@@ -221,6 +232,15 @@ for sym, sh in HOLD.items():
 print("  Top momentum candidates:")
 for dd in by("mom", n=5, flt=lambda d: d["sym"] not in HOLD):
     risk_line(dd)
+
+vent = [d for d in ok if d["sym"].endswith(":V")]
+if vent:
+    print("\nTSX VENTURE (allowed from Dec 14: 20-day avg >= C$100,000 traded/day and price >= C$0.10; buys at ask / sells at bid,"
+          " or last +1% / -1% when no bid/ask is shown; max 25% of account per Venture stock)")
+    for d in sorted(vent, key=lambda d: -(d["day"] or 0)):
+        ok_ = d["dollar_vol"] >= 100000 and d["p"] >= 0.10
+        print(f"  {d['sym']:8} {d['p']:8.3f}  day {f(d['day'])}%  5d {f(d['d5'])}%  C${d['dollar_vol']:,.0f}/day  RSI {f(d.get('rsi'), 4, 0)}  "
+              f"{'ELIGIBLE' if ok_ else 'NOT ELIGIBLE (liquidity/price)'}  buy@{d['p'] * 1.01:.3f} sell@{d['p'] * 0.99:.3f}  max ${VALUE * 0.25:,.0f}")
 
 print("\nCHART PATTERNS (heuristic; one input among many; 'vol Nx' = breakout on heavy volume)")
 for d in sorted([d for d in ok if d.get("pat")], key=lambda d: d["sym"]):
