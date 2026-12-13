@@ -39,8 +39,12 @@ CSV_HEAD = ["decision_time_et", "company", "ticker", "action", "shares", "price_
 DAILY_HEAD = ["date", "cash_cad", "holdings_value_cad", "dividends_cad", "total_value_cad", "note"]
 
 RULES = """RULES (from the referee):
-- You have a C$10,000 paper account. TSX-listed shares and ETFs only (including TSX 2x leveraged/inverse ETFs
-  such as HOU/HOD/HNU/HND, held 1-3 days). Cash only: no margin, short selling or options. No commissions.
+- You have a C$10,000 paper account. TSX-listed shares and ETFs (including TSX 2x leveraged/inverse ETFs
+  such as HOU/HOD/HNU/HND, held 1-3 days) and, from Dec 14, TSX Venture Exchange stocks.
+  Write a Venture ticker with ".V" (e.g. "ABC.V"); plain tickers mean the TSX. CSE and US listings are not allowed.
+  Venture safeguards: the stock must trade at least C$50,000 a day on average; buys fill 1% above the last
+  price and sells 1% below (the spread); one Venture stock can be at most 25% of your account after a buy.
+- Cash only: no margin, short selling or options. No commissions.
 - Whole shares only. You can't spend more cash than you have or sell shares you don't own.
 - The referee fills your trade at its own delayed (~15 min) Yahoo Finance quote at this moment, not at a price you name.
 - Value = cash + holdings at market + dividends. Highest value at the end of the round wins; you're also compared with the TSX.
@@ -48,7 +52,7 @@ RULES = """RULES (from the referee):
 
 ASK_SCAN = """It is the {when} scan. Decide whether to trade now.
 Answer with ONLY one JSON object, no other text:
-{{"trades": [{{"action": "Buy" or "Sell", "ticker": "TSX symbol without .TO", "shares": whole number,
+{{"trades": [{{"action": "Buy" or "Sell", "ticker": "TSX symbol without .TO, or Venture symbol ending .V", "shares": whole number,
   "reason": "one plain-English sentence a non-trader understands"}}],
  "summary": "one or two plain sentences on what you saw and why you did or didn't trade"}}
 Use "trades": [] to hold."""
@@ -201,7 +205,7 @@ def main():
     held = {p["Ticker"]: p["Shares"] for p in mine}
     rows = []
     for t in ans.get("trades") or []:
-        ticker = str(t.get("ticker", "")).upper().replace(".TO", "").strip()
+        ticker = referee.norm_ticker(t.get("ticker", ""))
         action = str(t.get("action", "")).capitalize()
         try:
             shares = int(float(t.get("shares", 0)))
@@ -210,7 +214,7 @@ def main():
         q = referee.quote(ticker)
         if not q or shares <= 0 or action not in ("Buy", "Sell"):
             print(f"  skipped {t}: no quote or bad order"); continue
-        price = round(q["price"], 2)
+        price = referee.fill_price(q, ticker, action)
         total = round(price * shares, 2)
         if action == "Buy" and total > cash:
             shares = int(cash // price); total = round(price * shares, 2)
@@ -220,9 +224,12 @@ def main():
             shares = min(shares, int(held.get(ticker, 0))); total = round(price * shares, 2)
             if shares <= 0:
                 print(f"  skipped {t}: not held"); continue
+        vp = referee.venture_problem(game, player, ticker, action, shares, price, q)
+        if vp:
+            print(f"  skipped {t}: {vp}"); continue
         cash = round(cash + (total if action == "Sell" else -total), 2)
         held[ticker] = held.get(ticker, 0) + (shares if action == "Buy" else -shares)
-        rows.append([stamp, q.get("name") or ticker, ticker, action, shares, f"{price:.2f}", f"{total:.2f}",
+        rows.append([stamp, q.get("name") or ticker, ticker, action, shares, f"{price:g}", f"{total:.2f}",
                      f"{cash:.2f}", q["time"].strftime("%Y-%m-%d %H:%M"), q["source"], t.get("reason", "")])
     if rows:
         append_csv(f"bots/{bot}/trades.csv", CSV_HEAD, rows)
