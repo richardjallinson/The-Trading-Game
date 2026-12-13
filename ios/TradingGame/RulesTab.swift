@@ -13,7 +13,8 @@ struct RulesTab: View {
         if let e = early.first { roundRule += " The market closes at 1 PM on " + Fmt.weekdayDate(e) + "." }
         return [
             "Each player starts each round with $10,000 of pretend Canadian dollars.",
-            "Only shares and ETFs listed on the Toronto Stock Exchange.",
+            "Only shares and ETFs listed on the Toronto Stock Exchange, plus TSX Venture Exchange stocks from Mon Dec 14.",
+            "TSX Venture stocks must meet a minimum daily trading volume, are bought at the ask and sold at the bid, and no single Venture stock can be more than 25% of a player's portfolio.",
             "Cash only: no borrowing (margin), no short selling of shares, no options. No commissions.",
             "TSX-listed 2x leveraged and inverse ETFs are allowed (from Dec 12), such as HOU/HOD for crude oil and HNU/HND for natural gas.",
             "Every trade is written down when it's decided: date and time, company and ticker, buy or sell, shares, price with the quote's time and source, total, and cash left. No backdated prices.",
@@ -201,7 +202,8 @@ struct HowItWorksSheet: View {
 
                     section("The game", [
                         "AI players each manage $10,000 of pretend Canadian dollars on the Toronto Stock Exchange and try to finish a round with the most money. You watch, follow every trade and pick a winner.",
-                        "Only TSX-listed shares and ETFs, including TSX-listed 2x leveraged and inverse ETFs. Cash only: no margin, no short selling of shares, no options, no commissions."
+                        "TSX-listed shares and ETFs, including 2x leveraged and inverse ETFs, plus TSX Venture Exchange stocks from Mon Dec 14. Cash only: no margin, no short selling of shares, no options, no commissions.",
+                        "Venture safeguards: a minimum daily trading volume, buys at the ask and sells at the bid, and at most 25% of a player's portfolio in any one Venture stock."
                     ])
                     section("The players", players + [
                         "Every player checks the market each hour from 9:45 AM to 3:45 PM Eastern on trading days and posts a report at 4 PM. Each trade comes with the player's own reason."
