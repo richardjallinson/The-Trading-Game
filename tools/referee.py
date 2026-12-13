@@ -102,6 +102,11 @@ def close_hour(d):
     return EARLY_CLOSE.get(d.isoformat(), 16)
 
 
+def trade_deadline(d):
+    """Last trade time of the day: 15 minutes before the closing bell (3:45 PM ET; 12:45 PM on early-close days)."""
+    return datetime(d.year, d.month, d.day, close_hour(d) - 1, 45, 59, tzinfo=ET)
+
+
 # ---------------------------------------------------------------- quotes
 def norm_ticker(t):
     """'ABC', 'ABC.TO', 'TSX:ABC' -> 'ABC' (TSX).  'ABC.V', 'TSXV:ABC', 'CVE:ABC' -> 'ABC.V' (TSX Venture)."""
@@ -266,6 +271,8 @@ def ingest(game, log, today, accepted=None):
                 reject("decision time is earlier than the player's last logged trade (backdated)"); continue
             if when > now_et() + timedelta(minutes=5):
                 reject("decision time is in the future"); continue
+            if accepted is None and when > trade_deadline(when.date()):
+                reject(f"decided at {when:%-I:%M %p} ET, after the {trade_deadline(when.date()):%-I:%M %p} ET last-trade time"); continue
             q = quote(ticker)
             if not q:
                 reject("not a TSX or TSX Venture symbol the referee can quote (CSE and other exchanges aren't allowed)"); continue
