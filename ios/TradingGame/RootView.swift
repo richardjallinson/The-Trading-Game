@@ -48,6 +48,9 @@ struct RootView: View {
     /// "-startTab holdings" on launch opens another tab (used to take App Store screenshots).
     @State private var selection: String
     private let startOnLessons: Bool
+    /// First launch shows How it works once (not when screenshots pass -startTab).
+    @AppStorage("seenHowItWorks") private var seenHowItWorks = false
+    @State private var showWelcome = false
 
     init() {
         // "-startTab" on launch (screenshots) wins; otherwise the tab chosen in Settings.
@@ -82,7 +85,16 @@ struct RootView: View {
                 .tabItem { Label("Settings", systemImage: "gearshape") }
                 .tag("rules")
         }
-        .task { await store.refreshIfStale() }
+        .task {
+            if !seenHowItWorks && UserDefaults.standard.string(forKey: "startTab") == nil {
+                showWelcome = true
+            }
+            await store.refreshIfStale()
+        }
+        .sheet(isPresented: $showWelcome, onDismiss: { seenHowItWorks = true }) {
+            HowItWorksSheet(firstLaunch: true)
+                .environmentObject(store)
+        }
         .onChange(of: scenePhase) { phase in
             if phase == .active {
                 Task {
