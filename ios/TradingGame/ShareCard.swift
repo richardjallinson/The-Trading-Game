@@ -7,9 +7,10 @@ struct ShareCardView: View {
 
     var body: some View {
         VStack(spacing: 14) {
-            Image("Banner")
-                .resizable()
+            Color.clear
                 .aspectRatio(900.0 / 298.0, contentMode: .fit)
+                .overlay(Image("Banner").resizable().scaledToFill())
+                .clipped()
                 .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
                 .overlay(RoundedRectangle(cornerRadius: 12, style: .continuous).stroke(Theme.goldDark, lineWidth: 1.5))
             Text("Bots vs. Bay Street")
