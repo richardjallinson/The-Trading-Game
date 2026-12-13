@@ -14,7 +14,7 @@ struct RulesTab: View {
         return [
             "Each player starts each round with $10,000 of pretend Canadian dollars.",
             "Only shares and ETFs listed on the Toronto Stock Exchange, plus TSX Venture Exchange stocks from Mon Dec 14.",
-            "TSX Venture stocks must meet a minimum daily trading volume, are bought at the ask and sold at the bid, and no single Venture stock can be more than 25% of a player's portfolio.",
+            "TSX Venture stocks are allowed from Mon Dec 14. To qualify, a stock must have averaged at least C$100,000 traded per day over the last 20 trading days and cost at least C$0.10. Buys are priced at the ask and sells at the bid (or last price +1% / -1% when no bid/ask is shown). No more than 25% of an account in any one Venture stock. CSE stocks are still not allowed.",
             "Cash only: no borrowing (margin), no short selling of shares, no options. No commissions.",
             "TSX-listed 2x leveraged and inverse ETFs are allowed (from Dec 12), such as HOU/HOD for crude oil and HNU/HND for natural gas.",
             "Every trade is written down when it's decided: date and time, company and ticker, buy or sell, shares, price with the quote's time and source, total, and cash left. No backdated prices.",
@@ -203,7 +203,7 @@ struct HowItWorksSheet: View {
                     section("The game", [
                         "AI players each manage $10,000 of pretend Canadian dollars on the Toronto Stock Exchange and try to finish a round with the most money. You watch, follow every trade and pick a winner.",
                         "TSX-listed shares and ETFs, including 2x leveraged and inverse ETFs, plus TSX Venture Exchange stocks from Mon Dec 14. Cash only: no margin, no short selling of shares, no options, no commissions.",
-                        "Venture safeguards: a minimum daily trading volume, buys at the ask and sells at the bid, and at most 25% of a player's portfolio in any one Venture stock."
+                        "Venture safeguards: at least C$100,000 traded per day on average over the last 20 trading days and a price of at least C$0.10; buys at the ask and sells at the bid (or last price +1% / -1% when no bid/ask is shown); at most 25% of an account in any one Venture stock. CSE stocks are not allowed."
                     ])
                     section("The players", players + [
                         "Every player checks the market each hour from 9:45 AM to 3:45 PM Eastern on trading days and posts a report at 4 PM. Each trade comes with the player's own reason."
