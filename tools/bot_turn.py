@@ -54,8 +54,9 @@ ASK_SCAN = """It is the {when} scan. Decide whether to trade now.
 Answer with ONLY one JSON object, no other text:
 {{"trades": [{{"action": "Buy" or "Sell", "ticker": "TSX symbol without .TO, or Venture symbol ending .V", "shares": whole number,
   "reason": "one plain-English sentence a non-trader understands"}}],
+ "watch": [{{"ticker": "symbol (.V for Venture)", "name": "company", "reason": "one plain sentence: why you're watching it and what would make you buy"}}],
  "summary": "one or two plain sentences on what you saw and why you did or didn't trade"}}
-Use "trades": [] to hold."""
+Use "trades": [] to hold. "watch" = up to 5 stocks you're watching but not buying yet (your own list; other players don't see it in their prompts)."""
 
 ASK_REPORT = """It is the 4 PM daily report. No trading now.
 Answer with ONLY one JSON object, no other text:
@@ -231,6 +232,14 @@ def main():
         held[ticker] = held.get(ticker, 0) + (shares if action == "Buy" else -shares)
         rows.append([stamp, q.get("name") or ticker, ticker, action, shares, f"{price:g}", f"{total:.2f}",
                      f"{cash:.2f}", q["time"].strftime("%Y-%m-%d %H:%M"), q["source"], t.get("reason", "")])
+    watch = [w for w in (ans.get("watch") or []) if isinstance(w, dict) and w.get("ticker")][:5]
+    if "watch" in ans:
+        with open(os.path.join(REPO, "bots", bot, "watchlist.csv"), "w", newline="", encoding="utf-8") as f:
+            wr = csv.writer(f)
+            wr.writerow(["date", "time_et", "ticker", "name", "reason"])
+            for w in watch:
+                wr.writerow([now.strftime("%Y-%m-%d"), now.strftime("%H:%M"), referee.norm_ticker(w["ticker"]),
+                             w.get("name", ""), w.get("reason", "")])
     if rows:
         append_csv(f"bots/{bot}/trades.csv", CSV_HEAD, rows)
     print(f"  {len(rows)} trade(s) written for the referee to check.")
