@@ -1,0 +1,100 @@
+name: Referee (scores update on their own)
+
+# Runs on every weekday; tools/referee.py itself skips weekends-that-aren't, TSX holidays,
+# times before the 9:45 AM scan, and handles the 1 PM early close on Dec 24.
+# Times are UTC. Each hour's :50 run covers both winter (UTC-5) and summer (UTC-4) Eastern time.
+# GitHub can start a scheduled run a few minutes late; that's fine here.
+on:
+  schedule:
+    - cron: "50 13-21 * * 1-5"   # hourly scans, ~5 min after each player's :45 scan
+    - cron: "10 18,21 * * 1-5"   # close runs: 1:10 PM ET (early close) and 4:10 PM ET in winter
+    - cron: "10 20 * * 1-5"      # 4:10 PM ET in summer
+    - cron: "10 23 * * 1-5"      # 6:10 PM ET: catches late 4 PM reports
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "scan or close"
+        default: scan
+      dry:
+        description: "Dry run (print only, change nothing)"
+        type: boolean
+        default: true
+      practice:
+        description: "Practice turn: ask Gemini and Grok for a real answer, show it, save nothing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: referee
+  cancel-in-progress: false
+
+jobs:
+  referee:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Bots take their turn, then the referee scores
+        id: save
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GROK_MODEL: ${{ vars.GROK_MODEL }}
+        run: |
+          MODE="${{ github.event.inputs.mode || 'scan' }}"
+          case "${{ github.event.schedule }}" in "10 "*) MODE=close ;; esac
+          DRY=""
+          if [ "${{ github.event.inputs.dry }}" = "true" ]; then DRY="--dry"; fi
+          if [ "${{ github.event.inputs.practice }}" = "true" ]; then
+            for BOT in gemini grok; do python3 -I tools/bot_turn.py "$BOT" "$MODE" --dry --force || true; done
+            exit 0
+          fi
+          git config user.name "Bots vs. Bay Street referee"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # 1) Bots that play through their API take their turn (skipped if their key isn't set).
+          BOTMODE=scan; [ "$MODE" = close ] && BOTMODE=report
+          if [ -z "$DRY" ]; then
+            for BOT in gemini grok; do python3 -I tools/bot_turn.py "$BOT" "$BOTMODE" || true; done
+          fi
+          mkdir -p bots && cp -r bots /tmp/bots-new
+          # 2) The referee checks and scores. If someone else pushes meanwhile, start again from their version (never overwrite it).
+          for i in 1 2 3 4; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            rm -rf bots && cp -r /tmp/bots-new bots
+            git show HEAD:data/game.json > /tmp/old.json
+            python3 -I tools/referee.py "$MODE" $DRY
+            [ -n "$DRY" ] && exit 0
+            python3 -I tools/build.py --json data/game.json
+            if [ -z "$(git status --porcelain data index.html bots)" ]; then echo "No changes."; exit 0; fi
+            git add data index.html bots
+            git commit -q -m "Referee: scores at $(TZ=America/Toronto date '+%-I:%M %p ET %b %-d')"
+            if git push -q origin HEAD:main; then echo "pushed=yes" >> "$GITHUB_OUTPUT"; exit 0; fi
+            sleep $((i * 10))
+          done
+          exit 1
+
+      # A push made by this workflow doesn't start other workflows, so send the alerts here.
+      - name: Instant alerts
+        if: steps.save.outputs.pushed == 'yes'
+        env:
+          CLOUDKIT_KEY_ID: ${{ secrets.CLOUDKIT_KEY_ID }}
+          CLOUDKIT_PRIVATE_KEY: ${{ secrets.CLOUDKIT_PRIVATE_KEY }}
+          CLOUDKIT_ENV: ${{ vars.CLOUDKIT_ENV }}
+        run: |
+          pip install --quiet cryptography
+          python3 tools/push_alerts.py /tmp/old.json data/game.json
+
+      - name: Rebuild the website
+        if: steps.save.outputs.pushed == 'yes'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
