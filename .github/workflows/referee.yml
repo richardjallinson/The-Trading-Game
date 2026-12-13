@@ -19,6 +19,10 @@ on:
         description: "Dry run (print only, change nothing)"
         type: boolean
         default: true
+      practice:
+        description: "Practice turn: ask Gemini and Grok for a real answer, show it, save nothing"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -49,6 +53,10 @@ jobs:
           case "${{ github.event.schedule }}" in "10 "*) MODE=close ;; esac
           DRY=""
           if [ "${{ github.event.inputs.dry }}" = "true" ]; then DRY="--dry"; fi
+          if [ "${{ github.event.inputs.practice }}" = "true" ]; then
+            for BOT in gemini grok; do python3 -I tools/bot_turn.py "$BOT" "$MODE" --dry --force || true; done
+            exit 0
+          fi
           git config user.name "Bots vs. Bay Street referee"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # 1) Bots that play through their API take their turn (skipped if their key isn't set).
