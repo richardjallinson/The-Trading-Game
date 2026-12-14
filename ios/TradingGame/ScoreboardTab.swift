@@ -5,6 +5,8 @@ import CloudKit
 /// Standings, the TSX benchmark and the race chart.
 struct ScoreboardTab: View {
     @EnvironmentObject var store: DataStore
+    /// The player whose own page is open (tap a card).
+    @State private var openPlayer: Standing?
 
     var body: some View {
         GamePage {
@@ -16,7 +18,11 @@ struct ScoreboardTab: View {
                     .card()
             }
             ForEach(Array(store.game.standings.enumerated()), id: \.element.id) { i, s in
-                PlayerCard(standing: s, isLeader: isLeader(i), quote: store.game.latestQuote(s.player))
+                PlayerCard(standing: s, isLeader: isLeader(i), quote: store.game.latestQuote(s.player), tappable: true)
+                    .contentShape(Rectangle())
+                    .onTapGesture { openPlayer = s }
+                    .accessibilityAddTraits(.isButton)
+                    .accessibilityHint("Opens " + s.player + "'s own page")
             }
             if let b = store.game.benchmark {
                 BenchmarkCard(benchmark: b)
@@ -28,6 +34,10 @@ struct ScoreboardTab: View {
             RaceCard(points: store.game.race, players: store.game.standings.map(\.player), baseDate: store.game.round.baseDate)
             PicksCard(players: store.game.standings.map(\.player), picks: store.game.latestPicks, round: store.game.round, tally: store.game.votes)
             TrustFooter()
+        }
+        .sheet(item: $openPlayer) { s in
+            PlayerPage(standing: s)
+                .environmentObject(store)
         }
     }
 
@@ -83,6 +93,8 @@ struct PlayerCard: View {
     let standing: Standing
     let isLeader: Bool
     var quote: Quote? = nil
+    /// On the Scoreboard a card opens the player's own page, shown by a small chevron.
+    var tappable = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 3) {
@@ -95,6 +107,11 @@ struct PlayerCard: View {
                 Text("#\(standing.rank)")
                     .font(Theme.serif(16))
                     .foregroundColor(Theme.goldTrim)
+                if tappable {
+                    Image(systemName: "chevron.right")
+                        .font(.caption.weight(.semibold))
+                        .foregroundColor(Theme.goldTrim)
+                }
             }
             HStack(alignment: .firstTextBaseline) {
                 Text(Fmt.money(standing.totalValue))
@@ -669,5 +686,149 @@ struct PlayerAvatar: View {
         } else {
             PlayerDot(name: name)
         }
+    }
+}
+
+
+// MARK: - A player's own page
+
+/// Tap a Scoreboard card: that player's balance, then their Holdings, Trades, Radar and Lessons.
+struct PlayerPage: View {
+    let standing: Standing
+    @EnvironmentObject var store: DataStore
+    @Environment(\.dismiss) private var dismiss
+    @State private var section = "holdings"
+
+    private var name: String { standing.player }
+    private var game: GameData { store.game }
+
+    /// The latest numbers for this player (the page stays open across refreshes).
+    private var current: Standing { game.standings.first { $0.player == name } ?? standing }
+
+    var body: some View {
+        NavigationView {
+            ZStack {
+                ScreenBackground()
+                ScrollView {
+                    VStack(alignment: .leading, spacing: 14) {
+                        PlayerCard(standing: current, isLeader: current.rank == 1, quote: game.latestQuote(name))
+                        Picker("Show", selection: $section) {
+                            Text("Holdings").tag("holdings")
+                            Text("Trades").tag("trades")
+                            Text("Radar").tag("radar")
+                            Text("Lessons").tag("lessons")
+                        }
+                        .pickerStyle(.segmented)
+                        switch section {
+                        case "trades": trades
+                        case "radar": radar
+                        case "lessons": lessons
+                        default: holdings
+                        }
+                    }
+                    .padding(16)
+                    .readable()
+                }
+                .refreshable { await store.refresh() }
+            }
+            .navigationTitle(name)
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("Done") { dismiss() }
+                }
+            }
+        }
+        .navigationViewStyle(.stack)
+        .preferredColorScheme(Theme.colorScheme)
+    }
+
+    private var holdings: some View {
+        HoldingsCard(player: name, positions: game.positions.filter { $0.player == name },
+                     cash: current.cash, note: current.note)
+    }
+
+    @ViewBuilder
+    private var trades: some View {
+        let mine = game.tradesNewestFirst.filter { $0.player == name }
+        if mine.isEmpty {
+            Text("No trades yet.").foregroundColor(Theme.muted).card()
+        } else {
+            let days = mine.reduce(into: [String]()) { list, t in
+                if !list.contains(TradesTab.day(t)) { list.append(TradesTab.day(t)) }
+            }
+            ForEach(days, id: \.self) { day in
+                let rows = mine.filter { TradesTab.day($0) == day }
+                DayHeader(day: day, count: rows.count)
+                ForEach(rows) { TradeRow(trade: $0) }
+            }
+        }
+    }
+
+    @ViewBuilder
+    private var radar: some View {
+        let watch = game.radar.watching.filter { $0.player == name }
+        RadarCard(title: "On the radar", icon: "binoculars", note: "Stocks " + short + " is watching but hasn't bought.") {
+            if watch.isEmpty {
+                RadarEmpty(text: "No watch list yet. Each bot shares up to five stocks it's eyeing, with a one-line reason.")
+            } else {
+                ForEach(watch) { w in
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(w.ticker + (w.name.isEmpty ? "" : " · " + w.name))
+                            .font(Theme.book(.subheadline, .semibold))
+                            .foregroundColor(Theme.cream)
+                        if !w.reason.isEmpty {
+                            Text(w.reason)
+                                .font(Theme.book(.footnote))
+                                .foregroundColor(Theme.text)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                    }
+                }
+            }
+        }
+        let shared = game.radar.crowd.filter { $0.holders.contains(name) }
+        if !shared.isEmpty {
+            RadarCard(title: "Shared with rivals", icon: "person.3", note: "Stocks " + short + " owns that other bots own too.") {
+                ForEach(shared) { c in
+                    HStack(spacing: 6) {
+                        Text(c.ticker).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
+                        if c.isNew { Tag(text: "NEW", color: Theme.gold) }
+                        Spacer()
+                        ForEach(c.holders.filter { $0 != name }, id: \.self) { PlayerAvatar(name: $0, size: 22) }
+                    }
+                }
+            }
+        }
+        let calls = game.radar.calls.filter { $0.player == name }
+        if !calls.isEmpty {
+            RadarCard(title: "Best calls", icon: "star", note: short + "'s best trades so far.") {
+                ForEach(calls) { c in
+                    VStack(alignment: .leading, spacing: 2) {
+                        HStack {
+                            Text(c.ticker).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
+                            Spacer()
+                            if let pct = c.gainPct {
+                                Text(Fmt.pct(pct)).bold().foregroundColor(PlayerStyle.tone(pct))
+                            }
+                        }
+                        .font(Theme.book(.subheadline))
+                        if !c.why.isEmpty {
+                            Text(c.why).font(Theme.book(.footnote)).foregroundColor(Theme.text)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    private var lessons: some View {
+        LessonsCard(player: name, lessons: game.lessons.filter { $0.player == name }
+            .sorted { a, b in a.time == b.time ? a.id < b.id : a.time > b.time })
+    }
+
+    private var short: String {
+        name.replacingOccurrences(of: #"\s*\(.*\)\s*$"#, with: "", options: .regularExpression)
     }
 }
