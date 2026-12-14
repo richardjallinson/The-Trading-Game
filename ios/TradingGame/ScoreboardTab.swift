@@ -7,6 +7,15 @@ struct ScoreboardTab: View {
     @EnvironmentObject var store: DataStore
     /// The player whose own page is open (tap a card).
     @State private var openPlayer: Standing?
+    /// The gold border follows the player last tapped (the leader until then); the leader has a crown.
+    @AppStorage("lastTappedPlayer") private var lastTapped = ""
+    @AppStorage("seenPlayerTip") private var seenTip = false
+
+    private func highlighted(_ i: Int, _ s: Standing) -> Bool {
+        let names = store.game.standings.map(\.player)
+        if !lastTapped.isEmpty && names.contains(lastTapped) { return s.player == lastTapped }
+        return isLeader(i)
+    }
 
     var body: some View {
         GamePage {
@@ -17,10 +26,32 @@ struct ScoreboardTab: View {
                     .foregroundColor(Theme.muted)
                     .card()
             }
+            if !seenTip && !store.game.standings.isEmpty {
+                HStack(spacing: 10) {
+                    Image(systemName: "hand.tap.fill").foregroundColor(Theme.gold)
+                    Text("Tip: tap a player to see their page.")
+                        .font(Theme.book(.subheadline, .semibold))
+                        .foregroundColor(Theme.cream)
+                    Spacer(minLength: 4)
+                    Button { seenTip = true } label: {
+                        Image(systemName: "xmark.circle.fill").foregroundColor(Theme.muted)
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel("Dismiss tip")
+                }
+                .padding(12)
+                .background(RoundedRectangle(cornerRadius: 12).fill(Theme.inset))
+                .overlay(RoundedRectangle(cornerRadius: 12).stroke(Theme.goldTrim, lineWidth: 1))
+            }
             ForEach(Array(store.game.standings.enumerated()), id: \.element.id) { i, s in
-                PlayerCard(standing: s, isLeader: isLeader(i), quote: store.game.latestQuote(s.player), tappable: true)
+                PlayerCard(standing: s, isLeader: isLeader(i), quote: store.game.latestQuote(s.player), tappable: true,
+                           highlight: highlighted(i, s), crown: isLeader(i))
                     .contentShape(Rectangle())
-                    .onTapGesture { openPlayer = s }
+                    .onTapGesture {
+                        lastTapped = s.player
+                        seenTip = true
+                        openPlayer = s
+                    }
                     .accessibilityAddTraits(.isButton)
                     .accessibilityHint("Opens " + s.player + "'s own page")
             }
@@ -93,8 +124,12 @@ struct PlayerCard: View {
     let standing: Standing
     let isLeader: Bool
     var quote: Quote? = nil
-    /// On the Scoreboard a card opens the player's own page, shown by a small chevron.
+    /// On the Scoreboard a card opens the player's own page ("View profile" line at the bottom).
     var tappable = false
+    /// Gold border; nil means the leader gets it (Hall of Fame, player page).
+    var highlight: Bool? = nil
+    /// Small gold crown by the leader's name (Scoreboard).
+    var crown = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 3) {
@@ -103,15 +138,16 @@ struct PlayerCard: View {
                 Text(standing.player)
                     .font(Theme.book(.subheadline, .semibold))
                     .foregroundColor(Theme.cream)
+                if crown {
+                    Image(systemName: "crown.fill")
+                        .font(.caption)
+                        .foregroundColor(Theme.gold)
+                        .accessibilityLabel("Leader")
+                }
                 Spacer()
                 Text("#\(standing.rank)")
                     .font(Theme.serif(16))
                     .foregroundColor(Theme.goldTrim)
-                if tappable {
-                    Image(systemName: "chevron.right")
-                        .font(.caption.weight(.semibold))
-                        .foregroundColor(Theme.goldTrim)
-                }
             }
             HStack(alignment: .firstTextBaseline) {
                 Text(Fmt.money(standing.totalValue))
@@ -140,8 +176,18 @@ struct PlayerCard: View {
                 pair("Stocks ", Fmt.money(standing.sharesValue))
             }
             .font(Theme.book(.subheadline))
+            if tappable {
+                HStack(spacing: 3) {
+                    Spacer()
+                    Text("View profile")
+                    Image(systemName: "chevron.right").font(.caption2.weight(.bold))
+                }
+                .font(Theme.book(.caption, .semibold))
+                .foregroundColor(Theme.gold)
+                .padding(.top, 4)
+            }
         }
-        .card(border: isLeader ? Theme.gold : Theme.goldDark, lineWidth: isLeader ? 2.5 : 1.5)
+        .card(border: (highlight ?? isLeader) ? Theme.gold : Theme.goldDark, lineWidth: (highlight ?? isLeader) ? 2.5 : 1.5)
         .accessibilityElement(children: .combine)
     }
 
@@ -239,7 +285,9 @@ struct RaceCard: View {
     }
 
     private func label(_ date: String) -> String {
-        date <= baseDate ? "Start" : Fmt.when(date, dateOnly: true)
+        if date <= baseDate { return "Start" }
+        if latestDates.contains(date) { return "Now" }
+        return Fmt.when(date, dateOnly: true)
     }
 
     private func isBench(_ name: String) -> Bool {
@@ -263,17 +311,44 @@ struct RaceCard: View {
         .card()
     }
 
+    /// One line when it fits, otherwise two columns.
     private var legend: some View {
-        VStack(alignment: .leading, spacing: 4) {
-            ForEach(seriesNames, id: \.self) { name in
-                HStack(spacing: 6) {
-                    PlayerDot(name: name, isBenchmark: isBench(name), size: 9)
-                    Text(isBench(name) ? "TSX" : name + (isWaiting(name) ? " (not started yet)" : ""))
-                        .font(Theme.book(.caption))
-                        .foregroundColor(Theme.cream)
-                }
+        ViewThatFits(in: .horizontal) {
+            HStack(spacing: 12) { legendItems(short: true) }
+            LazyVGrid(columns: [GridItem(.flexible(), alignment: .leading), GridItem(.flexible(), alignment: .leading)],
+                      alignment: .leading, spacing: 4) { legendItems(short: true) }
+        }
+    }
+
+    @ViewBuilder
+    private func legendItems(short: Bool) -> some View {
+        ForEach(seriesNames, id: \.self) { name in
+            HStack(spacing: 5) {
+                PlayerDot(name: name, isBenchmark: isBench(name), size: 9)
+                Text(isBench(name) ? "TSX" : name.shortPlayerName + (isWaiting(name) ? " (not started)" : ""))
+                    .font(Theme.book(.caption))
+                    .foregroundColor(Theme.cream)
+                    .lineLimit(1)
+                    .fixedSize()
             }
         }
+    }
+
+    /// The last point (latest prices) is labelled "Now".
+    private var latestDates: Set<String> { Set(sorted.filter(\.isLatest).map(\.date)) }
+
+    /// Even space above and below the lines, always including the 0% line.
+    private var yDomain: ClosedRange<Double> {
+        let vals = sorted.map(\.returnPct) + [0]
+        let lo = vals.min() ?? 0, hi = vals.max() ?? 0
+        let pad = max((hi - lo) * 0.15, 0.002)
+        return (lo - pad)...(hi + pad)
+    }
+
+    private func axisPct(_ v: Double) -> String {
+        let p = v * 100
+        let digits = abs(p) < 1 && abs(p) > 0.001 ? 1 : (abs(p.rounded() - p) < 0.05 ? 0 : 1)
+        return (p > 0.0005 ? "+" : "") + String(format: "%.\(digits)f%%", p)
     }
 
     private var chart: some View {
@@ -300,21 +375,24 @@ struct RaceCard: View {
         }
         .chartForegroundStyleScale(domain: names, range: names.map { PlayerStyle.color($0, isBenchmark: isBench($0)) })
         .chartLegend(.hidden)
+        .chartYScale(domain: yDomain)
         .chartYAxis {
-            AxisMarks(position: .leading) { value in
+            AxisMarks(position: .leading, values: .automatic(desiredCount: 4)) { value in
                 AxisGridLine().foregroundStyle(Theme.line)
                 AxisValueLabel {
                     if let v = value.as(Double.self) {
-                        Text(Fmt.pct(v)).font(Theme.book(.caption2)).foregroundColor(Theme.muted)
+                        Text(axisPct(v)).font(Theme.book(.caption2)).foregroundColor(Theme.muted)
+                            .fixedSize()
                     }
                 }
             }
         }
         .chartXAxis {
             AxisMarks { _ in
-                AxisValueLabel().foregroundStyle(Theme.muted)
+                AxisValueLabel().font(Theme.book(.caption2)).foregroundStyle(Theme.muted)
             }
         }
+        .chartPlotStyle { plot in plot.padding(.horizontal, 10) }
         .accessibilityLabel("Race chart")
         .accessibilityValue(summary)
     }
@@ -697,7 +775,7 @@ struct PlayerPage: View {
     let standing: Standing
     @EnvironmentObject var store: DataStore
     @Environment(\.dismiss) private var dismiss
-    @State private var section = "holdings"
+    @State private var section = "trades"
     @State private var showCompare = false
 
     private var name: String { standing.player }
@@ -713,6 +791,22 @@ struct PlayerPage: View {
                 ScrollView {
                     VStack(alignment: .leading, spacing: 14) {
                         PlayerCard(standing: current, isLeader: current.rank == 1, quote: game.latestQuote(name))
+                        SectionTitle("Portfolio")
+                        holdings
+                        ReportCard(player: name, game: game)
+                        Picker("Show", selection: $section) {
+                            Text("Trades").tag("trades")
+                            Text("Radar").tag("radar")
+                            Text("Lessons").tag("lessons")
+                        }
+                        .pickerStyle(.segmented)
+                        switch section {
+                        case "radar": radar
+                        case "lessons": lessons
+                        default: trades
+                        }
+                        RaceCard(points: game.race.filter { $0.series == name || $0.isBenchmark },
+                                 players: [name], baseDate: game.round.baseDate)
                         Button { showCompare = true } label: {
                             Label("Head-to-head: compare with another bot", systemImage: "arrow.left.arrow.right")
                                 .font(Theme.book(.subheadline, .semibold))
@@ -722,22 +816,6 @@ struct PlayerPage: View {
                                 .background(Capsule().fill(Theme.goldTrim))
                         }
                         .buttonStyle(.plain)
-                        RaceCard(points: game.race.filter { $0.series == name || $0.isBenchmark },
-                                 players: [name], baseDate: game.round.baseDate)
-                        ReportCard(player: name, game: game)
-                        Picker("Show", selection: $section) {
-                            Text("Holdings").tag("holdings")
-                            Text("Trades").tag("trades")
-                            Text("Radar").tag("radar")
-                            Text("Lessons").tag("lessons")
-                        }
-                        .pickerStyle(.segmented)
-                        switch section {
-                        case "trades": trades
-                        case "radar": radar
-                        case "lessons": lessons
-                        default: holdings
-                        }
                     }
                     .padding(16)
                     .readable()
