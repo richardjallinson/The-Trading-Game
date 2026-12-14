@@ -256,7 +256,8 @@ final class AlertSettings: ObservableObject {
             return
         }
         // Instant alerts may become available later (signed in to iCloud, or the push setup finished).
-        if isOn && !instant { instant = await InstantAlerts.subscribe() }
+        // Check every time the app comes to the front that the iCloud subscription is really there.
+        if isOn { instant = await InstantAlerts.ensure() }
     }
 }
 
@@ -394,6 +395,31 @@ enum InstantAlerts {
         } else {
             _ = try? await database.deleteSubscription(withID: crowdSubscriptionID)
         }
+    }
+
+    /// Makes sure this iPhone's subscription really exists in CloudKit (for example after moving
+    /// from an Xcode install to TestFlight, which use different CloudKit environments but keep
+    /// the app's settings). Re-subscribes if it's missing. Returns whether instant alerts are on.
+    @MainActor
+    static func ensure() async -> Bool {
+        UIApplication.shared.registerForRemoteNotifications()
+        let ids = [filteredTradesID, subscriptionID]
+        do {
+            let found: [CKSubscription.ID: Result<CKSubscription, Error>] = try await database.subscriptions(for: ids)
+            let exists = found.values.contains { result in
+                if case .success = result { return true }
+                return false
+            }
+            if exists {
+                isActive = true
+                await updateCrowd()
+                return true
+            }
+        } catch {
+            // Couldn't check (offline or not signed in): try to subscribe again below.
+        }
+        isActive = false
+        return await subscribe()
     }
 
     static func unsubscribe() async {
