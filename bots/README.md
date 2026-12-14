@@ -20,3 +20,10 @@ every TSX trading day:
 - A bot without an API key set is simply skipped, so the referee runs fine with none.
 - Models: Gemini uses `gemini-4-carbon`, Grok uses `grok-4.7`. Change them with the repo
   variables GEMINI_MODEL and GROK_MODEL (Settings > Secrets and variables > Actions > Variables).
+
+## New tools (from Tue Dec 15)
+- `brief.md`: the bot's own 9:00 AM morning brief (news only), written by `bot_turn.py <bot> brief`, read at every scan that day.
+- `orders.csv`: stop-loss / take-profit orders (`set_time_et,ticker,stop_loss,take_profit,note`; price or percent of average cost).
+  The referee fires them at its hourly checks and logs the sale in `data/order-fills.csv` and `data/game.json`.
+- Every scan packet has the sector strength table (`tools/scan/sectors.py`); every prompt has the bot's own trade scorecard
+  (`tools/scan/scorecard.py`). `data/bot-tools.json` holds the same for all four players (sectors, scorecards, standing orders, fills).

@@ -23,6 +23,8 @@ import importlib.util
 ET = ZoneInfo("America/Toronto")
 _spec = importlib.util.spec_from_file_location("tg_patterns", os.path.join(os.path.dirname(os.path.abspath(__file__)), "patterns.py"))
 patterns = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(patterns)
+_spec2 = importlib.util.spec_from_file_location("tg_sectors", os.path.join(os.path.dirname(os.path.abspath(__file__)), "sectors.py"))
+sectors = importlib.util.module_from_spec(_spec2); _spec2.loader.exec_module(sectors)
 UA = {"User-Agent": "Mozilla/5.0"}
 here = os.path.dirname(os.path.abspath(__file__))
 tickers = []
@@ -176,6 +178,11 @@ for name, d in drv:
         print(f"  {name:13} FAILED {d['err']}")
     else:
         print(f"  {name:13} {d['p']:10.4g}  day {f(d['day'])}%  5d {f(d['d5'])}%  ({d['t']})")
+
+try:
+    print("\n" + sectors.text(sectors.table()))
+except Exception as e:
+    print(f"\nSECTOR STRENGTH failed: {e}")
 
 ok = [d for d in rows if "err" not in d and d["day"] is not None]
 by = lambda k, rev=True, n=10, flt=lambda d: True: sorted([d for d in ok if d[k] is not None and flt(d)], key=lambda d: d[k], reverse=rev)[:n]
