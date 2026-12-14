@@ -64,8 +64,6 @@ struct RootView: View {
 
     private let timer = Timer.publish(every: 300, on: .main, in: .common).autoconnect()
 
-    /// iPad at full or wide split width gets a sidebar instead of the tab bar.
-    @Environment(\.horizontalSizeClass) private var sizeClass
 
     private struct TabPage: Identifiable {
         let id: String
@@ -94,8 +92,8 @@ struct RootView: View {
 
     var body: some View {
         Group {
-            if UIDevice.current.userInterfaceIdiom == .pad && sizeClass == .regular {
-                splitView
+            if UIDevice.current.userInterfaceIdiom == .pad {
+                padView
             } else {
                 tabView
             }
@@ -144,41 +142,46 @@ struct RootView: View {
         }
     }
 
-    /// iPad: the same five pages in a sidebar, with Settings at the bottom of the list.
-    private var splitView: some View {
-        NavigationSplitView {
-            List {
-                ForEach(sections) { sec in
-                    Button {
-                        selection = sec.id
-                    } label: {
-                        Label(sec.title, systemImage: sec.icon)
-                            .font(Theme.book(.body, selection == sec.id ? .bold : .regular))
-                            .foregroundColor(selection == sec.id ? Theme.gold : Theme.cream)
-                    }
-                    .listRowBackground(selection == sec.id ? Theme.inset : Theme.bgTop)
-                }
-                Button {
-                    router.showSettings = true
-                } label: {
-                    Label("Settings", systemImage: "gearshape.fill")
-                        .font(Theme.book(.body))
-                        .foregroundColor(Theme.gold)
-                }
-                .listRowBackground(Theme.bgTop)
-            }
-            .listStyle(.sidebar)
-            .scrollContentBackground(.hidden)
-            .background(Theme.bgTop.ignoresSafeArea())
-            .navigationTitle("Bots vs. Bay Street")
-            .navigationSplitViewColumnWidth(min: 220, ideal: 250, max: 300)
-        } detail: {
+    /// iPad: the same five pages with an always-visible menu bar at the bottom, like iPhone.
+    /// (Built by hand because iPadOS 18 moves a TabView's tabs to the top.)
+    private var padView: some View {
+        VStack(spacing: 0) {
             page(selection)
                 .id(selection)
-                .toolbar(.hidden, for: .navigationBar)
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+            Rectangle().fill(Theme.line).frame(height: 1)
+            HStack(spacing: 0) {
+                ForEach(sections) { sec in
+                    padButton(title: sec.title, icon: sec.icon, on: selection == sec.id) { selection = sec.id }
+                }
+                padButton(title: "Settings", icon: "gearshape.fill", on: false) { router.showSettings = true }
+            }
+            .padding(.top, 6)
+            .padding(.bottom, 4)
+            .frame(maxWidth: 900)
+            .frame(maxWidth: .infinity)
+            .background(Theme.bar.ignoresSafeArea(edges: .bottom))
         }
-        .navigationSplitViewStyle(.balanced)
-        .tint(Theme.gold)
+        .background(Theme.bgTop.ignoresSafeArea())
+    }
+
+    private func padButton(title: String, icon: String, on: Bool, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            VStack(spacing: 3) {
+                Image(systemName: icon)
+                    .font(.system(size: 20, weight: on ? .semibold : .regular))
+                Text(title)
+                    .font(Theme.book(.caption, on ? .bold : .regular))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
+            }
+            .foregroundColor(on ? Theme.gold : Theme.muted)
+            .frame(maxWidth: .infinity, minHeight: 50)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(title)
+        .accessibilityAddTraits(on ? .isSelected : [])
     }
 }
 
