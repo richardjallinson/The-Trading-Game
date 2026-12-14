@@ -76,6 +76,19 @@ body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 
 .tg-today { display: inline-block; font-size: 10px; font-weight: 800; letter-spacing: .06em; color: #1A1205; background: var(--gold); border-radius: 4px; padding: 1px 5px; margin-left: 4px; align-self: center; }
 .tg-tdate { color: var(--text); }
 .tg-tdate.is-today { color: var(--gold); font-weight: 700; }
+.tg-player.is-link { cursor: pointer; }
+.tg-player.is-link:active { opacity: .85; }
+.tg-more { display: block; margin-top: 10px; font-size: 12px; font-weight: 700; color: var(--gold-trim); letter-spacing: .02em; }
+.tg-back { font: inherit; font-size: 14px; font-weight: 700; color: var(--gold); background: none; border: 0; padding: 6px 0 10px; cursor: pointer; }
+.tg-pl-head { margin-bottom: 12px; }
+.tg-subtabs { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; margin: 0 0 12px; }
+.tg-subtabs .tg-tab { flex: 0 0 auto; }
+.tg-stat { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+.tg-stat b { color: var(--cream); text-align: right; }
+.tg-stat b.tg-up { color: var(--up); } .tg-stat b.tg-down { color: var(--down); }
+.tg-cmp-btn { margin-top: 12px; border: 1.5px solid var(--gold); cursor: pointer; }
+.tg-mini svg text { fill: var(--muted); font-size: 11px; }
+.tg-h2h td.tg-win { font-weight: 800; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 3px; }
 .tg-dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
 .tg-bigrow { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
 .tg-gain { font-size: 22px; font-weight: 700; }

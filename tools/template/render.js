@@ -99,6 +99,10 @@
     const q = latestQuote(r.Player);
     if (q) { const qe = el('div', 'tg-quote', '“' + q.Quote + '”'); qe.append(el('small', null, 'Trash talk, ' + when(q.Date, true))); c.append(qe); }
     if (r.Note) { const nt = el('div', 'tg-row', r.Note); nt.style.marginTop = '6px'; nt.style.color = 'var(--gold-trim)'; nt.style.fontSize = '13px'; c.append(nt); }
+    c.classList.add('is-link'); c.tabIndex = 0; c.setAttribute('role', 'button'); c.setAttribute('aria-label', 'Open ' + r.Player + "'s page");
+    c.append(el('span', 'tg-more', 'Holdings, trades and radar ›'));
+    c.addEventListener('click', () => openPlayer(r.Player));
+    c.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openPlayer(r.Player); } });
     cards.append(c);
   });
   if (b) {
@@ -185,7 +189,7 @@
 
   // Holdings
   const pos = D.positions || [];
-  rows.forEach((p) => {
+  const holdingCard = (p) => {
     const card = el('div', 'tg-card');
     const head = el('div', 'tg-block-head'); const nm = el('div', 'tg-name'); nm.append(dotFor(p.Player), el('span', null, p.Player));
     const cash = el('div', 'tg-row'); cash.append(document.createTextNode('Cash '), el('b', null, money(p.Cash)));
@@ -198,7 +202,7 @@
       gl.append(document.createTextNode('Profit on stocks '), el('b', tone(g), (g > 0 ? '+' : '') + money(g)));
       card.append(gl);
     }
-    if (!mine.length) { card.append(el('p', 'tg-empty', 'No stocks yet. All cash.' + (p.Note && /join/i.test(p.Note) ? ' ' + p.Note + '.' : ''))); $('tg-positions').append(card); return; }
+    if (!mine.length) { card.append(el('p', 'tg-empty', 'No stocks yet. All cash.' + (p.Note && /join/i.test(p.Note) ? ' ' + p.Note + '.' : ''))); return card; }
     const wrapT = el('div', 'tg-table-wrap'); const tb = el('table', 'tg-table');
     const hr = el('tr'); ['Stock', 'Shares', 'Price', 'Value'].forEach((h) => hr.append(el('th', null, h)));
     const thead = el('thead'); thead.append(hr); tb.append(thead); const body = el('tbody');
@@ -209,8 +213,9 @@
       if (num(r.Gain)) c4.append(el('span', 'tg-small ' + tone(r.Gain), (+r.Gain > 0 ? '+' : '') + money(r.Gain)));
       tr.append(c1, el('td', null, String(r.Shares)), c3, c4); body.append(tr);
     });
-    tb.append(body); wrapT.append(tb); card.append(wrapT); $('tg-positions').append(card);
-  });
+    tb.append(body); wrapT.append(tb); card.append(wrapT); return card;
+  };
+  rows.forEach((p) => $('tg-positions').append(holdingCard(p)));
 
   // Trades
   const trades = (D.trades || []).map((r, i) => ({r, i})).filter(({r}) => r.Player && r.Action);
@@ -222,6 +227,9 @@
   trades.forEach(({r}) => {
     const tday = String(r['Decision time (ET)'] || '').slice(0, 10); const isToday = tday === todayET;
     if (tday !== lastTradeDay) { $('tg-trades').append(el('li', 'tg-dayhead' + (isToday ? ' is-today' : ''), isToday ? 'Today · ' + dayName(tday) : dayName(tday))); lastTradeDay = tday; }
+    $('tg-trades').append(tradeItem(r, isToday));
+  });
+  function tradeItem(r, isToday) {
     const li = el('li', 'tg-trade' + (isToday ? ' is-today' : '')); const act = String(r.Action); const top = el('div', 'tg-trade-top');
     top.append(el('span', 'tg-badge ' + (act === 'Sell' ? 'sell' : act === 'Dividend' ? 'div' : 'buy'), act));
     if (act !== 'Dividend') top.append(el('b', null, String(r.Shares ?? '')), el('b', null, r.Ticker || ''), document.createTextNode('at'), el('b', null, money(r['Price (C$)'])), document.createTextNode('='));
@@ -234,8 +242,8 @@
     li.append(meta);
     if (r.Notes) { const w = el('div', 'tg-why'); w.append(el('b', null, 'Why: '), document.createTextNode(r.Notes)); li.append(w); }
     if (r['Quote time and source']) li.append(el('div', 'tg-src', 'Quote: ' + r['Quote time and source']));
-    $('tg-trades').append(li);
-  });
+    return li;
+  }
 
   // A player with no trades still gets a line, so everyone shows up in every tab.
   if (rows.some((p) => !trades.some(({r}) => r.Player === p.Player))) $('tg-trades').append(el('li', 'tg-dayhead', 'No trades yet'));
@@ -248,7 +256,7 @@
   // Lessons
   const lessons = (D.lessons || []).map((l, i) => ({...l, i})).sort((a, c) => (String(a.Time) === String(c.Time) ? a.i - c.i : (String(a.Time) < String(c.Time) ? 1 : -1)));
   const lb = $('tg-lessons');
-  rows.forEach((p) => {
+  const lessonCard = (p) => {
     const mine = lessons.filter((l) => l.Player === p.Player);
     const card = el('div', 'tg-card');
     const nm = el('div', 'tg-name'); nm.append(dotFor(p.Player), el('span', null, p.Player)); card.append(nm);
@@ -262,8 +270,9 @@
       if (l.Action) { const pa = el('p'); pa.append(el('span', 'tg-lbl', 'Next time: '), document.createTextNode(l.Action)); it.append(pa); }
       card.append(it);
     });
-    lb.append(card);
-  });
+    return card;
+  };
+  rows.forEach((p) => lb.append(lessonCard(p)));
 
   // Pick the winner: votes cast in the iPhone app (game.json "votes"), plus any texted picks logged earlier.
   {
@@ -325,6 +334,136 @@
       r.append(head(c.Ticker, c.Name, n + (n === 1 ? ' trade' : ' trades'))); const w = who(c.Players); w.append(el('span', null, (c.Buys || 0) + ' bought · ' + (c.Sells || 0) + ' sold')); r.append(w); b.append(r); }); }
   }
 
+  // Player stats: win rate = share of buys in profit at the latest price; best and worst trade by % gain.
+  const markOf = {}; (D.positions || []).forEach((r) => { if (num(r.Price)) markOf[r.Ticker] = +r.Price; });
+  const RB = (D.radar && Array.isArray(D.radar['Best calls'])) ? D.radar['Best calls'] : [];
+  const statsFor = (name) => {
+    const buys = trades.filter(({r}) => r.Player === name && r.Action === 'Buy').map(({r}) => r);
+    const evald = buys.map((r) => {
+      let now = markOf[r.Ticker];
+      if (!num(now)) { const bc = RB.find((x) => x.Player === name && x.Ticker === r.Ticker); if (bc && num(bc.Now)) now = +bc.Now; }
+      return num(now) && num(r['Price (C$)']) && +r['Price (C$)'] > 0 ? {r, now, g: now / +r['Price (C$)'] - 1} : null;
+    }).filter(Boolean);
+    const wins = evald.filter((x) => x.g > 0).length;
+    const sorted = evald.slice().sort((a, c) => c.g - a.g);
+    const mine = (D.positions || []).filter((x) => x.Player === name);
+    const biggest = mine.slice().sort((a, c) => (+c.Value || 0) - (+a.Value || 0))[0] || null;
+    return {trades: trades.filter(({r}) => r.Player === name).length, evald: evald.length, winRate: evald.length ? wins / evald.length : null,
+      best: sorted[0] || null, worst: sorted.length > 1 ? sorted[sorted.length - 1] : null, biggest, tickers: mine.map((x) => x.Ticker)};
+  };
+  const tradeLine = (x) => x ? x.r.Ticker + ' ' + pct(x.g) + ' (bought ' + money(x.r['Price (C$)']) + ', now ' + money(x.now) + ')' : '—';
+  const miniChart = (names) => {
+    const pts = D.race || []; const ser = names.map((n) => ({n, kind: n === 'TSX' ? 'Benchmark' : 'Player', p: pts.filter((d) => (n === 'TSX' ? d.Kind === 'Benchmark' : d.Series === n)).sort((a, c) => (a.Date < c.Date ? -1 : 1))})).filter((x) => x.p.length);
+    const box = el('div', 'tg-mini'); if (!ser.length) { box.append(el('p', 'tg-empty', 'No values yet.')); return box; }
+    const dates = [...new Set(ser.flatMap((x) => x.p.map((d) => d.Date)))].sort();
+    const W = 340, H = 170, m = {t: 10, r: 10, b: 22, l: 46};
+    let lo = Math.min(0, ...ser.flatMap((x) => x.p.map((d) => d.Return))), hi = Math.max(0, ...ser.flatMap((x) => x.p.map((d) => d.Return)));
+    const pad = Math.max((hi - lo) * 0.15, 0.004); lo -= pad; hi += pad;
+    const xx = (d) => dates.length > 1 ? m.l + (W - m.l - m.r) * dates.indexOf(d) / (dates.length - 1) : (W + m.l) / 2;
+    const yy = (v) => m.t + (hi - v) / (hi - lo) * (H - m.t - m.b);
+    const svg = sv('svg', {viewBox: `0 0 ${W} ${H}`, width: '100%', role: 'img', 'aria-label': names.join(' vs ') + ', return since the start'});
+    [hi, 0, lo].forEach((v) => { sv('line', {x1: m.l, x2: W - m.r, y1: yy(v), y2: yy(v), stroke: v === 0 ? '#8A6F33' : '#2B3D5E', 'stroke-width': 1}, svg); const t = sv('text', {x: m.l - 6, y: yy(v), dy: '0.32em', 'text-anchor': 'end'}, svg); t.textContent = pct(v); });
+    [dates[0], dates[dates.length - 1]].forEach((d, i) => { const t = sv('text', {x: xx(d), y: H - 6, 'text-anchor': i ? 'end' : 'start'}, svg); t.textContent = d === '2026-12-10' ? 'Start' : when(d, true); });
+    ser.forEach((x) => { const c = color(x.n, x.kind);
+      sv('path', {d: x.p.map((d, i) => (i ? 'L' : 'M') + xx(d.Date) + ',' + yy(d.Return)).join(''), fill: 'none', stroke: c, 'stroke-width': x.kind === 'Benchmark' ? 2 : 3, 'stroke-dasharray': x.kind === 'Benchmark' ? '5 4' : 'none', 'stroke-linecap': 'round'}, svg);
+      const l = x.p[x.p.length - 1]; sv('circle', {cx: xx(l.Date), cy: yy(l.Return), r: 4, fill: c}, svg); });
+    const lg = el('div', 'tg-legend'); ser.forEach((x) => { const sp = el('span'); const sw = el('i', 'tg-swatch' + (x.kind === 'Benchmark' ? ' is-dash' : '')); sw.style.borderTopColor = color(x.n, x.kind); sp.append(sw, el('span', null, x.n === 'TSX' ? 'TSX' : x.n)); lg.append(sp); });
+    box.append(lg, svg); return box;
+  };
+  const statRow = (label, value, cls) => { const r = el('div', 'tg-stat'); r.append(el('span', null, label), el('b', cls || null, value)); return r; };
+
+  // One player's own page: opened by tapping their Scoreboard card.
+  const slug = (name) => String(name || '').split(' ')[0].toLowerCase();
+  let currentPlayer = null, playerTab = 'holdings', compareWith = null;
+  function renderPlayer() {
+    const p = rows.find((r) => r.Player === currentPlayer); const box = $('tg-pl'); box.replaceChildren();
+    if (!p) return;
+    const head = el('div', 'tg-player tg-pl-head');
+    head.append(el('span', 'tg-rank', '#' + p.Rank));
+    const nm = el('div', 'tg-name'); nm.append(avatarFor(p.Player) || dotFor(p.Player), el('span', null, p.Player)); head.append(nm);
+    const startV = num(p['Total value']) && num(p.Return) ? +p['Total value'] / (1 + +p.Return) : 10000;
+    const gain = num(p['Total value']) ? Math.round((+p['Total value'] - startV) * 100) / 100 : null;
+    const big = el('div', 'tg-bigrow'); big.append(el('div', 'tg-big tg-serif', money(p['Total value'])));
+    if (gain != null) big.append(el('div', 'tg-gain tg-serif ' + tone(gain), (gain > 0 ? '+' : '') + money(gain)));
+    head.append(big);
+    const r1 = el('div', 'tg-row'); const vs = el('span'); vs.append(el('b', tone(p['Vs TSX']), pts(p['Vs TSX'])), document.createTextNode(' vs TSX'));
+    r1.append(el('b', tone(p.Return), pct(p.Return)), vs, el('span', null, 'Rank ' + p.Rank + ' of ' + rows.length)); head.append(r1);
+    const r2 = el('div', 'tg-row'); r2.style.marginTop = '6px';
+    const ca = el('span'); ca.append(document.createTextNode('Cash '), el('b', null, money(p.Cash)));
+    const st = el('span'); st.append(document.createTextNode('Stocks '), el('b', null, money(p['Shares value'])));
+    r2.append(ca, st); head.append(r2); box.append(head);
+    const vc = el('div', 'tg-card'); vc.append(el('h3', 'tg-radar-h tg-serif', 'Value vs the TSX'), miniChart([p.Player, 'TSX'])); box.append(vc);
+    const st0 = statsFor(p.Player); const rc = el('div', 'tg-card'); rc.append(el('h3', 'tg-radar-h tg-serif', 'Report card'));
+    rc.append(statRow('Trades', String(st0.trades)),
+      statRow('Win rate', st0.winRate == null ? '—' : Math.round(st0.winRate * 100) + '% (' + Math.round(st0.winRate * st0.evald) + ' of ' + st0.evald + ' buys up)'),
+      statRow('Best trade', tradeLine(st0.best), st0.best ? tone(st0.best.g) : null),
+      statRow('Worst trade', tradeLine(st0.worst), st0.worst ? tone(st0.worst.g) : null),
+      statRow('Biggest holding', st0.biggest ? st0.biggest.Ticker + ' ' + money(st0.biggest.Value) + (num(p['Total value']) && +p['Total value'] ? ' (' + Math.round(100 * st0.biggest.Value / p['Total value']) + '% of account)' : '') : 'All cash'));
+    const cmpBtn = el('button', 'tg-pick-btn tg-cmp-btn', 'Compare head-to-head'); cmpBtn.type = 'button'; cmpBtn.addEventListener('click', () => { playerTab = 'compare'; renderPlayer(); });
+    rc.append(cmpBtn); box.append(rc);
+    const chips = el('nav', 'tg-subtabs'); chips.setAttribute('aria-label', p.Player + ' sections');
+    const body = el('div');
+    const tabsP = [['holdings', 'Holdings'], ['trades', 'Trades'], ['radar', 'Radar'], ['lessons', 'Lessons'], ['compare', 'Compare']];
+    tabsP.forEach(([id, label]) => { const bt = el('button', 'tg-tab' + (id === playerTab ? ' is-on' : ''), label); bt.type = 'button'; bt.setAttribute('aria-pressed', id === playerTab ? 'true' : 'false');
+      bt.addEventListener('click', () => { playerTab = id; renderPlayer(); }); chips.append(bt); });
+    box.append(chips, body);
+    if (playerTab === 'holdings') body.append(holdingCard(p));
+    else if (playerTab === 'trades') {
+      const mine = trades.filter(({r}) => r.Player === p.Player); const ol = el('ol', 'tg-trades');
+      if (!mine.length) ol.append(el('li', 'tg-empty', 'No trades yet.' + (p.Note && /join/i.test(p.Note) ? ' ' + p.Note + '.' : '')));
+      let last = null;
+      mine.forEach(({r}) => { const d = String(r['Decision time (ET)'] || '').slice(0, 10); const t = d === todayET;
+        if (d !== last) { ol.append(el('li', 'tg-dayhead' + (t ? ' is-today' : ''), t ? 'Today · ' + dayName(d) : dayName(d))); last = d; }
+        ol.append(tradeItem(r, t)); });
+      body.append(ol);
+    } else if (playerTab === 'radar') {
+      const R = (D.radar && typeof D.radar === 'object') ? D.radar : {};
+      const card = el('div', 'tg-card'); card.append(el('h3', 'tg-radar-h tg-serif', 'Watching'), el('p', 'tg-note', "Stocks " + p.Player.split(' ')[0] + " is watching but hasn't bought yet. What the bots are doing, not investment advice."));
+      const w = (Array.isArray(R.Watching) ? R.Watching : []).filter((x) => x.Player === p.Player);
+      if (!w.length) card.append(el('p', 'tg-empty', 'No watch list yet. Watch lists arrive with the hourly scans.'));
+      w.forEach((x) => { const rr = el('div', 'tg-rrow'); const t = el('div', 'tg-rtop'); const l = el('span'); l.append(el('b', null, x.Ticker || '')); if (x.Name) l.append(el('span', 'tg-small', x.Name)); t.append(l); rr.append(t); if (x.Reason) rr.append(el('div', 'tg-rwhy', x.Reason)); card.append(rr); });
+      body.append(card);
+      const bc = (Array.isArray(R['Best calls']) ? R['Best calls'] : []).filter((x) => x.Player === p.Player);
+      if (bc.length) { const c2 = el('div', 'tg-card'); c2.append(el('h3', 'tg-radar-h tg-serif', 'Best calls'));
+        bc.forEach((x) => { const rr = el('div', 'tg-rrow'); const t = el('div', 'tg-rtop'); const l = el('span'); l.append(el('b', null, x.Ticker || '')); if (x.Name) l.append(el('span', 'tg-small', x.Name)); t.append(l, el('b', tone(x['Gain %']), pct(x['Gain %']))); rr.append(t);
+          rr.append(el('div', 'tg-rwho', 'Bought at ' + money(x['Bought at']) + (x.Status === 'Sold' ? ', sold at ' : ', now ') + money(x.Now))); if (x.Why) rr.append(el('div', 'tg-rwhy', 'Why: ' + x.Why)); c2.append(rr); });
+        body.append(c2); }
+    } else if (playerTab === 'compare') {
+      const others = rows.filter((r) => r.Player !== p.Player);
+      if (!others.length) { body.append(el('p', 'tg-empty', 'No one to compare with yet.')); return; }
+      if (!others.some((r) => r.Player === compareWith)) compareWith = others[0].Player;
+      const card = el('div', 'tg-card'); card.append(el('h3', 'tg-radar-h tg-serif', 'Head-to-head'));
+      const pick = el('div', 'tg-subtabs'); pick.style.justifyContent = 'flex-start';
+      others.forEach((o) => { const bt = el('button', 'tg-tab' + (o.Player === compareWith ? ' is-on' : ''), 'vs ' + o.Player.split(' ')[0]); bt.type = 'button'; bt.addEventListener('click', () => { compareWith = o.Player; renderPlayer(); }); pick.append(bt); });
+      card.append(pick);
+      const q = rows.find((r) => r.Player === compareWith); const a = statsFor(p.Player), c = statsFor(q.Player);
+      const tb = el('table', 'tg-table tg-h2h'); const hr = el('tr'); hr.append(el('th'), el('th', null, p.Player.split(' ')[0]), el('th', null, q.Player.split(' ')[0]));
+      hr.children[1].style.color = color(p.Player); hr.children[2].style.color = color(q.Player);
+      const th = el('thead'); th.append(hr); tb.append(th); const tbd = el('tbody');
+      const line = (label, va, vb, ca, cb, better) => { const tr = el('tr'); const x = el('td', ca || null, va), y = el('td', cb || null, vb);
+        if (better === 1) x.classList.add('tg-win'); if (better === 2) y.classList.add('tg-win'); tr.append(el('td', null, label), x, y); tbd.append(tr); };
+      const cmpN = (u, v) => (num(u) && num(v) && +u !== +v ? (+u > +v ? 1 : 2) : 0);
+      line('Value', money(p['Total value']), money(q['Total value']), null, null, cmpN(p['Total value'], q['Total value']));
+      line('Return', pct(p.Return), pct(q.Return), tone(p.Return), tone(q.Return), cmpN(p.Return, q.Return));
+      line('vs TSX', pts(p['Vs TSX']), pts(q['Vs TSX']), tone(p['Vs TSX']), tone(q['Vs TSX']), cmpN(p['Vs TSX'], q['Vs TSX']));
+      line('Rank', '#' + p.Rank, '#' + q.Rank, null, null, cmpN(-p.Rank, -q.Rank));
+      line('Trades', String(a.trades), String(c.trades));
+      line('Win rate', a.winRate == null ? '—' : Math.round(a.winRate * 100) + '%', c.winRate == null ? '—' : Math.round(c.winRate * 100) + '%', null, null, cmpN(a.winRate, c.winRate));
+      line('Best trade', a.best ? a.best.r.Ticker + ' ' + pct(a.best.g) : '—', c.best ? c.best.r.Ticker + ' ' + pct(c.best.g) : '—', a.best ? tone(a.best.g) : null, c.best ? tone(c.best.g) : null, cmpN(a.best && a.best.g, c.best && c.best.g));
+      line('Cash', money(p.Cash), money(q.Cash));
+      tb.append(tbd); const wrap = el('div', 'tg-table-wrap'); wrap.append(tb); card.append(wrap);
+      const both = a.tickers.filter((t) => c.tickers.includes(t));
+      card.append(el('p', 'tg-note', both.length ? 'Both own: ' + both.join(', ') + '.' : 'They own no stocks in common.'));
+      card.append(miniChart([p.Player, q.Player, 'TSX']));
+      body.append(card);
+    } else body.append(lessonCard(p));
+  }
+  function openPlayer(name, keepScroll) {
+    currentPlayer = name; playerTab = 'holdings'; renderPlayer(); show('player');
+    history.replaceState(null, '', '#p-' + slug(name)); if (!keepScroll) window.scrollTo(0, tabsHome);
+  }
+  $('tg-pl-back').addEventListener('click', () => { show('scoreboard'); history.replaceState(null, '', '#scoreboard'); window.scrollTo(0, tabsHome); });
+
   // Tabs
   const show = (id) => {
     document.querySelectorAll('.tg-panel').forEach((s) => { s.hidden = s.id !== id; });
@@ -346,7 +485,8 @@
   $('tg-cog').addEventListener('click', () => { const on = !document.getElementById('rules').hidden; if (on) { show('scoreboard'); history.replaceState(null, '', '#scoreboard'); } else openRules(); });
   $('tg-refresh').addEventListener('click', () => { const b = $('tg-refresh'); b.classList.add('is-spin'); const u = new URL(location.href); u.searchParams.set('r', Date.now()); location.replace(u.toString()); });
   const h = (location.hash || '').slice(1);
-  show(['scoreboard', 'holdings', 'trades', 'radar', 'lessons', 'rules'].includes(h) ? h : 'scoreboard');
+  const hp = h.startsWith('p-') ? rows.find((r) => slug(r.Player) === h.slice(2)) : null;
+  if (hp) openPlayer(hp.Player, true); else show(['scoreboard', 'holdings', 'trades', 'radar', 'lessons', 'rules'].includes(h) ? h : 'scoreboard');
   window.addEventListener('resize', redraw);
   requestAnimationFrame(redraw);
 })();
