@@ -10,6 +10,7 @@ on:
     - cron: "10 18,21 * * 1-5"   # close runs: 1:10 PM ET (early close) and 4:10 PM ET in winter
     - cron: "10 20 * * 1-5"      # 4:10 PM ET in summer
     - cron: "10 23 * * 1-5"      # 6:10 PM ET: catches late 4 PM reports
+    - cron: "30 17,19,20 * * 1-5" # final API-bot scan ~3:30 PM ET (12:30 PM Dec 24), before the 3:45 last-trade time
   workflow_dispatch:
     inputs:
       mode:
@@ -58,6 +59,7 @@ jobs:
           case "${{ github.event.schedule }}" in "10 "*) MODE=close ;; esac
           DRY=""
           if [ "${{ github.event.inputs.dry }}" = "true" ]; then DRY="--dry"; fi
+          if [ "$MODE" = "probe" ]; then python3 -I tools/votes.py --probe; exit 0; fi
           if [ "${{ github.event.inputs.practice }}" = "true" ]; then
             for BOT in gemini grok; do python3 -I tools/bot_turn.py "$BOT" "$MODE" --dry --force || true; done
             exit 0
@@ -67,7 +69,8 @@ jobs:
           # 1) Bots that play through their API take their turn (skipped if their key isn't set).
           BOTMODE=scan; [ "$MODE" = close ] && BOTMODE=report
           if [ -z "$DRY" ]; then
-            for BOT in gemini grok; do python3 -I tools/bot_turn.py "$BOT" "$BOTMODE" || true; done
+            FINAL=""; case "${{ github.event.schedule }}" in "30 "*) FINAL="--final" ;; esac
+            for BOT in gemini grok; do python3 -I tools/bot_turn.py "$BOT" "$BOTMODE" $FINAL || true; done
           fi
           mkdir -p bots && cp -r bots /tmp/bots-new
           # 2) The referee checks and scores. If someone else pushes meanwhile, start again from their version (never overwrite it).

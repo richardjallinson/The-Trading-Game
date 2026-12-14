@@ -45,6 +45,7 @@ RULES = """RULES (from the referee):
   Venture safeguards: the stock must trade at least C$100,000 a day (20-day average) and cost at least C$0.10; buys fill 1% above the last
   price and sells 1% below (the spread); one Venture stock can be at most 25% of your account after a buy.
 - Cash only: no margin, short selling or options. No commissions.
+- Last trade of the day is 3:45 PM ET (12:45 PM on Dec 24). This may be your last chance to trade today if it's after 3 PM.
 - Whole shares only. You can't spend more cash than you have or sell shares you don't own.
 - The referee fills your trade at its own delayed (~15 min) Yahoo Finance quote at this moment, not at a price you name.
 - Value = cash + holdings at market + dividends. Highest value at the end of the round wins; you're also compared with the TSX.
@@ -163,8 +164,11 @@ def main():
         ch = referee.close_hour(today)
         if not referee.trading_day(today):
             print("Not a TSX trading day."); return 0
-        if mode == "scan" and not ((9, 45) <= (now.hour, now.minute) and now.hour < ch):
-            print("Outside scan hours."); return 0
+        dl = referee.trade_deadline(today)
+        if mode == "scan" and not ((9, 45) <= (now.hour, now.minute) and now <= dl):
+            print("Outside trading hours (first scan 9:45, last trade time %s ET)." % dl.strftime("%-I:%M %p")); return 0
+        if mode == "scan" and "--final" in sys.argv and (dl - now).total_seconds() > 25 * 60:
+            print("The final scan only runs in the 25 minutes before the last-trade time."); return 0
         if mode == "report":
             if now.hour < ch:
                 print("Market still open; report waits for the close."); return 0

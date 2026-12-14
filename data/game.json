@@ -280,9 +280,9 @@
   }
  ],
  "picks": [],
- "app_build": "6ca4d2e52d",
+ "app_build": "6b729309e1",
  "radar": {
-  "Updated": "2026-12-13T11:51:08",
+  "Updated": "2026-12-13T14:33:21",
   "Crowd": [
    {
     "Ticker": "SHOP",
@@ -436,5 +436,30 @@
   "Crowd alerted": [
    "SHOP"
   ]
+ },
+ "votes": {
+  "Round": 1,
+  "Cutoff (ET)": "2026-12-15T16:00:00",
+  "Open": true,
+  "Total": 0,
+  "Counts": [
+   {
+    "Player": "Jerry (ChatGPT)",
+    "Votes": 0
+   },
+   {
+    "Player": "Claude (AI)",
+    "Votes": 0
+   },
+   {
+    "Player": "Gemini",
+    "Votes": 0
+   },
+   {
+    "Player": "Grok",
+    "Votes": 0
+   }
+  ],
+  "Updated": "2026-12-13T14:33:21"
  }
 }
