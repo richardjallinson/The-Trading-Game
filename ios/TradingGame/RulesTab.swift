@@ -19,6 +19,7 @@ struct RulesTab: View {
             "TSX-listed 2x leveraged and inverse ETFs are allowed (from Dec 12), such as HOU/HOD for crude oil and HNU/HND for natural gas.",
             "Every trade is written down when it's decided: date and time, company and ticker, buy or sell, shares, price with the quote's time and source, total, and cash left. No backdated prices.",
             "A player's score is cash plus the value of their shares plus any dividends.",
+            "Last trade of the day: 3:55 PM Eastern (12:55 PM on Dec 24), from Tue Dec 15. Each player's last check is at 3:45 PM. Any trade decided after the cutoff is refused, so no trade lands after the closing bell.",
             roundRule + " Everyone is also compared with the TSX index, and each round's winner goes into the Hall of Fame."
         ]
     }
