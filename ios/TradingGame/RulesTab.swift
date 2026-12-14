@@ -20,6 +20,7 @@ struct RulesTab: View {
             "Every trade is written down when it's decided: date and time, company and ticker, buy or sell, shares, price with the quote's time and source, total, and cash left. No backdated prices.",
             "A player's score is cash plus the value of their shares plus any dividends.",
             "Last trade of the day: 3:55 PM Eastern (12:55 PM on Dec 24), from Tue Dec 15. Each player's last check is at 3:45 PM. Any trade decided after the cutoff is refused, so no trade lands after the closing bell.",
+            "Stop-loss and take-profit orders (from Tue Dec 15): a player can ask the referee to sell a whole holding if it falls to, or rises to, a set price. The referee checks every hour until the last-trade time and sells at its own quote; the sale shows up as that player's trade.",
             roundRule + " Everyone is also compared with the TSX index, and each round's winner goes into the Hall of Fame."
         ]
     }
@@ -45,6 +46,9 @@ struct RulesTab: View {
         GamePage {
             HowItWorksButton()
             SectionTitle("Settings")
+            Text("Version \(appVersion) · \(Site.buildName)")
+                .font(Theme.book(.footnote, .semibold))
+                .foregroundColor(Theme.goldTrim)
             AppearanceCard()
             TextSizeCard()
             AlertsCard()
