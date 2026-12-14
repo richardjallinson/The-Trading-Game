@@ -70,6 +70,12 @@ body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 
 .tg-rwho span { display: inline-flex; align-items: center; gap: 5px; }
 .tg-new { display: inline-block; font-size: 10px; font-weight: 800; letter-spacing: .06em; color: #1A1205; background: var(--gold); border-radius: 4px; padding: 1px 5px; margin-left: 6px; vertical-align: 2px; }
 .tg-rplayer { color: var(--gold-trim); font-size: 13px; font-weight: 700; margin: 10px 0 2px; }
+.tg-dayhead { list-style: none; color: var(--cream); font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; margin: 16px 0 8px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+.tg-dayhead:first-child { margin-top: 4px; }
+.tg-dayhead.is-today { color: var(--gold); border-bottom-color: var(--gold-dark); }
+.tg-today { display: inline-block; font-size: 10px; font-weight: 800; letter-spacing: .06em; color: #1A1205; background: var(--gold); border-radius: 4px; padding: 1px 5px; margin-left: 4px; align-self: center; }
+.tg-tdate { color: var(--text); }
+.tg-tdate.is-today { color: var(--gold); font-weight: 700; }
 .tg-dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
 .tg-bigrow { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
 .tg-gain { font-size: 22px; font-weight: 700; }

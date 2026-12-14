@@ -216,16 +216,21 @@
   const trades = (D.trades || []).map((r, i) => ({r, i})).filter(({r}) => r.Player && r.Action);
   trades.sort((a, c) => { const ta = String(a.r['Decision time (ET)'] || ''), tc = String(c.r['Decision time (ET)'] || ''); return ta === tc ? c.i - a.i : (ta < tc ? 1 : -1); });
   if (!trades.length) $('tg-trades').append(el('li', 'tg-empty', 'No trades yet.'));
+  const todayET = new Intl.DateTimeFormat('sv-SE', {timeZone: 'America/Toronto', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date());
+  const dayName = (day) => { const m = day.match(/^(\d{4})-(\d{2})-(\d{2})$/); if (!m) return day || 'Undated'; return ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][new Date(Date.UTC(+m[1], +m[2] - 1, +m[3])).getUTCDay()] + ' ' + when(day, true); };
+  let lastTradeDay = null;
   trades.forEach(({r}) => {
-    const li = el('li', 'tg-trade'); const act = String(r.Action); const top = el('div', 'tg-trade-top');
+    const tday = String(r['Decision time (ET)'] || '').slice(0, 10); const isToday = tday === todayET;
+    if (tday !== lastTradeDay) { $('tg-trades').append(el('li', 'tg-dayhead' + (isToday ? ' is-today' : ''), isToday ? 'Today · ' + dayName(tday) : dayName(tday))); lastTradeDay = tday; }
+    const li = el('li', 'tg-trade' + (isToday ? ' is-today' : '')); const act = String(r.Action); const top = el('div', 'tg-trade-top');
     top.append(el('span', 'tg-badge ' + (act === 'Sell' ? 'sell' : act === 'Dividend' ? 'div' : 'buy'), act));
     if (act !== 'Dividend') top.append(el('b', null, String(r.Shares ?? '')), el('b', null, r.Ticker || ''), document.createTextNode('at'), el('b', null, money(r['Price (C$)'])), document.createTextNode('='));
     else top.append(el('b', null, r.Ticker || ''));
-    top.append(el('b', null, money(r['Total (C$)']))); li.append(top);
+    top.append(el('b', null, money(r['Total (C$)']))); if (isToday) top.append(el('span', 'tg-today', 'TODAY')); li.append(top);
     const meta = el('div', 'tg-meta'); const who = el('span'); const d = dotFor(r.Player); d.style.display = 'inline-block'; d.style.marginRight = '6px';
     who.append(d, el('span', null, r.Player));
     const dt = String(r['Decision time (ET)'] || '');
-    meta.append(who, el('span', null, r['Company or ETF'] || ''), el('span', null, when(dt) + (dt.includes('T') ? ' ET' : '')), el('span', null, 'cash left ' + money(r['Cash left (C$)'])));
+    meta.append(who, el('span', null, r['Company or ETF'] || ''), el('span', 'tg-tdate' + (isToday ? ' is-today' : ''), when(dt) + (dt.includes('T') ? ' ET' : '')), el('span', null, 'cash left ' + money(r['Cash left (C$)'])));
     li.append(meta);
     if (r.Notes) { const w = el('div', 'tg-why'); w.append(el('b', null, 'Why: '), document.createTextNode(r.Notes)); li.append(w); }
     if (r['Quote time and source']) li.append(el('div', 'tg-src', 'Quote: ' + r['Quote time and source']));
@@ -233,6 +238,7 @@
   });
 
   // A player with no trades still gets a line, so everyone shows up in every tab.
+  if (rows.some((p) => !trades.some(({r}) => r.Player === p.Player))) $('tg-trades').append(el('li', 'tg-dayhead', 'No trades yet'));
   rows.filter((p) => !trades.some(({r}) => r.Player === p.Player)).forEach((p) => {
     const li = el('li', 'tg-trade'); const who = el('div', 'tg-meta'); const sp = el('span'); const d = dotFor(p.Player); d.style.display = 'inline-block'; d.style.marginRight = '6px';
     sp.append(d, el('span', null, p.Player)); who.append(sp); li.append(who);
