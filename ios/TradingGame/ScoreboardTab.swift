@@ -5,6 +5,8 @@ import CloudKit
 /// Standings, the TSX benchmark and the race chart.
 struct ScoreboardTab: View {
     @EnvironmentObject var store: DataStore
+    /// The player whose own page is open (tap a card).
+    @State private var openPlayer: Standing?
 
     var body: some View {
         GamePage {
@@ -16,7 +18,11 @@ struct ScoreboardTab: View {
                     .card()
             }
             ForEach(Array(store.game.standings.enumerated()), id: \.element.id) { i, s in
-                PlayerCard(standing: s, isLeader: isLeader(i), quote: store.game.latestQuote(s.player))
+                PlayerCard(standing: s, isLeader: isLeader(i), quote: store.game.latestQuote(s.player), tappable: true)
+                    .contentShape(Rectangle())
+                    .onTapGesture { openPlayer = s }
+                    .accessibilityAddTraits(.isButton)
+                    .accessibilityHint("Opens " + s.player + "'s own page")
             }
             if let b = store.game.benchmark {
                 BenchmarkCard(benchmark: b)
@@ -28,6 +34,10 @@ struct ScoreboardTab: View {
             RaceCard(points: store.game.race, players: store.game.standings.map(\.player), baseDate: store.game.round.baseDate)
             PicksCard(players: store.game.standings.map(\.player), picks: store.game.latestPicks, round: store.game.round, tally: store.game.votes)
             TrustFooter()
+        }
+        .sheet(item: $openPlayer) { s in
+            PlayerPage(standing: s)
+                .environmentObject(store)
         }
     }
 
@@ -83,6 +93,8 @@ struct PlayerCard: View {
     let standing: Standing
     let isLeader: Bool
     var quote: Quote? = nil
+    /// On the Scoreboard a card opens the player's own page, shown by a small chevron.
+    var tappable = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 3) {
@@ -95,6 +107,11 @@ struct PlayerCard: View {
                 Text("#\(standing.rank)")
                     .font(Theme.serif(16))
                     .foregroundColor(Theme.goldTrim)
+                if tappable {
+                    Image(systemName: "chevron.right")
+                        .font(.caption.weight(.semibold))
+                        .foregroundColor(Theme.goldTrim)
+                }
             }
             HStack(alignment: .firstTextBaseline) {
                 Text(Fmt.money(standing.totalValue))
@@ -668,6 +685,338 @@ struct PlayerAvatar: View {
                 .accessibilityLabel(name + " picture")
         } else {
             PlayerDot(name: name)
+        }
+    }
+}
+
+
+// MARK: - A player's own page
+
+/// Tap a Scoreboard card: that player's balance, then their Holdings, Trades, Radar and Lessons.
+struct PlayerPage: View {
+    let standing: Standing
+    @EnvironmentObject var store: DataStore
+    @Environment(\.dismiss) private var dismiss
+    @State private var section = "holdings"
+    @State private var showCompare = false
+
+    private var name: String { standing.player }
+    private var game: GameData { store.game }
+
+    /// The latest numbers for this player (the page stays open across refreshes).
+    private var current: Standing { game.standings.first { $0.player == name } ?? standing }
+
+    var body: some View {
+        NavigationView {
+            ZStack {
+                ScreenBackground()
+                ScrollView {
+                    VStack(alignment: .leading, spacing: 14) {
+                        PlayerCard(standing: current, isLeader: current.rank == 1, quote: game.latestQuote(name))
+                        Button { showCompare = true } label: {
+                            Label("Head-to-head: compare with another bot", systemImage: "arrow.left.arrow.right")
+                                .font(Theme.book(.subheadline, .semibold))
+                                .foregroundColor(Theme.ink)
+                                .padding(.vertical, 9)
+                                .frame(maxWidth: .infinity)
+                                .background(Capsule().fill(Theme.goldTrim))
+                        }
+                        .buttonStyle(.plain)
+                        RaceCard(points: game.race.filter { $0.series == name || $0.isBenchmark },
+                                 players: [name], baseDate: game.round.baseDate)
+                        ReportCard(player: name, game: game)
+                        Picker("Show", selection: $section) {
+                            Text("Holdings").tag("holdings")
+                            Text("Trades").tag("trades")
+                            Text("Radar").tag("radar")
+                            Text("Lessons").tag("lessons")
+                        }
+                        .pickerStyle(.segmented)
+                        switch section {
+                        case "trades": trades
+                        case "radar": radar
+                        case "lessons": lessons
+                        default: holdings
+                        }
+                    }
+                    .padding(16)
+                    .readable()
+                }
+                .refreshable { await store.refresh() }
+            }
+            .navigationTitle(name)
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("Done") { dismiss() }
+                }
+            }
+        }
+        .navigationViewStyle(.stack)
+        .preferredColorScheme(Theme.colorScheme)
+        .sheet(isPresented: $showCompare) {
+            HeadToHead(first: name).environmentObject(store)
+        }
+    }
+
+    private var holdings: some View {
+        HoldingsCard(player: name, positions: game.positions.filter { $0.player == name },
+                     cash: current.cash, note: current.note)
+    }
+
+    @ViewBuilder
+    private var trades: some View {
+        let mine = game.tradesNewestFirst.filter { $0.player == name }
+        if mine.isEmpty {
+            Text("No trades yet.").foregroundColor(Theme.muted).card()
+        } else {
+            let days = mine.reduce(into: [String]()) { list, t in
+                if !list.contains(TradesTab.day(t)) { list.append(TradesTab.day(t)) }
+            }
+            ForEach(days, id: \.self) { day in
+                let rows = mine.filter { TradesTab.day($0) == day }
+                DayHeader(day: day, count: rows.count)
+                ForEach(rows) { TradeRow(trade: $0) }
+            }
+        }
+    }
+
+    @ViewBuilder
+    private var radar: some View {
+        let watch = game.radar.watching.filter { $0.player == name }
+        RadarCard(title: "On the radar", icon: "binoculars", note: "Stocks " + short + " is watching but hasn't bought.") {
+            if watch.isEmpty {
+                RadarEmpty(text: "No watch list yet. Each bot shares up to five stocks it's eyeing, with a one-line reason.")
+            } else {
+                ForEach(watch) { w in
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(w.ticker + (w.name.isEmpty ? "" : " · " + w.name))
+                            .font(Theme.book(.subheadline, .semibold))
+                            .foregroundColor(Theme.cream)
+                        if !w.reason.isEmpty {
+                            Text(w.reason)
+                                .font(Theme.book(.footnote))
+                                .foregroundColor(Theme.text)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                    }
+                }
+            }
+        }
+        let shared = game.radar.crowd.filter { $0.holders.contains(name) }
+        if !shared.isEmpty {
+            RadarCard(title: "Shared with rivals", icon: "person.3", note: "Stocks " + short + " owns that other bots own too.") {
+                ForEach(shared) { c in
+                    HStack(spacing: 6) {
+                        Text(c.ticker).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
+                        if c.isNew { Tag(text: "NEW", color: Theme.gold) }
+                        Spacer()
+                        ForEach(c.holders.filter { $0 != name }, id: \.self) { PlayerAvatar(name: $0, size: 22) }
+                    }
+                }
+            }
+        }
+        let calls = game.radar.calls.filter { $0.player == name }
+        if !calls.isEmpty {
+            RadarCard(title: "Best calls", icon: "star", note: short + "'s best trades so far.") {
+                ForEach(calls) { c in
+                    VStack(alignment: .leading, spacing: 2) {
+                        HStack {
+                            Text(c.ticker).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
+                            Spacer()
+                            if let pct = c.gainPct {
+                                Text(Fmt.pct(pct)).bold().foregroundColor(PlayerStyle.tone(pct))
+                            }
+                        }
+                        .font(Theme.book(.subheadline))
+                        if !c.why.isEmpty {
+                            Text(c.why).font(Theme.book(.footnote)).foregroundColor(Theme.text)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    private var lessons: some View {
+        LessonsCard(player: name, lessons: game.lessons.filter { $0.player == name }
+            .sorted { a, b in a.time == b.time ? a.id < b.id : a.time > b.time })
+    }
+
+    private var short: String {
+        name.replacingOccurrences(of: #"\s*\(.*\)\s*$"#, with: "", options: .regularExpression)
+    }
+}
+
+
+/// Win rate, best and worst trade, and biggest holding for one player.
+struct PlayerReport {
+    let buys: Int
+    let winners: Int
+    let best: RoundStats.TradeResult?
+    let worst: RoundStats.TradeResult?
+    let biggest: Position?
+    let tickers: Set<String>
+
+    var winRate: Double? { buys > 0 ? Double(winners) / Double(buys) : nil }
+
+    init(player: String, game: GameData) {
+        let mine = RoundStats(game).allBuys.filter { $0.trade.player == player }
+        buys = mine.count
+        winners = mine.filter { $0.gain > 0.004 }.count
+        best = mine.max { $0.pct < $1.pct }
+        worst = mine.min { $0.pct < $1.pct }
+        let held = game.positions.filter { $0.player == player && ($0.shares ?? 0) > 0 }
+        biggest = held.max { ($0.value ?? 0) < ($1.value ?? 0) }
+        tickers = Set(held.map(\.ticker))
+    }
+
+    static func tradeLine(_ r: RoundStats.TradeResult?) -> String {
+        guard let r else { return "—" }
+        return r.trade.ticker + " " + Fmt.pct(r.pct) + " (" + (r.gain >= 0 ? "+" : "") + Fmt.money(r.gain) + ")"
+    }
+}
+
+struct ReportCard: View {
+    let player: String
+    let game: GameData
+
+    var body: some View {
+        let r = PlayerReport(player: player, game: game)
+        VStack(alignment: .leading, spacing: 8) {
+            Text("Report card")
+                .font(Theme.serif(18))
+                .foregroundColor(Theme.gold)
+            row("Win rate", r.winRate.map { String(format: "%.0f%%", $0 * 100) + " (\(r.winners) of \(r.buys) buys in profit)" } ?? "No trades yet",
+                tone: r.winRate.map { $0 - 0.5 })
+            row("Best trade", PlayerReport.tradeLine(r.best), tone: r.best?.gain)
+            row("Worst trade", PlayerReport.tradeLine(r.worst), tone: r.worst?.gain)
+            row("Biggest holding", r.biggest.map { $0.ticker + " · " + Fmt.money($0.value) } ?? "All cash", tone: nil)
+        }
+        .card()
+    }
+
+    private func row(_ label: String, _ value: String, tone: Double?) -> some View {
+        HStack(alignment: .firstTextBaseline) {
+            Text(label).foregroundColor(Theme.muted)
+            Spacer(minLength: 8)
+            Text(value).bold()
+                .foregroundColor(tone.map { PlayerStyle.tone($0) } ?? Theme.text)
+                .multilineTextAlignment(.trailing)
+        }
+        .font(Theme.book(.subheadline))
+    }
+}
+
+/// Any two bots side by side.
+struct HeadToHead: View {
+    @EnvironmentObject var store: DataStore
+    @Environment(\.dismiss) private var dismiss
+    @State private var left: String
+    @State private var right: String = ""
+
+    init(first: String) {
+        _left = State(initialValue: first)
+    }
+
+    private var game: GameData { store.game }
+    private var names: [String] { game.standings.map(\.player) }
+
+    var body: some View {
+        NavigationView {
+            ZStack {
+                ScreenBackground()
+                ScrollView {
+                    VStack(alignment: .leading, spacing: 14) {
+                        HStack(spacing: 10) {
+                            picker($left)
+                            Text("vs").font(Theme.serif(18)).foregroundColor(Theme.gold)
+                            picker($right)
+                        }
+                        table
+                        RaceCard(points: game.race.filter { $0.series == left || $0.series == right || $0.isBenchmark },
+                                 players: [left, right], baseDate: game.round.baseDate)
+                    }
+                    .padding(16)
+                    .readable()
+                }
+            }
+            .navigationTitle("Head-to-head")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } }
+            }
+        }
+        .navigationViewStyle(.stack)
+        .preferredColorScheme(Theme.colorScheme)
+        .onAppear {
+            if right.isEmpty || right == left {
+                right = names.first { $0 != left } ?? left
+            }
+        }
+    }
+
+    private func picker(_ value: Binding<String>) -> some View {
+        Menu {
+            ForEach(names, id: \.self) { n in
+                Button(n) { value.wrappedValue = n }
+            }
+        } label: {
+            HStack(spacing: 6) {
+                PlayerAvatar(name: value.wrappedValue, size: 28)
+                Text(value.wrappedValue.shortPlayerName)
+                    .font(Theme.book(.subheadline, .semibold))
+                    .foregroundColor(PlayerStyle.color(value.wrappedValue))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
+                Image(systemName: "chevron.down").font(.caption2).foregroundColor(Theme.goldTrim)
+            }
+            .padding(8)
+            .frame(maxWidth: .infinity)
+            .background(RoundedRectangle(cornerRadius: 10).fill(Theme.inset))
+        }
+    }
+
+    private func standing(_ n: String) -> Standing? { game.standings.first { $0.player == n } }
+
+    private var table: some View {
+        let a = standing(left), b = standing(right)
+        let ra = PlayerReport(player: left, game: game), rb = PlayerReport(player: right, game: game)
+        let shared = ra.tickers.intersection(rb.tickers).sorted()
+        return VStack(alignment: .leading, spacing: 10) {
+            line("Value", Fmt.money(a?.totalValue), Fmt.money(b?.totalValue), a?.totalValue, b?.totalValue)
+            line("Return", Fmt.pct(a?.returnPct), Fmt.pct(b?.returnPct), a?.returnPct, b?.returnPct)
+            line("vs TSX", Fmt.points(a?.vsTSX), Fmt.points(b?.vsTSX), a?.vsTSX, b?.vsTSX)
+            line("Rank", a.map { "#\($0.rank)" } ?? "—", b.map { "#\($0.rank)" } ?? "—",
+                 a.map { -Double($0.rank) }, b.map { -Double($0.rank) })
+            line("Win rate", ra.winRate.map { String(format: "%.0f%%", $0 * 100) } ?? "—",
+                 rb.winRate.map { String(format: "%.0f%%", $0 * 100) } ?? "—", ra.winRate, rb.winRate)
+            line("Best trade", PlayerReport.tradeLine(ra.best), PlayerReport.tradeLine(rb.best), ra.best?.pct, rb.best?.pct)
+            line("Cash", Fmt.money(a?.cash), Fmt.money(b?.cash), nil, nil)
+            VStack(alignment: .leading, spacing: 3) {
+                Text("Stocks they both own").foregroundColor(Theme.muted)
+                Text(shared.isEmpty ? "None" : shared.joined(separator: ", ")).bold().foregroundColor(Theme.cream)
+            }
+            .font(Theme.book(.subheadline))
+        }
+        .card()
+    }
+
+    /// One row; the better side is shown in gold.
+    private func line(_ label: String, _ l: String, _ r: String, _ lv: Double?, _ rv: Double?) -> some View {
+        let leftWins = (lv ?? -.infinity) > (rv ?? -.infinity) && lv != nil
+        let rightWins = (rv ?? -.infinity) > (lv ?? -.infinity) && rv != nil
+        return VStack(alignment: .leading, spacing: 2) {
+            Text(label).font(Theme.book(.caption)).foregroundColor(Theme.muted)
+            HStack(alignment: .firstTextBaseline) {
+                Text(l).bold().foregroundColor(leftWins ? Theme.gold : Theme.text)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                Text(r).bold().foregroundColor(rightWins ? Theme.gold : Theme.text)
+                    .frame(maxWidth: .infinity, alignment: .trailing)
+                    .multilineTextAlignment(.trailing)
+            }
+            .font(Theme.book(.subheadline))
         }
     }
 }
