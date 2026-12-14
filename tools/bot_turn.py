@@ -167,6 +167,20 @@ def main():
         dl = referee.trade_deadline(today)
         if mode == "scan" and not ((9, 45) <= (now.hour, now.minute) and now <= dl):
             print("Outside trading hours (first scan 9:45, last trade time %s ET)." % dl.strftime("%-I:%M %p")); return 0
+        logp = os.path.join(REPO, "bots", bot, "log.jsonl")
+        if mode == "scan" and os.path.exists(logp):
+            last = None
+            for line in open(logp, encoding="utf-8"):
+                try:
+                    e = json.loads(line)
+                except ValueError:
+                    continue
+                if e.get("mode") == "scan":
+                    last = e.get("time")
+            if last:
+                lt = datetime.strptime(last, "%Y-%m-%d %H:%M").replace(tzinfo=ET)
+                if (now - lt).total_seconds() < 35 * 60:
+                    print(f"{cfg['player']} already took a scan turn at {lt:%-I:%M %p}; one per hour."); return 0
         if mode == "scan" and "--final" in sys.argv and (dl - now).total_seconds() > 25 * 60:
             print("The final scan only runs in the 25 minutes before the last-trade time."); return 0
         if mode == "report":
