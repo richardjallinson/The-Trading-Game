@@ -103,8 +103,10 @@ def close_hour(d):
 
 
 def trade_deadline(d):
-    """Last trade time of the day: 15 minutes before the closing bell (3:45 PM ET; 12:45 PM on early-close days)."""
-    return datetime(d.year, d.month, d.day, close_hour(d) - 1, 45, 59, tzinfo=ET)
+    """Last trade time of the day: 3:55 PM ET (12:55 PM on early-close days) from Tue Dec 15, 2026;
+    3:45 PM before that (the person's rule change of Dec 14)."""
+    minute = 45 if d < date(2026, 12, 15) else 55
+    return datetime(d.year, d.month, d.day, close_hour(d) - 1, minute, 59, tzinfo=ET)
 
 
 # ---------------------------------------------------------------- quotes
