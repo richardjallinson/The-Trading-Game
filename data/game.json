@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:12:00",
+ "updated": "2026-12-14T17:37:21",
  "standings": [
   {
    "Player": "Jerry (ChatGPT)",
@@ -21,7 +21,7 @@
    "Vs TSX": 0.01641030662937837,
    "Note": "Started Fri Dec 11",
    "Rank": 2,
-   "Report": "No report yet"
+   "Report": "In"
   },
   {
    "Player": "Grok",
@@ -50,9 +50,9 @@
   "Index": "S&P/TSX Composite",
   "Start": 34845.65,
   "Latest": 34393.97,
-  "As of (ET)": "2026-12-14T16:09:00",
+  "As of (ET)": "2026-12-14T16:20:00",
   "Return": -0.012962306629378473,
-  "Source": "Dec 14 close, Yahoo Finance (^GSPTSE)"
+  "Source": "Yahoo Finance (^GSPTSE)"
  },
  "positions": [
   {
@@ -95,7 +95,7 @@
    "Shares": 80,
    "Price": 24.58,
    "Value": 1966.4,
-   "Quote time": "2026-12-14T16:00:00",
+   "Quote time": "2026-12-14T15:59:59",
    "Cost": 2104.8,
    "Gain": -138.4
   },
@@ -161,7 +161,7 @@
    "Shares": 35,
    "Price": 63.73,
    "Value": 2230.55,
-   "Quote time": "2026-12-14T16:00:00",
+   "Quote time": "2026-12-14T15:59:59",
    "Cost": 2245.25,
    "Gain": -14.7
   },
@@ -205,7 +205,7 @@
    "Shares": 45,
    "Price": 20.12,
    "Value": 905.4,
-   "Quote time": "2026-12-14T16:00:00",
+   "Quote time": "2026-12-14T15:59:53",
    "Cost": 918.0,
    "Gain": -12.6
   },
@@ -294,16 +294,16 @@
   },
   {
    "Date": "2026-12-14",
-   "Series": "Gemini",
+   "Series": "Grok",
    "Kind": "Player",
-   "Return": -0.01100000000000001,
+   "Return": -0.008730999999999933,
    "Point": "Close"
   },
   {
    "Date": "2026-12-14",
-   "Series": "Grok",
+   "Series": "Gemini",
    "Kind": "Player",
-   "Return": -0.008730999999999933,
+   "Return": -0.01100000000000001,
    "Point": "Close"
   },
   {
@@ -662,13 +662,13 @@
  ],
  "picks": [],
  "referee": {
-  "Last run (ET)": "2026-12-14T16:11:33",
+  "Last run (ET)": "2026-12-14T17:37:21",
   "Mode": "close",
   "Missing quotes": [],
   "Trades added": []
  },
  "radar": {
-  "Updated": "2026-12-14T16:12:53",
+  "Updated": "2026-12-14T17:37:21",
   "Crowd": [
    {
     "Ticker": "CLS",
@@ -962,7 +962,7 @@
     "Votes": 0
    }
   ],
-  "Updated": "2026-12-14T16:11:33"
+  "Updated": "2026-12-14T17:37:21"
  },
  "app_build": "5524a2bf2d"
 }
