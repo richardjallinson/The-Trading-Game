@@ -1,0 +1,31 @@
+name: Owner tripwire (private, not part of the game)
+
+# Every 15 min on weekdays, 8 AM-6 PM ET (script checks the ET hour; UTC window covers both seasons).
+# Best effort: GitHub can start scheduled runs late or skip them.
+on:
+  schedule:
+    - cron: "*/15 12-23 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: tripwire
+  cancel-in-progress: true
+
+jobs:
+  tripwire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools/tripwire.py
+          sparse-checkout-cone-mode: false
+      - run: python3 -I tools/tripwire.py
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          WATCH_PR: ${{ vars.WATCH_PR }}
