@@ -30,6 +30,7 @@ from zoneinfo import ZoneInfo
 ET = ZoneInfo("America/Toronto")
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
+sys.path.insert(0, os.path.join(HERE, "scan"))   # sectors.py, scorecard.py (shared with every player's scan)
 GAME = os.path.join(REPO, "data", "game.json")
 LOG = os.path.join(REPO, "data", "referee-log.json")
 UA = {"User-Agent": "Mozilla/5.0"}
@@ -246,7 +247,8 @@ def ingest(game, log, today, accepted=None):
         row_of = next((s for s in game["standings"] if s["Player"] == player), None)
         if row_of is None:
             continue
-        for r in read_csv(tfile):
+        fills = [r for r in read_csv(FILLS) if r.get("player") == player]   # stop-loss / take-profit sales
+        for r in read_csv(tfile) + fills:
             ticker = norm_ticker(r.get("ticker"))
             action = (r.get("action") or "").strip().capitalize()
             shares = num(r.get("shares")) or 0.0
@@ -319,6 +321,126 @@ def ingest(game, log, today, accepted=None):
                 "Notes": (r.get("notes") or "").strip()})
             added.append(f"{player}: {action} {shares:g} {ticker} @ {price}")
     return added
+
+
+# ---------------------------------------------------------------- step 1a: stop-loss / take-profit orders
+# Each player may keep <their folder>/orders.csv: set_time_et,ticker,stop_loss,take_profit,note
+#   stop_loss / take_profit: a C$ price ("21.50") or a percent of the player's average cost ("8%" = 8% below
+#   the cost for a stop, 8% above it for a take-profit). The latest row for a ticker replaces earlier ones;
+#   both blank (or "cancel") cancels. An order covers the WHOLE position and is used once. It ends when it
+#   fires or when the player sells out of that stock after setting it.
+# At each scan run up to the last-trade time, the referee checks its own quote: at or below the stop, or at or
+# above the take-profit, it sells all the shares at its normal sell fill price and writes the sale to
+# data/order-fills.csv (player, order_key + the usual trade columns). ingest() then logs it like any trade.
+FILLS = os.path.join("data", "order-fills.csv")
+FILL_HEAD = ["player", "order_key", "decision_time_et", "company", "ticker", "action", "shares", "price_cad", "total_cad",
+             "cash_left_cad", "quote_time_et", "quote_source", "notes"]
+
+
+def _level(v, cost, side):
+    v = str(v or "").strip().replace("$", "").replace(",", "")
+    if not v or v.lower() in ("cancel", "none", "-"):
+        return None
+    try:
+        if v.endswith("%"):
+            pc = abs(float(v[:-1])) / 100
+            return round(cost * (1 - pc) if side == "stop" else cost * (1 + pc), 4)
+        x = float(v)
+        return x if x > 0 else None
+    except ValueError:
+        return None
+
+
+def active_orders(game):
+    """The orders now standing, one per player and stock held, with their C$ trigger levels."""
+    fired = {r.get("order_key") for r in read_csv(FILLS)}
+    out = []
+    for player, (tfile, _) in BOT_FILES.items():
+        latest = {}
+        for r in read_csv(os.path.join(os.path.dirname(tfile), "orders.csv")):
+            tk = norm_ticker(r.get("ticker")); when = parse_time(r.get("set_time_et"))
+            if tk and when and (tk not in latest or when >= latest[tk][0]):
+                latest[tk] = (when, r)
+        for tk, (when, r) in latest.items():
+            pos = next((p for p in game["positions"] if p["Player"] == player and p["Ticker"] == tk), None)
+            if not pos or pos["Shares"] <= 0:
+                continue
+            # Sold out of it after the order was set (and maybe bought again)? Then the order has ended.
+            held, ended = 0.0, False
+            for t in sorted((t for t in game["trades"] if t["Player"] == player and t["Ticker"] == tk),
+                            key=lambda t: t["Decision time (ET)"]):
+                held += t["Shares"] if t["Action"] == "Buy" else -t["Shares"]
+                if held < 1e-6 and parse_time(t["Decision time (ET)"]) >= when:
+                    ended = True
+            key = f"{player}|{tk}|{iso(when)}"
+            if ended or key in fired:
+                continue
+            cost = pos["Cost"] / pos["Shares"]
+            stop, take = _level(r.get("stop_loss"), cost, "stop"), _level(r.get("take_profit"), cost, "take")
+            if stop is None and take is None:
+                continue
+            out.append({"Player": player, "Ticker": tk, "Shares": pos["Shares"], "Average cost": round(cost, 4),
+                        "Stop loss (C$)": stop, "Take profit (C$)": take, "Set (ET)": iso(when),
+                        "Order": {"stop_loss": r.get("stop_loss", ""), "take_profit": r.get("take_profit", "")},
+                        "Note": (r.get("note") or "").strip(), "key": key})
+    return out
+
+
+def run_orders(game, now):
+    """Fire the orders whose level the referee's quote has reached. Returns a list of what fired."""
+    if now > trade_deadline(now.date()) or (now.hour, now.minute) < (9, 45):
+        return []
+    fired, rows = [], []
+    for o in active_orders(game):
+        q = quote(o["Ticker"])
+        if not q or q["time"].date() != now.date():
+            continue                                    # no quote from today's session yet
+        last = q["price"]
+        why = None
+        if o["Stop loss (C$)"] is not None and last <= o["Stop loss (C$)"]:
+            why = f"Stop-loss order hit: last {px(last)} at or below {px(o['Stop loss (C$)'])}"
+        elif o["Take profit (C$)"] is not None and last >= o["Take profit (C$)"]:
+            why = f"Take-profit order hit: last {px(last)} at or above {px(o['Take profit (C$)'])}"
+        if not why:
+            continue
+        me = next(s for s in game["standings"] if s["Player"] == o["Player"])
+        price = fill_price(q, o["Ticker"], "Sell"); total = r2(price * o["Shares"])
+        rows.append([o["Player"], o["key"], now.strftime("%Y-%m-%d %H:%M:%S"), q.get("name") or o["Ticker"], o["Ticker"],
+                     "Sell", f"{o['Shares']:g}", f"{price:g}", f"{total:.2f}", f"{me['Cash'] + total:.2f}",
+                     q["time"].strftime("%Y-%m-%d %H:%M"), q["source"], f"{why} (order set {o['Set (ET)'][:16].replace('T', ' ')} ET, filled by the referee)"])
+        fired.append(f"{o['Player']}: {why} -> sell {o['Shares']:g} {o['Ticker']} @ {price}")
+    if rows:
+        p = os.path.join(REPO, FILLS)
+        new = not os.path.exists(p)
+        with open(p, "a", newline="", encoding="utf-8") as f:
+            w = csv.writer(f)
+            if new:
+                w.writerow(FILL_HEAD)
+            w.writerows(rows)
+    return fired
+
+
+def write_tools(game, now, sector_rows):
+    """data/bot-tools.json: the sector table, every player's scorecard and standing orders, and order fills,
+    so players who don't run on GitHub (Jerry, Claude) read exactly what Gemini and Grok get."""
+    import scorecard
+    old = {}
+    p = os.path.join(REPO, "data", "bot-tools.json")
+    if os.path.exists(p):
+        try:
+            old = json.load(open(p, encoding="utf-8"))
+        except ValueError:
+            old = {}
+    out = {"Updated (ET)": iso(now),
+           "Sectors": sector_rows or old.get("Sectors", []),
+           "Scorecards": {pl: scorecard.card(game, pl) for pl in BOT_FILES},
+           "Orders": [{k: v for k, v in o.items() if k != "key"} for o in active_orders(game)],
+           "Order fills": read_csv(FILLS)[-20:],
+           "Help": "Sectors = TSX sector strength (tools/scan/sectors.py). Scorecards = each player's own trade record "
+                   "(tools/scan/scorecard.py). Orders = standing stop-loss/take-profit orders from <folder>/orders.csv; "
+                   "fills are logged by the referee as trades (data/order-fills.csv) - don't log them yourself."}
+    with open(p, "w", encoding="utf-8") as f:
+        json.dump(out, f, indent=1, ensure_ascii=False); f.write("\n")
 
 
 # ---------------------------------------------------------------- step 1b: API bots' 4 PM quote and lesson
@@ -557,6 +679,9 @@ def main():
                 json.dump(game, f, indent=1, ensure_ascii=False); f.write("\n")
         print(json.dumps(game["radar"], indent=1)[:600]); return 0
     added = ingest(game, log, today)
+    fired = run_orders(game, now) if mode == "scan" and not dry else []
+    if fired:
+        added += ingest(game, log, today)
     merge_reports(game)
     missing = reprice(game, mode, today)
     report_status(game, mode, today)
@@ -565,8 +690,19 @@ def main():
     game["updated"] = iso(now)
     game["referee"] = {"Last run (ET)": iso(now), "Mode": mode,
                        "Missing quotes": missing, "Trades added": added}
+    if fired:
+        game["referee"]["Orders fired"] = fired
+    if not dry:
+        try:
+            import sectors
+            srows = sectors.table()
+        except Exception as e:
+            print(f"Sector table failed: {e}"); srows = []
+        write_tools(game, now, srows)
 
     print(f"Mode {mode}, {iso(now)} ET. Trades added: {added or 'none'}. Missing quotes: {missing or 'none'}.")
+    for x in fired:
+        print(f"  ORDER FIRED {x}")
     for x in log["rejected"][nrej:]:
         print(f"  REJECTED {x['player']} {x['row'].get('action')} {x['row'].get('shares')} {x['row'].get('ticker')}: {x['reason']}")
     for s in game["standings"]:

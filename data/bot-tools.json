@@ -1,0 +1,315 @@
+{
+ "Updated (ET)": "2026-12-14T17:37:21",
+ "Sectors": [
+  {
+   "Sector": "Tech",
+   "ETF": "XIT",
+   "Today %": 0.4,
+   "Week %": 3.65,
+   "Month %": -3.51,
+   "Vs TSX (week)": 6.21,
+   "Quote (ET)": "2026-12-14 15:59"
+  },
+  {
+   "Sector": "Utilities",
+   "ETF": "XUT",
+   "Today %": 0.85,
+   "Week %": 0.63,
+   "Month %": 7.45,
+   "Vs TSX (week)": 3.19,
+   "Quote (ET)": "2026-12-14 15:59"
+  },
+  {
+   "Sector": "Real estate",
+   "ETF": "XRE",
+   "Today %": 1.26,
+   "Week %": -0.06,
+   "Month %": 1.77,
+   "Vs TSX (week)": 2.5,
+   "Quote (ET)": "2026-12-14 15:59"
+  },
+  {
+   "Sector": "Consumer staples",
+   "ETF": "XST",
+   "Today %": 0.4,
+   "Week %": -0.2,
+   "Month %": -0.42,
+   "Vs TSX (week)": 2.36,
+   "Quote (ET)": "2026-12-14 15:59"
+  },
+  {
+   "Sector": "Industrials",
+   "ETF": "ZIN",
+   "Today %": -0.89,
+   "Week %": -1.53,
+   "Month %": -0.48,
+   "Vs TSX (week)": 1.03,
+   "Quote (ET)": "2026-12-14 15:49"
+  },
+  {
+   "Sector": "Health care",
+   "ETF": "XHC",
+   "Today %": -0.54,
+   "Week %": -3.52,
+   "Month %": -3.86,
+   "Vs TSX (week)": -0.96,
+   "Quote (ET)": "2026-12-14 15:59"
+  },
+  {
+   "Sector": "Financials",
+   "ETF": "XFN",
+   "Today %": -1.69,
+   "Week %": -4.25,
+   "Month %": -8.75,
+   "Vs TSX (week)": -1.69,
+   "Quote (ET)": "2026-12-14 15:59"
+  },
+  {
+   "Sector": "Energy",
+   "ETF": "XEG",
+   "Today %": 0.49,
+   "Week %": -4.33,
+   "Month %": -5.6,
+   "Vs TSX (week)": -1.77,
+   "Quote (ET)": "2026-12-14 15:59"
+  },
+  {
+   "Sector": "Banks",
+   "ETF": "ZEB",
+   "Today %": -1.85,
+   "Week %": -4.84,
+   "Month %": -10.78,
+   "Vs TSX (week)": -2.28,
+   "Quote (ET)": "2026-12-14 15:59"
+  },
+  {
+   "Sector": "Materials",
+   "ETF": "XMA",
+   "Today %": -3.12,
+   "Week %": -6.08,
+   "Month %": -3.07,
+   "Vs TSX (week)": -3.52,
+   "Quote (ET)": "2026-12-14 15:59"
+  },
+  {
+   "Sector": "Gold miners",
+   "ETF": "XGD",
+   "Today %": -3.31,
+   "Week %": -6.09,
+   "Month %": -2.32,
+   "Vs TSX (week)": -3.53,
+   "Quote (ET)": "2026-12-14 15:59"
+  },
+  {
+   "Sector": "TSX index",
+   "ETF": "^GSPTSE",
+   "Today %": -0.92,
+   "Week %": -2.56,
+   "Month %": -3.72,
+   "Vs TSX (week)": 0.0,
+   "Quote (ET)": "2026-12-14 16:20"
+  }
+ ],
+ "Scorecards": {
+  "Jerry (ChatGPT)": {
+   "Player": "Jerry (ChatGPT)",
+   "Closed trades": 0,
+   "Wins": 0,
+   "Losses": 0,
+   "Win rate": null,
+   "Average win %": null,
+   "Average loss %": null,
+   "Realized gain (C$)": 0,
+   "By kind": [],
+   "Open": [
+    {
+     "Ticker": "RY",
+     "Kind": "Other",
+     "Gain %": -1.37
+    },
+    {
+     "Ticker": "SHOP",
+     "Kind": "Momentum",
+     "Gain %": 6.32
+    }
+   ],
+   "Last closed": []
+  },
+  "Gemini": {
+   "Player": "Gemini",
+   "Closed trades": 1,
+   "Wins": 0,
+   "Losses": 1,
+   "Win rate": 0.0,
+   "Average win %": null,
+   "Average loss %": -1.98,
+   "Realized gain (C$)": -23.72,
+   "By kind": [
+    {
+     "Kind": "Dip/turnaround",
+     "Closed": 1,
+     "Win rate": 0.0,
+     "Average %": -1.98
+    }
+   ],
+   "Open": [
+    {
+     "Ticker": "SHOP",
+     "Kind": "Dip/turnaround",
+     "Gain %": -2.14
+    },
+    {
+     "Ticker": "CLS",
+     "Kind": "Dip/turnaround",
+     "Gain %": -3.05
+    },
+    {
+     "Ticker": "DOL",
+     "Kind": "News/catalyst",
+     "Gain %": 0.37
+    },
+    {
+     "Ticker": "ATD",
+     "Kind": "Momentum",
+     "Gain %": -0.69
+    },
+    {
+     "Ticker": "HND",
+     "Kind": "Commodity",
+     "Gain %": -1.37
+    },
+    {
+     "Ticker": "CCL.B",
+     "Kind": "Dividend",
+     "Gain %": -0.07
+    }
+   ],
+   "Last closed": [
+    {
+     "Ticker": "CLS",
+     "Kind": "Dip/turnaround",
+     "Shares": 4.0,
+     "Gain (C$)": -23.72,
+     "Gain %": -1.98,
+     "Sold (ET)": "2026-12-14T15:32:00",
+     "How": "own sale"
+    }
+   ]
+  },
+  "Grok": {
+   "Player": "Grok",
+   "Closed trades": 1,
+   "Wins": 0,
+   "Losses": 1,
+   "Win rate": 0.0,
+   "Average win %": null,
+   "Average loss %": -0.72,
+   "Realized gain (C$)": -8.68,
+   "By kind": [
+    {
+     "Kind": "Dip/turnaround",
+     "Closed": 1,
+     "Win rate": 0.0,
+     "Average %": -0.72
+    }
+   ],
+   "Open": [
+    {
+     "Ticker": "SHOP",
+     "Kind": "Other",
+     "Gain %": -2.14
+    },
+    {
+     "Ticker": "CLS",
+     "Kind": "Dip/turnaround",
+     "Gain %": -3.07
+    },
+    {
+     "Ticker": "CNQ",
+     "Kind": "Commodity",
+     "Gain %": -0.65
+    }
+   ],
+   "Last closed": [
+    {
+     "Ticker": "CLS",
+     "Kind": "Dip/turnaround",
+     "Shares": 4.0,
+     "Gain (C$)": -8.68,
+     "Gain %": -0.72,
+     "Sold (ET)": "2026-12-14T11:51:00",
+     "How": "own sale"
+    }
+   ]
+  },
+  "Claude (AI)": {
+   "Player": "Claude (AI)",
+   "Closed trades": 2,
+   "Wins": 1,
+   "Losses": 1,
+   "Win rate": 0.5,
+   "Average win %": 6.95,
+   "Average loss %": -5.89,
+   "Realized gain (C$)": 15.86,
+   "By kind": [
+    {
+     "Kind": "Dip/turnaround",
+     "Closed": 1,
+     "Win rate": 0.0,
+     "Average %": -5.89
+    },
+    {
+     "Kind": "Momentum",
+     "Closed": 1,
+     "Win rate": 1.0,
+     "Average %": 6.95
+    }
+   ],
+   "Open": [
+    {
+     "Ticker": "SHOP",
+     "Kind": "Momentum",
+     "Gain %": 5.6
+    },
+    {
+     "Ticker": "CVE",
+     "Kind": "Commodity",
+     "Gain %": -0.59
+    },
+    {
+     "Ticker": "AC",
+     "Kind": "Dip/turnaround",
+     "Gain %": -6.58
+    },
+    {
+     "Ticker": "DOL",
+     "Kind": "Momentum",
+     "Gain %": -0.12
+    }
+   ],
+   "Last closed": [
+    {
+     "Ticker": "SHOP",
+     "Kind": "Momentum",
+     "Shares": 4.0,
+     "Gain (C$)": 62.36,
+     "Gain %": 6.95,
+     "Sold (ET)": "2026-12-14T09:48:00",
+     "How": "own sale"
+    },
+    {
+     "Ticker": "AC",
+     "Kind": "Dip/turnaround",
+     "Shares": 30.0,
+     "Gain (C$)": -46.5,
+     "Gain %": -5.89,
+     "Sold (ET)": "2026-12-14T11:47:00",
+     "How": "own sale"
+    }
+   ]
+  }
+ },
+ "Orders": [],
+ "Order fills": [],
+ "Help": "Sectors = TSX sector strength (tools/scan/sectors.py). Scorecards = each player's own trade record (tools/scan/scorecard.py). Orders = standing stop-loss/take-profit orders from <folder>/orders.csv; fills are logged by the referee as trades (data/order-fills.csv) - don't log them yourself."
+}

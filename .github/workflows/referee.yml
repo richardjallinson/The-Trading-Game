@@ -10,11 +10,12 @@ on:
     - cron: "10 18,21 * * 1-5"   # close runs: 1:10 PM ET (early close) and 4:10 PM ET in winter
     - cron: "10 20 * * 1-5"      # 4:10 PM ET in summer
     - cron: "10 23 * * 1-5"      # 6:10 PM ET: catches late 4 PM reports
+    - cron: "0 13,14 * * 1-5"     # 9:00 AM ET morning brief (13 UTC in summer, 14 in winter; bot_turn keeps only 8:30-9:45)
     - cron: "45 17,19,20 * * 1-5" # final API-bot scan ~3:45 PM ET (12:45 PM Dec 24), before the 3:55 last-trade time
   workflow_dispatch:
     inputs:
       mode:
-        description: "scan or close"
+        description: "scan, close, brief, radar or probe"
         default: scan
       dry:
         description: "Dry run (print only, change nothing)"
@@ -56,7 +57,7 @@ jobs:
           GROK_MODEL: ${{ vars.GROK_MODEL }}
         run: |
           MODE="${{ github.event.inputs.mode || 'scan' }}"
-          case "${{ github.event.schedule }}" in "10 "*) MODE=close ;; esac
+          case "${{ github.event.schedule }}" in "10 "*) MODE=close ;; "0 "*) MODE=brief ;; esac
           DRY=""
           if [ "${{ github.event.inputs.dry }}" = "true" ]; then DRY="--dry"; fi
           if [ "$MODE" = "probe" ]; then python3 -I tools/votes.py --probe; exit 0; fi
@@ -67,7 +68,7 @@ jobs:
           git config user.name "Bots vs. Bay Street referee"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # 1) Bots that play through their API take their turn (skipped if their key isn't set).
-          BOTMODE=scan; [ "$MODE" = close ] && BOTMODE=report
+          BOTMODE=scan; [ "$MODE" = close ] && BOTMODE=report; [ "$MODE" = brief ] && BOTMODE=brief
           if [ -z "$DRY" ]; then
             FINAL=""; case "${{ github.event.schedule }}" in "45 "*) FINAL="--final" ;; esac
             for BOT in gemini grok; do python3 -I tools/bot_turn.py "$BOT" "$BOTMODE" $FINAL || true; done
@@ -78,6 +79,13 @@ jobs:
             git fetch -q origin main && git reset -q --hard origin/main
             rm -rf bots && cp -r /tmp/bots-new bots
             git show HEAD:data/game.json > /tmp/old.json
+            if [ "$MODE" = brief ]; then
+              # Morning brief: the bots' own news notes only; no trades, prices or scores.
+              if [ -z "$(git status --porcelain bots)" ]; then echo "No briefs."; exit 0; fi
+              git add bots && git commit -q -m "Morning briefs $(TZ=America/Toronto date '+%b %-d')"
+              if git push -q origin HEAD:main; then exit 0; fi
+              sleep $((i * 10)); continue
+            fi
             python3 -I tools/referee.py "$MODE" $DRY
             [ -n "$DRY" ] && exit 0
             python3 -I tools/build.py --json data/game.json

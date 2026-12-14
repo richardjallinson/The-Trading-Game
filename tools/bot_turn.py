@@ -3,6 +3,7 @@
 
   python3 -I tools/bot_turn.py gemini scan     an hourly scan (may trade)
   python3 -I tools/bot_turn.py grok report     the 4 PM report (quote of the day + lesson + daily row)
+  python3 -I tools/bot_turn.py gemini brief    the 9:00 AM morning brief (news only, no trades)
   add --dry to print the prompt and answer without writing files
 
 Every bot gets exactly the same market packet (tools/scan/scan.py, the shared playbook,
@@ -13,6 +14,8 @@ Yahoo quote at that moment (with its time), so no bot can use a made-up or old p
 Writes, in Jerry's file format:
   bots/<bot>/trades.csv   new trades (the referee checks them and adds them to game.json)
   bots/<bot>/daily.csv    one row per day at the report
+  bots/<bot>/orders.csv   stop-loss / take-profit orders (the referee fires them, see referee.py)
+  bots/<bot>/brief.md     today's 9:00 AM morning brief (read again at every scan that day)
   bots/<bot>/log.jsonl    each turn's raw answer, for the record
   bots/<bot>/reports.jsonl  the 4 PM quote of the day and lesson (the referee copies them into game.json)
 This script never writes data/game.json itself; only the referee does.
@@ -49,6 +52,10 @@ RULES = """RULES (from the referee):
 - Whole shares only. You can't spend more cash than you have or sell shares you don't own.
 - The referee fills your trade at its own delayed (~15 min) Yahoo Finance quote at this moment, not at a price you name.
 - Value = cash + holdings at market + dividends. Highest value at the end of the round wins; you're also compared with the TSX.
+- Stop-loss / take-profit orders: you may set, for any stock you hold, "sell all if it falls to X" and/or
+  "sell all if it rises to Y" (a C$ price, or a percent of your average cost such as "8%"). The referee checks
+  them with its own quote at each hourly check until the last-trade time and sells the whole position at its normal
+  sell price if a level is reached. An order is used once; setting a new one for a stock replaces the old one.
 - Doing nothing is a valid choice. Trade only when you have a reason."""
 
 ASK_SCAN = """It is the {when} scan. Decide whether to trade now.
@@ -57,6 +64,9 @@ Answer with ONLY one JSON object, no other text:
   "reason": "one plain-English sentence a non-trader understands"}}],
  "watch": [{{"ticker": "symbol (.V for Venture)", "name": "company", "reason": "one plain sentence: why you're watching it and what would make you buy"}}],
  "summary": "one or two plain sentences on what you saw and why you did or didn't trade"}}
+Optional "orders": [{{"ticker": "a stock you hold or are buying now", "stop_loss": "a C$ price like 21.50, or a percent below your average cost like 8%, or empty",
+  "take_profit": "a C$ price, or a percent above your average cost like 12%, or empty", "note": "short reason"}}] replaces your standing
+  order for that stock (both empty cancels it). Leave "orders" out to keep your standing orders as they are.
 Use "trades": [] to hold. "watch" = up to 5 stocks you're watching but not buying yet (your own list; other players don't see it in their prompts)."""
 
 ASK_REPORT = """It is the 4 PM daily report. No trading now.
@@ -66,6 +76,48 @@ Answer with ONLY one JSON object, no other text:
  "evidence": "what happened today that taught you this",
  "action": "what you'll do differently tomorrow",
  "summary": "one or two plain sentences on your day"}}"""
+
+
+BRIEF_CHECKLIST = """It is 9:00 AM ET, before the TSX opens. Write YOUR OWN morning brief for today. News only: you can't trade now;
+you'll read this brief at every scan today, starting 9:45. Cover, in this order, only what matters today:
+1. Economic releases: today's 8:30 AM US/Canada numbers, any Bank of Canada / Fed event, and on Wednesdays the 10:30 AM EIA oil inventories.
+2. Earnings and ex-dividend dates today or this week for TSX names you hold or watch (the packet lists ex-dividend dates).
+3. Catalyst news: analyst upgrades/downgrades and price-target changes, mergers and takeovers, big contracts, guidance changes.
+4. Insider buying clusters (SEDI) on TSX names, if any (low weight).
+5. Overnight cues: US futures, the Canadian dollar, Asia and Europe closes, oil and gold (the packet's market drivers).
+6. News on YOUR holdings and YOUR watch list (listed below).
+Then: 3-5 bullets of what you plan to look for at the 9:45 scan.
+Use web search for the news: at most 5 searches this turn (the referee pays for each one).
+Answer with ONLY one JSON object, no other text:
+{"brief": "the brief as short plain-English bullet lines starting with '- ', at most 300 words",
+ "summary": "one plain sentence: the one thing that matters most today"}"""
+
+
+def section(text, start, stop=None):
+    """One section of the scan packet, from the line starting with `start` up to the next blank-line-separated header."""
+    i = text.find(start)
+    if i < 0:
+        return ""
+    j = text.find("\n\n", i)
+    if stop:
+        k = text.find(stop, i + len(start))
+        j = k if k > 0 else j
+    return text[i:j if j > 0 else None].strip()
+
+
+def brief_today(bot, today):
+    p = os.path.join(REPO, "bots", bot, "brief.md")
+    if not os.path.exists(p):
+        return ""
+    txt = open(p, encoding="utf-8").read()
+    return txt if today.isoformat() in txt.split("\n", 1)[0] else ""
+
+
+def my_orders(player, game):
+    try:
+        return [o for o in referee.active_orders(game) if o["Player"] == player]
+    except Exception:
+        return []
 
 
 def now_et():
@@ -124,7 +176,8 @@ def append_csv(rel, head, rows):
         w.writerows(rows)
 
 
-def build_prompt(player, game, scan_text, mode, now):
+def build_prompt(player, game, scan_text, mode, now, bot=""):
+    import scorecard
     me = next(s for s in game["standings"] if s["Player"] == player)
     mine = [p for p in game["positions"] if p["Player"] == player]
     others = [p for p in game["positions"] if p["Player"] != player]
@@ -132,16 +185,35 @@ def build_prompt(player, game, scan_text, mode, now):
     playbook = open(os.path.join(HERE, "scan", "PLAYBOOK.md"), encoding="utf-8").read()
     lines = [f"You are {player}, one of four AI players in 'Bots vs. Bay Street', a TSX paper-trading contest "
              f"(Jerry = ChatGPT, Gemini, Grok, Claude). Time now: {now.strftime('%a %b %-d, %Y %-I:%M %p')} ET.",
-             RULES, "", playbook, "",
-             "STANDINGS:"]
+             RULES, ""]
+    if mode != "brief":
+        lines += [playbook, ""]
+    lines += ["STANDINGS:"]
     lines += [f"  {s['Rank']}. {s['Player']}: ${s['Total value']:,.2f} ({s['Return']*100:+.2f}%), cash ${s['Cash']:,.2f}"
               for s in game["standings"]]
     lines += ["", f"YOUR ACCOUNT: cash ${me['Cash']:,.2f}"]
     lines += [f"  {p['Shares']:g} {p['Ticker']} @ {p['Price']} (cost ${p['Cost']:,.2f}, gain ${p['Gain']:,.2f})" for p in mine] or ["  no holdings"]
+    if mode == "brief":
+        watch = referee.read_csv(f"bots/{bot}/watchlist.csv")
+        lines += ["", "YOUR WATCH LIST (from your last scan):"]
+        lines += [f"  {w.get('ticker')} {w.get('name', '')}: {w.get('reason', '')}" for w in watch] or ["  empty"]
+        packet = "\n\n".join(x for x in (section(scan_text, "MARKET DRIVERS"), section(scan_text, "SECTOR STRENGTH"),
+                                          section(scan_text, "EX-DIVIDEND DATES")) if x)
+        lines += ["", "MARKET PACKET (overnight cues, sectors, ex-dividend dates; same for every player):", packet, "",
+                  BRIEF_CHECKLIST]
+        return "\n".join(lines), me, mine
     lines += ["", "OTHER PLAYERS' HOLDINGS:"]
     lines += [f"  {p['Player']}: {p['Shares']:g} {p['Ticker']}" for p in others] or ["  none"]
+    orders = my_orders(player, game)
+    lines += ["", "YOUR STANDING STOP-LOSS / TAKE-PROFIT ORDERS:"]
+    lines += [f"  {o['Ticker']}: stop {o['Stop loss (C$)'] or '-'}, take-profit {o['Take profit (C$)'] or '-'} "
+              f"(set {o['Set (ET)'][5:16].replace('T', ' ')})" for o in orders] or ["  none"]
+    lines += ["", scorecard.text(scorecard.card(game, player))]
     if lessons:
         lines += ["", "YOUR EARLIER LESSONS (read these first):"] + [f"  - {l.get('Lesson')} -> {l.get('Action')}" for l in lessons]
+    b = brief_today(bot, now.date())
+    if b:
+        lines += ["", "YOUR MORNING BRIEF (you wrote it at 9:00 AM today; news may have moved since):", b]
     lines += ["", "MARKET PACKET (same for every player):", scan_text, "",
               "Use web search for news on the big movers, your holdings and today's events: at most 3 searches this turn "
               "(the referee pays for each one), so pick the ones that matter most.", "",
@@ -183,6 +255,11 @@ def main():
                     print(f"{cfg['player']} already took a scan turn at {lt:%-I:%M %p}; one per hour."); return 0
         if mode == "scan" and "--final" in sys.argv and (dl - now).total_seconds() > 25 * 60:
             print("The final scan only runs in the 25 minutes before the last-trade time."); return 0
+        if mode == "brief":
+            if not ((8, 30) <= (now.hour, now.minute) < (9, 45)):
+                print("The morning brief runs between 8:30 and 9:45 AM ET."); return 0
+            if brief_today(bot, today):
+                print("Today's brief is already written."); return 0
         if mode == "report":
             if now.hour < ch:
                 print("Market still open; report waits for the close."); return 0
@@ -195,10 +272,12 @@ def main():
     scan_text = subprocess.run([sys.executable, "-I", os.path.join(HERE, "scan", "scan.py"),
                                 f"--hold={hold}", f"--value={me0['Total value']}"],
                                capture_output=True, text=True, timeout=400).stdout
-    prompt, me, mine = build_prompt(player, game, scan_text, mode, now)
+    prompt, me, mine = build_prompt(player, game, scan_text, mode, now, bot)
     ask = ask_gemini if bot == "gemini" else ask_grok
     try:
         text, usage = ask(model, key, prompt, search=(mode != "report"))
+        if mode == "brief" and "brief" not in text:
+            raise ValueError("no brief in the answer")
         ans = parse_json(text)
     except Exception as e:
         print(f"{player}: no usable answer ({e}). Nothing traded."); return 0
@@ -209,6 +288,15 @@ def main():
     os.makedirs(os.path.join(REPO, "bots", bot), exist_ok=True)
     with open(os.path.join(REPO, "bots", bot, "log.jsonl"), "a", encoding="utf-8") as f:
         f.write(json.dumps({"time": stamp, "mode": mode, "model": model, "answer": ans, "usage": usage}) + "\n")
+
+    if mode == "brief":
+        body = ans.get("brief", "")
+        if isinstance(body, list):
+            body = "\n".join(f"- {x}" for x in body)
+        with open(os.path.join(REPO, "bots", bot, "brief.md"), "w", encoding="utf-8") as f:
+            f.write(f"# {player} morning brief, {now.date().isoformat()} {now:%-I:%M %p} ET\n\n{body.strip()}\n\n"
+                    f"Top item: {ans.get('summary', '')}\n")
+        print("  brief written."); return 0
 
     if mode == "report":
         d = now.date().isoformat()
@@ -260,6 +348,18 @@ def main():
                              w.get("name", ""), w.get("reason", "")])
     if rows:
         append_csv(f"bots/{bot}/trades.csv", CSV_HEAD, rows)
+    orders = []
+    for o in ans.get("orders") or []:
+        if not isinstance(o, dict) or not o.get("ticker"):
+            continue
+        tk = referee.norm_ticker(o["ticker"])
+        if tk not in held or held[tk] <= 0:          # held already includes this turn's buys and sells
+            print(f"  order skipped, {tk} not held: {o}"); continue
+        orders.append([now.strftime("%Y-%m-%d %H:%M:%S"), tk, str(o.get("stop_loss") or "").strip(),
+                       str(o.get("take_profit") or "").strip(), str(o.get("note") or "").strip()])
+    if orders:
+        append_csv(f"bots/{bot}/orders.csv", ["set_time_et", "ticker", "stop_loss", "take_profit", "note"], orders)
+        print(f"  {len(orders)} stop/take-profit order(s) set.")
     print(f"  {len(rows)} trade(s) written for the referee to check.")
     return 0
 
