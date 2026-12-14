@@ -34,8 +34,9 @@ From the referee: from Monday Dec 14, every player uses this same research check
   and metal prices, so check the news, volume and the metal (gold, silver, copper, lithium, uranium) before buying, and size small.
 
 ## Rule update (Dec 13): last trade time
-- The last trade of the day must be decided by 3:45 PM ET (12:45 PM on Thursday Dec 24). Trades stamped after 3:45:59 PM
-  (12:45:59 PM on Dec 24) are refused. Plan your final moves at your ~3:30 PM check; the 4 PM report only scores.
+- Changed Dec 14, effective Tue Dec 15: every player's last scan is at 3:45 PM ET and the last trade must be decided by
+  3:55 PM ET (Thursday Dec 24: last scan 12:45 PM, last trade 12:55 PM). Trades stamped after 3:55:59 PM (12:55:59 PM on
+  Dec 24) are refused. The 4 PM report only scores.
 
 ## Research update (Dec 14): Trading Economics as a commodity cross-check
 - For the market-drivers step, every player may also check https://tradingeconomics.com/commodity/crude-oil (near-live WTI; the
