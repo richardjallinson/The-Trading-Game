@@ -64,28 +64,41 @@ struct RootView: View {
 
     private let timer = Timer.publish(every: 300, on: .main, in: .common).autoconnect()
 
+    /// iPad at full or wide split width gets a sidebar instead of the tab bar.
+    @Environment(\.horizontalSizeClass) private var sizeClass
+
+    private struct TabPage: Identifiable {
+        let id: String
+        let title: String
+        let icon: String
+    }
+
+    private let sections: [TabPage] = [
+        TabPage(id: "scoreboard", title: "Scoreboard", icon: "trophy"),
+        TabPage(id: "holdings", title: "Holdings", icon: "briefcase"),
+        TabPage(id: "trades", title: "Trades", icon: "list.bullet.rectangle"),
+        TabPage(id: "radar", title: "Radar", icon: "scope"),
+        TabPage(id: "records", title: "Records", icon: "trophy.circle")
+    ]
+
+    @ViewBuilder
+    private func page(_ id: String) -> some View {
+        switch id {
+        case "holdings": HoldingsTab()
+        case "trades": LogTab(startOnLessons: startOnLessons)
+        case "radar": RadarTab()
+        case "records": RecordsTab()
+        default: ScoreboardTab()
+        }
+    }
+
     var body: some View {
-        TabView(selection: $selection) {
-            ScoreboardTab()
-                .modifier(TabBarBacking())
-                .tabItem { Label("Scoreboard", systemImage: "trophy") }
-                .tag("scoreboard")
-            HoldingsTab()
-                .modifier(TabBarBacking())
-                .tabItem { Label("Holdings", systemImage: "briefcase") }
-                .tag("holdings")
-            LogTab(startOnLessons: startOnLessons)
-                .modifier(TabBarBacking())
-                .tabItem { Label("Trades", systemImage: "list.bullet.rectangle") }
-                .tag("trades")
-            RadarTab()
-                .modifier(TabBarBacking())
-                .tabItem { Label("Radar", systemImage: "scope") }
-                .tag("radar")
-            RecordsTab()
-                .modifier(TabBarBacking())
-                .tabItem { Label("Records", systemImage: "trophy.circle") }
-                .tag("records")
+        Group {
+            if UIDevice.current.userInterfaceIdiom == .pad && sizeClass == .regular {
+                splitView
+            } else {
+                tabView
+            }
         }
         .sheet(isPresented: $router.showSettings) {
             SettingsSheet()
@@ -119,6 +132,53 @@ struct RootView: View {
         .onReceive(timer) { _ in
             if scenePhase == .active { Task { await store.refresh() } }
         }
+    }
+    private var tabView: some View {
+        TabView(selection: $selection) {
+            ForEach(sections) { sec in
+                page(sec.id)
+                    .modifier(TabBarBacking())
+                    .tabItem { Label(sec.title, systemImage: sec.icon) }
+                    .tag(sec.id)
+            }
+        }
+    }
+
+    /// iPad: the same five pages in a sidebar, with Settings at the bottom of the list.
+    private var splitView: some View {
+        NavigationSplitView {
+            List {
+                ForEach(sections) { sec in
+                    Button {
+                        selection = sec.id
+                    } label: {
+                        Label(sec.title, systemImage: sec.icon)
+                            .font(Theme.book(.body, selection == sec.id ? .bold : .regular))
+                            .foregroundColor(selection == sec.id ? Theme.gold : Theme.cream)
+                    }
+                    .listRowBackground(selection == sec.id ? Theme.inset : Theme.bgTop)
+                }
+                Button {
+                    router.showSettings = true
+                } label: {
+                    Label("Settings", systemImage: "gearshape.fill")
+                        .font(Theme.book(.body))
+                        .foregroundColor(Theme.gold)
+                }
+                .listRowBackground(Theme.bgTop)
+            }
+            .listStyle(.sidebar)
+            .scrollContentBackground(.hidden)
+            .background(Theme.bgTop.ignoresSafeArea())
+            .navigationTitle("Bots vs. Bay Street")
+            .navigationSplitViewColumnWidth(min: 220, ideal: 250, max: 300)
+        } detail: {
+            page(selection)
+                .id(selection)
+                .toolbar(.hidden, for: .navigationBar)
+        }
+        .navigationSplitViewStyle(.balanced)
+        .tint(Theme.gold)
     }
 }
 

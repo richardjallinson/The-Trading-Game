@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 extension Color {
     /// Colour from a hex number such as 0xF5C542.
@@ -192,8 +193,9 @@ extension View {
 extension View {
     /// On iPad, keeps the content in a centred column of comfortable reading width.
     /// On iPhone the screen is narrower than this, so nothing changes.
-    func readable(_ width: CGFloat = 720) -> some View {
-        frame(maxWidth: width)
+    func readable(_ width: CGFloat? = nil) -> some View {
+        // iPhone pages fill the screen; on iPad the text stays a comfortable reading width.
+        frame(maxWidth: width ?? (UIDevice.current.userInterfaceIdiom == .pad ? 820 : 720))
             .frame(maxWidth: .infinity)
     }
 }
