@@ -22,6 +22,15 @@ struct TradesTab: View {
         return filter == "All" ? all : all.filter { $0.player == filter }
     }
 
+    static func day(_ t: Trade) -> String { String(t.decisionTime.prefix(10)) }
+
+    /// The days that have trades, in the order the newest-first list shows them.
+    private var days: [String] {
+        var seen: [String] = []
+        for t in shown where !seen.contains(Self.day(t)) { seen.append(Self.day(t)) }
+        return seen
+    }
+
     var body: some View {
         GamePage {
             SectionTitle("Trade log")
@@ -39,8 +48,12 @@ struct TradesTab: View {
                     .foregroundColor(Theme.muted)
                     .card()
             }
-            ForEach(shown) { t in
-                TradeRow(trade: t)
+            // Grouped by day (Eastern time), newest day first, so today's trades stand out.
+            ForEach(days, id: \.self) { day in
+                DayHeader(day: day, count: shown.filter { Self.day($0) == day }.count)
+                ForEach(shown.filter { Self.day($0) == day }) { t in
+                    TradeRow(trade: t)
+                }
             }
             // A player with no trades still gets a line, so everyone shows up here.
             ForEach(waiting) { s in
@@ -61,9 +74,36 @@ struct TradesTab: View {
     }
 }
 
+/// "Today" or "Fri Dec 11" above each day's trades.
+struct DayHeader: View {
+    let day: String
+    let count: Int
+
+    private var isToday: Bool { day == Fmt.todayET() }
+
+    var body: some View {
+        HStack(spacing: 8) {
+            Text(isToday ? "Today" : Fmt.weekdayDate(day))
+                .font(Theme.serif(17))
+                .foregroundColor(isToday ? Theme.gold : Theme.cream)
+            Text("\(count) " + (count == 1 ? "trade" : "trades"))
+                .font(Theme.book(.caption))
+                .foregroundColor(Theme.muted)
+            Rectangle()
+                .fill(isToday ? Theme.goldTrim : Theme.line)
+                .frame(height: 1)
+        }
+        .padding(.top, 6)
+        .accessibilityElement(children: .combine)
+        .accessibilityAddTraits(.isHeader)
+    }
+}
+
 struct TradeRow: View {
     let trade: Trade
     @State private var showQuote = false
+
+    private var isToday: Bool { TradesTab.day(trade) == Fmt.todayET() }
 
     private var isSell: Bool { trade.action.lowercased() == "sell" }
 
@@ -85,7 +125,15 @@ struct TradeRow: View {
                     .foregroundColor(PlayerStyle.color(trade.player))
                 Text("·").foregroundColor(Theme.muted)
                 Text(time)
-                    .foregroundColor(Theme.muted)
+                    .foregroundColor(isToday ? Theme.gold : Theme.cream)
+                if isToday {
+                    Text("TODAY")
+                        .font(Theme.book(.caption2, .bold))
+                        .foregroundColor(Theme.ink)
+                        .padding(.horizontal, 6)
+                        .padding(.vertical, 1)
+                        .background(Capsule().fill(Theme.gold))
+                }
             }
             .font(Theme.book(.caption))
             Text(trade.company + " · cash left " + Fmt.money(trade.cashLeft))
