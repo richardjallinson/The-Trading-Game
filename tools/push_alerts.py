@@ -106,7 +106,7 @@ def news(old, new):
             others = [short(h) for h in c["Holders"] if short(h) != newest]
             who = " and ".join([", ".join(others[:-1]), others[-1]] if len(others) > 2 else others)
             out.append((f"Crowd favourite: {c['Ticker']}",
-                        f"{newest} just bought {c.get('Name') or c['Ticker']}. {who} own{'s' if len(others) == 1 else ''} it too.",
+                        f"{newest} just bought {(c.get('Name') or c['Ticker']).rstrip('.')}. {who} own{'s' if len(others) == 1 else ''} it too.",
                         "radar"))
     a, b = sole_leader(old), sole_leader(new)
     if a and b and a.get("Player") != b.get("Player"):
