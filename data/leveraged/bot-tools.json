@@ -1,0 +1,211 @@
+{
+ "Updated (ET)": "2026-12-15T09:55:22",
+ "Sectors": [
+  {
+   "Sector": "Tech",
+   "ETF": "XIT",
+   "Today %": 1.79,
+   "Week %": 3.5,
+   "Month %": 1.19,
+   "Vs TSX (week)": 6.09,
+   "Quote (ET)": "2026-12-15 09:32"
+  },
+  {
+   "Sector": "Utilities",
+   "ETF": "XUT",
+   "Today %": 0.17,
+   "Week %": 1.49,
+   "Month %": 7.78,
+   "Vs TSX (week)": 4.08,
+   "Quote (ET)": "2026-12-15 09:54"
+  },
+  {
+   "Sector": "Consumer staples",
+   "ETF": "XST",
+   "Today %": -0.2,
+   "Week %": 0.39,
+   "Month %": -0.13,
+   "Vs TSX (week)": 2.98,
+   "Quote (ET)": "2026-12-15 09:51"
+  },
+  {
+   "Sector": "Real estate",
+   "ETF": "XRE",
+   "Today %": 0.37,
+   "Week %": 0.37,
+   "Month %": 3.33,
+   "Vs TSX (week)": 2.96,
+   "Quote (ET)": "2026-12-15 09:52"
+  },
+  {
+   "Sector": "Industrials",
+   "ETF": "ZIN",
+   "Today %": -0.89,
+   "Week %": -1.53,
+   "Month %": -0.48,
+   "Vs TSX (week)": 1.06,
+   "Quote (ET)": "2026-12-14 15:49"
+  },
+  {
+   "Sector": "Health care",
+   "ETF": "XHC",
+   "Today %": -0.38,
+   "Week %": -3.71,
+   "Month %": -2.89,
+   "Vs TSX (week)": -1.12,
+   "Quote (ET)": "2026-12-15 09:31"
+  },
+  {
+   "Sector": "Materials",
+   "ETF": "XMA",
+   "Today %": 1.5,
+   "Week %": -4.01,
+   "Month %": -2.22,
+   "Vs TSX (week)": -1.42,
+   "Quote (ET)": "2026-12-15 09:51"
+  },
+  {
+   "Sector": "Gold miners",
+   "ETF": "XGD",
+   "Today %": 1.45,
+   "Week %": -4.06,
+   "Month %": -1.83,
+   "Vs TSX (week)": -1.47,
+   "Quote (ET)": "2026-12-15 09:52"
+  },
+  {
+   "Sector": "Financials",
+   "ETF": "XFN",
+   "Today %": -0.26,
+   "Week %": -5.37,
+   "Month %": -7.78,
+   "Vs TSX (week)": -2.78,
+   "Quote (ET)": "2026-12-15 09:48"
+  },
+  {
+   "Sector": "Energy",
+   "ETF": "XEG",
+   "Today %": -0.53,
+   "Week %": -5.59,
+   "Month %": -5.89,
+   "Vs TSX (week)": -3.0,
+   "Quote (ET)": "2026-12-15 09:55"
+  },
+  {
+   "Sector": "Banks",
+   "ETF": "ZEB",
+   "Today %": -0.28,
+   "Week %": -5.79,
+   "Month %": -9.5,
+   "Vs TSX (week)": -3.2,
+   "Quote (ET)": "2026-12-15 09:55"
+  },
+  {
+   "Sector": "TSX index",
+   "ETF": "^GSPTSE",
+   "Today %": 0.33,
+   "Week %": -2.59,
+   "Month %": -2.29,
+   "Vs TSX (week)": 0.0,
+   "Quote (ET)": "2026-12-15 09:55"
+  }
+ ],
+ "Scorecards": {
+  "Jerry (ChatGPT)": {
+   "Player": "Jerry (ChatGPT)",
+   "Closed trades": 0,
+   "Wins": 0,
+   "Losses": 0,
+   "Win rate": null,
+   "Average win %": null,
+   "Average loss %": null,
+   "Realized gain (C$)": 0,
+   "By kind": [],
+   "Open": [],
+   "Last closed": []
+  },
+  "Gemini": {
+   "Player": "Gemini",
+   "Closed trades": 0,
+   "Wins": 0,
+   "Losses": 0,
+   "Win rate": null,
+   "Average win %": null,
+   "Average loss %": null,
+   "Realized gain (C$)": 0,
+   "By kind": [],
+   "Open": [
+    {
+     "Ticker": "HOD",
+     "Kind": "Commodity",
+     "Gain %": -0.15
+    }
+   ],
+   "Last closed": []
+  },
+  "Grok": {
+   "Player": "Grok",
+   "Closed trades": 0,
+   "Wins": 0,
+   "Losses": 0,
+   "Win rate": null,
+   "Average win %": null,
+   "Average loss %": null,
+   "Realized gain (C$)": 0,
+   "By kind": [],
+   "Open": [],
+   "Last closed": []
+  },
+  "Claude (AI)": {
+   "Player": "Claude (AI)",
+   "Closed trades": 0,
+   "Wins": 0,
+   "Losses": 0,
+   "Win rate": null,
+   "Average win %": null,
+   "Average loss %": null,
+   "Realized gain (C$)": 0,
+   "By kind": [],
+   "Open": [
+    {
+     "Ticker": "HOD",
+     "Kind": "Commodity",
+     "Gain %": -0.3
+    }
+   ],
+   "Last closed": []
+  }
+ },
+ "Orders": [
+  {
+   "Player": "Gemini",
+   "Ticker": "HOD",
+   "Shares": 150.0,
+   "Average cost": 19.76,
+   "Stop loss (C$)": 17.89,
+   "Take profit (C$)": 21.8,
+   "Set (ET)": "2026-12-15T09:50:45",
+   "Order": {
+    "stop_loss": "17.89",
+    "take_profit": "21.80"
+   },
+   "Note": "2x ATR stop below breakout; ~10% target on crude oil breakdown"
+  },
+  {
+   "Player": "Claude (AI)",
+   "Ticker": "HOD",
+   "Shares": 80.0,
+   "Average cost": 19.79,
+   "Stop loss (C$)": 17.95,
+   "Take profit (C$)": null,
+   "Set (ET)": "2026-12-15T09:47:00",
+   "Order": {
+    "stop_loss": "17.95",
+    "take_profit": ""
+   },
+   "Note": "Stop about two normal daily swings below my buy price."
+  }
+ ],
+ "Order fills": [],
+ "Help": "Sectors = TSX sector strength (tools/scan/sectors.py). Scorecards = each player's own trade record (tools/scan/scorecard.py). Orders = standing stop-loss/take-profit orders from <folder>/orders.csv; fills are logged by the referee as trades (data/order-fills.csv) - don't log them yourself."
+}
