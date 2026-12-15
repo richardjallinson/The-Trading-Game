@@ -1,23 +1,23 @@
 {
- "Updated (ET)": "2026-12-15T15:56:24",
+ "Updated (ET)": "2026-12-15T16:04:31",
  "Sectors": [
   {
    "Sector": "Tech",
    "ETF": "XIT",
-   "Today %": 1.36,
-   "Week %": 3.07,
-   "Month %": 0.77,
-   "Vs TSX (week)": 6.45,
-   "Quote (ET)": "2026-12-15 15:55"
+   "Today %": 1.13,
+   "Week %": 2.83,
+   "Month %": 0.54,
+   "Vs TSX (week)": 6.23,
+   "Quote (ET)": "2026-12-15 15:59"
   },
   {
    "Sector": "Utilities",
    "ETF": "XUT",
-   "Today %": -0.6,
-   "Week %": 0.71,
-   "Month %": 6.96,
-   "Vs TSX (week)": 4.09,
-   "Quote (ET)": "2026-12-15 15:55"
+   "Today %": -0.53,
+   "Week %": 0.77,
+   "Month %": 7.02,
+   "Vs TSX (week)": 4.17,
+   "Quote (ET)": "2026-12-15 15:59"
   },
   {
    "Sector": "Real estate",
@@ -25,17 +25,17 @@
    "Today %": -0.06,
    "Week %": -0.06,
    "Month %": 2.88,
-   "Vs TSX (week)": 3.32,
-   "Quote (ET)": "2026-12-15 15:56"
+   "Vs TSX (week)": 3.34,
+   "Quote (ET)": "2026-12-15 15:59"
   },
   {
    "Sector": "Consumer staples",
    "ETF": "XST",
-   "Today %": -0.78,
-   "Week %": -0.2,
-   "Month %": -0.71,
-   "Vs TSX (week)": 3.18,
-   "Quote (ET)": "2026-12-15 15:56"
+   "Today %": -0.72,
+   "Week %": -0.14,
+   "Month %": -0.65,
+   "Vs TSX (week)": 3.26,
+   "Quote (ET)": "2026-12-15 15:59"
   },
   {
    "Sector": "Industrials",
@@ -43,26 +43,17 @@
    "Today %": 0.5,
    "Week %": -1.29,
    "Month %": 1.17,
-   "Vs TSX (week)": 2.09,
+   "Vs TSX (week)": 2.11,
    "Quote (ET)": "2026-12-15 10:10"
   },
   {
    "Sector": "Health care",
    "ETF": "XHC",
-   "Today %": -1.08,
-   "Week %": -4.39,
-   "Month %": -3.58,
-   "Vs TSX (week)": -1.01,
-   "Quote (ET)": "2026-12-15 15:49"
-  },
-  {
-   "Sector": "Gold miners",
-   "ETF": "XGD",
-   "Today %": 0.48,
-   "Week %": -4.97,
-   "Month %": -2.77,
-   "Vs TSX (week)": -1.59,
-   "Quote (ET)": "2026-12-15 15:56"
+   "Today %": -1.27,
+   "Week %": -4.57,
+   "Month %": -3.77,
+   "Vs TSX (week)": -1.17,
+   "Quote (ET)": "2026-12-15 15:57"
   },
   {
    "Sector": "Materials",
@@ -70,17 +61,26 @@
    "Today %": 0.43,
    "Week %": -5.02,
    "Month %": -3.25,
-   "Vs TSX (week)": -1.64,
+   "Vs TSX (week)": -1.62,
    "Quote (ET)": "2026-12-15 15:55"
+  },
+  {
+   "Sector": "Gold miners",
+   "ETF": "XGD",
+   "Today %": 0.36,
+   "Week %": -5.09,
+   "Month %": -2.89,
+   "Vs TSX (week)": -1.69,
+   "Quote (ET)": "2026-12-15 15:59"
   },
   {
    "Sector": "Financials",
    "ETF": "XFN",
    "Today %": -0.21,
    "Week %": -5.32,
-   "Month %": -7.73,
-   "Vs TSX (week)": -1.94,
-   "Quote (ET)": "2026-12-15 15:56"
+   "Month %": -7.72,
+   "Vs TSX (week)": -1.92,
+   "Quote (ET)": "2026-12-15 15:59"
   },
   {
    "Sector": "Banks",
@@ -88,70 +88,70 @@
    "Today %": -0.44,
    "Week %": -5.94,
    "Month %": -9.65,
-   "Vs TSX (week)": -2.56,
-   "Quote (ET)": "2026-12-15 15:56"
+   "Vs TSX (week)": -2.54,
+   "Quote (ET)": "2026-12-15 15:59"
   },
   {
    "Sector": "Energy",
    "ETF": "XEG",
-   "Today %": -2.32,
-   "Week %": -7.29,
-   "Month %": -7.59,
+   "Today %": -2.34,
+   "Week %": -7.31,
+   "Month %": -7.61,
    "Vs TSX (week)": -3.91,
-   "Quote (ET)": "2026-12-15 15:56"
+   "Quote (ET)": "2026-12-15 15:59"
   },
   {
    "Sector": "TSX index",
    "ETF": "^GSPTSE",
-   "Today %": -0.48,
-   "Week %": -3.38,
-   "Month %": -3.08,
+   "Today %": -0.5,
+   "Week %": -3.4,
+   "Month %": -3.1,
    "Vs TSX (week)": 0.0,
-   "Quote (ET)": "2026-12-15 15:56"
+   "Quote (ET)": "2026-12-15 16:04"
   }
  ],
  "Live cues": [
   {
    "Cue": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 6996.0,
-   "Day %": -0.83,
-   "Time (ET)": "2026-12-15 15:46"
+   "Price": 6982.75,
+   "Day %": -1.01,
+   "Time (ET)": "2026-12-15 15:54"
   },
   {
    "Cue": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 26205.5,
-   "Day %": -0.21,
-   "Time (ET)": "2026-12-15 15:46"
+   "Price": 26150.0,
+   "Day %": -0.42,
+   "Time (ET)": "2026-12-15 15:54"
   },
   {
    "Cue": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 48326.0,
-   "Day %": -1.29,
-   "Time (ET)": "2026-12-15 15:46"
+   "Price": 48228.0,
+   "Day %": -1.49,
+   "Time (ET)": "2026-12-15 15:54"
   },
   {
    "Cue": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 24.59,
-   "Day %": -0.08,
-   "Time (ET)": "2026-12-15 15:41"
+   "Price": 24.71,
+   "Day %": 0.41,
+   "Time (ET)": "2026-12-15 15:49"
   },
   {
    "Cue": "TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34228.75,
-   "Day %": -0.48,
-   "Time (ET)": "2026-12-15 15:56"
+   "Price": 34220.9,
+   "Day %": -0.5,
+   "Time (ET)": "2026-12-15 16:04"
   },
   {
    "Cue": "WTI oil",
    "Symbol": "CL=F",
-   "Price": 75.85,
-   "Day %": -2.15,
-   "Time (ET)": "2026-12-15 15:46"
+   "Price": 75.88,
+   "Day %": -2.12,
+   "Time (ET)": "2026-12-15 15:54"
   }
  ],
  "Scorecards": {
@@ -201,12 +201,12 @@
     {
      "Ticker": "HOD",
      "Kind": "Commodity",
-     "Gain %": 2.02
+     "Gain %": 2.13
     },
     {
      "Ticker": "SPXD",
      "Kind": "Momentum",
-     "Gain %": 0.47
+     "Gain %": 0.74
     }
    ],
    "Last closed": []
@@ -226,7 +226,7 @@
     {
      "Ticker": "HOD",
      "Kind": "Commodity",
-     "Gain %": 0.55
+     "Gain %": 0.65
     }
    ],
    "Last closed": []
@@ -246,12 +246,12 @@
     {
      "Ticker": "HOD",
      "Kind": "Commodity",
-     "Gain %": 1.87
+     "Gain %": 1.97
     },
     {
      "Ticker": "SPXD",
      "Kind": "Other",
-     "Gain %": 1.5
+     "Gain %": 1.79
     }
    ],
    "Last closed": []
@@ -278,7 +278,7 @@
     {
      "Ticker": "HOU",
      "Kind": "Other",
-     "Gain %": 0.05
+     "Gain %": 0.0
     }
    ],
    "Last closed": [
