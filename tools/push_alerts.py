@@ -165,6 +165,8 @@ def main():
             print("No previous game.json to compare with. Nothing sent.")
             return
         alerts = news(old, new)
+        prefix = os.environ.get("ALERT_PREFIX", "")      # "[Leveraged] " for data/leveraged/game.json
+        alerts = [(prefix + a[0],) + tuple(a[1:]) for a in alerts]
     for a in alerts:
         print("ALERT:", " | ".join(a))
     if alerts:

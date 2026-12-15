@@ -1,6 +1,13 @@
 (async () => {
   // Numbers built into the page, replaced by data/game.json when the page is served from GitHub Pages.
   let D = JSON.parse(document.getElementById('tg-data').textContent);
+  // Two games: the Regular game (data/game.json) and the Leveraged game (data/leveraged/game.json).
+  // The switch at the top remembers the choice on this device; ?game=leveraged also works as a link.
+  const saved = (() => { try { return localStorage.getItem('tg-game'); } catch (e) { return null; } })();
+  const asked = new URLSearchParams(location.search).get('game');
+  const GAME = (asked || saved) === 'leveraged' ? 'leveraged' : 'regular';
+  const LEV = GAME === 'leveraged';
+  let regular = null, lev = null;
   try {
     const res = await fetch('data/game.json?t=' + Date.now(), {cache: 'no-store'});
     if (res.ok) {
@@ -12,9 +19,32 @@
         const u = new URL(location.href);
         if (u.searchParams.get('v') !== fresh.app_build) { u.searchParams.set('v', fresh.app_build); location.replace(u.toString()); return; }
       }
-      if (fresh && Array.isArray(fresh.standings)) D = fresh;
+      if (fresh && Array.isArray(fresh.standings)) regular = fresh;
     }
   } catch (e) { /* offline or not on GitHub Pages: keep the built-in numbers */ }
+  if (regular) D = regular;
+  if (LEV) {
+    try {
+      const res = await fetch('data/leveraged/game.json?t=' + Date.now(), {cache: 'no-store'});
+      if (res.ok) { const fresh = await res.json(); if (fresh && Array.isArray(fresh.standings)) lev = fresh; }
+    } catch (e) { /* not there yet */ }
+    const base = D;
+    // Before the referee's first leveraged numbers arrive, everyone sits at $10,000 cash.
+    D = lev || {standings: (base.standings || []).map((r) => ({Player: r.Player, Rank: 1, 'Total value': 10000, Return: 0, 'Vs TSX': 0, Cash: 10000, 'Shares value': 0, Note: 'Leveraged game starts Tue Dec 15 at the 9:45 AM check'})),
+      benchmark: null, positions: [], race: [], trades: [], picks: [], radar: {}};
+    // Each game has its own trash talk and lessons (data/leveraged/game.json "quotes" and "lessons").
+    D.quotes = Array.isArray(D.quotes) ? D.quotes : []; D.lessons = Array.isArray(D.lessons) ? D.lessons : [];
+    D.votes = null;
+  }
+  document.documentElement.classList.toggle('tg-lev', LEV);
+  document.querySelectorAll('.tg-game button').forEach((bt) => {
+    const on = bt.dataset.game === GAME; bt.classList.toggle('is-on', on); bt.setAttribute('aria-pressed', on ? 'true' : 'false');
+    bt.addEventListener('click', () => {
+      if (bt.dataset.game === GAME) return;
+      try { localStorage.setItem('tg-game', bt.dataset.game); } catch (e) { /* private mode */ }
+      const u = new URL(location.href); u.searchParams.set('game', bt.dataset.game); location.replace(u.toString());
+    });
+  });
   const $ = (id) => document.getElementById(id);
   const known = {'Jerry (ChatGPT)': '#FF9F43', 'Claude (AI)': '#6EA8FF', 'Gemini': '#C38BFF', 'Gemini (Google)': '#C38BFF', 'Grok': '#2FD4B0', 'Grok (xAI)': '#2FD4B0'};
   const palette = ['#7ED957', '#C38BFF', '#2FD4B0', '#FF5FA8', '#3EE0E0', '#B7E34A', '#E5875A', '#F5C542'];
@@ -55,8 +85,19 @@
 
   // Day counter
   const t = new Intl.DateTimeFormat('en-CA', {timeZone: 'America/Toronto', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date());
-  const n = days.filter((d) => d <= t).length;
-  $('tg-day').textContent = n === 0 ? 'Starts Dec 11' : t > days[days.length - 1] ? 'Round finished' : days.includes(t) ? 'Trading day ' + n + ' of 10' : 'After day ' + n + ' of 10';
+  const rStart = (D.round && D.round.Start) || (LEV ? '2026-12-15' : days[0]);
+  const rEnd = (D.round && D.round.End) || days[days.length - 1];
+  const rDays = days.filter((d) => d >= rStart && d <= rEnd);
+  // The race starts from the close of the trading day before the game's first day.
+  const startDate = LEV ? (days[days.indexOf(rStart) - 1] || '2026-12-14') : '2026-12-10';
+  const n = rDays.filter((d) => d <= t).length;
+  $('tg-day').textContent = n === 0 ? 'Starts ' + when(rDays[0], true) : t > rDays[rDays.length - 1] ? 'Round finished' : rDays.includes(t) ? 'Trading day ' + n + ' of ' + rDays.length : 'After day ' + n + ' of ' + rDays.length;
+  if (LEV) {
+    $('tg-kicker-game').textContent = 'Leveraged game · ';
+    $('tg-sub-game').textContent = 'Oil, TSX 60 and S&P 500 2x funds only · $10,000 of pretend money each';
+    $('tg-since').textContent = 'the ' + when(startDate, true) + ' close';
+    const pk = $('picks'); if (pk) pk.hidden = true;
+  }
   if (D.updated) $('tg-updated').textContent = 'Numbers last refreshed ' + when(D.updated) + ' ET';
 
   const rows = D.standings || [];
@@ -73,6 +114,7 @@
     lead.firstChild && lead.firstChild.nodeValue === '—' && lead.removeChild(lead.firstChild);
   }
   if (b) { $('tg-tsx').textContent = pct(b.Return); $('tg-tsx').className = tone(b.Return); }
+  else if (LEV) $('tg-tsxline').textContent = ' The TSX benchmark counts from the ' + when(startDate, true) + ' close.';
 
   // Latest trash-talk line per player (Quotes tab)
   const quotes = D.quotes || [];
@@ -136,7 +178,7 @@
   const widthOf = (s) => s.kind === 'Benchmark' ? 2 : 2.5 + 1.5 * (players.length - 1 - players.indexOf(s));
   series.forEach((s) => {
     const sp = el('span'); const sw = el('i', 'tg-swatch' + (s.kind === 'Benchmark' ? ' is-dash' : '')); sw.style.borderTopColor = color(s.name, s.kind);
-    sp.append(sw, el('span', null, s.kind === 'Benchmark' ? 'TSX' : s.name + (s.waiting ? ' (starts Dec 14)' : ''))); $('tg-legend').append(sp);
+    sp.append(sw, el('span', null, s.kind === 'Benchmark' ? 'TSX' : s.name + (s.waiting ? ' (starts ' + (LEV ? when(rStart, true) : 'Dec 14') + ')' : ''))); $('tg-legend').append(sp);
   });
   const NS = 'http://www.w3.org/2000/svg';
   const sv = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
@@ -153,7 +195,7 @@
     const raw = (hi - lo) / 5, mag = Math.pow(10, Math.floor(Math.log10(raw))), step = [1, 2, 2.5, 5, 10].map((k) => k * mag).find((k) => k >= raw);
     lo = Math.floor(lo / step) * step; hi = Math.ceil(hi / step) * step;
     const y = (v) => m.t + (hi - v) / (hi - lo) * (H - m.t - m.b);
-    const svg = sv('svg', {viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: 'img', 'aria-label': "Line chart of each player's return since Dec 10, compared with the TSX"});
+    const svg = sv('svg', {viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: 'img', 'aria-label': "Line chart of each player's return since " + when(startDate, true) + ", compared with the TSX"});
     for (let v = lo; v <= hi + step / 2; v += step) {
       const vv = Math.abs(v) < step / 1000 ? 0 : v;
       sv('line', {x1: m.l, x2: W - m.r, y1: y(vv), y2: y(vv), stroke: vv === 0 ? '#8A6F33' : '#2B3D5E', 'stroke-width': vv === 0 ? 1.5 : 1}, svg);
@@ -162,7 +204,7 @@
     const every = Math.max(1, Math.ceil(dates.length * 46 / span));
     dates.forEach((d, i) => {
       if (i % every && i !== dates.length - 1) return;
-      const tx = sv('text', {x: x(d), y: H - 8, 'text-anchor': 'middle'}, svg); tx.textContent = d === '2026-12-10' ? 'Start' : when(d, true);
+      const tx = sv('text', {x: x(d), y: H - 8, 'text-anchor': 'middle'}, svg); tx.textContent = d === startDate ? 'Start' : when(d, true);
     });
     series.filter((s) => !s.waiting).forEach((s) => {
       const pts = race.filter((d) => d.Series === s.name).sort((a, c) => (a.Date < c.Date ? -1 : 1));
@@ -179,7 +221,7 @@
       let best = dates[0]; dates.forEach((d) => { if (Math.abs(x(d) - xv) < Math.abs(x(best) - xv)) best = d; });
       rule.setAttribute('x1', x(best)); rule.setAttribute('x2', x(best)); rule.setAttribute('opacity', 1);
       const at = race.filter((d) => d.Date === best); const latest = at.some((d) => d.Point === 'Latest');
-      tip.replaceChildren(el('b', null, best === '2026-12-10' ? 'Start (Dec 10 close)' : when(best, true) + (latest ? ' · latest prices' : ' close')), ...series.map((s) => {
+      tip.replaceChildren(el('b', null, best === startDate ? 'Start (' + when(startDate, true) + ' close)' : when(best, true) + (latest ? ' · latest prices' : ' close')), ...series.map((s) => {
         const d = at.find((a) => a.Series === s.name); const row = el('div');
         const nm = el('span', null, s.kind === 'Benchmark' ? 'TSX' : s.name); nm.style.color = color(s.name, s.kind);
         row.append(nm, el('span', d ? tone(d.Return) : 'tg-flat', d ? pct(d.Return) : (s.waiting ? 'not started' : '—'))); return row;
@@ -335,7 +377,7 @@
       const w = who([c.Player]); w.append(el('span', null, 'Bought at ' + money(c['Bought at']) + (c.Status === 'Sold' ? ', sold at ' : ', now ') + money(c.Now) + ' (' + (num(c.Gain) && +c.Gain >= 0 ? '+' : '') + money(c.Gain) + ')')); r.append(w);
       if (c.Why) r.append(el('div', 'tg-rwhy', 'Why: ' + c.Why)); b.append(r); }); }
     const watch = arr(R.Watching);
-    if (!watch.length) empty('tg-radar-watch', 'Watch lists arrive Monday.');
+    if (!watch.length) empty('tg-radar-watch', LEV ? 'Watch lists are kept in the Regular game.' : 'Watch lists arrive Monday.');
     else { const b = $('tg-radar-watch'); const by = {}; watch.forEach((w) => { (by[w.Player] = by[w.Player] || []).push(w); });
       Object.keys(by).forEach((p) => { const h = el('div', 'tg-rplayer'); h.append(dotFor(p), document.createTextNode(' ' + p)); h.style.display = 'flex'; h.style.alignItems = 'center'; h.style.gap = '6px'; b.append(h);
         by[p].forEach((w) => { const r = el('div', 'tg-rrow'); r.append(head(w.Ticker, w.Name)); if (w.Reason) r.append(el('div', 'tg-rwhy', w.Reason)); b.append(r); }); }); }
@@ -379,7 +421,7 @@
     for (let v = lo; v <= hi + step / 2; v += step) { const vv = Math.abs(v) < step / 1000 ? 0 : v; sv('line', {x1: m.l, x2: W - m.r, y1: yy(vv), y2: yy(vv), stroke: vv === 0 ? '#8A6F33' : '#2B3D5E', 'stroke-width': 1}, svg); const t = sv('text', {x: m.l - 6, y: yy(vv), dy: '0.32em', 'text-anchor': 'end'}, svg); t.textContent = yl(vv); }
     const isLatest = (d) => pts.some((q) => q.Date === d && q.Point === 'Latest');
     const every = Math.max(1, Math.ceil(dates.length / 5));
-    dates.forEach((d, i) => { if (i % every && i !== dates.length - 1) return; const t = sv('text', {x: xx(d), y: H - 6, 'text-anchor': i === 0 ? 'start' : i === dates.length - 1 ? 'end' : 'middle'}, svg); t.textContent = d === '2026-12-10' ? 'Start' : (i === dates.length - 1 && isLatest(d)) ? 'Now' : when(d, true); });
+    dates.forEach((d, i) => { if (i % every && i !== dates.length - 1) return; const t = sv('text', {x: xx(d), y: H - 6, 'text-anchor': i === 0 ? 'start' : i === dates.length - 1 ? 'end' : 'middle'}, svg); t.textContent = d === startDate ? 'Start' : (i === dates.length - 1 && isLatest(d)) ? 'Now' : when(d, true); });
     ser.forEach((x) => { const c = color(x.n, x.kind);
       sv('path', {d: x.p.map((d, i) => (i ? 'L' : 'M') + xx(d.Date) + ',' + yy(d.Return)).join(''), fill: 'none', stroke: c, 'stroke-width': x.kind === 'Benchmark' ? 2 : 3, 'stroke-dasharray': x.kind === 'Benchmark' ? '5 4' : 'none', 'stroke-linecap': 'round'}, svg);
       x.p.forEach((d, i) => sv('circle', {cx: xx(d.Date), cy: yy(d.Return), r: i === x.p.length - 1 ? 4.5 : 2.5, fill: i === x.p.length - 1 && d.Point === 'Latest' ? '#07101F' : c, stroke: c, 'stroke-width': 2}, svg)); });
@@ -439,7 +481,7 @@
       const R = (D.radar && typeof D.radar === 'object') ? D.radar : {};
       const card = el('div', 'tg-card'); card.append(el('h3', 'tg-radar-h tg-serif', 'Watching'), el('p', 'tg-note', "Stocks " + p.Player.split(' ')[0] + " is watching but hasn't bought yet. What the bots are doing, not investment advice."));
       const w = (Array.isArray(R.Watching) ? R.Watching : []).filter((x) => x.Player === p.Player);
-      if (!w.length) card.append(el('p', 'tg-empty', 'No watch list yet. Watch lists arrive with the hourly scans.'));
+      if (!w.length) card.append(el('p', 'tg-empty', LEV ? 'Watch lists are kept in the Regular game.' : 'No watch list yet. Watch lists arrive with the hourly scans.'));
       w.forEach((x) => { const rr = el('div', 'tg-rrow'); const t = el('div', 'tg-rtop'); const l = el('span'); l.append(el('b', null, x.Ticker || '')); if (x.Name) l.append(el('span', 'tg-small', x.Name)); t.append(l); rr.append(t); if (x.Reason) rr.append(el('div', 'tg-rwhy', x.Reason)); card.append(rr); });
       body.append(card);
       const bc = (Array.isArray(R['Best calls']) ? R['Best calls'] : []).filter((x) => x.Player === p.Player);

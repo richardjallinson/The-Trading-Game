@@ -12,6 +12,9 @@ body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 
 .tg *, .tg *::before, .tg *::after { box-sizing: border-box; }
 .tg-serif { font-family: ui-serif, "New York", Georgia, var(--font-anthropic-serif), serif; }
 .tg-head { text-align: center; margin: 0 auto 14px; max-width: 720px; }
+.tg-game { display: flex; width: max-content; max-width: 100%; margin: 12px auto 12px; padding: 3px; border: 1.5px solid var(--gold-dark); border-radius: 999px; background: var(--panel-top); }
+.tg-game button { font: inherit; font-size: 13px; font-weight: 700; color: var(--cream); background: none; border: 0; border-radius: 999px; padding: 6px 16px; cursor: pointer; }
+.tg-game button.is-on { background: var(--gold-trim); color: var(--ink); }
 .tg-kicker { color: var(--gold-trim); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 4px; font-weight: 600; }
 .tg-title { color: var(--gold); font-size: 28px; font-weight: 700; margin: 0; line-height: 1.1; }
 .tg-banner { display: block; width: 100%; max-width: 560px; margin: 0 auto 12px; padding: 0; border: 1.5px solid var(--gold-dark); border-radius: 14px; overflow: hidden; background: none; cursor: zoom-in; }

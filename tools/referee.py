@@ -33,6 +33,10 @@ REPO = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(HERE, "scan"))   # sectors.py, scorecard.py (shared with every player's scan)
 GAME = os.path.join(REPO, "data", "game.json")
 LOG = os.path.join(REPO, "data", "referee-log.json")
+TOOLS = os.path.join(REPO, "data", "bot-tools.json")
+GAME_NAME = "regular"
+ALLOWED = None          # None = the regular game's rules; a set = only these tickers (leveraged game)
+LEVERAGED = {"HOU", "HOD", "CNDU", "CNDD", "SPXU", "SPXD"}   # oil, S&P/TSX 60, S&P 500 2x bull/bear (BetaPro)
 UA = {"User-Agent": "Mozilla/5.0"}
 INDEX = "S&P/TSX Composite"
 START_CASH = 10000.0
@@ -277,6 +281,8 @@ def ingest(game, log, today, accepted=None):
                 reject("decision time is in the future"); continue
             if accepted is None and when > trade_deadline(when.date()):
                 reject(f"decided at {when:%-I:%M %p} ET, after the {trade_deadline(when.date()):%-I:%M %p} ET last-trade time"); continue
+            if ALLOWED is not None and ticker not in ALLOWED:
+                reject(f"{ticker} isn't allowed in the leveraged game (only {', '.join(sorted(ALLOWED))})"); continue
             q = quote(ticker)
             if not q:
                 reject("not a TSX or TSX Venture symbol the referee can quote (CSE and other exchanges aren't allowed)"); continue
@@ -425,7 +431,7 @@ def write_tools(game, now, sector_rows):
     so players who don't run on GitHub (Jerry, Claude) read exactly what Gemini and Grok get."""
     import scorecard
     old = {}
-    p = os.path.join(REPO, "data", "bot-tools.json")
+    p = TOOLS
     if os.path.exists(p):
         try:
             old = json.load(open(p, encoding="utf-8"))
@@ -466,13 +472,22 @@ def keep_bot_rows(game, old):
 def merge_reports(game):
     for player, (tfile, _) in BOT_FILES.items():
         p = os.path.join(REPO, os.path.dirname(tfile), "reports.jsonl")
-        if not os.path.exists(p):
-            continue
-        for line in open(p, encoding="utf-8"):
-            try:
-                r = json.loads(line)
-            except ValueError:
-                continue
+        rows = []
+        if os.path.exists(p):
+            for line in open(p, encoding="utf-8"):
+                try:
+                    rows.append(json.loads(line))
+                except ValueError:
+                    continue
+        # Players who don't write JSON (Jerry, Claude via the GitHub thread) may use reports.csv:
+        # date,time_et,quote,lesson,evidence,action
+        for r in read_csv(os.path.join(os.path.dirname(tfile), "reports.csv")):
+            d = (r.get("date") or "").strip()[:10]
+            if d:
+                rows.append({"Date": d, "Time": f"{d}T{(r.get('time_et') or '16:00').strip()[:5]}:00",
+                             "Quote": (r.get("quote") or "").strip(), "Lesson": (r.get("lesson") or "").strip(),
+                             "Evidence": (r.get("evidence") or "").strip(), "Action": (r.get("action") or "").strip()})
+        for r in rows:
             if r.get("Quote") and not any(q.get("Player") == player and str(q.get("Date", ""))[:10] == r["Date"]
                                           for q in game.setdefault("quotes", [])):
                 game["quotes"].append({"Date": r["Date"], "Player": player, "Quote": r["Quote"]})
@@ -651,7 +666,44 @@ def update_votes(game, now):
         print("Votes skipped:", e)
 
 
+def use_leveraged():
+    """Switch every path to the leveraged game (spec: /mnt/project-files/automation/LEVERAGED-SPEC.md)."""
+    global GAME, LOG, TOOLS, FILLS, BOT_FILES, WATCH_FILES, ALLOWED, GAME_NAME
+    GAME_NAME = "leveraged"
+    GAME = os.path.join(REPO, "data", "leveraged", "game.json")
+    LOG = os.path.join(REPO, "data", "leveraged", "referee-log.json")
+    TOOLS = os.path.join(REPO, "data", "leveraged", "bot-tools.json")
+    FILLS = os.path.join("data", "leveraged", "order-fills.csv")
+    BOT_FILES = {pl: (f"{os.path.dirname(t)}/leveraged/trades.csv", f"{os.path.dirname(d)}/leveraged/daily.csv")
+                 for pl, (t, d) in BOT_FILES.items()}
+    WATCH_FILES = {}
+    ALLOWED = set(LEVERAGED)
+
+
+def new_leveraged_game():
+    """A fresh data/leveraged/game.json: four C$10,000 accounts, benchmark from the TSX's last close."""
+    reg = json.load(open(os.path.join(REPO, "data", "game.json"), encoding="utf-8"))
+    q = quote("^GSPTSE")
+    start = q["price"]
+    note = "Leveraged game: oil, TSX 60 and S&P 500 2x funds only"
+    return {"game": "leveraged", "round": {"Number": 1, "Start": "2026-12-15", "End": "2026-12-24"},
+            "allowed": sorted(LEVERAGED), "updated": iso(now_et()),
+            "standings": [{"Player": s["Player"], "Total value": START_CASH, "Return": 0.0, "Cash": START_CASH,
+                           "Shares value": 0.0, "Vs TSX": 0.0, "Note": note, "Rank": i + 1,
+                           **({"Color": s["Color"]} if "Color" in s else {})} for i, s in enumerate(reg["standings"])],
+            "benchmark": {"Index": INDEX, "Start": start, "Start date": q["time"].date().isoformat(), "Latest": start,
+                          "As of (ET)": iso(q["time"]), "Return": 0.0, "Source": f"{q['source']} (^GSPTSE)"},
+            "positions": [], "race": [], "trades": [], "quotes": [], "lessons": [], "picks": []}
+
+
 def main():
+    if any(a == "--game=leveraged" for a in sys.argv):
+        use_leveraged()
+        if not os.path.exists(GAME):
+            os.makedirs(os.path.dirname(GAME), exist_ok=True)
+            with open(GAME, "w", encoding="utf-8") as f:
+                json.dump(new_leveraged_game(), f, indent=1, ensure_ascii=False); f.write("\n")
+            print("Started data/leveraged/game.json")
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     dry = "--dry" in sys.argv
     force = "--force" in sys.argv
@@ -673,7 +725,8 @@ def main():
 
     if mode == "radar":                        # radar (and votes) only: no trades, prices or race point
         build_radar(game, game.get("radar"), now)
-        update_votes(game, now)
+        if GAME_NAME == "regular":
+            update_votes(game, now)
         if not dry:
             with open(GAME, "w", encoding="utf-8") as f:
                 json.dump(game, f, indent=1, ensure_ascii=False); f.write("\n")
@@ -686,7 +739,8 @@ def main():
     missing = reprice(game, mode, today)
     report_status(game, mode, today)
     build_radar(game, json.loads(before).get("radar"), now)
-    update_votes(game, now)
+    if GAME_NAME == "regular":
+        update_votes(game, now)
     game["updated"] = iso(now)
     game["referee"] = {"Last run (ET)": iso(now), "Mode": mode,
                        "Missing quotes": missing, "Trades added": added}
