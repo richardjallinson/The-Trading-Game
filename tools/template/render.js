@@ -99,6 +99,7 @@
     $('tg-since').textContent = 'the ' + when(startDate, true) + ' close';
     const pk = $('picks'); if (pk) pk.hidden = true;
   }
+  if (t === '2026-12-24' && $('tg-cadence')) $('tg-cadence').textContent = $('tg-cadence').textContent.replace('3:45 PM ET', '12:45 PM ET');
   if (D.updated) $('tg-updated').textContent = 'Numbers last refreshed ' + when(D.updated) + ' ET';
 
   const rows = D.standings || [];
