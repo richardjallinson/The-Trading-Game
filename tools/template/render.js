@@ -281,6 +281,7 @@
     mine.forEach((r) => {
       const tr = el('tr'); const c1 = el('td'); c1.append(el('b', null, r.Ticker), el('span', 'tg-small', r.Name || ''));
       const c3 = el('td', null, money(r.Price)); if (r['Quote time']) c3.append(el('span', 'tg-small', when(r['Quote time'])));
+      if (num(r.Cost) && num(r.Shares) && +r.Shares > 0) c3.append(el('span', 'tg-small', 'Paid ' + money(+r.Cost / +r.Shares)));
       const c4 = el('td', null, money(r.Value));
       if (num(r.Gain)) c4.append(el('span', 'tg-small ' + tone(r.Gain), (+r.Gain > 0 ? '+' : '') + money(r.Gain)));
       tr.append(c1, el('td', null, String(r.Shares)), c3, c4); body.append(tr);
