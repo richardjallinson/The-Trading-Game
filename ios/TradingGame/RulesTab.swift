@@ -45,7 +45,7 @@ struct RulesTab: View {
     }
 
     var body: some View {
-        GamePage {
+        GamePage(showsLeague: false) {
             HowItWorksButton()
             SectionTitle("Settings")
             Text("Version \(appVersion) · \(Site.buildName)")
@@ -294,15 +294,22 @@ struct SettingsSheet: View {
     @Environment(\.dismiss) private var dismiss
 
     var body: some View {
-        ZStack(alignment: .topTrailing) {
-            RulesTab()
-            Button { dismiss() } label: {
-                Image(systemName: "xmark.circle.fill")
-                    .font(Theme.book(.title))
-                    .foregroundColor(Theme.gold)
+        // Close button on its own row above the page, so nothing can ever cover it.
+        VStack(spacing: 0) {
+            HStack {
+                Spacer()
+                Button { dismiss() } label: {
+                    Image(systemName: "xmark.circle.fill")
+                        .font(Theme.book(.title))
+                        .foregroundColor(Theme.gold)
+                }
+                .frame(minWidth: 44, minHeight: 44)
+                .accessibilityLabel("Close settings")
             }
-            .padding(12)
-            .accessibilityLabel("Close settings")
+            .padding(.horizontal, 8)
+            .padding(.top, 4)
+            .background(Theme.bgTop)
+            RulesTab()
         }
         .modifier(AppTextSize())
         .preferredColorScheme(Theme.colorScheme)

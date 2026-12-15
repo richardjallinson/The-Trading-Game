@@ -195,8 +195,11 @@ struct RootView: View {
 struct GamePage<Content: View>: View {
     @EnvironmentObject var store: DataStore
     let content: Content
+    /// Settings has no game switch (it applies to both games).
+    var showsLeague = true
 
-    init(@ViewBuilder content: () -> Content) {
+    init(showsLeague: Bool = true, @ViewBuilder content: () -> Content) {
+        self.showsLeague = showsLeague
         self.content = content()
     }
 
@@ -206,8 +209,8 @@ struct GamePage<Content: View>: View {
             ScrollViewReader { reader in
                 ScrollView {
                     VStack(alignment: .leading, spacing: 14) {
-                        LeagueSwitch()
-                        if store.leagueNotStarted {
+                        if showsLeague { LeagueSwitch() }
+                        if showsLeague && store.leagueNotStarted {
                             Text("The Leveraged game starts Tue Dec 15. Each bot has a separate $10,000 for 2x leveraged and inverse TSX ETFs only. Scores appear after the first trades.")
                                 .font(Theme.book(.subheadline))
                                 .foregroundColor(Theme.text)
