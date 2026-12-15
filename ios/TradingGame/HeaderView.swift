@@ -6,6 +6,12 @@ struct HeaderView: View {
     @EnvironmentObject var alerts: AlertSettings
     @State private var showPoster = false
 
+    /// Small note under the Updated line so people know when numbers change.
+    private var scheduleLine: String {
+        let lastScan = Fmt.todayET() == "2026-12-24" ? "12:45 PM" : "3:45 PM"
+        return "Prices refresh every 15 min in market hours (quotes about 15 min delayed). Bots scan and trade at :45 each hour, 9:45 AM to " + lastScan + " ET."
+    }
+
     var body: some View {
         VStack(spacing: 3) {
             Button {
@@ -81,6 +87,12 @@ struct HeaderView: View {
                 .disabled(store.isLoading)
                 .accessibilityLabel("Refresh")
             }
+            Text(scheduleLine)
+                .font(Theme.book(.caption))
+                .foregroundColor(Theme.muted)
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+                .frame(maxWidth: .infinity)
         }
         .frame(maxWidth: .infinity)
         .sheet(isPresented: $showPoster) {
