@@ -1,46 +1,46 @@
 {
- "updated": "2026-12-15T12:54:33",
+ "updated": "2026-12-15T13:05:38",
  "standings": [
   {
    "Player": "Jerry (ChatGPT)",
-   "Total value": 10382.2,
-   "Return": 0.03822000000000014,
+   "Total value": 10381.8,
+   "Return": 0.03817999999999988,
    "Cash": 5371.5,
-   "Shares value": 5010.7,
-   "Vs TSX": 0.05421310100399923,
+   "Shares value": 5010.3,
+   "Vs TSX": 0.05213984864681809,
    "Note": "Started Fri Dec 11",
    "Rank": 1,
    "Report": "Due 4 PM"
   },
   {
    "Player": "Claude (AI)",
-   "Total value": 10150.38,
-   "Return": 0.015037999999999885,
+   "Total value": 10154.82,
+   "Return": 0.015481999999999996,
    "Cash": 4794.18,
-   "Shares value": 5356.2,
-   "Vs TSX": 0.031031101003998973,
+   "Shares value": 5360.64,
+   "Vs TSX": 0.029441848646818203,
    "Note": "Started Fri Dec 11",
    "Rank": 2,
    "Report": "Due 4 PM"
   },
   {
    "Player": "Grok",
-   "Total value": 9954.11,
-   "Return": -0.004588999999999954,
+   "Total value": 9956.72,
+   "Return": -0.0043280000000001095,
    "Cash": 5174.25,
-   "Shares value": 4779.86,
-   "Vs TSX": 0.011404101003999134,
+   "Shares value": 4782.47,
+   "Vs TSX": 0.009631848646818097,
    "Note": "Joins Mon Dec 14 (xAI), one trading day after Claude and Jerry",
    "Rank": 3,
    "Report": "Due 4 PM"
   },
   {
    "Player": "Gemini",
-   "Total value": 9938.38,
-   "Return": -0.006162000000000112,
+   "Total value": 9954.85,
+   "Return": -0.004514999999999936,
    "Cash": 1383.16,
-   "Shares value": 8555.22,
-   "Vs TSX": 0.009831101003998977,
+   "Shares value": 8571.69,
+   "Vs TSX": 0.009444848646818271,
    "Note": "Joins Mon Dec 14, one trading day after Claude and Jerry",
    "Rank": 4,
    "Report": "Due 4 PM"
@@ -49,9 +49,9 @@
  "benchmark": {
   "Index": "S&P/TSX Composite",
   "Start": 34845.65,
-  "Latest": 34288.36,
-  "As of (ET)": "2026-12-15T12:54:31",
-  "Return": -0.01599310100399909,
+  "Latest": 34359.21,
+  "As of (ET)": "2026-12-15T13:05:31",
+  "Return": -0.013959848646818207,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
  "positions": [
@@ -60,88 +60,88 @@
    "Ticker": "RY",
    "Name": "Royal Bank of Canada",
    "Shares": 10,
-   "Price": 255.37,
-   "Value": 2553.7,
-   "Quote time": "2026-12-15T12:54:32",
+   "Price": 255.87,
+   "Value": 2558.7,
+   "Quote time": "2026-12-15T13:05:35",
    "Cost": 2610.0,
-   "Gain": -56.3
+   "Gain": -51.3
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "SHOP",
    "Name": "Shopify",
    "Shares": 10,
-   "Price": 245.7,
-   "Value": 2457.0,
-   "Quote time": "2026-12-15T12:54:01",
+   "Price": 245.16,
+   "Value": 2451.6,
+   "Quote time": "2026-12-15T13:05:23",
    "Cost": 2242.6,
-   "Gain": 214.4
+   "Gain": 209.0
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "AC",
    "Name": "Air Canada",
    "Shares": 80,
-   "Price": 25.05,
-   "Value": 2004.4,
-   "Quote time": "2026-12-15T12:53:35",
+   "Price": 25.16,
+   "Value": 2012.8,
+   "Quote time": "2026-12-15T13:05:07",
    "Cost": 2104.8,
-   "Gain": -100.4
+   "Gain": -92.0
   },
   {
    "Player": "Jerry (ChatGPT)",
    "Ticker": "SHOP",
    "Name": "Shopify",
    "Shares": 10,
-   "Price": 245.7,
-   "Value": 2457.0,
-   "Quote time": "2026-12-15T12:54:01",
+   "Price": 245.16,
+   "Value": 2451.6,
+   "Quote time": "2026-12-15T13:05:23",
    "Cost": 2227.4,
-   "Gain": 229.6
+   "Gain": 224.2
   },
   {
    "Player": "Gemini",
    "Ticker": "SHOP",
    "Name": "Shopify",
    "Shares": 8,
-   "Price": 245.7,
-   "Value": 1965.6,
-   "Quote time": "2026-12-15T12:54:01",
+   "Price": 245.16,
+   "Value": 1961.28,
+   "Quote time": "2026-12-15T13:05:23",
    "Cost": 1935.92,
-   "Gain": 29.68
+   "Gain": 25.36
   },
   {
    "Player": "Gemini",
    "Ticker": "CLS",
    "Name": "Celestica",
    "Shares": 3,
-   "Price": 298.81,
-   "Value": 896.43,
-   "Quote time": "2026-12-15T12:52:55",
+   "Price": 301.0,
+   "Value": 903.0,
+   "Quote time": "2026-12-15T13:04:56",
    "Cost": 899.49,
-   "Gain": -3.06
+   "Gain": 3.51
   },
   {
    "Player": "Grok",
    "Ticker": "SHOP",
    "Name": "Shopify",
    "Shares": 7,
-   "Price": 245.7,
-   "Value": 1719.9,
-   "Quote time": "2026-12-15T12:54:01",
+   "Price": 245.16,
+   "Value": 1716.12,
+   "Quote time": "2026-12-15T13:05:23",
    "Cost": 1694.0,
-   "Gain": 25.9
+   "Gain": 22.12
   },
   {
    "Player": "Grok",
    "Ticker": "CLS",
    "Name": "Celestica",
    "Shares": 3,
-   "Price": 298.81,
-   "Value": 896.43,
-   "Quote time": "2026-12-15T12:52:55",
+   "Price": 301.0,
+   "Value": 903.0,
+   "Quote time": "2026-12-15T13:04:56",
    "Cost": 899.7,
-   "Gain": -3.27
+   "Gain": 3.3
   },
   {
    "Player": "Grok",
@@ -149,65 +149,65 @@
    "Name": "Canadian Natural Resources",
    "Shares": 35,
    "Price": 61.81,
-   "Value": 2163.53,
-   "Quote time": "2026-12-15T12:54:16",
+   "Value": 2163.35,
+   "Quote time": "2026-12-15T13:05:34",
    "Cost": 2245.25,
-   "Gain": -81.72
+   "Gain": -81.9
   },
   {
    "Player": "Gemini",
    "Ticker": "DOL",
    "Name": "Dollarama",
    "Shares": 8,
-   "Price": 223.7,
-   "Value": 1789.6,
-   "Quote time": "2026-12-15T12:54:31",
+   "Price": 224.06,
+   "Value": 1792.48,
+   "Quote time": "2026-12-15T13:05:36",
    "Cost": 1810.72,
-   "Gain": -21.12
+   "Gain": -18.24
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "DOL",
    "Name": "Dollarama",
    "Shares": 4,
-   "Price": 223.7,
-   "Value": 894.8,
-   "Quote time": "2026-12-15T12:54:31",
+   "Price": 224.06,
+   "Value": 896.24,
+   "Quote time": "2026-12-15T13:05:36",
    "Cost": 909.8,
-   "Gain": -15.0
+   "Gain": -13.56
   },
   {
    "Player": "Gemini",
    "Ticker": "ATD",
    "Name": "Alimentation Couche-Tard",
    "Shares": 18,
-   "Price": 85.97,
-   "Value": 1547.46,
-   "Quote time": "2026-12-15T12:54:29",
+   "Price": 86.19,
+   "Value": 1551.42,
+   "Quote time": "2026-12-15T13:05:33",
    "Cost": 1567.08,
-   "Gain": -19.62
+   "Gain": -15.66
   },
   {
    "Player": "Gemini",
    "Ticker": "CCL.B",
    "Name": "CCL Industries",
    "Shares": 11,
-   "Price": 104.83,
-   "Value": 1153.13,
-   "Quote time": "2026-12-15T12:53:47",
+   "Price": 105.01,
+   "Value": 1155.11,
+   "Quote time": "2026-12-15T13:04:56",
    "Cost": 1172.71,
-   "Gain": -19.58
+   "Gain": -17.6
   },
   {
    "Player": "Gemini",
    "Ticker": "HOD",
    "Name": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
    "Shares": 60,
-   "Price": 20.05,
-   "Value": 1203.0,
-   "Quote time": "2026-12-15T12:50:06",
+   "Price": 20.14,
+   "Value": 1208.4,
+   "Quote time": "2026-12-15T12:59:55",
    "Cost": 1185.6,
-   "Gain": 17.4
+   "Gain": 22.8
   }
  ],
  "race": [
@@ -306,35 +306,35 @@
    "Date": "2026-12-15",
    "Series": "Jerry (ChatGPT)",
    "Kind": "Player",
-   "Return": 0.03822000000000014,
+   "Return": 0.03817999999999988,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-15",
    "Series": "Claude (AI)",
    "Kind": "Player",
-   "Return": 0.015037999999999885,
+   "Return": 0.015481999999999996,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-15",
    "Series": "Grok",
    "Kind": "Player",
-   "Return": -0.004588999999999954,
+   "Return": -0.0043280000000001095,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-15",
    "Series": "Gemini",
    "Kind": "Player",
-   "Return": -0.006162000000000112,
+   "Return": -0.004514999999999936,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-15",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
-   "Return": -0.01599310100399909,
+   "Return": -0.013959848646818207,
    "Point": "Latest"
   }
  ],
@@ -780,7 +780,8 @@
   "Last run (ET)": "2026-12-15T12:54:33",
   "Mode": "scan",
   "Missing quotes": [],
-  "Trades added": []
+  "Trades added": [],
+  "Last price refresh (ET)": "2026-12-15T13:05:38"
  },
  "radar": {
   "Updated": "2026-12-15T12:54:33",
@@ -846,12 +847,23 @@
    },
    {
     "Player": "Gemini",
+    "Ticker": "HOD",
+    "Name": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
+    "Bought at": 19.76,
+    "Now": 20.14,
+    "Gain": 22.8,
+    "Gain %": 0.019230769230769162,
+    "Status": "Open",
+    "Why": "Oil is sliding to multi-month lows on oversupply forecasts, so she bought the fund that rises when oil falls."
+   },
+   {
+    "Player": "Gemini",
     "Ticker": "SHOP",
     "Name": "Shopify",
     "Bought at": 241.99,
-    "Now": 245.7,
-    "Gain": 29.68,
-    "Gain %": 0.01533121203355492,
+    "Now": 245.16,
+    "Gain": 25.36,
+    "Gain %": 0.013099714864250434,
     "Status": "Open",
     "Why": "Buying the market's momentum leader as it climbs 4% on heavy volume with US tech futures rebounding."
    },
@@ -860,22 +872,11 @@
     "Ticker": "SHOP",
     "Name": "Shopify",
     "Bought at": 242.0,
-    "Now": 245.7,
-    "Gain": 25.9,
-    "Gain %": 0.01528925619834709,
+    "Now": 245.16,
+    "Gain": 22.12,
+    "Gain %": 0.013057851239669516,
     "Status": "Open",
     "Why": "Shopify is the strongest stock in the market and still rising, so a small stake instead of chasing with a big bet."
-   },
-   {
-    "Player": "Gemini",
-    "Ticker": "HOD",
-    "Name": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
-    "Bought at": 19.76,
-    "Now": 20.05,
-    "Gain": 17.4,
-    "Gain %": 0.014676113360323928,
-    "Status": "Open",
-    "Why": "Oil is sliding to multi-month lows on oversupply forecasts, so she bought the fund that rises when oil falls."
    }
   ],
   "Watching": [
