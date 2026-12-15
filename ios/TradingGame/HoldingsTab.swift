@@ -78,7 +78,10 @@ struct HoldingsCard: View {
                     ForEach(Array(positions.enumerated()), id: \.element.id) { i, p in
                         GridRow {
                             VStack(alignment: .leading, spacing: 2) {
-                                Text(p.ticker).font(rowBold).foregroundColor(Theme.cream)
+                                HStack(spacing: 2) {
+                                    Text(p.ticker).font(rowBold).foregroundColor(Theme.cream)
+                                    ChartLink(ticker: p.ticker)
+                                }
                                 Text(p.name).font(small).foregroundColor(Theme.muted)
                                     .fixedSize(horizontal: false, vertical: true)
                             }

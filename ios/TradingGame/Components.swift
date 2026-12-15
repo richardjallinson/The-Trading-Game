@@ -79,3 +79,42 @@ struct Note: View {
             .fixedSize(horizontal: false, vertical: true)
     }
 }
+
+/// StockCharts.com links for TSX tickers. It's only a link to their public chart page;
+/// nothing from StockCharts is copied or shown inside the app.
+enum StockCharts {
+    /// "SHOP" → SHOP.TO, "CCL.B" → CCL/B.TO (class shares), "SGML.V" stays SGML.V (TSX Venture).
+    static func symbol(_ raw: String) -> String? {
+        var t = raw.trimmingCharacters(in: .whitespacesAndNewlines).uppercased()
+        for prefix in ["TSX:", "TSXV:", "TSE:"] where t.hasPrefix(prefix) { t = String(t.dropFirst(prefix.count)) }
+        guard !t.isEmpty, t.range(of: " ") == nil else { return nil }
+        if t.hasSuffix(".TO") || t.hasSuffix(".V") { return t }
+        if t.hasSuffix(".VN") { return String(t.dropLast(3)) + ".V" }
+        return t.replacingOccurrences(of: ".", with: "/") + ".TO"
+    }
+
+    static func url(_ ticker: String) -> URL? {
+        guard let s = symbol(ticker),
+              let q = s.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) else { return nil }
+        return URL(string: "https://stockcharts.com/sc3/ui/?s=" + q)
+    }
+}
+
+/// A small chart button beside a ticker. Opens the stock's chart on StockCharts.com in Safari.
+struct ChartLink: View {
+    let ticker: String
+
+    var body: some View {
+        if let url = StockCharts.url(ticker) {
+            Link(destination: url) {
+                Image(systemName: "chart.line.uptrend.xyaxis")
+                    .font(.footnote.weight(.semibold))
+                    .foregroundColor(Theme.link)
+                    .frame(minWidth: 30, minHeight: 30)
+                    .contentShape(Rectangle())
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel("Chart for " + ticker + " on StockCharts")
+        }
+    }
+}

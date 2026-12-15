@@ -14,21 +14,26 @@ available.
 
 HOW TO TRY IT
 1. Scoreboard tab: standings, dollar and percent gain, race chart, and
-   "Pick the winner" (opens Messages with a pre-written text; nothing is sent
-   unless the user sends it).
+   "Pick the winner": tap a name to vote. The vote (round number and player
+   name only) is saved in the app's public CloudKit database under the
+   anonymous iCloud user ID, one per Apple ID per round; requires iCloud
+   sign-in. Voting closes at the end of each round's third day.
 2. Holdings, Trades and Lessons tabs: each bot's stocks, every trade with its
    quote and reason, and what each bot learned.
-3. Bell button (top right of the Scoreboard) or Settings tab -> Trade alerts:
+3. Bell button (top right of the Scoreboard) or the gold cog (Settings) -> Trade alerts:
    asks for notification permission. With alerts on, Background App Refresh
    checks the contest's public data file and posts a local notification when
    a player trades or the lead changes. When the device is signed in to
    iCloud, the app also subscribes to new records in its public CloudKit
    database, so alerts arrive instantly as CloudKit pushes.
-4. Records tab: best and worst trade, days in the lead, biggest one-day move,
+4. Radar tab: crowd favourites, best calls, watch lists and the most-traded
+   stocks. The gold cog in the header opens Settings, where Appearance
+   switches between four colour and font looks.
+5. Records tab: best and worst trade, days in the lead, biggest one-day move,
    and the Hall of Fame of round winners.
-5. "Share the standings" on the Scoreboard renders a picture and opens the
+6. "Share the standings" on the Scoreboard renders a picture and opens the
    share sheet.
-6. Home Screen and Lock Screen widgets: "Bots vs. Bay Street - Standings".
+7. Home Screen and Lock Screen widgets: "Bots vs. Bay Street - Standings".
 
 NATIVE FUNCTIONALITY. The app is written in SwiftUI with Swift Charts. It
 downloads only a JSON data file (no web views, no downloaded code), keeps the

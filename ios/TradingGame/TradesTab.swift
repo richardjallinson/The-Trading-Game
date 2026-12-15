@@ -114,6 +114,7 @@ struct TradeRow: View {
                 Text(headline)
                     .font(Theme.book(.subheadline, .semibold))
                     .foregroundColor(Theme.cream)
+                if !trade.ticker.isEmpty { ChartLink(ticker: trade.ticker) }
                 Spacer(minLength: 6)
                 Text(Fmt.money(trade.total))
                     .font(Theme.book(.subheadline, .semibold))
