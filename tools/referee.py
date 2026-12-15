@@ -550,11 +550,25 @@ def keep_bot_rows(game, old):
     ensure_players(game)
     ingest(game, log, now_et().date(), accepted=old.get("trades", []))
     merge_reports(game)
+    # Positions the tracker doesn't carry (e.g. the human player's, rebuilt at cost by ingest) take the
+    # freshest price for that ticker from this rebuild or the referee's last published file.
+    best = {}
+    for p in old.get("positions", []) + game["positions"]:
+        if p.get("Price") and p.get("Quote time") and str(p["Quote time"]) >= str(best.get(p["Ticker"], {}).get("Quote time", "")):
+            best[p["Ticker"]] = p
+    for p in game["positions"]:
+        b = best.get(p["Ticker"])
+        if b and b is not p and str(b["Quote time"]) > str(p.get("Quote time") or ""):
+            p["Price"] = b["Price"]; p["Value"] = r2(p["Shares"] * b["Price"])
+            p["Quote time"] = b["Quote time"]; p["Gain"] = r2(p["Value"] - p["Cost"])
+            for k in ("Quote kind", "Source"):
+                if k in b:
+                    p[k] = b[k]
     for s in game["standings"]:
         o = next((x for x in old.get("standings", []) if x["Player"] == s["Player"]), {})
         if "Report" in o and "Report" not in s:
             s["Report"] = o["Report"]
-    if any(t.get("Player") for t in game["trades"]):
+    if any(t.get("Player") for t in game["trades"]) or best:
         totals(game)
     if "referee" in old:
         game.setdefault("referee", old["referee"])
