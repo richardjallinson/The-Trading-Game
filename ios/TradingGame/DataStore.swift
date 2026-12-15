@@ -22,9 +22,24 @@ final class DataStore: ObservableObject {
     @Published var lastChecked: Date?
     @Published var hasLoadedOnce = false
     @Published var rounds = RoundsFile()
+    /// Regular or Leveraged (remembered between launches).
+    @Published private(set) var league: League = League.current
+    /// True when the Leveraged file isn't published yet.
+    @Published var leagueNotStarted = false
 
     init() {
-        if let g = GameFeed.cached() { game = g }
+        if let g = GameFeed.cached(league) { game = g }
+    }
+
+    /// Flip the whole app to the other game.
+    func setLeague(_ l: League) {
+        guard l != league else { return }
+        league = l
+        UserDefaults.standard.set(l.rawValue, forKey: League.key)
+        game = GameFeed.cached(l) ?? GameData()
+        leagueNotStarted = false
+        lastChecked = nil
+        Task { await refresh() }
     }
 
     /// Reloads only if the last check is more than two minutes old.
@@ -38,13 +53,22 @@ final class DataStore: ObservableObject {
         isLoading = true
         defer { isLoading = false; hasLoadedOnce = true; lastChecked = Date() }
         if let r = await GameFeed.fetchRounds() { rounds = r }
-        switch await GameFeed.fetch() {
+        let wanted = league
+        let result = await GameFeed.fetch(wanted)
+        guard wanted == league else { return }   // switched games while loading
+        switch result {
         case .success(let g):
             game = g
             lastError = nil
-            // The person is looking at the app, so new trades count as seen: no alert for them later.
-            _ = Alerts.news(in: g)
-            Alerts.reloadWidgets()
+            leagueNotStarted = false
+            if wanted == .regular {
+                // The person is looking at the app, so new trades count as seen: no alert for them later.
+                _ = Alerts.news(in: g)
+                Alerts.reloadWidgets()
+            }
+        case .failure(.http(404)) where wanted == .leveraged:
+            leagueNotStarted = true
+            lastError = nil
         case .failure(.http(let code)):
             lastError = "The scores couldn't be loaded (error \(code)). Showing the last saved copy."
         case .failure(.unreadable):

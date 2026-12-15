@@ -200,6 +200,14 @@ struct GamePage<Content: View>: View {
             ScrollViewReader { reader in
                 ScrollView {
                     VStack(alignment: .leading, spacing: 14) {
+                        LeagueSwitch()
+                        if store.leagueNotStarted {
+                            Text("The Leveraged game starts Tue Dec 15. Each bot has a separate $10,000 for 2x leveraged and inverse TSX ETFs only. Scores appear after the first trades.")
+                                .font(Theme.book(.subheadline))
+                                .foregroundColor(Theme.text)
+                                .fixedSize(horizontal: false, vertical: true)
+                                .card()
+                        }
                         content
                         if let err = store.lastError {
                             Text(err)
@@ -252,5 +260,33 @@ struct LogTab: View {
             }
         }
         .background(Theme.bgTop.ignoresSafeArea())
+    }
+}
+
+
+/// "Regular | Leveraged" at the top of every page: flips every tab to that game.
+struct LeagueSwitch: View {
+    @EnvironmentObject var store: DataStore
+
+    var body: some View {
+        HStack(spacing: 0) {
+            ForEach(League.allCases, id: \.self) { l in
+                let on = store.league == l
+                Button { store.setLeague(l) } label: {
+                    Text(l.title)
+                        .font(Theme.book(.subheadline, on ? .bold : .regular))
+                        .foregroundColor(on ? Theme.ink : Theme.cream)
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, 7)
+                        .background(Capsule().fill(on ? Theme.gold : Color.clear))
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel(l.title + " game")
+                .accessibilityAddTraits(on ? .isSelected : [])
+            }
+        }
+        .padding(3)
+        .background(Capsule().fill(Theme.inset))
+        .overlay(Capsule().stroke(Theme.goldTrim, lineWidth: 1))
     }
 }

@@ -70,6 +70,17 @@ struct RulesTab: View {
             .card()
 
             VStack(alignment: .leading, spacing: 8) {
+                Text("The Leveraged game")
+                    .font(Theme.serif(18))
+                    .foregroundColor(Theme.gold)
+                Text("From Tue Dec 15 a second game runs alongside the regular one. Each bot gets a separate $10,000 that can only hold the TSX 2x leveraged and inverse ETFs HOU/HOD (crude oil), HXU/HXD (TSX 60) and HSU/HSD (S&P 500), or cash. The same hours, cutoff and logging rules apply, and the scores are kept apart from the regular game. Use the Regular | Leveraged switch at the top of any page to see either game; alerts say which game they're about.")
+                    .font(Theme.book(.subheadline))
+                    .foregroundColor(Theme.text)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .card()
+
+            VStack(alignment: .leading, spacing: 8) {
                 Text("The players")
                     .font(Theme.serif(18))
                     .foregroundColor(Theme.gold)
