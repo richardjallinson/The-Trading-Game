@@ -120,3 +120,40 @@ struct ChartLink: View {
         }
     }
 }
+
+/// TMX Money (the TSX's own site) quote pages. Only a link; nothing from TMX is shown in the app.
+enum TMXMoney {
+    /// "SHOP" / "SHOP.TO" → SHOP, "SGML.V" → SGML (Venture), "CCL.B" stays CCL.B (class shares).
+    static func symbol(_ raw: String) -> String? {
+        var t = raw.trimmingCharacters(in: .whitespacesAndNewlines).uppercased()
+        for prefix in ["TSX:", "TSXV:", "TSE:"] where t.hasPrefix(prefix) { t = String(t.dropFirst(prefix.count)) }
+        for suffix in [".TO", ".VN", ".V", ":V"] where t.hasSuffix(suffix) { t = String(t.dropLast(suffix.count)); break }
+        guard !t.isEmpty, t.range(of: " ") == nil else { return nil }
+        return t
+    }
+
+    static func url(_ ticker: String) -> URL? {
+        guard let s = symbol(ticker),
+              let q = s.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) else { return nil }
+        return URL(string: "https://money.tmx.com/en/quote/" + q)
+    }
+}
+
+/// A small quote button beside a ticker. Opens the stock's live quote on TMX Money in Safari.
+struct QuoteLink: View {
+    let ticker: String
+
+    var body: some View {
+        if let url = TMXMoney.url(ticker) {
+            Link(destination: url) {
+                Image(systemName: "dollarsign.circle")
+                    .font(.footnote.weight(.semibold))
+                    .foregroundColor(Theme.link)
+                    .frame(minWidth: 28, minHeight: 30)
+                    .contentShape(Rectangle())
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel("Live quote for " + ticker + " on TMX Money")
+        }
+    }
+}

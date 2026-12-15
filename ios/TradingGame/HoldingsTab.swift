@@ -81,6 +81,7 @@ struct HoldingsCard: View {
                                 HStack(spacing: 2) {
                                     Text(p.ticker).font(rowBold).foregroundColor(Theme.cream)
                                     ChartLink(ticker: p.ticker)
+                                    QuoteLink(ticker: p.ticker)
                                 }
                                 Text(p.name).font(small).foregroundColor(Theme.muted)
                                     .fixedSize(horizontal: false, vertical: true)
