@@ -32,9 +32,8 @@
     // Before the referee's first leveraged numbers arrive, everyone sits at $10,000 cash.
     D = lev || {standings: (base.standings || []).map((r) => ({Player: r.Player, Rank: 1, 'Total value': 10000, Return: 0, 'Vs TSX': 0, Cash: 10000, 'Shares value': 0, Note: 'Leveraged game starts Tue Dec 15 at the 9:45 AM check'})),
       benchmark: null, positions: [], race: [], trades: [], picks: [], radar: {}};
-    // One daily report per bot covers both games, so trash talk and lessons come from the Regular game.
-    if (!(D.quotes || []).length) D.quotes = base.quotes || [];
-    if (!(D.lessons || []).length) D.lessons = base.lessons || [];
+    // Each game has its own trash talk and lessons (data/leveraged/game.json "quotes" and "lessons").
+    D.quotes = Array.isArray(D.quotes) ? D.quotes : []; D.lessons = Array.isArray(D.lessons) ? D.lessons : [];
     D.votes = null;
   }
   document.documentElement.classList.toggle('tg-lev', LEV);
