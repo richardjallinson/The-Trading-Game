@@ -50,6 +50,7 @@
   const palette = ['#7ED957', '#C38BFF', '#2FD4B0', '#FF5FA8', '#3EE0E0', '#B7E34A', '#E5875A', '#F5C542'];
   const color = (name, kind) => {
     if (kind === 'Benchmark') return '#B3B9C2';
+    if (kind === 'Benchmark2') return '#E8D7A8';
     if (known[name]) return known[name];
     let s = 0; for (const ch of String(name)) s += ch.codePointAt(0);
     return palette[s % palette.length];
@@ -114,7 +115,8 @@
     lead.firstChild && lead.firstChild.nodeValue === '—' && lead.removeChild(lead.firstChild);
   }
   if (b) { $('tg-tsx').textContent = pct(b.Return); $('tg-tsx').className = tone(b.Return); }
-  else if (LEV) $('tg-tsxline').textContent = ' The TSX benchmark counts from the ' + when(startDate, true) + ' close.';
+  if (b && LEV && D.benchmark2 && num(D.benchmark2.Return)) $('tg-tsxline').append(document.createTextNode(' Just holding ' + (D.benchmark2.Ticker || 'CNDU') + ' is '), el('b', tone(D.benchmark2.Return), pct(D.benchmark2.Return)), document.createTextNode('.'));
+  else if (LEV && !b) $('tg-tsxline').textContent = ' The TSX benchmark counts from the ' + when(startDate, true) + ' close.';
 
   // Latest trash-talk line per player (Quotes tab)
   const quotes = D.quotes || [];
@@ -144,7 +146,9 @@
     if (gain != null) bigRow.append(el('div', 'tg-gain tg-serif ' + tone(gain), (gain > 0 ? '+' : '') + money(gain)));
     c.append(bigRow);
     const r1 = el('div', 'tg-row'); const vs = el('span'); vs.append(el('b', tone(r['Vs TSX']), pts(r['Vs TSX'])), document.createTextNode(' vs TSX'));
-    r1.append(el('b', tone(r.Return), pct(r.Return)), vs); c.append(r1);
+    r1.append(el('b', tone(r.Return), pct(r.Return)), vs);
+    if (num(r['Vs hold'])) { const vh = el('span'); vh.append(el('b', tone(r['Vs hold']), pts(r['Vs hold'])), document.createTextNode(' vs hold')); r1.append(vh); }
+    c.append(r1);
     const r2 = el('div', 'tg-row'); r2.style.marginTop = '6px';
     const cash = el('span'); cash.append(document.createTextNode('Cash '), el('b', null, money(r.Cash)));
     const sh = el('span'); sh.append(document.createTextNode('Stocks '), el('b', null, money(r['Shares value'])));
@@ -166,19 +170,33 @@
     const r2 = el('div', 'tg-row'); r2.style.marginTop = '6px'; r2.append(document.createTextNode('As of ' + when(b['As of (ET)']) + ' ET')); c.append(r2);
     cards.append(c);
   }
+  // Leveraged game: a second yardstick, $10,000 put into CNDU (2x TSX 60) at the start and left alone.
+  const b2 = LEV && D.benchmark2 && typeof D.benchmark2 === 'object' ? D.benchmark2 : null;
+  const b2Name = b2 ? String(b2.Index || 'Hold CNDU') : '';
+  if (b2) {
+    const c = el('article', 'tg-player is-bench');
+    const nm = el('div', 'tg-name'); nm.append(dotFor(b2Name, 'Benchmark2'), el('span', null, b2Name + ' (benchmark)')); c.append(nm);
+    const v2 = num(b2['Value (C$)']) ? +b2['Value (C$)'] : num(b2.Return) ? 10000 * (1 + +b2.Return) : null;
+    c.append(el('div', 'tg-big tg-serif', money(v2)));
+    const r1 = el('div', 'tg-row'); r1.append(el('b', tone(b2.Return), pct(b2.Return)), el('span', null, (b2.Ticker || 'CNDU') + ' ' + money(b2.Latest) + ' from ' + money(b2.Start))); c.append(r1);
+    const r2 = el('div', 'tg-row'); r2.style.marginTop = '6px'; r2.append(document.createTextNode('$10,000 bought at the ' + when(startDate, true) + ' close and held · as of ' + when(b2['As of (ET)']) + ' ET')); c.append(r2);
+    cards.append(c);
+  }
+  const isBench = (k) => k === 'Benchmark' || k === 'Benchmark2';
+  const benchLabel = (s) => s.kind === 'Benchmark' ? 'TSX' : 'Hold ' + ((b2 && b2.Ticker) || 'CNDU');
 
   // Legend + chart
   const race = D.race || [];
   const series = []; race.forEach((d) => { if (!series.find((s) => s.name === d.Series)) series.push({name: d.Series, kind: d.Kind}); });
   // Every player is in the legend, even before their first point (e.g. a late joiner).
   rows.forEach((p) => { if (!series.find((s) => s.name === p.Player)) series.push({name: p.Player, kind: 'Player', waiting: true, note: p.Note}); });
-  series.sort((a, c) => (a.kind === 'Benchmark') - (c.kind === 'Benchmark'));
-  const players = series.filter((s) => s.kind !== 'Benchmark' && !s.waiting);
+  series.sort((a, c) => isBench(a.kind) - isBench(c.kind));
+  const players = series.filter((s) => !isBench(s.kind) && !s.waiting);
   // Lines that sit on top of each other stay visible: earlier players are drawn wider, underneath.
-  const widthOf = (s) => s.kind === 'Benchmark' ? 2 : 2.5 + 1.5 * (players.length - 1 - players.indexOf(s));
+  const widthOf = (s) => isBench(s.kind) ? 2 : 2.5 + 1.5 * (players.length - 1 - players.indexOf(s));
   series.forEach((s) => {
-    const sp = el('span'); const sw = el('i', 'tg-swatch' + (s.kind === 'Benchmark' ? ' is-dash' : '')); sw.style.borderTopColor = color(s.name, s.kind);
-    sp.append(sw, el('span', null, s.kind === 'Benchmark' ? 'TSX' : s.name + (s.waiting ? ' (starts ' + (LEV ? when(rStart, true) : 'Dec 14') + ')' : ''))); $('tg-legend').append(sp);
+    const sp = el('span'); const sw = el('i', 'tg-swatch' + (isBench(s.kind) ? ' is-dash' : '')); sw.style.borderTopColor = color(s.name, s.kind);
+    sp.append(sw, el('span', null, isBench(s.kind) ? benchLabel(s) : s.name + (s.waiting ? ' (starts ' + (LEV ? when(rStart, true) : 'Dec 14') + ')' : ''))); $('tg-legend').append(sp);
   });
   const NS = 'http://www.w3.org/2000/svg';
   const sv = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
@@ -209,7 +227,7 @@
     series.filter((s) => !s.waiting).forEach((s) => {
       const pts = race.filter((d) => d.Series === s.name).sort((a, c) => (a.Date < c.Date ? -1 : 1));
       const c = color(s.name, s.kind); const w = widthOf(s);
-      sv('path', {d: pts.map((p, i) => (i ? 'L' : 'M') + x(p.Date) + ',' + y(p.Return)).join(''), fill: 'none', stroke: c, 'stroke-width': w, 'stroke-linecap': 'round', 'stroke-dasharray': s.kind === 'Benchmark' ? '5 4' : 'none'}, svg);
+      sv('path', {d: pts.map((p, i) => (i ? 'L' : 'M') + x(p.Date) + ',' + y(p.Return)).join(''), fill: 'none', stroke: c, 'stroke-width': w, 'stroke-linecap': 'round', 'stroke-dasharray': s.kind === 'Benchmark' ? '5 4' : s.kind === 'Benchmark2' ? '2 4' : 'none'}, svg);
       pts.forEach((p) => sv('circle', {cx: x(p.Date), cy: y(p.Return), r: 1.5 + w / 2 + 1, fill: p.Point === 'Latest' ? '#07101F' : c, stroke: c, 'stroke-width': 2}, svg));
     });
     const rule = sv('line', {y1: m.t, y2: H - m.b, stroke: '#C9A24A', 'stroke-width': 1, opacity: 0}, svg);
@@ -223,7 +241,7 @@
       const at = race.filter((d) => d.Date === best); const latest = at.some((d) => d.Point === 'Latest');
       tip.replaceChildren(el('b', null, best === startDate ? 'Start (' + when(startDate, true) + ' close)' : when(best, true) + (latest ? ' · latest prices' : ' close')), ...series.map((s) => {
         const d = at.find((a) => a.Series === s.name); const row = el('div');
-        const nm = el('span', null, s.kind === 'Benchmark' ? 'TSX' : s.name); nm.style.color = color(s.name, s.kind);
+        const nm = el('span', null, isBench(s.kind) ? benchLabel(s) : s.name); nm.style.color = color(s.name, s.kind);
         row.append(nm, el('span', d ? tone(d.Return) : 'tg-flat', d ? pct(d.Return) : (s.waiting ? 'not started' : '—'))); return row;
       }));
       tip.hidden = false;
@@ -406,7 +424,7 @@
   };
   const tradeLine = (x) => x ? x.r.Ticker + ' ' + pct(x.g) + ' (bought ' + money(x.r['Price (C$)']) + ', now ' + money(x.now) + ')' : '—';
   const miniChart = (names) => {
-    const pts = D.race || []; const ser = names.map((n) => ({n, kind: n === 'TSX' ? 'Benchmark' : 'Player', p: pts.filter((d) => (n === 'TSX' ? d.Kind === 'Benchmark' : d.Series === n)).sort((a, c) => (a.Date < c.Date ? -1 : 1))})).filter((x) => x.p.length);
+    const pts = D.race || []; const ser = names.map((n) => ({n, kind: n === 'TSX' ? 'Benchmark' : n === 'HOLD' ? 'Benchmark2' : 'Player', p: pts.filter((d) => (n === 'TSX' ? d.Kind === 'Benchmark' : n === 'HOLD' ? d.Kind === 'Benchmark2' : d.Series === n)).sort((a, c) => (a.Date < c.Date ? -1 : 1))})).filter((x) => x.p.length);
     const box = el('div', 'tg-mini'); if (!ser.length) { box.append(el('p', 'tg-empty', 'No values yet.')); return box; }
     const dates = [...new Set(ser.flatMap((x) => x.p.map((d) => d.Date)))].sort();
     const W = 340, H = 170, m = {t: 10, r: 10, b: 22, l: 46};
@@ -423,9 +441,9 @@
     const every = Math.max(1, Math.ceil(dates.length / 5));
     dates.forEach((d, i) => { if (i % every && i !== dates.length - 1) return; const t = sv('text', {x: xx(d), y: H - 6, 'text-anchor': i === 0 ? 'start' : i === dates.length - 1 ? 'end' : 'middle'}, svg); t.textContent = d === startDate ? 'Start' : (i === dates.length - 1 && isLatest(d)) ? 'Now' : when(d, true); });
     ser.forEach((x) => { const c = color(x.n, x.kind);
-      sv('path', {d: x.p.map((d, i) => (i ? 'L' : 'M') + xx(d.Date) + ',' + yy(d.Return)).join(''), fill: 'none', stroke: c, 'stroke-width': x.kind === 'Benchmark' ? 2 : 3, 'stroke-dasharray': x.kind === 'Benchmark' ? '5 4' : 'none', 'stroke-linecap': 'round'}, svg);
+      sv('path', {d: x.p.map((d, i) => (i ? 'L' : 'M') + xx(d.Date) + ',' + yy(d.Return)).join(''), fill: 'none', stroke: c, 'stroke-width': isBench(x.kind) ? 2 : 3, 'stroke-dasharray': x.kind === 'Benchmark' ? '5 4' : x.kind === 'Benchmark2' ? '2 4' : 'none', 'stroke-linecap': 'round'}, svg);
       x.p.forEach((d, i) => sv('circle', {cx: xx(d.Date), cy: yy(d.Return), r: i === x.p.length - 1 ? 4.5 : 2.5, fill: i === x.p.length - 1 && d.Point === 'Latest' ? '#07101F' : c, stroke: c, 'stroke-width': 2}, svg)); });
-    const lg = el('div', 'tg-legend'); ser.forEach((x) => { const sp = el('span'); const sw = el('i', 'tg-swatch' + (x.kind === 'Benchmark' ? ' is-dash' : '')); sw.style.borderTopColor = color(x.n, x.kind); sp.append(sw, el('span', null, x.n === 'TSX' ? 'TSX' : x.n.split(' ')[0])); lg.append(sp); });
+    const lg = el('div', 'tg-legend'); ser.forEach((x) => { const sp = el('span'); const sw = el('i', 'tg-swatch' + (isBench(x.kind) ? ' is-dash' : '')); sw.style.borderTopColor = color(x.n, x.kind); sp.append(sw, el('span', null, x.n === 'TSX' ? 'TSX' : x.n === 'HOLD' ? benchLabel({kind: 'Benchmark2'}) : x.n.split(' ')[0])); lg.append(sp); });
     box.append(lg, svg); return box;
   };
   const statRow = (label, value, cls) => { const r = el('div', 'tg-stat'); r.append(el('span', null, label), el('b', cls || null, value)); return r; };
@@ -445,7 +463,9 @@
     if (gain != null) big.append(el('div', 'tg-gain tg-serif ' + tone(gain), (gain > 0 ? '+' : '') + money(gain)));
     head.append(big);
     const r1 = el('div', 'tg-row'); const vs = el('span'); vs.append(el('b', tone(p['Vs TSX']), pts(p['Vs TSX'])), document.createTextNode(' vs TSX'));
-    r1.append(el('b', tone(p.Return), pct(p.Return)), vs, el('span', null, 'Rank ' + p.Rank + ' of ' + rows.length)); head.append(r1);
+    r1.append(el('b', tone(p.Return), pct(p.Return)), vs);
+    if (num(p['Vs hold'])) { const vh = el('span'); vh.append(el('b', tone(p['Vs hold']), pts(p['Vs hold'])), document.createTextNode(' vs hold')); r1.append(vh); }
+    r1.append(el('span', null, 'Rank ' + p.Rank + ' of ' + rows.length)); head.append(r1);
     const r2 = el('div', 'tg-row'); r2.style.marginTop = '6px';
     const ca = el('span'); ca.append(document.createTextNode('Cash '), el('b', null, money(p.Cash)));
     const st = el('span'); st.append(document.createTextNode('Stocks '), el('b', null, money(p['Shares value'])));
@@ -465,7 +485,7 @@
       bt.addEventListener('click', () => { playerTab = id; renderPlayer(); }); chips.append(bt); });
     const tail = el('div');
     box.append(chips, body, tail);
-    const vc = el('div', 'tg-card'); vc.append(el('h3', 'tg-radar-h tg-serif', 'The race: ' + p.Player.split(' ')[0] + ' vs the TSX'), miniChart([p.Player, 'TSX']));
+    const vc = el('div', 'tg-card'); vc.append(el('h3', 'tg-radar-h tg-serif', 'The race: ' + p.Player.split(' ')[0] + ' vs the TSX'), miniChart(b2 ? [p.Player, 'TSX', 'HOLD'] : [p.Player, 'TSX']));
     const cmpBtn = el('button', 'tg-pick-btn tg-cmp-btn', showCompare ? 'Hide head-to-head' : 'Compare head-to-head ›'); cmpBtn.type = 'button';
     cmpBtn.addEventListener('click', () => { showCompare = !showCompare; renderPlayer(); if (showCompare) requestAnimationFrame(() => { const h = document.getElementById('tg-h2h'); if (h) h.scrollIntoView({block: 'start', behavior: 'smooth'}); }); });
     vc.append(cmpBtn); tail.append(vc);
@@ -508,6 +528,7 @@
       line('Value', money(p['Total value']), money(q['Total value']), null, null, cmpN(p['Total value'], q['Total value']));
       line('Return', pct(p.Return), pct(q.Return), tone(p.Return), tone(q.Return), cmpN(p.Return, q.Return));
       line('vs TSX', pts(p['Vs TSX']), pts(q['Vs TSX']), tone(p['Vs TSX']), tone(q['Vs TSX']), cmpN(p['Vs TSX'], q['Vs TSX']));
+      if (num(p['Vs hold']) && num(q['Vs hold'])) line('vs hold', pts(p['Vs hold']), pts(q['Vs hold']), tone(p['Vs hold']), tone(q['Vs hold']), cmpN(p['Vs hold'], q['Vs hold']));
       line('Rank', '#' + p.Rank, '#' + q.Rank, null, null, cmpN(-p.Rank, -q.Rank));
       line('Trades', String(a.trades), String(c.trades));
       line('Win rate', a.winRate == null ? '—' : Math.round(a.winRate * 100) + '%', c.winRate == null ? '—' : Math.round(c.winRate * 100) + '%', null, null, cmpN(a.winRate, c.winRate));
@@ -516,7 +537,7 @@
       tb.append(tbd); const wrap = el('div', 'tg-table-wrap'); wrap.append(tb); card.append(wrap);
       const both = a.tickers.filter((t) => c.tickers.includes(t));
       card.append(el('p', 'tg-note', both.length ? 'Both own: ' + both.join(', ') + '.' : 'They own no stocks in common.'));
-      card.append(miniChart([p.Player, q.Player, 'TSX']));
+      card.append(miniChart(b2 ? [p.Player, q.Player, 'TSX', 'HOLD'] : [p.Player, q.Player, 'TSX']));
       tail.append(card);
     }
   }
