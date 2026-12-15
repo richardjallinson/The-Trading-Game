@@ -470,6 +470,44 @@ def hold_benchmark(game, mode, today):
         s["Vs hold"] = s["Return"] - b2["Return"]
 
 
+def write_quotes(now):
+    """data/quotes.json: the referee's own time-stamped quotes for every ticker a player might trade right now
+    (the six leveraged funds, everything any player holds in either game, every watch list), so a player who
+    can't reach Yahoo (Jerry) logs trades at the same prices the API bots fill at. Venture: buy/sell = last +/-1%."""
+    tickers = set(LEVERAGED)
+    for g in ("game.json", os.path.join("leveraged", "game.json")):
+        try:
+            tickers |= {p["Ticker"] for p in json.load(open(os.path.join(REPO, "data", g), encoding="utf-8"))["positions"]}
+        except (OSError, ValueError, KeyError):
+            pass
+    for f in ("jerry/watchlist.csv", "bots/gemini/watchlist.csv", "bots/grok/watchlist.csv", "bots/claude/watchlist.csv"):
+        tickers |= {norm_ticker(r.get("ticker")) for r in read_csv(f) if r.get("ticker")}
+    try:   # the shared scan list too (TSX 60, ETFs, Venture names), so any likely trade has a referee price
+        for line in open(os.path.join(HERE, "scan", "watchlist.txt"), encoding="utf-8"):
+            if not line.startswith("#"):
+                tickers |= {norm_ticker(x) for x in line.split()}
+    except OSError:
+        pass
+    from concurrent.futures import ThreadPoolExecutor
+    order = sorted(x for x in tickers if x)
+    with ThreadPoolExecutor(12) as ex:
+        got = dict(zip(order, ex.map(quote, order)))
+    rows = []
+    for t in order:
+        q = got.get(t)
+        if not q:
+            continue
+        rows.append({"Ticker": t, "Name": q.get("name") or t, "Exchange": q.get("exchange", "TSX"), "Last (C$)": px(q["price"]),
+                     "Buy fill (C$)": fill_price(q, t, "Buy"), "Sell fill (C$)": fill_price(q, t, "Sell"),
+                     "Quote time (ET)": q["time"].strftime("%Y-%m-%d %H:%M"), "Source": q["source"]})
+    out = {"Updated (ET)": iso(now), "Note": "The referee's own quotes (Yahoo Finance, ~15 min delayed; TMX if Yahoo fails). "
+           "Log a trade at the Buy fill / Sell fill price with this quote time and source. No bid/ask feed: Venture fills are "
+           "last +/-1%, TSX fills are the last price.", "Quotes": rows}
+    with open(os.path.join(REPO, "data", "quotes.json"), "w", encoding="utf-8") as f:
+        json.dump(out, f, indent=1, ensure_ascii=False); f.write("\n")
+    return len(rows)
+
+
 def write_tools(game, now, sector_rows):
     """data/bot-tools.json: the sector table, every player's scorecard and standing orders, and order fills,
     so players who don't run on GitHub (Jerry, Claude) read exactly what Gemini and Grok get."""
@@ -800,6 +838,10 @@ def main():
         except Exception as e:
             print(f"Sector table failed: {e}"); srows = []
         write_tools(game, now, srows)
+        try:
+            print(f"data/quotes.json: {write_quotes(now)} quotes")
+        except Exception as e:
+            print(f"Quotes file failed: {e}")
 
     print(f"Mode {mode}, {iso(now)} ET. Trades added: {added or 'none'}. Missing quotes: {missing or 'none'}.")
     for x in fired:
