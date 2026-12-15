@@ -79,6 +79,7 @@ jobs:
             git fetch -q origin main && git reset -q --hard origin/main
             rm -rf bots && cp -r /tmp/bots-new bots
             git show HEAD:data/game.json > /tmp/old.json
+            git show HEAD:data/leveraged/game.json > /tmp/old-lev.json 2>/dev/null || echo '{}' > /tmp/old-lev.json
             if [ "$MODE" = brief ]; then
               # Morning brief: the bots' own news notes only; no trades, prices or scores.
               if [ -z "$(git status --porcelain bots)" ]; then echo "No briefs."; exit 0; fi
@@ -89,6 +90,8 @@ jobs:
             python3 -I tools/referee.py "$MODE" $DRY
             [ -n "$DRY" ] && exit 0
             python3 -I tools/build.py --json data/game.json
+            # The leveraged game (second account per player, data/leveraged/game.json).
+            python3 -I tools/referee.py "$MODE" --game=leveraged || echo "Leveraged referee failed"
             if [ -z "$(git status --porcelain data index.html bots)" ]; then echo "No changes."; exit 0; fi
             git add data index.html bots
             git commit -q -m "Referee: scores at $(TZ=America/Toronto date '+%-I:%M %p ET %b %-d')"
@@ -107,6 +110,7 @@ jobs:
         run: |
           pip install --quiet cryptography
           python3 tools/push_alerts.py /tmp/old.json data/game.json
+          ALERT_PREFIX="[Leveraged] " python3 tools/push_alerts.py /tmp/old-lev.json data/leveraged/game.json || true
 
       - name: Rebuild the website
         if: steps.save.outputs.pushed == 'yes'
