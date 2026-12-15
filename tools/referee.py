@@ -815,6 +815,11 @@ def main():
         game["updated"] = iso(now)
         game.setdefault("referee", {})["Last price refresh (ET)"] = iso(now)
         print(f"Prices refreshed {iso(now)} ET ({GAME_NAME}). Missing quotes: {missing or 'none'}.")
+        if not dry and GAME_NAME == "regular":
+            try:
+                print(f"data/quotes.json: {write_quotes(now)} quotes")
+            except Exception as e:
+                print(f"Quotes file failed: {e}")
         if not dry:
             with open(GAME, "w", encoding="utf-8") as f:
                 json.dump(game, f, indent=1, ensure_ascii=False); f.write("\n")
