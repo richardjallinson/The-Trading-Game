@@ -90,6 +90,7 @@ enum StockCharts {
         guard !t.isEmpty, t.range(of: " ") == nil else { return nil }
         if t.hasSuffix(".TO") || t.hasSuffix(".V") { return t }
         if t.hasSuffix(".VN") { return String(t.dropLast(3)) + ".V" }
+        if t.hasSuffix(":V") { return String(t.dropLast(2)) + ".V" }
         return t.replacingOccurrences(of: ".", with: "/") + ".TO"
     }
 
