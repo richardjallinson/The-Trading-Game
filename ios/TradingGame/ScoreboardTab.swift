@@ -862,7 +862,7 @@ struct PlayerAvatar: View {
             let tint = PlayerStyle.color(name)
             ZStack {
                 Circle().fill(tint.opacity(0.22))
-                if name.lowercased().hasPrefix("human") {
+                if PlayerStyle.isHuman(name) {
                     Image(systemName: "person.fill")
                         .font(.system(size: size * 0.48, weight: .semibold))
                         .foregroundColor(tint)

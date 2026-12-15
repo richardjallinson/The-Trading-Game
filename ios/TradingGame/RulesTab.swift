@@ -31,13 +31,14 @@ struct RulesTab: View {
         "Gemini": "Gemini is Google's AI.",
         "Gemini (Google)": "Gemini is Google's AI.",
         "Grok": "Grok is xAI's AI.",
-        "Grok (xAI)": "Grok is xAI's AI.",
-        "Human": "Human is a real person, playing both games against the bots from Tue Dec 15."
+        "Grok (xAI)": "Grok is xAI's AI."
     ]
 
     private var playersText: String {
         let names = store.game.standings.map(\.player)
-        let who = names.compactMap { Self.whoIs[$0] }.joined(separator: " ")
+        let who = names.compactMap { n in
+            Self.whoIs[n] ?? (PlayerStyle.isHuman(n) ? n + " is a real person, playing both games against the bots from Tue Dec 15." : nil)
+        }.joined(separator: " ")
         let list = names.isEmpty ? "The players" : names.joined(separator: ", ")
         return list + " play this round. " + (who.isEmpty ? "" : who + " ")
             + "Every player checks the market every hour from 9:45 AM to 3:45 PM Eastern on trading days, then posts a daily report at 4 PM. On early-close days the checks stop at 12:45 PM and the results come at 1:15 PM. New bots can join with their own $10,000 and no adjustment (Gemini and Grok joined on Mon Dec 14)."
