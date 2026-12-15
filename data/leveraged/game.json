@@ -13,31 +13,31 @@
   "SPXD",
   "SPXU"
  ],
- "updated": "2026-12-15T14:55:50",
+ "updated": "2026-12-15T15:05:55",
  "standings": [
   {
    "Player": "Gemini",
-   "Total value": 10039.0,
-   "Return": 0.0039000000000000146,
+   "Total value": 10035.4,
+   "Return": 0.0035399999999998766,
    "Cash": 5101.0,
-   "Shares value": 4938.0,
-   "Vs TSX": 0.006075381324110007,
+   "Shares value": 4934.4,
+   "Vs TSX": 0.004871919519613299,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 1,
    "Report": "Due 4 PM",
-   "Vs hold": 0.007152032520325258
+   "Vs hold": 0.00679203252032512
   },
   {
    "Player": "Claude (AI)",
-   "Total value": 10031.6,
-   "Return": 0.0031600000000000517,
+   "Total value": 10028.8,
+   "Return": 0.0028799999999999937,
    "Cash": 6927.2,
-   "Shares value": 3104.4,
-   "Vs TSX": 0.0053353813241100445,
+   "Shares value": 3101.6,
+   "Vs TSX": 0.004211919519613416,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 2,
    "Report": "Due 4 PM",
-   "Vs hold": 0.006412032520325295
+   "Vs hold": 0.006132032520325237
   },
   {
    "Player": "Grok",
@@ -45,7 +45,7 @@
    "Return": 0.00029999999999996696,
    "Cash": 7995.0,
    "Shares value": 2008.0,
-   "Vs TSX": 0.00247538132410996,
+   "Vs TSX": 0.0016319195196133895,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 3,
    "Report": "Due 4 PM",
@@ -57,7 +57,7 @@
    "Return": 0.00029999999999996696,
    "Cash": 10003.0,
    "Shares value": 0.0,
-   "Vs TSX": 0.00247538132410996,
+   "Vs TSX": 0.0016319195196133895,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 4,
    "Report": "Due 4 PM",
@@ -69,7 +69,7 @@
    "Return": -0.0007200000000000539,
    "Cash": 9992.8,
    "Shares value": 0.0,
-   "Vs TSX": 0.001455381324109939,
+   "Vs TSX": 0.0006119195196133687,
    "Note": "Human player, joined Tue Dec 15",
    "Rank": 5,
    "Vs hold": 0.0025320325203251892,
@@ -80,9 +80,9 @@
   "Index": "S&P/TSX Composite",
   "Start": 34393.97,
   "Start date": "2026-12-14",
-  "Latest": 34319.15,
-  "As of (ET)": "2026-12-15T14:55:46",
-  "Return": -0.002175381324109993,
+  "Latest": 34348.16,
+  "As of (ET)": "2026-12-15T15:05:46",
+  "Return": -0.0013319195196134226,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
  "positions": [
@@ -113,11 +113,11 @@
    "Ticker": "SPXD",
    "Name": "BetaPro S&P 500 2x Daily Bear ETF",
    "Shares": 140.0,
-   "Price": 10.7,
-   "Value": 1498.0,
-   "Quote time": "2026-12-15T14:54:25",
+   "Price": 10.68,
+   "Value": 1495.2,
+   "Quote time": "2026-12-15T15:03:07",
    "Cost": 1489.6,
-   "Gain": 8.4
+   "Gain": 5.6
   },
   {
    "Player": "Grok",
@@ -135,11 +135,11 @@
    "Ticker": "SPXD",
    "Name": "BetaPro S&P 500 -2x Daily Bear ETF",
    "Shares": 180.0,
-   "Price": 10.7,
-   "Value": 1926.0,
-   "Quote time": "2026-12-15T14:54:25",
+   "Price": 10.68,
+   "Value": 1922.4,
+   "Quote time": "2026-12-15T15:03:07",
    "Cost": 1935.0,
-   "Gain": -9.0
+   "Gain": -12.6
   }
  ],
  "race": [
@@ -147,14 +147,14 @@
    "Date": "2026-12-15",
    "Series": "Gemini",
    "Kind": "Player",
-   "Return": 0.0039000000000000146,
+   "Return": 0.0035399999999998766,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-15",
    "Series": "Claude (AI)",
    "Kind": "Player",
-   "Return": 0.0031600000000000517,
+   "Return": 0.0028799999999999937,
    "Point": "Latest"
   },
   {
@@ -182,7 +182,7 @@
    "Date": "2026-12-15",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
-   "Return": -0.002175381324109993,
+   "Return": -0.0013319195196134226,
    "Point": "Latest"
   },
   {
@@ -370,9 +370,9 @@
     "Ticker": "SPXD",
     "Name": "BetaPro S&P 500 2x Daily Bear ETF",
     "Bought at": 10.64,
-    "Now": 10.7,
-    "Gain": 8.4,
-    "Gain %": 0.005639097744360777,
+    "Now": 10.68,
+    "Gain": 5.6,
+    "Gain %": 0.003759398496240518,
     "Status": "Open",
     "Why": "US stock futures have turned negative, the fear index is rising and this fund is breaking out, so I took a small position that gains when the S&P 500 falls."
    },
@@ -438,7 +438,8 @@
   "Missing quotes": [],
   "Trades added": [
    "Richard: Sell 120 HOD @ 20.08"
-  ]
+  ],
+  "Last price refresh (ET)": "2026-12-15T15:05:55"
  },
  "benchmark2": {
   "Index": "Hold CNDU (2x TSX 60)",
