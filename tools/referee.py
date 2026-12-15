@@ -47,7 +47,17 @@ BOT_FILES = {
     "Gemini": ("bots/gemini/trades.csv", "bots/gemini/daily.csv"),
     "Grok": ("bots/grok/trades.csv", "bots/grok/daily.csv"),
     "Claude (AI)": ("bots/claude/trades.csv", "bots/claude/daily.csv"),
+    "Human": ("human/trades.csv", "human/daily.csv"),     # the person's own account (trades relayed from chat)
 }
+# Players who joined after the start: they get a fresh C$10,000 row in each game's standings.
+JOINERS = {"Human": ("2026-12-15", "Human player, joined Tue Dec 15")}
+
+
+def ensure_players(game):
+    for name, (since, note) in JOINERS.items():
+        if not any(s["Player"] == name for s in game["standings"]):
+            game["standings"].append({"Player": name, "Total value": START_CASH, "Return": 0.0, "Cash": START_CASH,
+                                      "Shares value": 0.0, "Vs TSX": 0.0, "Note": note, "Rank": len(game["standings"]) + 1})
 
 # TSX closed (2026-2027). Early close 1 PM ET on Dec 24 and Dec 31? Only Dec 24 is early in 2026.
 HOLIDAYS = {"2026-12-25", "2026-12-28", "2027-01-01", "2027-02-15", "2027-03-26", "2027-05-24",
@@ -537,6 +547,7 @@ def keep_bot_rows(game, old):
     """For tools/build.py: a game.json rebuilt from the tracker keeps the bot trades, quotes,
     lessons and report status the referee already published, until the tracker catches up."""
     log = {"rejected": []}
+    ensure_players(game)
     ingest(game, log, now_et().date(), accepted=old.get("trades", []))
     merge_reports(game)
     for s in game["standings"]:
@@ -727,6 +738,9 @@ def report_status(game, mode, today):
         has_quote = any(q.get("Player") == p and str(q.get("Date", ""))[:10] == d for q in game.get("quotes", []))
         daily = BOT_FILES.get(p, (None, None))[1]
         has_daily = bool(daily) and any((r.get("date") or "").strip()[:10] == d for r in read_csv(daily))
+        if p in JOINERS:                       # a human player has no daily report to file
+            s["Report"] = "Human player"
+            continue
         note = s.get("Note") or ""
         note = note.replace(" · No report yet today", "").replace("No report yet today", "").strip(" ·")
         if mode != "close":
@@ -803,6 +817,7 @@ def main():
             print("Market still open; close run skipped."); return 0
     game = json.load(open(GAME, encoding="utf-8"))
     log = json.load(open(LOG, encoding="utf-8")) if os.path.exists(LOG) else {"rejected": []}
+    ensure_players(game)
     before = json.dumps(game, sort_keys=True)
     nrej = len(log["rejected"])
 
