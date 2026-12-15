@@ -1,11 +1,28 @@
 import Foundation
 
+/// Which game the app shows: the regular $10,000 game, or the Leveraged one
+/// (2x leveraged/inverse TSX ETFs only). Chosen with the switch at the top of every page.
+enum League: String, CaseIterable {
+    case regular, leveraged
+    static let key = "league"
+    var title: String { self == .leveraged ? "Leveraged" : "Regular" }
+    static var current: League {
+        League(rawValue: UserDefaults.standard.string(forKey: key) ?? "") ?? .regular
+    }
+}
+
 /// Downloads data/game.json and keeps the last good copy on the phone.
 /// Shared by the app, its background check and the Home Screen widget.
 enum GameFeed {
     static let base = "https://raw.githubusercontent.com/richardjallinson/The-Trading-Game/main/"
     static let url = base + "data/game.json"
     static let roundsURL = base + "data/rounds.json"
+    /// The second game (Leveraged): same shape as game.json.
+    static let leveragedPath = "data/leveraged/game.json"
+
+    static func url(for league: League) -> String {
+        league == .leveraged ? base + leveragedPath : url
+    }
 
     enum Failure: Error {
         case http(Int)
@@ -20,22 +37,23 @@ enum GameFeed {
         return URLSession(configuration: c)
     }()
 
-    private static var cacheURL: URL? {
-        FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask).first?.appendingPathComponent("game.json")
+    private static func cacheURL(_ league: League = .regular) -> URL? {
+        FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask).first?
+            .appendingPathComponent(league == .leveraged ? "game-leveraged.json" : "game.json")
     }
 
     /// The last copy that downloaded and read correctly, if any.
-    static func cached() -> GameData? {
-        guard let url = cacheURL, let data = try? Data(contentsOf: url) else { return nil }
+    static func cached(_ league: League = .regular) -> GameData? {
+        guard let url = cacheURL(league), let data = try? Data(contentsOf: url) else { return nil }
         return GameData(data: data)
     }
 
     /// Fetches the newest numbers and saves them for offline use.
-    static func fetch() async -> Result<GameData, Failure> {
-        switch await download(url) {
+    static func fetch(_ league: League = .regular) async -> Result<GameData, Failure> {
+        switch await download(url(for: league)) {
         case .success(let data):
             guard let game = GameData(data: data) else { return .failure(.unreadable) }
-            if let cache = cacheURL { try? data.write(to: cache, options: .atomic) }
+            if let cache = cacheURL(league) { try? data.write(to: cache, options: .atomic) }
             return .success(game)
         case .failure(let f):
             return .failure(f)

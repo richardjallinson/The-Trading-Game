@@ -63,7 +63,9 @@ struct ScoreboardTab: View {
             LateStartNote(standings: store.game.standings)
             ShareStandingsButton(game: store.game)
             RaceCard(points: store.game.race, players: store.game.standings.map(\.player), baseDate: store.game.round.baseDate)
-            PicksCard(players: store.game.standings.map(\.player), picks: store.game.latestPicks, round: store.game.round, tally: store.game.votes)
+            if store.league == .regular {
+                PicksCard(players: store.game.standings.map(\.player), picks: store.game.latestPicks, round: store.game.round, tally: store.game.votes)
+            }
             TrustFooter()
         }
         .sheet(item: $openPlayer) { s in

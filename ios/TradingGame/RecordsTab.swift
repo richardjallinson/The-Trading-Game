@@ -11,8 +11,10 @@ struct RecordsTab: View {
             Note(store.game.round.name + " so far. Trades are valued at the latest logged price; daily moves use each day's close.")
             StatsCards(game: store.game)
 
-            SectionTitle("Hall of Fame")
-            HallOfFame(rounds: store.rounds, current: store.game.round) { openRound = $0 }
+            if store.league == .regular {
+                SectionTitle("Hall of Fame")
+                HallOfFame(rounds: store.rounds, current: store.game.round) { openRound = $0 }
+            }
         }
         .sheet(item: $openRound) { r in
             PastRoundSheet(round: r)
