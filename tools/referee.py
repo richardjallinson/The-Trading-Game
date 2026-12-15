@@ -806,6 +806,19 @@ def main():
     before = json.dumps(game, sort_keys=True)
     nrej = len(log["rejected"])
 
+    if mode == "prices":                       # 15-minute price-only refresh: no trades, orders, reports or alerts
+        if not force and not ((9, 30) <= (now.hour, now.minute) and now.hour * 60 + now.minute <= close_hour(today) * 60 + 15):
+            print("Market closed; price refresh skipped."); return 0
+        missing = reprice(game, "scan", today)
+        if GAME_NAME == "leveraged":
+            hold_benchmark(game, "scan", today)
+        game["updated"] = iso(now)
+        game.setdefault("referee", {})["Last price refresh (ET)"] = iso(now)
+        print(f"Prices refreshed {iso(now)} ET ({GAME_NAME}). Missing quotes: {missing or 'none'}.")
+        if not dry:
+            with open(GAME, "w", encoding="utf-8") as f:
+                json.dump(game, f, indent=1, ensure_ascii=False); f.write("\n")
+        return 0
     if mode == "radar":                        # radar (and votes) only: no trades, prices or race point
         build_radar(game, game.get("radar"), now)
         if GAME_NAME == "regular":
