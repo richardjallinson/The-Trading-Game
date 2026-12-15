@@ -137,6 +137,12 @@ ASK_LEV = """Also decide the LEVERAGED account in the same JSON object, under "l
 Use "leveraged": {{"trades": []}} to hold."""
 
 
+ASK_LEV_REPORT = """Also add, in the same JSON object, a SEPARATE report for your LEVERAGED account (its own trash talk and lesson,
+about the leveraged game only):
+ "leveraged": {"quote": "one short, friendly trash-talk line about the leveraged game", "lesson": "one lesson from today's leveraged trading",
+  "evidence": "what happened in the leveraged account today", "action": "what you'll do differently there tomorrow"}"""
+
+
 def lev_block(player, bot):
     import scorecard
     me = next(s for s in LEV["standings"] if s["Player"] == player)
@@ -156,6 +162,9 @@ def lev_block(player, bot):
     for t in sorted(referee.LEVERAGED):
         q = referee.quote(t)
         out.append(f"  {t}: {q['price']} at {q['time']:%-I:%M %p %b %-d}" if q else f"  {t}: no quote")
+    ll = [l for l in LEV.get("lessons", []) if l.get("Player") == player][-3:]
+    if ll:
+        out += ["YOUR EARLIER LEVERAGED LESSONS:"] + [f"  - {l.get('Lesson')} -> {l.get('Action')}" for l in ll]
     out += ["", scorecard.text(scorecard.card(LEV, player)).replace("YOUR TRADE SCORECARD", "YOUR LEVERAGED SCORECARD")]
     return out
 
@@ -254,14 +263,16 @@ def build_prompt(player, game, scan_text, mode, now, bot=""):
     b = brief_today(bot, now.date())
     if b:
         lines += ["", "YOUR MORNING BRIEF (you wrote it at 9:00 AM today; news may have moved since):", b]
-    if LEV and mode == "scan":
+    if LEV and mode in ("scan", "report"):
         lines += lev_block(player, bot)
     lines += ["", "MARKET PACKET (same for every player):", scan_text, "",
               "Use web search for news on the big movers, your holdings and today's events: at most 3 searches this turn "
               "(the referee pays for each one), so pick the ones that matter most.", "",
-              (ASK_REPORT if mode == "report" else ASK_SCAN.format(when=now.strftime("%-I:%M %p")))]
+              (ASK_REPORT.format() if mode == "report" else ASK_SCAN.format(when=now.strftime("%-I:%M %p")))]
     if LEV and mode == "scan":
         lines += [ASK_LEV.format()]
+    if LEV and mode == "report":
+        lines += [ASK_LEV_REPORT]
     return "\n".join(lines), me, mine
 
 
@@ -406,6 +417,13 @@ def main():
             f.write(json.dumps(rep, ensure_ascii=False) + "\n")
         append_csv(f"bots/{bot}/daily.csv", DAILY_HEAD, [[d, f"{me['Cash']:.2f}", f"{me['Shares value']:.2f}",
                                                           "0.00", f"{me['Total value']:.2f}", ans.get("summary", "")]])
+        lr = ans.get("leveraged") if isinstance(ans.get("leveraged"), dict) else None
+        if LEV and lr:
+            rep2 = {"Date": d, "Time": referee.iso(now), "Player": player, "Quote": lr.get("quote", ""),
+                    "Lesson": lr.get("lesson", ""), "Evidence": lr.get("evidence", ""), "Action": lr.get("action", "")}
+            os.makedirs(os.path.join(REPO, "bots", bot, "leveraged"), exist_ok=True)
+            with open(os.path.join(REPO, "bots", bot, "leveraged", "reports.jsonl"), "a", encoding="utf-8") as f:
+                f.write(json.dumps(rep2, ensure_ascii=False) + "\n")
         if LEV:
             lm = next(s for s in LEV["standings"] if s["Player"] == player)
             append_csv(f"bots/{bot}/leveraged/daily.csv", DAILY_HEAD, [[d, f"{lm['Cash']:.2f}", f"{lm['Shares value']:.2f}",
