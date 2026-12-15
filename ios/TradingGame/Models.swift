@@ -91,9 +91,17 @@ struct Position: Identifiable, Hashable {
     let quoteTime: String
     /// Profit or loss against what the player paid (average cost).
     let gain: Double?
+    /// What the player paid in total for these shares ("Cost").
+    let cost: Double?
+    /// Average price paid per share.
+    var paidPerShare: Double? {
+        guard let c = cost, let s = shares, s > 0 else { return nil }
+        return c / s
+    }
 
     init(_ d: JSONDict) {
         player = J.text(d["Player"])
+        cost = J.double(d["Cost"])
         ticker = J.text(d["Ticker"])
         name = J.text(d["Name"])
         shares = J.double(d["Shares"])
