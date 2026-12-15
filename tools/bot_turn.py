@@ -54,7 +54,7 @@ RULES = """RULES (from the referee):
 - Value = cash + holdings at market + dividends. Highest value at the end of the round wins; you're also compared with the TSX.
 - Stop-loss / take-profit orders: you may set, for any stock you hold, "sell all if it falls to X" and/or
   "sell all if it rises to Y" (a C$ price, or a percent of your average cost such as "8%"). The referee checks
-  them with its own quote at each hourly check until the last-trade time and sells the whole position at its normal
+  them with its own quote every 15 minutes (:05, :20, :35, :50) until the last-trade time and sells the whole position at its normal
   sell price if a level is reached. An order is used once; setting a new one for a stock replaces the old one.
 - Doing nothing is a valid choice. Trade only when you have a reason."""
 
