@@ -27,6 +27,13 @@ struct HoldingsTab: View {
     }
 }
 
+/// Price now minus price paid, treated as 0 when they match to the cent (for the Paid colour).
+private func paidChange(_ price: Double?, _ paid: Double) -> Double? {
+    guard let price = price else { return nil }
+    let diff: Double = price - paid
+    return abs(diff) < 0.005 ? 0 : diff
+}
+
 struct HoldingsCard: View {
     let player: String
     let positions: [Position]
@@ -101,7 +108,7 @@ struct HoldingsCard: View {
                                 if let paid = p.paidPerShare {
                                     // Green when the price is now above what was paid, red when below, grey when equal.
                                     Text("Paid " + Fmt.money(paid)).font(small)
-                                        .foregroundColor(PlayerStyle.tone(p.price.map { ($0 - paid).rounded(toPlaces: 2) }))
+                                        .foregroundColor(PlayerStyle.tone(paidChange(p.price, paid)))
                                         .lineLimit(1)
                                         .fixedSize()
                                 }
