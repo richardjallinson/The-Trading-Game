@@ -10,12 +10,13 @@ on:
     - cron: "10 18,21 * * 1-5"   # close runs: 1:10 PM ET (early close) and 4:10 PM ET in winter
     - cron: "10 20 * * 1-5"      # 4:10 PM ET in summer
     - cron: "10 23 * * 1-5"      # 6:10 PM ET: catches late 4 PM reports
+    - cron: "5,20,35 13-21 * * 1-5"  # price-only refresh every 15 min (with the :50 runs); referee keeps 9:30 AM-4:15 PM ET
     - cron: "0 13,14 * * 1-5"     # 9:00 AM ET morning brief (13 UTC in summer, 14 in winter; bot_turn keeps only 8:30-9:45)
     - cron: "45 17,19,20 * * 1-5" # final API-bot scan ~3:45 PM ET (12:45 PM Dec 24), before the 3:55 last-trade time
   workflow_dispatch:
     inputs:
       mode:
-        description: "scan, close, brief, radar or probe"
+        description: "scan, close, brief, prices, radar or probe"
         default: scan
       dry:
         description: "Dry run (print only, change nothing)"
@@ -55,9 +56,10 @@ jobs:
           CLOUDKIT_PRIVATE_KEY: ${{ secrets.CLOUDKIT_PRIVATE_KEY }}
           CLOUDKIT_ENV: ${{ vars.CLOUDKIT_ENV }}
           GROK_MODEL: ${{ vars.GROK_MODEL }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           MODE="${{ github.event.inputs.mode || 'scan' }}"
-          case "${{ github.event.schedule }}" in "10 "*) MODE=close ;; "0 "*) MODE=brief ;; esac
+          case "${{ github.event.schedule }}" in "10 "*) MODE=close ;; "0 "*) MODE=brief ;; "5,20,35 "*) MODE=prices ;; esac
           DRY=""
           if [ "${{ github.event.inputs.dry }}" = "true" ]; then DRY="--dry"; fi
           if [ "$MODE" = "probe" ]; then python3 -I tools/votes.py --probe; exit 0; fi
@@ -69,7 +71,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # 1) Bots that play through their API take their turn (skipped if their key isn't set).
           BOTMODE=scan; [ "$MODE" = close ] && BOTMODE=report; [ "$MODE" = brief ] && BOTMODE=brief
-          if [ -z "$DRY" ]; then
+          if [ -z "$DRY" ] && [ "$MODE" != prices ]; then
             FINAL=""; case "${{ github.event.schedule }}" in "45 "*) FINAL="--final" ;; esac
             for BOT in gemini grok; do python3 -I tools/bot_turn.py "$BOT" "$BOTMODE" $FINAL || true; done
           fi
@@ -95,7 +97,11 @@ jobs:
             if [ -z "$(git status --porcelain data index.html bots)" ]; then echo "No changes."; exit 0; fi
             git add data index.html bots
             git commit -q -m "Referee: scores at $(TZ=America/Toronto date '+%-I:%M %p ET %b %-d')"
-            if git push -q origin HEAD:main; then echo "pushed=yes" >> "$GITHUB_OUTPUT"; exit 0; fi
+            if git push -q origin HEAD:main; then
+              [ "$MODE" != prices ] && echo "pushed=yes" >> "$GITHUB_OUTPUT"   # price refreshes send no alerts
+              [ "$MODE" = prices ] && gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null 2>&1 || true
+              exit 0
+            fi
             sleep $((i * 10))
           done
           exit 1
