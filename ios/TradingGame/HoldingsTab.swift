@@ -94,9 +94,13 @@ struct HoldingsCard: View {
                             .gridColumnAlignment(.leading)
                             Text(Fmt.shares(p.shares)).font(row).foregroundColor(Theme.text)
                             VStack(alignment: .trailing, spacing: 2) {
-                                Text(Fmt.money(p.price)).font(row).foregroundColor(Theme.text)
+                                (Text("Now ").font(small).foregroundColor(Theme.muted)
+                                 + Text(Fmt.money(p.price)).font(row).foregroundColor(Theme.text))
+                                    .lineLimit(1)
+                                    .fixedSize()
                                 if let paid = p.paidPerShare {
-                                    Text("Paid " + Fmt.money(paid)).font(small).foregroundColor(Theme.muted)
+                                    // Its own colour (blue, never green/red) so it can't be mistaken for the current price.
+                                    Text("Paid " + Fmt.money(paid)).font(small).foregroundColor(Theme.link)
                                         .lineLimit(1)
                                         .fixedSize()
                                 }
