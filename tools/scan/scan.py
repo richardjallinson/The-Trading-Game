@@ -25,6 +25,8 @@ _spec = importlib.util.spec_from_file_location("tg_patterns", os.path.join(os.pa
 patterns = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(patterns)
 _spec2 = importlib.util.spec_from_file_location("tg_sectors", os.path.join(os.path.dirname(os.path.abspath(__file__)), "sectors.py"))
 sectors = importlib.util.module_from_spec(_spec2); _spec2.loader.exec_module(sectors)
+_spec3 = importlib.util.spec_from_file_location("tg_livecues", os.path.join(os.path.dirname(os.path.abspath(__file__)), "livecues.py"))
+livecues = importlib.util.module_from_spec(_spec3); _spec3.loader.exec_module(livecues)
 UA = {"User-Agent": "Mozilla/5.0"}
 here = os.path.dirname(os.path.abspath(__file__))
 tickers = []
@@ -179,6 +181,10 @@ for name, d in drv:
     else:
         print(f"  {name:13} {d['p']:10.4g}  day {f(d['day'])}%  5d {f(d['d5'])}%  ({d['t']})")
 
+try:
+    print("\n" + livecues.text(livecues.rows()))
+except Exception as e:
+    print(f"\nLIVE MARKET CUES failed: {e}")
 try:
     print("\n" + sectors.text(sectors.table()))
 except Exception as e:
