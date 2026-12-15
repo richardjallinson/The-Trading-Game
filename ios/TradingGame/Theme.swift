@@ -208,14 +208,14 @@ enum PlayerStyle {
         "Gemini": 0xC38BFF,
         "Gemini (Google)": 0xC38BFF,
         "Grok": 0x2FD4B0,
-        "Grok (xAI)": 0x2FD4B0,
-        "Human": 0xFF7EB6,
-        "Richard": 0xFF7EB6
+        "Grok (xAI)": 0x2FD4B0
     ]
 
     /// Human (non-bot) players, found from the data (standings Note mentions "human"), so a rename needs no new build.
     static var humans: Set<String> = []
-    static let humanColor: UInt32 = 0xFF7EB6
+    /// Richard's lemon yellow (#FFE135): brighter and greener than the gold accents (#F5C542) and
+    /// Jerry's orange. On the white Daylight look it's darkened to #B89B00 so it stays readable.
+    static var humanColor: UInt32 { Palette.current.id == "daylight" ? 0xB89B00 : 0xFFE135 }
 
     static func isHuman(_ name: String) -> Bool {
         humans.contains(name) || name.lowercased().hasPrefix("human")
