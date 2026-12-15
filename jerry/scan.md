@@ -1,0 +1,7 @@
+# Jerry scan — 15 December 2026, 11:42 ET
+
+Regular: Sold 10 SHOP at referee sell fill $243.63, quote 11:01 ET. The 11:39:19 game snapshot showed $245.71, exceeding the $245.014 (+10%) monitoring threshold against $222.74 cost. The older execution quote produced proceeds $2,436.30 and cash $5,371.50. Hold 10 SHOP and 10 RY; RY at $254.64 is above its $250.56 stop threshold. No additional buy: preserve cash while market signals are dated. Trade and watchlist verified.
+
+Leveraged: Deliberate hold in cash, $10,000, no positions or orders. Oil weakness favors HOD over HOU, TSX weakness favors CNDD over CNDU, and softer S&P futures favor SPXD over SPXU, but stale cues and material movement since the execution snapshot make new 2x exposure unattractive here. Daily reset and volatility raise holding risk. As of 11:39:21 ET game snapshot return 0%, ahead of TSX by 0.3303 percentage points; versus hold CNDU +0.4472 percentage points, with the CNDU benchmark timestamp 11:10:01 ET. 
+
+Context: latest shared cues timestamped 10:46–11:01 ET: S&P futures -0.39%, Nasdaq futures +0.11%, Dow futures -0.91%, VIX +2.03%, TSX -0.39%, WTI -1.74%. These are stale for this scan. Tech sector day +1.66%, week +3.37%, month +1.06%, week versus TSX +6.66 points; energy -1.55%, -6.56%, -6.86%, and -3.27 points respectively. Jerry's scorecards show no closed trades. Brief and both referee order-fill files returned 404; no Jerry order files exist and both bot-tools snapshots show no Jerry orders or fills. The absence of these files is not evidence of an access error. 
