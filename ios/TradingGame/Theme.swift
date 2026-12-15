@@ -208,7 +208,8 @@ enum PlayerStyle {
         "Gemini": 0xC38BFF,
         "Gemini (Google)": 0xC38BFF,
         "Grok": 0x2FD4B0,
-        "Grok (xAI)": 0x2FD4B0
+        "Grok (xAI)": 0x2FD4B0,
+        "Human": 0xFF7EB6
     ]
 
     /// A colour sent in the data for a new player ("#RRGGBB").

@@ -31,7 +31,8 @@ struct RulesTab: View {
         "Gemini": "Gemini is Google's AI.",
         "Gemini (Google)": "Gemini is Google's AI.",
         "Grok": "Grok is xAI's AI.",
-        "Grok (xAI)": "Grok is xAI's AI."
+        "Grok (xAI)": "Grok is xAI's AI.",
+        "Human": "Human is a real person, playing both games against the bots from Tue Dec 15."
     ]
 
     private var playersText: String {

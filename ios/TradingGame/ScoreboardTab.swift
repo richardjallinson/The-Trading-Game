@@ -858,7 +858,23 @@ struct PlayerAvatar: View {
                 .overlay(Circle().stroke(PlayerStyle.color(name), lineWidth: 2))
                 .accessibilityLabel(name + " picture")
         } else {
-            PlayerDot(name: name)
+            // No portrait yet (e.g. the human player): a round badge in the player's colour.
+            let tint = PlayerStyle.color(name)
+            ZStack {
+                Circle().fill(tint.opacity(0.22))
+                if name.lowercased().hasPrefix("human") {
+                    Image(systemName: "person.fill")
+                        .font(.system(size: size * 0.48, weight: .semibold))
+                        .foregroundColor(tint)
+                } else {
+                    Text(String(name.shortPlayerName.prefix(1)).uppercased())
+                        .font(Theme.serif(size * 0.48))
+                        .foregroundColor(tint)
+                }
+            }
+            .frame(width: size, height: size)
+            .overlay(Circle().stroke(tint, lineWidth: 2))
+            .accessibilityLabel(name + " picture")
         }
     }
 }
