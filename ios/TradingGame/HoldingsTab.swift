@@ -99,8 +99,9 @@ struct HoldingsCard: View {
                                     .lineLimit(1)
                                     .fixedSize()
                                 if let paid = p.paidPerShare {
-                                    // Its own colour (blue, never green/red) so it can't be mistaken for the current price.
-                                    Text("Paid " + Fmt.money(paid)).font(small).foregroundColor(Theme.link)
+                                    // Green when the price is now above what was paid, red when below, grey when equal.
+                                    Text("Paid " + Fmt.money(paid)).font(small)
+                                        .foregroundColor(PlayerStyle.tone(p.price.map { ($0 - paid).rounded(toPlaces: 2) }))
                                         .lineLimit(1)
                                         .fixedSize()
                                 }
