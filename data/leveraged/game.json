@@ -13,31 +13,31 @@
   "SPXD",
   "SPXU"
  ],
- "updated": "2026-12-15T12:20:43",
+ "updated": "2026-12-15T12:35:32",
  "standings": [
   {
    "Player": "Gemini",
-   "Total value": 10076.5,
-   "Return": 0.007649999999999935,
+   "Total value": 10066.0,
+   "Return": 0.006599999999999939,
    "Cash": 7036.0,
-   "Shares value": 3040.5,
-   "Vs TSX": 0.011489335790547006,
+   "Shares value": 3030.0,
+   "Vs TSX": 0.010456489960304016,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 1,
    "Report": "Due 4 PM",
-   "Vs hold": 0.012121544715447241
+   "Vs hold": 0.011071544715447246
   },
   {
    "Player": "Claude (AI)",
-   "Total value": 10045.4,
-   "Return": 0.0045399999999999885,
+   "Total value": 10044.0,
+   "Return": 0.0043999999999999595,
    "Cash": 6927.2,
-   "Shares value": 3118.2,
-   "Vs TSX": 0.00837933579054706,
+   "Shares value": 3116.8,
+   "Vs TSX": 0.008256489960304036,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 2,
    "Report": "Due 4 PM",
-   "Vs hold": 0.009011544715447295
+   "Vs hold": 0.008871544715447266
   },
   {
    "Player": "Jerry (ChatGPT)",
@@ -45,7 +45,7 @@
    "Return": 0.0,
    "Cash": 10000.0,
    "Shares value": 0.0,
-   "Vs TSX": 0.0038393357905470715,
+   "Vs TSX": 0.003856489960304077,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 3,
    "Report": "Due 4 PM",
@@ -57,7 +57,7 @@
    "Return": 0.0,
    "Cash": 10000.0,
    "Shares value": 0.0,
-   "Vs TSX": 0.0038393357905470715,
+   "Vs TSX": 0.003856489960304077,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 4,
    "Report": "Due 4 PM",
@@ -68,9 +68,9 @@
   "Index": "S&P/TSX Composite",
   "Start": 34393.97,
   "Start date": "2026-12-14",
-  "Latest": 34261.92,
-  "As of (ET)": "2026-12-15T12:20:31",
-  "Return": -0.0038393357905470715,
+  "Latest": 34261.33,
+  "As of (ET)": "2026-12-15T12:35:31",
+  "Return": -0.003856489960304077,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
  "positions": [
@@ -79,33 +79,33 @@
    "Ticker": "HOD",
    "Name": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
    "Shares": 150.0,
-   "Price": 20.27,
-   "Value": 3040.5,
-   "Quote time": "2026-12-15T12:15:56",
+   "Price": 20.2,
+   "Value": 3030.0,
+   "Quote time": "2026-12-15T12:35:15",
    "Cost": 2964.0,
-   "Gain": 76.5
+   "Gain": 66.0
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "HOD",
    "Name": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
    "Shares": 80.0,
-   "Price": 20.27,
-   "Value": 1621.6,
-   "Quote time": "2026-12-15T12:15:56",
+   "Price": 20.2,
+   "Value": 1616.0,
+   "Quote time": "2026-12-15T12:35:15",
    "Cost": 1583.2,
-   "Gain": 38.4
+   "Gain": 32.8
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "SPXD",
    "Name": "BetaPro S&P 500 2x Daily Bear ETF",
    "Shares": 140.0,
-   "Price": 10.69,
-   "Value": 1496.6,
-   "Quote time": "2026-12-15T12:18:23",
+   "Price": 10.72,
+   "Value": 1500.8,
+   "Quote time": "2026-12-15T12:35:04",
    "Cost": 1489.6,
-   "Gain": 7.0
+   "Gain": 11.2
   }
  ],
  "race": [
@@ -113,14 +113,14 @@
    "Date": "2026-12-15",
    "Series": "Gemini",
    "Kind": "Player",
-   "Return": 0.007649999999999935,
+   "Return": 0.006599999999999939,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-15",
    "Series": "Claude (AI)",
    "Kind": "Player",
-   "Return": 0.0045399999999999885,
+   "Return": 0.0043999999999999595,
    "Point": "Latest"
   },
   {
@@ -141,7 +141,7 @@
    "Date": "2026-12-15",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
-   "Return": -0.0038393357905470715,
+   "Return": -0.003856489960304077,
    "Point": "Latest"
   },
   {
@@ -217,9 +217,9 @@
     "Ticker": "HOD",
     "Name": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
     "Bought at": 19.76,
-    "Now": 20.27,
-    "Gain": 76.5,
-    "Gain %": 0.02580971659919018,
+    "Now": 20.2,
+    "Gain": 66.0,
+    "Gain %": 0.022267206477732726,
     "Status": "Open",
     "Why": "Opening a 30% position of 150 shares (quoted at C$19.76 at 9:50 AM ET on Yahoo Finance, ~15 min delayed) to ride the double-bottom breakout as crude oil drops on global supply surplus forecasts while keeping 70% cash."
    },
@@ -228,9 +228,9 @@
     "Ticker": "HOD",
     "Name": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
     "Bought at": 19.79,
-    "Now": 20.27,
-    "Gain": 38.4,
-    "Gain %": 0.024254674077817118,
+    "Now": 20.2,
+    "Gain": 32.8,
+    "Gain %": 0.02071753410813537,
     "Status": "Open",
     "Why": "Oil is falling again toward a four-month low on forecasts of a supply surplus, so I took a small position that gains when oil drops and kept the rest in cash."
    },
@@ -239,9 +239,9 @@
     "Ticker": "SPXD",
     "Name": "BetaPro S&P 500 2x Daily Bear ETF",
     "Bought at": 10.64,
-    "Now": 10.69,
-    "Gain": 7.0,
-    "Gain %": 0.0046992481203007586,
+    "Now": 10.72,
+    "Gain": 11.2,
+    "Gain %": 0.007518796992481258,
     "Status": "Open",
     "Why": "US stock futures have turned negative, the fear index is rising and this fund is breaking out, so I took a small position that gains when the S&P 500 falls."
    }
@@ -279,7 +279,7 @@
   "Mode": "scan",
   "Missing quotes": [],
   "Trades added": [],
-  "Last price refresh (ET)": "2026-12-15T12:20:43"
+  "Last price refresh (ET)": "2026-12-15T12:35:32"
  },
  "benchmark2": {
   "Index": "Hold CNDU (2x TSX 60)",
