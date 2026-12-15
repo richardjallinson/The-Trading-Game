@@ -42,10 +42,19 @@ def kind_of(ticker, reason):
 def card(game, player):
     trades = sorted([t for t in game.get("trades", []) if t.get("Player") == player],
                     key=lambda t: str(t.get("Decision time (ET)")))
-    lots, closed = {}, []
+    lots, closed, divs = {}, [], 0.0
     for t in trades:
+        act = str(t.get("Action", "")).strip().capitalize()
+        if act == "Dividend":                       # income, not a sale
+            try:
+                divs += float(t.get("Total (C$)") or float(t["Shares"]) * float(t["Price (C$)"]))
+            except (TypeError, ValueError, KeyError):
+                pass
+            continue
+        if act not in ("Buy", "Sell"):
+            continue
         tk, sh, pr = t["Ticker"], float(t["Shares"]), float(t["Price (C$)"])
-        if t["Action"] == "Buy":
+        if act == "Buy":
             lots.setdefault(tk, []).append([sh, pr, kind_of(tk, t.get("Notes")), t["Decision time (ET)"]])
             continue
         left, cost, kinds = sh, 0.0, []
@@ -81,7 +90,8 @@ def card(game, player):
         "Player": player, "Closed trades": len(closed), "Wins": len(wins), "Losses": len(losses),
         "Win rate": round(len(wins) / len(closed), 3) if closed else None,
         "Average win %": avg(wins), "Average loss %": avg(losses),
-        "Realized gain (C$)": round(sum(c["Gain (C$)"] for c in closed), 2),
+        "Realized gain (C$)": round(sum(c["Gain (C$)"] for c in closed) + divs, 2),
+        "Dividends (C$)": round(divs, 2),
         "By kind": [{"Kind": k, "Closed": len(v), "Win rate": round(sum(1 for c in v if c["Gain (C$)"] > 0) / len(v), 3),
                      "Average %": avg(v)} for k, v in sorted(by.items())],
         "Open": opens, "Last closed": closed[-5:],
@@ -96,7 +106,7 @@ def text(c):
     else:
         out.append(f"  Closed trades {c['Closed trades']}: {c['Wins']} wins, {c['Losses']} losses, win rate "
                    f"{c['Win rate']*100:.0f}%, average win {pct(c['Average win %'])}, average loss {pct(c['Average loss %'])}, "
-                   f"realized C${c['Realized gain (C$)']:+,.2f}")
+                   f"realized C${c['Realized gain (C$)']:+,.2f} (incl. C${c.get('Dividends (C$)', 0):,.2f} dividends)")
         for k in c["By kind"]:
             out.append(f"  {k['Kind']:15} {k['Closed']} closed, win rate {k['Win rate']*100:.0f}%, average {pct(k['Average %'])}")
         for x in c["Last closed"]:
