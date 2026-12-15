@@ -868,9 +868,12 @@ struct PlayerPage: View {
             } else {
                 ForEach(watch) { w in
                     VStack(alignment: .leading, spacing: 2) {
-                        Text(w.ticker + (w.name.isEmpty ? "" : " · " + w.name))
-                            .font(Theme.book(.subheadline, .semibold))
-                            .foregroundColor(Theme.cream)
+                        HStack(spacing: 2) {
+                            Text(w.ticker + (w.name.isEmpty ? "" : " · " + w.name))
+                                .font(Theme.book(.subheadline, .semibold))
+                                .foregroundColor(Theme.cream)
+                            ChartLink(ticker: w.ticker)
+                        }
                         if !w.reason.isEmpty {
                             Text(w.reason)
                                 .font(Theme.book(.footnote))
@@ -887,6 +890,7 @@ struct PlayerPage: View {
                 ForEach(shared) { c in
                     HStack(spacing: 6) {
                         Text(c.ticker).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
+                        ChartLink(ticker: c.ticker)
                         if c.isNew { Tag(text: "NEW", color: Theme.gold) }
                         Spacer()
                         ForEach(c.holders.filter { $0 != name }, id: \.self) { PlayerAvatar(name: $0, size: 22) }
@@ -901,6 +905,7 @@ struct PlayerPage: View {
                     VStack(alignment: .leading, spacing: 2) {
                         HStack {
                             Text(c.ticker).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
+                            ChartLink(ticker: c.ticker)
                             Spacer()
                             if let pct = c.gainPct {
                                 Text(Fmt.pct(pct)).bold().foregroundColor(PlayerStyle.tone(pct))

@@ -44,7 +44,11 @@ STEP 3 — CLOUDKIT CONSOLE: MAKE A KEY FOR GITHUB
        openssl ec -in eckey.pem -pubout
    The second line prints a public key between "-----BEGIN PUBLIC KEY-----" and
    "-----END PUBLIC KEY-----". Copy the lines in between.
-2. CloudKit Console: same container -> Tokens & Keys (or Settings) ->
+2. IMPORTANT: switch the CloudKit Console environment to PRODUCTION first.
+   Keys only work in the environment they were made in, and TestFlight and
+   App Store phones use Production. (Full steps for replacing an old
+   Development key: /mnt/project-files/automation/2-CLOUDKIT-PRODUCTION-KEY.txt)
+   CloudKit Console: same container -> Tokens & Keys (or Settings) ->
    Server-to-Server Keys -> + . Name: GitHub alerts. Paste the public key. Save.
 3. It shows a Key ID (a long code of letters and numbers). Copy it.
 

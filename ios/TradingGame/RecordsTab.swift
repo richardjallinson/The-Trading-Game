@@ -350,6 +350,7 @@ struct RadarTab: View {
                 VStack(alignment: .leading, spacing: 4) {
                     HStack(alignment: .firstTextBaseline, spacing: 8) {
                         Text(c.ticker).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
+                        ChartLink(ticker: c.ticker)
                         Text(c.name).font(Theme.book(.subheadline)).foregroundColor(Theme.muted).lineLimit(1)
                         if c.isNew { Tag(text: "NEW", color: Theme.amber) }
                         Spacer(minLength: 4)
@@ -390,6 +391,7 @@ struct RadarTab: View {
                         PlayerAvatar(name: c.player, size: 24)
                         Text(c.player.shortPlayerName).font(Theme.book(.subheadline, .semibold)).foregroundColor(PlayerStyle.color(c.player))
                         Text(c.ticker).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
+                        ChartLink(ticker: c.ticker)
                         Spacer(minLength: 4)
                         if let g = c.gainPct {
                             Text(Fmt.pct(g)).font(Theme.book(.subheadline, .semibold)).foregroundColor(PlayerStyle.tone(g))
@@ -426,6 +428,7 @@ struct RadarTab: View {
                     VStack(alignment: .leading, spacing: 2) {
                         HStack(alignment: .firstTextBaseline, spacing: 6) {
                             Text(w.ticker).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
+                            ChartLink(ticker: w.ticker)
                             Text(w.name).font(Theme.book(.footnote)).foregroundColor(Theme.muted).lineLimit(1)
                         }
                         Text(w.reason).font(Theme.book(.footnote)).foregroundColor(Theme.text)
@@ -461,6 +464,7 @@ struct RadarTab: View {
             ForEach(hot) { h in
                 HStack(alignment: .firstTextBaseline, spacing: 8) {
                     Text(h.ticker).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
+                    ChartLink(ticker: h.ticker)
                     Text(h.name).font(Theme.book(.footnote)).foregroundColor(Theme.muted).lineLimit(1)
                     Spacer(minLength: 4)
                     Text("\(h.trades) " + (h.trades == 1 ? "trade" : "trades"))
