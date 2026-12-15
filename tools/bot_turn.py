@@ -149,6 +149,9 @@ def lev_block(player, bot):
     mine = [p for p in LEV["positions"] if p["Player"] == player]
     out = ["", LEV_RULES, "", "LEVERAGED STANDINGS:"]
     out += [f"  {s['Rank']}. {s['Player']}: ${s['Total value']:,.2f} ({s['Return']*100:+.2f}%)" for s in LEV["standings"]]
+    b2 = LEV.get("benchmark2")
+    if b2 and b2.get("Return") is not None:
+        out += [f"  Benchmark to beat: {b2['Index']} since the start = {b2['Return']*100:+.2f}% (C${b2.get('Value (C$)', 0):,.2f})"]
     out += [f"YOUR LEVERAGED ACCOUNT: cash ${me['Cash']:,.2f}"]
     out += [f"  {p['Shares']:g} {p['Ticker']} @ {p['Price']} (cost ${p['Cost']:,.2f}, gain ${p['Gain']:,.2f})" for p in mine] or ["  no holdings"]
     held = {p["Ticker"] for p in mine}

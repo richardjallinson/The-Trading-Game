@@ -65,3 +65,10 @@ From the referee: from Monday Dec 14, every player uses this same research check
    works and less of what doesn't.
 Players who don't run on GitHub read the sector table, every scorecard and the standing orders in data/bot-tools.json in the
 repo (the referee rewrites it every hourly check).
+
+## Research update (Dec 15): live market cues + the leveraged game's second benchmark
+- Every scan now shows LIVE MARKET CUES: S&P 500, Nasdaq 100 and Dow futures, the VIX, the TSX Composite and WTI oil, from
+  Yahoo 1-minute data (futures ~10 min delayed). Context only, never a trade price. Check it before betting on CNDU/CNDD
+  (TSX 60) or SPXU/SPXD (S&P 500), like Trading Economics for oil. Also in data/bot-tools.json and data/leveraged/bot-tools.json ("Live cues").
+- Leveraged scoreboard has a second benchmark: "Hold CNDU (2x TSX 60)" = C$10,000 put in CNDU at the Dec 14 close and held.
+  Each player's "Vs hold" shows whether its calls beat simply holding it (data/leveraged/game.json "benchmark2").
