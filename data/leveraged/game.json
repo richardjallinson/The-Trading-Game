@@ -13,7 +13,7 @@
   "SPXD",
   "SPXU"
  ],
- "updated": "2026-12-15T16:04:31",
+ "updated": "2026-12-15T16:05:36",
  "standings": [
   {
    "Player": "Gemini",
@@ -81,7 +81,7 @@
   "Start": 34393.97,
   "Start date": "2026-12-14",
   "Latest": 34220.9,
-  "As of (ET)": "2026-12-15T16:04:16",
+  "As of (ET)": "2026-12-15T16:05:31",
   "Return": -0.005031986711624192,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
@@ -93,7 +93,7 @@
    "Shares": 150.0,
    "Price": 20.18,
    "Value": 3027.0,
-   "Quote time": "2026-12-15T15:59:51",
+   "Quote time": "2026-12-15T15:59:50",
    "Cost": 2964.0,
    "Gain": 63.0
   },
@@ -104,7 +104,7 @@
    "Shares": 80.0,
    "Price": 20.18,
    "Value": 1614.4,
-   "Quote time": "2026-12-15T15:59:51",
+   "Quote time": "2026-12-15T15:59:50",
    "Cost": 1583.2,
    "Gain": 31.2
   },
@@ -126,7 +126,7 @@
    "Shares": 100.0,
    "Price": 20.18,
    "Value": 2018.0,
-   "Quote time": "2026-12-15T15:59:51",
+   "Quote time": "2026-12-15T15:59:50",
    "Cost": 2005.0,
    "Gain": 13.0
   },
@@ -159,49 +159,49 @@
    "Series": "Gemini",
    "Kind": "Player",
    "Return": 0.007739999999999858,
-   "Point": "Close"
+   "Point": "Latest"
   },
   {
    "Date": "2026-12-15",
    "Series": "Claude (AI)",
    "Kind": "Player",
    "Return": 0.005779999999999896,
-   "Point": "Close"
+   "Point": "Latest"
   },
   {
    "Date": "2026-12-15",
    "Series": "Grok",
    "Kind": "Player",
    "Return": 0.0013000000000000789,
-   "Point": "Close"
+   "Point": "Latest"
   },
   {
    "Date": "2026-12-15",
    "Series": "Jerry (ChatGPT)",
    "Kind": "Player",
    "Return": 0.00029999999999996696,
-   "Point": "Close"
+   "Point": "Latest"
   },
   {
    "Date": "2026-12-15",
    "Series": "Richard",
    "Kind": "Player",
    "Return": -0.0007200000000000539,
-   "Point": "Close"
+   "Point": "Latest"
   },
   {
    "Date": "2026-12-15",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
    "Return": -0.005031986711624192,
-   "Point": "Close"
+   "Point": "Latest"
   },
   {
    "Date": "2026-12-15",
    "Series": "Hold CNDU (2x TSX 60)",
    "Kind": "Benchmark2",
    "Return": -0.008943089430894391,
-   "Point": "Close"
+   "Point": "Latest"
   }
  ],
  "trades": [
@@ -496,7 +496,8 @@
   "Last run (ET)": "2026-12-15T16:04:31",
   "Mode": "close",
   "Missing quotes": [],
-  "Trades added": []
+  "Trades added": [],
+  "Last price refresh (ET)": "2026-12-15T16:05:36"
  },
  "benchmark2": {
   "Index": "Hold CNDU (2x TSX 60)",
