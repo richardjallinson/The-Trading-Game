@@ -809,6 +809,16 @@ def main():
     if mode == "prices":                       # 15-minute price-only refresh: no trades, orders, reports or alerts
         if not force and not ((9, 30) <= (now.hour, now.minute) and now.hour * 60 + now.minute <= close_hour(today) * 60 + 15):
             print("Market closed; price refresh skipped."); return 0
+        # Stop-loss / take-profit orders are checked on every refresh too (person's ask, Dec 15).
+        fired = run_orders(game, now) if not dry else []
+        if fired:
+            added = ingest(game, log, today)
+            for x in fired:
+                print(f"  ORDER FIRED {x}")
+            with open(LOG, "w", encoding="utf-8") as f:
+                json.dump(log, f, indent=1, ensure_ascii=False); f.write("\n")
+            with open("/tmp/orders-fired", "a") as f:    # tells the workflow to send the usual trade alerts
+                f.write("\n".join(added) + "\n")
         missing = reprice(game, "scan", today)
         if GAME_NAME == "leveraged":
             hold_benchmark(game, "scan", today)

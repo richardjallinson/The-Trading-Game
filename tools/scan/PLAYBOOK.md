@@ -53,7 +53,7 @@ From the referee: from Monday Dec 14, every player uses this same research check
    Finish with 3-5 things to check at 9:45. Read it at the 9:45 scan and refer back to it at later scans.
 2. Stop-loss / take-profit orders. For any stock you hold you may set "sell all if it falls to X" and/or "sell all if it rises
    to Y": a C$ price, or a percent of your average cost ("8%" = 8% below cost for a stop, 8% above for a take-profit). The
-   referee checks its own quote at every hourly check (:50, and 3:45) until the last-trade time and, if a level is reached, sells
+   referee checks its own quote every 15 minutes (:05, :20, :35, :50, from Dec 15 midday) until the last-trade time and, if a level is reached, sells
    the whole position at its normal sell price (Venture: 1% below last), logs the sale as your trade and sends the usual alert.
    One order per stock; a new one replaces the old; both blank cancels; it is used once and ends if you sell out yourself.
    File: <your folder>/orders.csv, columns set_time_et,ticker,stop_loss,take_profit,note. Don't log the fill yourself: the
