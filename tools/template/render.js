@@ -48,8 +48,11 @@
   const $ = (id) => document.getElementById(id);
   const known = {'Jerry (ChatGPT)': '#FF9F43', 'Claude (AI)': '#6EA8FF', 'Gemini': '#C38BFF', 'Gemini (Google)': '#C38BFF', 'Grok': '#2FD4B0', 'Grok (xAI)': '#2FD4B0'};
   const palette = ['#7ED957', '#C38BFF', '#2FD4B0', '#FF5FA8', '#3EE0E0', '#B7E34A', '#E5875A', '#F5C542'];
+  // Human players (Report "Human player", or the placeholder name "Human") get a neutral white.
+  const humans = new Set((D.standings || []).filter((r) => r.Report === 'Human player' || /^human\b/i.test(String(r.Player || ''))).map((r) => r.Player));
   const color = (name, kind) => {
     if (kind === 'Benchmark') return '#B3B9C2';
+    if (humans.has(name)) return '#EDEDED';
     if (kind === 'Benchmark2') return '#E8D7A8';
     if (known[name]) return known[name];
     let s = 0; for (const ch of String(name)) s += ch.codePointAt(0);
@@ -197,7 +200,7 @@
   const widthOf = (s) => isBench(s.kind) ? 2 : 2.5 + 1.5 * (players.length - 1 - players.indexOf(s));
   series.forEach((s) => {
     const sp = el('span'); const sw = el('i', 'tg-swatch' + (isBench(s.kind) ? ' is-dash' : '')); sw.style.borderTopColor = color(s.name, s.kind);
-    sp.append(sw, el('span', null, isBench(s.kind) ? benchLabel(s) : s.name + (s.waiting ? ' (starts ' + (LEV ? when(rStart, true) : 'Dec 14') + ')' : ''))); $('tg-legend').append(sp);
+    sp.append(sw, el('span', null, isBench(s.kind) ? benchLabel(s) : s.name + (s.waiting ? ' (starts ' + ((String(s.note || '').match(/\b(?:Mon|Tue|Wed|Thu|Fri) ([A-Z][a-z]{2} \d{1,2})\b/) || [])[1] || (LEV ? when(rStart, true) : 'Dec 14')) + ')' : ''))); $('tg-legend').append(sp);
   });
   const NS = 'http://www.w3.org/2000/svg';
   const sv = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
