@@ -96,7 +96,9 @@ enum StockCharts {
     static func url(_ ticker: String) -> URL? {
         guard let s = symbol(ticker),
               let q = s.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) else { return nil }
-        return URL(string: "https://stockcharts.com/sc3/ui/?s=" + q)
+        // Daily bars over 3 months (p=D, yr=0, mn=3, dy=0, as in StockCharts' own links).
+        // Chart type and size can't be set by link: StockCharts remembers the last ones used in Safari.
+        return URL(string: "https://stockcharts.com/sc3/ui/?s=" + q + "&p=D&yr=0&mn=3&dy=0")
     }
 }
 
