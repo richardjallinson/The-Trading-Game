@@ -95,6 +95,11 @@ struct HoldingsCard: View {
                             Text(Fmt.shares(p.shares)).font(row).foregroundColor(Theme.text)
                             VStack(alignment: .trailing, spacing: 2) {
                                 Text(Fmt.money(p.price)).font(row).foregroundColor(Theme.text)
+                                if let paid = p.paidPerShare {
+                                    Text("Paid " + Fmt.money(paid)).font(small).foregroundColor(Theme.muted)
+                                        .lineLimit(1)
+                                        .fixedSize()
+                                }
                                 if !p.quoteTime.isEmpty {
                                     Text(Fmt.when(p.quoteTime)).font(small).foregroundColor(Theme.muted)
                                         .multilineTextAlignment(.trailing)
