@@ -472,13 +472,22 @@ def keep_bot_rows(game, old):
 def merge_reports(game):
     for player, (tfile, _) in BOT_FILES.items():
         p = os.path.join(REPO, os.path.dirname(tfile), "reports.jsonl")
-        if not os.path.exists(p):
-            continue
-        for line in open(p, encoding="utf-8"):
-            try:
-                r = json.loads(line)
-            except ValueError:
-                continue
+        rows = []
+        if os.path.exists(p):
+            for line in open(p, encoding="utf-8"):
+                try:
+                    rows.append(json.loads(line))
+                except ValueError:
+                    continue
+        # Players who don't write JSON (Jerry, Claude via the GitHub thread) may use reports.csv:
+        # date,time_et,quote,lesson,evidence,action
+        for r in read_csv(os.path.join(os.path.dirname(tfile), "reports.csv")):
+            d = (r.get("date") or "").strip()[:10]
+            if d:
+                rows.append({"Date": d, "Time": f"{d}T{(r.get('time_et') or '16:00').strip()[:5]}:00",
+                             "Quote": (r.get("quote") or "").strip(), "Lesson": (r.get("lesson") or "").strip(),
+                             "Evidence": (r.get("evidence") or "").strip(), "Action": (r.get("action") or "").strip()})
+        for r in rows:
             if r.get("Quote") and not any(q.get("Player") == player and str(q.get("Date", ""))[:10] == r["Date"]
                                           for q in game.setdefault("quotes", [])):
                 game["quotes"].append({"Date": r["Date"], "Player": player, "Quote": r["Quote"]})
