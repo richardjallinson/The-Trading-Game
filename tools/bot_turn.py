@@ -120,6 +120,46 @@ def my_orders(player, game):
         return []
 
 
+LEV_GAME = os.path.join(REPO, "data", "leveraged", "game.json")
+LEV = None   # the leveraged game (data/leveraged/game.json), loaded in main() when it exists
+
+LEV_RULES = """SECOND ACCOUNT: THE LEVERAGED GAME (separate C$10,000 account, separate scoreboard, from Dec 15)
+- Only these six TSX-listed BetaPro 2x daily funds, plus cash: HOU (crude oil up 2x) / HOD (crude oil down 2x),
+  CNDU (S&P/TSX 60 up 2x) / CNDD (S&P/TSX 60 down 2x), SPXU (S&P 500 up 2x) / SPXD (S&P 500 down 2x).
+- Same rules otherwise: whole shares, cash only, 3:55 PM last trade, the referee fills at its own quote, stop-loss /
+  take-profit orders allowed. No holding limit, but these funds reset daily, so over several days they drift away from
+  2x the market, especially when it chops up and down.
+- Decide this account on its own merits; holding cash is fine."""
+
+ASK_LEV = """Also decide the LEVERAGED account in the same JSON object, under "leveraged":
+ "leveraged": {{"trades": [{{"action": "Buy" or "Sell", "ticker": "HOU, HOD, CNDU, CNDD, SPXU or SPXD", "shares": whole number,
+   "reason": "one plain sentence"}}], "orders": [same format as above, optional]}}
+Use "leveraged": {{"trades": []}} to hold."""
+
+
+def lev_block(player, bot):
+    import scorecard
+    me = next(s for s in LEV["standings"] if s["Player"] == player)
+    mine = [p for p in LEV["positions"] if p["Player"] == player]
+    out = ["", LEV_RULES, "", "LEVERAGED STANDINGS:"]
+    out += [f"  {s['Rank']}. {s['Player']}: ${s['Total value']:,.2f} ({s['Return']*100:+.2f}%)" for s in LEV["standings"]]
+    out += [f"YOUR LEVERAGED ACCOUNT: cash ${me['Cash']:,.2f}"]
+    out += [f"  {p['Shares']:g} {p['Ticker']} @ {p['Price']} (cost ${p['Cost']:,.2f}, gain ${p['Gain']:,.2f})" for p in mine] or ["  no holdings"]
+    held = {p["Ticker"] for p in mine}
+    latest = {}
+    for r in referee.read_csv(f"bots/{bot}/leveraged/orders.csv"):
+        latest[referee.norm_ticker(r.get("ticker"))] = r
+    ords = [f"  {t}: stop {r.get('stop_loss') or '-'}, take-profit {r.get('take_profit') or '-'} (set {r.get('set_time_et', '')[5:16]})"
+            for t, r in latest.items() if t in held and (r.get("stop_loss") or r.get("take_profit"))]
+    out += ["YOUR LEVERAGED ORDERS (fired orders drop off once the shares are sold):"] + (ords or ["  none"])
+    out += ["LEVERAGED FUND QUOTES (referee's, ~15 min delayed):"]
+    for t in sorted(referee.LEVERAGED):
+        q = referee.quote(t)
+        out.append(f"  {t}: {q['price']} at {q['time']:%-I:%M %p %b %-d}" if q else f"  {t}: no quote")
+    out += ["", scorecard.text(scorecard.card(LEV, player)).replace("YOUR TRADE SCORECARD", "YOUR LEVERAGED SCORECARD")]
+    return out
+
+
 def now_et():
     return datetime.now(ET)
 
@@ -214,11 +254,68 @@ def build_prompt(player, game, scan_text, mode, now, bot=""):
     b = brief_today(bot, now.date())
     if b:
         lines += ["", "YOUR MORNING BRIEF (you wrote it at 9:00 AM today; news may have moved since):", b]
+    if LEV and mode == "scan":
+        lines += lev_block(player, bot)
     lines += ["", "MARKET PACKET (same for every player):", scan_text, "",
               "Use web search for news on the big movers, your holdings and today's events: at most 3 searches this turn "
               "(the referee pays for each one), so pick the ones that matter most.", "",
               (ASK_REPORT if mode == "report" else ASK_SCAN.format(when=now.strftime("%-I:%M %p")))]
+    if LEV and mode == "scan":
+        lines += [ASK_LEV.format()]
     return "\n".join(lines), me, mine
+
+
+def place(bot, player, game, trades, orders_in, now, sub):
+    """Price this turn's trades at the referee's quote and write them (and any orders) to bots/<bot>/<sub>."""
+    stamp = now.strftime("%Y-%m-%d %H:%M")
+    me = next(s for s in game["standings"] if s["Player"] == player)
+    mine = [p for p in game["positions"] if p["Player"] == player]
+    ans = {"trades": trades, "orders": orders_in}
+    cash = me["Cash"]
+    held = {p["Ticker"]: p["Shares"] for p in mine}
+    rows = []
+    for t in ans.get("trades") or []:
+        ticker = referee.norm_ticker(t.get("ticker", ""))
+        action = str(t.get("action", "")).capitalize()
+        try:
+            shares = int(float(t.get("shares", 0)))
+        except (TypeError, ValueError):
+            continue
+        q = referee.quote(ticker)
+        if not q or shares <= 0 or action not in ("Buy", "Sell"):
+            print(f"  skipped {t}: no quote or bad order"); continue
+        price = referee.fill_price(q, ticker, action)
+        total = round(price * shares, 2)
+        if action == "Buy" and total > cash:
+            shares = int(cash // price); total = round(price * shares, 2)
+            if shares <= 0:
+                print(f"  skipped {t}: not enough cash"); continue
+        if action == "Sell":
+            shares = min(shares, int(held.get(ticker, 0))); total = round(price * shares, 2)
+            if shares <= 0:
+                print(f"  skipped {t}: not held"); continue
+        vp = referee.venture_problem(game, player, ticker, action, shares, price, q)
+        if vp:
+            print(f"  skipped {t}: {vp}"); continue
+        cash = round(cash + (total if action == "Sell" else -total), 2)
+        held[ticker] = held.get(ticker, 0) + (shares if action == "Buy" else -shares)
+        rows.append([stamp, q.get("name") or ticker, ticker, action, shares, f"{price:g}", f"{total:.2f}",
+                     f"{cash:.2f}", q["time"].strftime("%Y-%m-%d %H:%M"), q["source"], t.get("reason", "")])
+    if rows:
+        append_csv(f"bots/{bot}/{sub}trades.csv", CSV_HEAD, rows)
+    orders = []
+    for o in ans.get("orders") or []:
+        if not isinstance(o, dict) or not o.get("ticker"):
+            continue
+        tk = referee.norm_ticker(o["ticker"])
+        if tk not in held or held[tk] <= 0:          # held already includes this turn's buys and sells
+            print(f"  order skipped, {tk} not held: {o}"); continue
+        orders.append([now.strftime("%Y-%m-%d %H:%M:%S"), tk, str(o.get("stop_loss") or "").strip(),
+                       str(o.get("take_profit") or "").strip(), str(o.get("note") or "").strip()])
+    if orders:
+        append_csv(f"bots/{bot}/{sub}orders.csv", ["set_time_et", "ticker", "stop_loss", "take_profit", "note"], orders)
+        print(f"  {len(orders)} stop/take-profit order(s) set.")
+    return len(rows)
 
 
 def main():
@@ -266,6 +363,9 @@ def main():
             if any((r.get("date") or "")[:10] == today.isoformat() for r in referee.read_csv(f"bots/{bot}/daily.csv")):
                 print("Today's report is already in."); return 0
     game = json.load(open(referee.GAME, encoding="utf-8"))
+    global LEV
+    if os.path.exists(LEV_GAME):
+        LEV = json.load(open(LEV_GAME, encoding="utf-8"))
     player = cfg["player"]
     me0 = next(s for s in game["standings"] if s["Player"] == player)
     hold = ",".join(f"{p['Ticker']}:{p['Shares']:g}" for p in game["positions"] if p["Player"] == player)
@@ -306,38 +406,19 @@ def main():
             f.write(json.dumps(rep, ensure_ascii=False) + "\n")
         append_csv(f"bots/{bot}/daily.csv", DAILY_HEAD, [[d, f"{me['Cash']:.2f}", f"{me['Shares value']:.2f}",
                                                           "0.00", f"{me['Total value']:.2f}", ans.get("summary", "")]])
+        if LEV:
+            lm = next(s for s in LEV["standings"] if s["Player"] == player)
+            append_csv(f"bots/{bot}/leveraged/daily.csv", DAILY_HEAD, [[d, f"{lm['Cash']:.2f}", f"{lm['Shares value']:.2f}",
+                                                                      "0.00", f"{lm['Total value']:.2f}", "leveraged game"]])
         return 0
 
-    cash = me["Cash"]
-    held = {p["Ticker"]: p["Shares"] for p in mine}
-    rows = []
-    for t in ans.get("trades") or []:
-        ticker = referee.norm_ticker(t.get("ticker", ""))
-        action = str(t.get("action", "")).capitalize()
-        try:
-            shares = int(float(t.get("shares", 0)))
-        except (TypeError, ValueError):
-            continue
-        q = referee.quote(ticker)
-        if not q or shares <= 0 or action not in ("Buy", "Sell"):
-            print(f"  skipped {t}: no quote or bad order"); continue
-        price = referee.fill_price(q, ticker, action)
-        total = round(price * shares, 2)
-        if action == "Buy" and total > cash:
-            shares = int(cash // price); total = round(price * shares, 2)
-            if shares <= 0:
-                print(f"  skipped {t}: not enough cash"); continue
-        if action == "Sell":
-            shares = min(shares, int(held.get(ticker, 0))); total = round(price * shares, 2)
-            if shares <= 0:
-                print(f"  skipped {t}: not held"); continue
-        vp = referee.venture_problem(game, player, ticker, action, shares, price, q)
-        if vp:
-            print(f"  skipped {t}: {vp}"); continue
-        cash = round(cash + (total if action == "Sell" else -total), 2)
-        held[ticker] = held.get(ticker, 0) + (shares if action == "Buy" else -shares)
-        rows.append([stamp, q.get("name") or ticker, ticker, action, shares, f"{price:g}", f"{total:.2f}",
-                     f"{cash:.2f}", q["time"].strftime("%Y-%m-%d %H:%M"), q["source"], t.get("reason", "")])
+    n = place(bot, player, game, ans.get("trades"), ans.get("orders"), now, "")
+    if LEV and isinstance(ans.get("leveraged"), dict):
+        lev = ans["leveraged"]
+        bad = [t for t in lev.get("trades") or [] if referee.norm_ticker(t.get("ticker", "")) not in referee.LEVERAGED]
+        for t in bad:
+            print(f"  leveraged: skipped {t}, only {sorted(referee.LEVERAGED)} allowed")
+        n += place(bot, player, LEV, [t for t in lev.get("trades") or [] if t not in bad], lev.get("orders"), now, "leveraged/")
     watch = [w for w in (ans.get("watch") or []) if isinstance(w, dict) and w.get("ticker")][:5]
     if "watch" in ans:
         with open(os.path.join(REPO, "bots", bot, "watchlist.csv"), "w", newline="", encoding="utf-8") as f:
@@ -346,21 +427,7 @@ def main():
             for w in watch:
                 wr.writerow([now.strftime("%Y-%m-%d"), now.strftime("%H:%M"), referee.norm_ticker(w["ticker"]),
                              w.get("name", ""), w.get("reason", "")])
-    if rows:
-        append_csv(f"bots/{bot}/trades.csv", CSV_HEAD, rows)
-    orders = []
-    for o in ans.get("orders") or []:
-        if not isinstance(o, dict) or not o.get("ticker"):
-            continue
-        tk = referee.norm_ticker(o["ticker"])
-        if tk not in held or held[tk] <= 0:          # held already includes this turn's buys and sells
-            print(f"  order skipped, {tk} not held: {o}"); continue
-        orders.append([now.strftime("%Y-%m-%d %H:%M:%S"), tk, str(o.get("stop_loss") or "").strip(),
-                       str(o.get("take_profit") or "").strip(), str(o.get("note") or "").strip()])
-    if orders:
-        append_csv(f"bots/{bot}/orders.csv", ["set_time_et", "ticker", "stop_loss", "take_profit", "note"], orders)
-        print(f"  {len(orders)} stop/take-profit order(s) set.")
-    print(f"  {len(rows)} trade(s) written for the referee to check.")
+    print(f"  {n} trade(s) written for the referee to check.")
     return 0
 
 
