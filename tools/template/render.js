@@ -283,8 +283,10 @@
     const thead = el('thead'); thead.append(hr); tb.append(thead); const body = el('tbody');
     mine.forEach((r) => {
       const tr = el('tr'); const c1 = el('td'); c1.append(el('b', null, r.Ticker), el('span', 'tg-small', r.Name || ''));
-      const c3 = el('td', null, money(r.Price)); if (r['Quote time']) c3.append(el('span', 'tg-small', when(r['Quote time'])));
-      if (num(r.Cost) && num(r.Shares) && +r.Shares > 0) c3.append(el('span', 'tg-small', 'Paid ' + money(+r.Cost / +r.Shares)));
+      const c3 = el('td'); c3.append(el('span', 'tg-now', 'Now '), document.createTextNode(money(r.Price))); if (r['Quote time']) c3.append(el('span', 'tg-small', when(r['Quote time'])));
+      // Price paid per share: green when the stock is above it, red when below, grey when even (to the cent).
+      if (num(r.Cost) && num(r.Shares) && +r.Shares > 0) { const paid = Math.round(100 * +r.Cost / +r.Shares), now = num(r.Price) ? Math.round(100 * +r.Price) : paid;
+        c3.append(el('span', 'tg-small tg-paid ' + (now > paid ? 'tg-up' : now < paid ? 'tg-down' : 'tg-flat'), 'Paid ' + money(paid / 100))); }
       const c4 = el('td', null, money(r.Value));
       if (num(r.Gain)) c4.append(el('span', 'tg-small ' + tone(r.Gain), (+r.Gain > 0 ? '+' : '') + money(r.Gain)));
       tr.append(c1, el('td', null, String(r.Shares)), c3, c4); body.append(tr);
