@@ -78,13 +78,17 @@ struct HoldingsCard: View {
                     ForEach(Array(positions.enumerated()), id: \.element.id) { i, p in
                         GridRow {
                             VStack(alignment: .leading, spacing: 2) {
-                                HStack(spacing: 2) {
-                                    Text(p.ticker).font(rowBold).foregroundColor(Theme.cream)
+                                // Ticker always on one line; the chart and quote buttons sit under the name.
+                                Text(p.ticker).font(rowBold).foregroundColor(Theme.cream)
+                                    .lineLimit(1)
+                                    .fixedSize()
+                                Text(p.name).font(small).foregroundColor(Theme.muted)
+                                    .fixedSize(horizontal: false, vertical: true)
+                                HStack(spacing: 4) {
                                     ChartLink(ticker: p.ticker)
                                     QuoteLink(ticker: p.ticker)
                                 }
-                                Text(p.name).font(small).foregroundColor(Theme.muted)
-                                    .fixedSize(horizontal: false, vertical: true)
+                                .padding(.leading, -6)
                             }
                             .frame(maxWidth: .infinity, alignment: .leading)
                             .gridColumnAlignment(.leading)
@@ -94,7 +98,7 @@ struct HoldingsCard: View {
                                 if !p.quoteTime.isEmpty {
                                     Text(Fmt.when(p.quoteTime)).font(small).foregroundColor(Theme.muted)
                                         .multilineTextAlignment(.trailing)
-                                    if !QuoteKind.isClose(p.quoteTime) {
+                                    if QuoteKind.isStale(p.quoteTime) {
                                         Text("EARLIER QUOTE")
                                             .font(Theme.serif(11))
                                             .tracking(0.5)

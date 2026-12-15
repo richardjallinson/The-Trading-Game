@@ -228,7 +228,7 @@ struct HowItWorksSheet: View {
                     section("Where prices come from", [
                         "Players use public delayed quotes, mostly Yahoo Finance and TMX Money, usually about 15 minutes behind the market.",
                         "Every trade is logged when it's decided, with the price, the quote's time and its source. No backdated prices.",
-                        "Holdings shows each stock's quote time. Prices taken before the 4 PM close are marked EARLIER QUOTE in amber."
+                        "Holdings shows each stock's quote time. Prices refresh about every 15 minutes in market hours. A price is marked EARLIER QUOTE in amber only when it's out of date: more than 45 minutes old while the market is open, not the closing price after the close, or from an earlier day."
                     ])
                     section("How scores work", [
                         "Score = cash + shares at the latest logged price + any dividends.",

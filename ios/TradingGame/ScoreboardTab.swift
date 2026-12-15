@@ -742,6 +742,45 @@ enum QuoteKind {
         let closeAt = TSXCalendar.earlyCloses.contains(day) ? "13:00" : "16:00"
         return hm >= closeAt
     }
+
+    /// True only when a holding's price is genuinely out of date, now that prices refresh every 15 minutes:
+    /// - while the market is open: the quote is more than 45 minutes old (normal delayed quotes are ~15-30);
+    /// - after the close (from 30 min after): it isn't that day's closing price;
+    /// - any time: it's from before the latest trading session (an older day).
+    static func isStale(_ t: String, now: Date = Date()) -> Bool {
+        let parts = t.split(whereSeparator: { $0 == "T" || $0 == " " })
+        guard parts.count > 1 else { return false }
+        let qDay = String(t.prefix(10))
+        let qMin = minutes(String(parts[1].prefix(5)))
+        let today = Fmt.dayString(now)
+        let nowMin = minutes(nowHM(now))
+        let open = 9 * 60 + 30
+        let session = (TSXCalendar.isTradingDay(today) && nowMin >= open) ? today : TSXCalendar.previousTradingDay(today)
+        if qDay < session { return true }
+        if qDay > session { return false }
+        let closeMin = TSXCalendar.earlyCloses.contains(session) ? 13 * 60 : 16 * 60
+        if session == today && nowMin < closeMin {
+            return nowMin - qMin > 45
+        }
+        if session == today && nowMin < closeMin + 30 { return false }
+        return !isClose(t)
+    }
+
+    private static func minutes(_ hm: String) -> Int {
+        let p = hm.split(separator: ":")
+        guard p.count >= 2, let h = Int(p[0]), let m = Int(p[1]) else { return 0 }
+        return h * 60 + m
+    }
+
+    private static let hmFormatter: DateFormatter = {
+        let f = DateFormatter()
+        f.locale = Locale(identifier: "en_US_POSIX")
+        f.timeZone = TimeZone(identifier: "America/Toronto")
+        f.dateFormat = "HH:mm"
+        return f
+    }()
+
+    private static func nowHM(_ d: Date) -> String { hmFormatter.string(from: d) }
 }
 
 /// Explains players who joined after Day 1.
