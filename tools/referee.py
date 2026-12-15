@@ -47,10 +47,10 @@ BOT_FILES = {
     "Gemini": ("bots/gemini/trades.csv", "bots/gemini/daily.csv"),
     "Grok": ("bots/grok/trades.csv", "bots/grok/daily.csv"),
     "Claude (AI)": ("bots/claude/trades.csv", "bots/claude/daily.csv"),
-    "Human": ("human/trades.csv", "human/daily.csv"),     # the person's own account (trades relayed from chat)
+    "Richard": ("human/trades.csv", "human/daily.csv"),   # the person's own account (trades relayed from chat)
 }
 # Players who joined after the start: they get a fresh C$10,000 row in each game's standings.
-JOINERS = {"Human": ("2026-12-15", "Human player, joined Tue Dec 15")}
+JOINERS = {"Richard": ("2026-12-15", "Human player, joined Tue Dec 15")}
 
 
 def ensure_players(game):
