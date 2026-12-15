@@ -426,6 +426,50 @@ def run_orders(game, now):
     return fired
 
 
+def _cues():
+    try:
+        import livecues
+        return livecues.rows()
+    except Exception as e:
+        print(f"Live cues failed: {e}"); return []
+
+
+HOLD_FUND = "CNDU"   # leveraged game's second benchmark: C$10,000 put in the S&P/TSX 60 2x bull fund at the start
+
+
+def hold_benchmark(game, mode, today):
+    """data/leveraged/game.json "benchmark2": what simply holding CNDU from the first day would be worth.
+    Start = CNDU's close the day before the game began. Race points use Kind "Benchmark2"."""
+    b2 = game.get("benchmark2")
+    if not b2:
+        start_date = game.get("round", {}).get("Start") or today.isoformat()
+        q = quote(HOLD_FUND)
+        if not q:
+            return
+        # The day before the game started: Yahoo daily closes before the start date.
+        try:
+            url = ("https://query1.finance.yahoo.com/v8/finance/chart/" + HOLD_FUND + ".TO?interval=1d&range=1mo")
+            r = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20))["chart"]["result"][0]
+            closes = [(datetime.fromtimestamp(t, ET).date().isoformat(), c) for t, c in
+                      zip(r["timestamp"], r["indicators"]["quote"][0]["close"]) if c]
+            start = round([c for d, c in closes if d < start_date][-1], 4)
+        except Exception:
+            return
+        b2 = game["benchmark2"] = {"Index": f"Hold {HOLD_FUND} (2x TSX 60)", "Ticker": HOLD_FUND, "Start": start,
+                                   "Start value (C$)": START_CASH}
+    q = quote(HOLD_FUND)
+    if not q:
+        return
+    b2["Latest"] = q["price"]; b2["As of (ET)"] = iso(q["time"]); b2["Return"] = q["price"] / b2["Start"] - 1
+    b2["Value (C$)"] = r2(START_CASH * (1 + b2["Return"])); b2["Source"] = f"{q['source']} ({HOLD_FUND})"
+    d = today.isoformat()
+    point = "Close" if mode == "close" else "Latest"
+    game["race"] = [x for x in game["race"] if not (x["Date"] == d and x["Series"] == b2["Index"])] + \
+        [{"Date": d, "Series": b2["Index"], "Kind": "Benchmark2", "Return": b2["Return"], "Point": point}]
+    for s in game["standings"]:
+        s["Vs hold"] = s["Return"] - b2["Return"]
+
+
 def write_tools(game, now, sector_rows):
     """data/bot-tools.json: the sector table, every player's scorecard and standing orders, and order fills,
     so players who don't run on GitHub (Jerry, Claude) read exactly what Gemini and Grok get."""
@@ -439,6 +483,7 @@ def write_tools(game, now, sector_rows):
             old = {}
     out = {"Updated (ET)": iso(now),
            "Sectors": sector_rows or old.get("Sectors", []),
+           "Live cues": _cues() or old.get("Live cues", []),
            "Scorecards": {pl: scorecard.card(game, pl) for pl in BOT_FILES},
            "Orders": [{k: v for k, v in o.items() if k != "key"} for o in active_orders(game)],
            "Order fills": read_csv(FILLS)[-20:],
@@ -737,6 +782,8 @@ def main():
         added += ingest(game, log, today)
     merge_reports(game)
     missing = reprice(game, mode, today)
+    if GAME_NAME == "leveraged":
+        hold_benchmark(game, mode, today)
     report_status(game, mode, today)
     build_radar(game, json.loads(before).get("radar"), now)
     if GAME_NAME == "regular":
