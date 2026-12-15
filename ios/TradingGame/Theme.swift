@@ -209,8 +209,17 @@ enum PlayerStyle {
         "Gemini (Google)": 0xC38BFF,
         "Grok": 0x2FD4B0,
         "Grok (xAI)": 0x2FD4B0,
-        "Human": 0xFF7EB6
+        "Human": 0xFF7EB6,
+        "Richard": 0xFF7EB6
     ]
+
+    /// Human (non-bot) players, found from the data (standings Note mentions "human"), so a rename needs no new build.
+    static var humans: Set<String> = []
+    static let humanColor: UInt32 = 0xFF7EB6
+
+    static func isHuman(_ name: String) -> Bool {
+        humans.contains(name) || name.lowercased().hasPrefix("human")
+    }
 
     /// A colour sent in the data for a new player ("#RRGGBB").
     static func register(_ name: String, hex: String) {
@@ -231,6 +240,7 @@ enum PlayerStyle {
     static func color(_ name: String, isBenchmark: Bool = false) -> Color {
         if isBenchmark { return name.hasPrefix("Hold") ? holdBenchmark : benchmark }
         if let hex = known[name] { return Color(hex: hex) }
+        if isHuman(name) { return Color(hex: humanColor) }
         var sum = 0
         for u in name.unicodeScalars { sum += Int(u.value) }
         return Color(hex: palette[sum % palette.count])

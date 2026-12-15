@@ -237,6 +237,7 @@ struct GameData {
         updated = J.text(root["updated"])
         standings = J.dicts(root["standings"]).map(Standing.init).filter { !$0.player.isEmpty }
         for s in standings where !s.color.isEmpty { PlayerStyle.register(s.player, hex: s.color) }
+        for s in standings where s.note.lowercased().contains("human") { PlayerStyle.humans.insert(s.player) }
         if let r = RoundInfo(json: root["round"]) {
             round = r
         } else {
