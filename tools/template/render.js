@@ -46,13 +46,13 @@
     });
   });
   const $ = (id) => document.getElementById(id);
-  const known = {'Jerry (ChatGPT)': '#FF9F43', 'Claude (AI)': '#6EA8FF', 'Gemini': '#C38BFF', 'Gemini (Google)': '#C38BFF', 'Grok': '#2FD4B0', 'Grok (xAI)': '#2FD4B0', 'Richard': '#FF5FA8'};
+  const known = {'Jerry (ChatGPT)': '#FF9F43', 'Claude (AI)': '#6EA8FF', 'Gemini': '#C38BFF', 'Gemini (Google)': '#C38BFF', 'Grok': '#2FD4B0', 'Grok (xAI)': '#2FD4B0', 'Richard': '#FF7EB6'};
   const palette = ['#7ED957', '#C38BFF', '#2FD4B0', '#FF5FA8', '#3EE0E0', '#B7E34A', '#E5875A', '#F5C542'];
   // Human players (Report "Human player", or the placeholder name "Human") are pink, like the app.
-  const humans = new Set((D.standings || []).filter((r) => r.Report === 'Human player' || /^human\b/i.test(String(r.Player || ''))).map((r) => r.Player));
+  const humans = new Set((D.standings || []).filter((r) => r.Report === 'Human player' || /human/i.test(String(r.Note || '')) || /^human\b/i.test(String(r.Player || ''))).map((r) => r.Player));
   const color = (name, kind) => {
     if (kind === 'Benchmark') return '#B3B9C2';
-    if (humans.has(name)) return '#FF5FA8';
+    if (humans.has(name)) return '#FF7EB6';
     if (kind === 'Benchmark2') return '#E8D7A8';
     if (known[name]) return known[name];
     let s = 0; for (const ch of String(name)) s += ch.codePointAt(0);
