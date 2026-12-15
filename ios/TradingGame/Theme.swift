@@ -218,9 +218,17 @@ enum PlayerStyle {
     }
     private static let palette: [UInt32] = [0x7ED957, 0xFF5FA8, 0x3EE0E0, 0xB7E34A, 0xE5875A, 0xF5C542, 0x2FD4B0, 0xFFD166]
     static let benchmark = Color(hex: 0xB3B9C2)
+    /// The leveraged game's second benchmark, "Hold CNDU (2x TSX 60)": steel blue.
+    static let holdBenchmark = Color(hex: 0x8FB8DE)
+
+    /// Short legend name for a benchmark line: "TSX", or "Hold CNDU" for the second one.
+    static func benchLabel(_ name: String) -> String {
+        guard name.hasPrefix("Hold") else { return "TSX" }
+        return name.components(separatedBy: " (").first ?? name
+    }
 
     static func color(_ name: String, isBenchmark: Bool = false) -> Color {
-        if isBenchmark { return benchmark }
+        if isBenchmark { return name.hasPrefix("Hold") ? holdBenchmark : benchmark }
         if let hex = known[name] { return Color(hex: hex) }
         var sum = 0
         for u in name.unicodeScalars { sum += Int(u.value) }

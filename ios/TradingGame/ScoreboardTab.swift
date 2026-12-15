@@ -58,6 +58,9 @@ struct ScoreboardTab: View {
             if let b = store.game.benchmark {
                 BenchmarkCard(benchmark: b)
             }
+            if let b2 = store.game.benchmark2 {
+                HoldBenchmarkCard(benchmark: b2)
+            }
             PriceStatus(game: store.game)
             TrashTalkCard(game: store.game)
             LateStartNote(standings: store.game.standings)
@@ -173,6 +176,11 @@ struct PlayerCard: View {
                 vsLine
             }
             .font(Theme.book(.subheadline))
+            if let h = standing.vsHold {
+                (Text(Fmt.points(h)).bold().foregroundColor(PlayerStyle.tone(h))
+                    + Text(" vs holding CNDU").foregroundColor(Theme.muted))
+                    .font(Theme.book(.subheadline))
+            }
             HStack(spacing: 14) {
                 pair("Cash ", Fmt.money(standing.cash))
                 pair("Stocks ", Fmt.money(standing.sharesValue))
@@ -253,6 +261,53 @@ struct BenchmarkCard: View {
     }
 }
 
+/// Leveraged game: what $10,000 in CNDU (2x TSX 60) from the start would be worth, held all along.
+struct HoldBenchmarkCard: View {
+    let benchmark: Benchmark
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack {
+                PlayerDot(name: benchmark.index, isBenchmark: true)
+                Text((benchmark.index.isEmpty ? "Hold CNDU (2x TSX 60)" : benchmark.index) + " (benchmark)")
+                    .font(Theme.book(.subheadline, .semibold))
+                    .foregroundColor(Theme.cream)
+            }
+            Text(Fmt.money(benchmark.value))
+                .font(Theme.serif(30))
+                .foregroundColor(Theme.text)
+            HStack(spacing: 10) {
+                Text(Fmt.pct(benchmark.returnPct))
+                    .bold()
+                    .foregroundColor(PlayerStyle.tone(benchmark.returnPct))
+                Text((benchmark.ticker.isEmpty ? "" : benchmark.ticker + " ") + Fmt.money(benchmark.latest) + " from " + Fmt.money(benchmark.start))
+                    .foregroundColor(Theme.muted)
+            }
+            .font(Theme.book(.subheadline))
+            Text("What $10,000 would be worth if it had simply bought and held the 2x TSX 60 fund from the start.")
+                .font(Theme.book(.footnote))
+                .foregroundColor(Theme.muted)
+                .fixedSize(horizontal: false, vertical: true)
+            Text("As of " + Fmt.when(benchmark.asOf) + " ET")
+                .font(Theme.book(.footnote))
+                .foregroundColor(Theme.muted)
+            if !benchmark.source.isEmpty {
+                Text(benchmark.source)
+                    .font(Theme.book(.caption))
+                    .foregroundColor(Theme.muted)
+            }
+        }
+        .padding(16)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Theme.panelBottom))
+        .overlay(
+            RoundedRectangle(cornerRadius: 16, style: .continuous)
+                .stroke(PlayerStyle.holdBenchmark.opacity(0.7), style: StrokeStyle(lineWidth: 1.5, dash: [6, 4]))
+        )
+        .accessibilityElement(children: .combine)
+    }
+}
+
 /// Gain or loss since the start for each player and the TSX, one point per close.
 struct RaceCard: View {
     let points: [RacePoint]
@@ -327,7 +382,7 @@ struct RaceCard: View {
         ForEach(seriesNames, id: \.self) { name in
             HStack(spacing: 5) {
                 PlayerDot(name: name, isBenchmark: isBench(name), size: 9)
-                Text(isBench(name) ? "TSX" : name.shortPlayerName + (isWaiting(name) ? " (not started)" : ""))
+                Text(isBench(name) ? PlayerStyle.benchLabel(name) : name.shortPlayerName + (isWaiting(name) ? " (not started)" : ""))
                     .font(Theme.book(.caption))
                     .foregroundColor(Theme.cream)
                     .lineLimit(1)
@@ -403,7 +458,7 @@ struct RaceCard: View {
     private var summary: String {
         seriesNames.compactMap { name in
             guard let last = sorted.last(where: { $0.series == name }) else { return nil }
-            return (isBench(name) ? "TSX" : name) + " " + Fmt.pct(last.returnPct)
+            return (isBench(name) ? PlayerStyle.benchLabel(name) : name) + " " + Fmt.pct(last.returnPct)
         }.joined(separator: ", ")
     }
 }

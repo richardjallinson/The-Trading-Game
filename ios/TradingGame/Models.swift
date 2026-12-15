@@ -34,6 +34,8 @@ struct Standing: Identifiable, Hashable {
     let cash: Double?
     let sharesValue: Double?
     let vsTSX: Double?
+    /// Leveraged game only: return minus the "Hold CNDU" benchmark's ("Vs hold").
+    let vsHold: Double?
     /// Short gold line under the card, e.g. "Joins Mon Dec 14".
     let note: String
     /// Optional colour for a new player, e.g. "#1DA1F2".
@@ -47,6 +49,7 @@ struct Standing: Identifiable, Hashable {
         cash = J.double(d["Cash"])
         sharesValue = J.double(d["Shares value"])
         vsTSX = J.double(d["Vs TSX"])
+        vsHold = J.double(d["Vs hold"])
         note = J.text(d["Note"])
         color = J.text(d["Color"])
     }
@@ -60,9 +63,14 @@ struct Benchmark: Hashable {
     let asOf: String
     let returnPct: Double?
     let source: String
+    /// "benchmark2" only: the fund held and what $10,000 in it is worth now.
+    let ticker: String
+    let value: Double?
 
     init(_ d: JSONDict) {
         index = J.text(d["Index"])
+        ticker = J.text(d["Ticker"])
+        value = J.double(d["Value (C$)"])
         start = J.double(d["Start"])
         latest = J.double(d["Latest"])
         asOf = J.text(d["As of (ET)"])
@@ -109,7 +117,8 @@ struct RacePoint: Identifiable, Hashable {
         guard let r = J.double(d["Return"]) else { return nil }
         date = String(J.text(d["Date"]).prefix(10))
         series = J.text(d["Series"])
-        isBenchmark = J.text(d["Kind"]) == "Benchmark"
+        let kind = J.text(d["Kind"])
+        isBenchmark = kind == "Benchmark" || kind == "Benchmark2"
         returnPct = r
         isLatest = J.text(d["Point"]) == "Latest"
     }
@@ -197,6 +206,8 @@ struct GameData {
     var updated: String = ""
     var standings: [Standing] = []
     var benchmark: Benchmark?
+    /// Leveraged game only: "Hold CNDU (2x TSX 60)" ("benchmark2").
+    var benchmark2: Benchmark?
     var positions: [Position] = []
     var race: [RacePoint] = []
     var trades: [Trade] = []
@@ -226,6 +237,7 @@ struct GameData {
             round = RoundInfo.forDay(day)
         }
         if let b = root["benchmark"] as? JSONDict { benchmark = Benchmark(b) }
+        if let b = root["benchmark2"] as? JSONDict { benchmark2 = Benchmark(b) }
         positions = J.dicts(root["positions"]).map(Position.init)
         race = J.dicts(root["race"]).compactMap(RacePoint.init)
         trades = J.dicts(root["trades"]).enumerated().map { Trade($0.element, index: $0.offset) }
