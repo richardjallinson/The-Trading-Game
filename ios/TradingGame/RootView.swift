@@ -121,6 +121,12 @@ struct RootView: View {
                 }
             }
         }
+        .onReceive(router.$requestedLeague) { league in
+            if let league {
+                store.setLeague(league)
+                router.requestedLeague = nil
+            }
+        }
         .onReceive(router.$requestedTab) { tab in
             if let tab {
                 if tab == "rules" { router.showSettings = true } else { selection = tab }

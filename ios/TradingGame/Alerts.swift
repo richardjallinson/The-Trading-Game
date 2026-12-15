@@ -187,6 +187,8 @@ final class NotificationRouter: NSObject, ObservableObject, UNUserNotificationCe
     static let shared = NotificationRouter()
 
     @Published var requestedTab: String?
+    /// Set when a tapped alert belongs to a game: "[Leveraged] …" alerts open the Leveraged game.
+    @Published var requestedLeague: League?
     /// Settings opens as a sheet from the gold cog in the header.
     @Published var showSettings = false
 
@@ -206,7 +208,12 @@ final class NotificationRouter: NSObject, ObservableObject, UNUserNotificationCe
            let t = ck.recordFields?["tab"] as? String, !t.isEmpty {
             tab = t
         }
-        DispatchQueue.main.async { self.requestedTab = tab }
+        // Leveraged alerts' titles start with "[Leveraged] "; every other alert is the regular game's.
+        let league: League = response.notification.request.content.title.hasPrefix("[Leveraged]") ? .leveraged : .regular
+        DispatchQueue.main.async {
+            self.requestedLeague = league
+            self.requestedTab = tab
+        }
         completionHandler()
     }
 }
