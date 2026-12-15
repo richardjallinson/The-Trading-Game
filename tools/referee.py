@@ -812,6 +812,10 @@ def main():
         missing = reprice(game, "scan", today)
         if GAME_NAME == "leveraged":
             hold_benchmark(game, "scan", today)
+        if game.get("radar"):     # refresh only Best calls' prices; crowd/alert state waits for the hourly run
+            tmp = json.loads(json.dumps(game))
+            build_radar(tmp, game["radar"], now)
+            game["radar"]["Best calls"] = tmp["radar"]["Best calls"]
         game["updated"] = iso(now)
         game.setdefault("referee", {})["Last price refresh (ET)"] = iso(now)
         print(f"Prices refreshed {iso(now)} ET ({GAME_NAME}). Missing quotes: {missing or 'none'}.")
