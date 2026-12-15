@@ -78,6 +78,7 @@ jobs:
           mkdir -p bots && cp -r bots /tmp/bots-new
           # 2) The referee checks and scores. If someone else pushes meanwhile, start again from their version (never overwrite it).
           for i in 1 2 3 4; do
+            rm -f /tmp/orders-fired
             git fetch -q origin main && git reset -q --hard origin/main
             rm -rf bots && cp -r /tmp/bots-new bots
             git show HEAD:data/game.json > /tmp/old.json
@@ -98,7 +99,8 @@ jobs:
             git add data index.html bots
             git commit -q -m "Referee: scores at $(TZ=America/Toronto date '+%-I:%M %p ET %b %-d')"
             if git push -q origin HEAD:main; then
-              [ "$MODE" != prices ] && echo "pushed=yes" >> "$GITHUB_OUTPUT"   # price refreshes send no alerts
+              # Price refreshes send no alerts, unless a stop-loss / take-profit order fired.
+              if [ "$MODE" != prices ] || [ -f /tmp/orders-fired ]; then echo "pushed=yes" >> "$GITHUB_OUTPUT"; fi
               [ "$MODE" = prices ] && gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null 2>&1 || true
               exit 0
             fi
