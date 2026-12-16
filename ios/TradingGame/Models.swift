@@ -222,7 +222,8 @@ struct OilNews {
     var calendar: [Event] = []
     var headlines: [Headline] = []
 
-    init?(data: Data) {
+    /// oil: inventory numbers in millions of barrels; markets: numbers plus the row's optional "Unit".
+    init?(data: Data, oil: Bool = true) {
         guard let root = J.object(data) else { return nil }
         updated = J.text(root["updated"])
         if let b = root["brief"] as? JSONDict {
@@ -235,7 +236,8 @@ struct OilNews {
                   change: (d["Change %"] as? NSNumber)?.doubleValue, asOf: J.text(d["As of (ET)"]))
         }.filter { !$0.name.isEmpty }
         /// Inventory numbers are millions of barrels (negative = draw).
-        func barrels(_ v: Any?) -> String {
+        func barrels(_ v: Any?, unit: String = "") -> String {
+            if !oil { let t = J.text(v); return t.isEmpty || unit.isEmpty || t.hasSuffix(unit) ? t : t + (unit.hasPrefix("%") ? "" : " ") + unit }
             if let n = v as? NSNumber {
                 let x = n.doubleValue
                 return String(format: "%.1fM bbl", x) + (x < 0 ? " (draw)" : x > 0 ? " (build)" : "")
@@ -243,8 +245,8 @@ struct OilNews {
             return J.text(v)
         }
         calendar = J.dicts(root["calendar"]).enumerated().map { i, d in
-            Event(id: i, time: J.text(d["Time"]), event: J.text(d["Event"]), actual: barrels(d["Actual"]),
-                  expected: barrels(d["Expected"]), previous: barrels(d["Previous"]), note: J.text(d["Note"]),
+            Event(id: i, time: J.text(d["Time"]), event: J.text(d["Event"]), actual: barrels(d["Actual"], unit: J.text(d["Unit"])),
+                  expected: barrels(d["Expected"], unit: J.text(d["Unit"])), previous: barrels(d["Previous"], unit: J.text(d["Unit"])), note: J.text(d["Note"]),
                   status: J.text(d["Status"]))
         }
         headlines = J.dicts(root["headlines"]).enumerated().map { i, d in
