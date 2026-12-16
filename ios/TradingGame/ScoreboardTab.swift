@@ -61,6 +61,7 @@ struct ScoreboardTab: View {
             if let b2 = store.game.benchmark2 {
                 HoldBenchmarkCard(benchmark: b2)
             }
+            InPlayCard(positions: store.game.positions, players: store.game.standings.map(\.player))
             PriceStatus(game: store.game)
             TrashTalkCard(game: store.game)
             LateStartNote(standings: store.game.standings)
@@ -258,6 +259,69 @@ struct BenchmarkCard: View {
                 .stroke(PlayerStyle.benchmark.opacity(0.6), style: StrokeStyle(lineWidth: 1.5, dash: [6, 4]))
         )
         .accessibilityElement(children: .combine)
+    }
+}
+
+/// Every stock someone holds right now in this game, by ticker, with who holds it.
+struct InPlayCard: View {
+    let positions: [Position]
+    let players: [String]
+
+    private struct Row: Identifiable {
+        var id: String { ticker }
+        let ticker: String
+        let name: String
+        let holders: [String]
+        let shares: Double
+    }
+
+    private var rows: [Row] {
+        var byTicker: [String: [Position]] = [:]
+        for p in positions where (p.shares ?? 0) > 0 && !p.ticker.isEmpty {
+            byTicker[p.ticker, default: []].append(p)
+        }
+        let order: [String: Int] = Dictionary(players.enumerated().map { ($1, $0) }, uniquingKeysWith: { first, _ in first })
+        return byTicker.map { t, ps in
+            let holders = Array(Set(ps.map(\.player))).sorted { (order[$0] ?? 99) < (order[$1] ?? 99) }
+            return Row(ticker: t, name: ps.first?.name ?? "", holders: holders,
+                       shares: ps.reduce(0) { $0 + ($1.shares ?? 0) })
+        }
+        .sorted { $0.holders.count == $1.holders.count ? $0.ticker < $1.ticker : $0.holders.count > $1.holders.count }
+    }
+
+    var body: some View {
+        let list = rows
+        VStack(alignment: .leading, spacing: 8) {
+            HStack(spacing: 8) {
+                Image(systemName: "list.bullet.rectangle").foregroundColor(Theme.gold)
+                Text("In play").font(Theme.serif(18)).foregroundColor(Theme.gold)
+                Spacer()
+                Text("\(list.count) " + (list.count == 1 ? "stock" : "stocks"))
+                    .font(Theme.book(.footnote)).foregroundColor(Theme.muted)
+            }
+            Note("Every stock someone holds right now in this game, and who holds it.")
+            if list.isEmpty {
+                Text("No one holds any stocks yet. All cash.")
+                    .font(Theme.book(.subheadline)).foregroundColor(Theme.muted)
+            }
+            ForEach(list) { r in
+                HStack(alignment: .center, spacing: 6) {
+                    Text(r.ticker).font(Theme.serif(16)).foregroundColor(Theme.cream)
+                        .lineLimit(1).fixedSize()
+                    ChartLink(ticker: r.ticker)
+                    QuoteLink(ticker: r.ticker)
+                    Spacer(minLength: 4)
+                    HStack(spacing: -6) {
+                        ForEach(r.holders, id: \.self) { PlayerAvatar(name: $0, size: 24) }
+                    }
+                }
+                Text(r.name + " · held by " + r.holders.map(\.shortPlayerName).joined(separator: ", "))
+                    .font(Theme.book(.caption)).foregroundColor(Theme.muted)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.bottom, 4)
+            }
+        }
+        .card()
     }
 }
 
