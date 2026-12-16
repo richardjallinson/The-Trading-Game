@@ -53,7 +53,9 @@ def num(v):
 
 
 def trades(game):
-    return [t for t in game.get("trades", []) if t.get("Player") and t.get("Action")]
+    # Only real buys and sells alert: Dividend (and any other bookkeeping) rows never do.
+    return [t for t in game.get("trades", []) if t.get("Player")
+            and str(t.get("Action", "")).strip().lower() in ("buy", "sell")]
 
 
 def sole_leader(game):
