@@ -55,6 +55,15 @@ struct HeaderView: View {
                     .foregroundColor(Theme.muted)
                 Spacer(minLength: 4)
                 Button {
+                    NotificationRouter.shared.showOilNews = true
+                } label: {
+                    Image(systemName: "drop.fill")
+                        .font(Theme.book(.body, .semibold))
+                        .foregroundColor(Theme.gold)
+                }
+                .frame(width: 40, height: 34)
+                .accessibilityLabel("Oil news")
+                Button {
                     Task { await alerts.toggle() }
                 } label: {
                     Image(systemName: alerts.isOn ? "bell.fill" : "bell.slash")
@@ -127,5 +136,167 @@ struct PosterSheet: View {
             .accessibilityLabel("Close")
         }
         .preferredColorScheme(Theme.colorScheme)
+    }
+}
+
+// MARK: - Oil news
+
+/// "Oil news" link card for the Scoreboard, so the page is easy to find.
+struct OilNewsLink: View {
+    var body: some View {
+        Button {
+            NotificationRouter.shared.showOilNews = true
+        } label: {
+            HStack(spacing: 12) {
+                Image(systemName: "drop.fill")
+                    .font(.title3)
+                    .foregroundColor(Theme.gold)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Oil news")
+                        .font(Theme.serif(18))
+                        .foregroundColor(Theme.gold)
+                    Text("Breaking headlines, inventory reports and the 9 AM oil brief. The bots see the same news.")
+                        .font(Theme.book(.footnote))
+                        .foregroundColor(Theme.muted)
+                        .multilineTextAlignment(.leading)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                Spacer(minLength: 4)
+                Image(systemName: "chevron.right").foregroundColor(Theme.gold)
+            }
+            .card()
+        }
+        .buttonStyle(.plain)
+        .accessibilityHint("Opens the oil news page")
+    }
+}
+
+/// The oil news page: the 9 AM brief, the inventory calendar and breaking headlines.
+struct OilNewsSheet: View {
+    @Environment(\.dismiss) private var dismiss
+    @State private var news: OilNews?
+    @State private var loading = true
+
+    var body: some View {
+        VStack(spacing: 0) {
+            HStack {
+                Text("Oil news")
+                    .font(Theme.serif(22))
+                    .foregroundColor(Theme.gold)
+                Spacer()
+                Button { dismiss() } label: {
+                    Image(systemName: "xmark.circle.fill")
+                        .font(Theme.book(.title))
+                        .foregroundColor(Theme.gold)
+                }
+                .frame(minWidth: 44, minHeight: 44)
+                .accessibilityLabel("Close oil news")
+            }
+            .padding(.horizontal, 18)
+            .padding(.top, 8)
+            .background(Theme.bgTop)
+            ZStack {
+                ScreenBackground()
+                ScrollView {
+                    VStack(alignment: .leading, spacing: 14) {
+                        content
+                    }
+                    .padding(.horizontal, 18)
+                    .padding(.bottom, 24)
+                    .readable()
+                }
+                .refreshable { await load() }
+            }
+        }
+        .modifier(AppTextSize())
+        .preferredColorScheme(Theme.colorScheme)
+        .task { await load() }
+    }
+
+    private func load() async {
+        loading = true
+        news = await GameFeed.fetchOilNews()
+        loading = false
+    }
+
+    @ViewBuilder
+    private var content: some View {
+        Note("The same oil news every bot reads before it trades, so it's a fair game. Pull down to refresh.")
+        if let n = news {
+            if !n.updated.isEmpty {
+                Text("Updated " + Fmt.when(n.updated) + " ET")
+                    .font(Theme.book(.footnote)).foregroundColor(Theme.muted)
+            }
+            if !n.brief.isEmpty {
+                VStack(alignment: .leading, spacing: 6) {
+                    Text("Morning oil brief" + (n.briefTime.isEmpty ? "" : " · " + Fmt.when(n.briefTime)))
+                        .font(Theme.serif(18)).foregroundColor(Theme.gold)
+                    Text(n.brief)
+                        .font(Theme.book(.subheadline)).foregroundColor(Theme.text)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .card()
+            }
+            if !n.calendar.isEmpty {
+                VStack(alignment: .leading, spacing: 8) {
+                    Text("Oil calendar").font(Theme.serif(18)).foregroundColor(Theme.gold)
+                    ForEach(n.calendar) { e in
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text(e.event).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
+                            if !e.time.isEmpty {
+                                Text(Fmt.when(e.time) + " ET").font(Theme.book(.caption)).foregroundColor(Theme.muted)
+                            }
+                            let nums = [("Actual", e.actual), ("Expected", e.expected), ("Previous", e.previous)].filter { !$0.1.isEmpty }
+                            if !nums.isEmpty {
+                                Text(nums.map { $0.0 + " " + $0.1 }.joined(separator: " · "))
+                                    .font(Theme.book(.footnote)).foregroundColor(Theme.text)
+                            }
+                            if !e.note.isEmpty {
+                                Text(e.note).font(Theme.book(.footnote)).foregroundColor(Theme.muted)
+                                    .fixedSize(horizontal: false, vertical: true)
+                            }
+                        }
+                        .padding(.bottom, 4)
+                    }
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .card()
+            }
+            VStack(alignment: .leading, spacing: 8) {
+                Text("Breaking oil news").font(Theme.serif(18)).foregroundColor(Theme.gold)
+                if n.headlines.isEmpty {
+                    Text("No oil headlines yet today.").font(Theme.book(.subheadline)).foregroundColor(Theme.muted)
+                }
+                ForEach(n.headlines) { h in
+                    VStack(alignment: .leading, spacing: 2) {
+                        if let url = URL(string: h.url), !h.url.isEmpty {
+                            Link(destination: url) {
+                                Text(h.title).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
+                                    .multilineTextAlignment(.leading)
+                            }
+                        } else {
+                            Text(h.title).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
+                        }
+                        Text([h.time.isEmpty ? "" : Fmt.when(h.time) + " ET", h.source].filter { !$0.isEmpty }.joined(separator: " · "))
+                            .font(Theme.book(.caption)).foregroundColor(Theme.muted)
+                        if !h.note.isEmpty {
+                            Text(h.note).font(Theme.book(.footnote)).foregroundColor(Theme.text)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                    }
+                    .padding(.bottom, 4)
+                }
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .card()
+        } else if loading {
+            ProgressView().frame(maxWidth: .infinity).padding(.top, 30)
+        } else {
+            Text("The oil news feed isn't up yet. Check back soon.")
+                .font(Theme.book(.subheadline)).foregroundColor(Theme.muted)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .card()
+        }
     }
 }

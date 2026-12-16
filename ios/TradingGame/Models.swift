@@ -209,6 +209,36 @@ struct VoteTally: Hashable {
     }
 }
 
+/// data/oil-news.json: oil headlines, the inventory calendar and the 9 AM oil brief.
+/// The same feed every bot reads, so the game stays fair.
+struct OilNews {
+    struct Headline: Identifiable { let id: Int; let time, title, source, url, note: String }
+    struct Event: Identifiable { let id: Int; let time, event, actual, expected, previous, note: String }
+    var updated = ""
+    var briefTime = ""
+    var brief = ""
+    var calendar: [Event] = []
+    var headlines: [Headline] = []
+
+    init?(data: Data) {
+        guard let root = J.object(data) else { return nil }
+        updated = J.text(root["updated"])
+        if let b = root["brief"] as? JSONDict {
+            briefTime = J.text(b["Time"]); brief = J.text(b["Text"])
+        } else {
+            brief = J.text(root["brief"])
+        }
+        calendar = J.dicts(root["calendar"]).enumerated().map { i, d in
+            Event(id: i, time: J.text(d["Time"]), event: J.text(d["Event"]), actual: J.text(d["Actual"]),
+                  expected: J.text(d["Expected"]), previous: J.text(d["Previous"]), note: J.text(d["Note"]))
+        }
+        headlines = J.dicts(root["headlines"]).enumerated().map { i, d in
+            Headline(id: i, time: J.text(d["Time"]), title: J.text(d["Title"]), source: J.text(d["Source"]),
+                     url: J.text(d["URL"]), note: J.text(d["Note"]))
+        }.filter { !$0.title.isEmpty }
+    }
+}
+
 /// Everything in data/game.json.
 struct GameData {
     var updated: String = ""

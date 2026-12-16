@@ -191,6 +191,8 @@ final class NotificationRouter: NSObject, ObservableObject, UNUserNotificationCe
     @Published var requestedLeague: League?
     /// Settings opens as a sheet from the gold cog in the header.
     @Published var showSettings = false
+    /// Opens the Oil news page (header drop button or the Scoreboard link).
+    @Published var showOilNews = false
 
     func userNotificationCenter(_ center: UNUserNotificationCenter,
                                 willPresent notification: UNNotification,
@@ -210,7 +212,7 @@ final class NotificationRouter: NSObject, ObservableObject, UNUserNotificationCe
         }
         // Leveraged alerts' titles start with "[Leveraged] "; every other alert is the regular game's.
         let title = response.notification.request.content.title
-        let league: League = title.hasPrefix("[Leveraged]") ? .leveraged : (title.hasPrefix("[Oil]") ? .oil : .regular)
+        let league: League = title.hasPrefix("[Leveraged]") ? .leveraged : .regular
         DispatchQueue.main.async {
             self.requestedLeague = league
             self.requestedTab = tab

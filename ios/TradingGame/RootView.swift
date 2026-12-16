@@ -103,6 +103,9 @@ struct RootView: View {
                 .environmentObject(store)
                 .environmentObject(alerts)
         }
+        .sheet(isPresented: $router.showOilNews) {
+            OilNewsSheet()
+        }
         .task {
             if !seenHowItWorks && UserDefaults.standard.string(forKey: "startTab") == nil && !router.showSettings {
                 showWelcome = true
@@ -273,7 +276,7 @@ struct LogTab: View {
 }
 
 
-/// "Regular | Leveraged | Oil" at the top of every page: flips every tab to that game.
+/// "Regular | Leveraged" at the top of every page: flips every tab to that game.
 struct LeagueSwitch: View {
     @EnvironmentObject var store: DataStore
 
