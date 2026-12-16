@@ -143,32 +143,57 @@ about the leveraged game only):
   "evidence": "what happened in the leveraged account today", "action": "what you'll do differently there tomorrow"}"""
 
 
+OIL_GAME = os.path.join(REPO, "data", "oil", "game.json")
+OIL = None   # the oil game (data/oil/game.json), loaded in main() once it has started (Thu Dec 17)
+
+OIL_RULES = """THIRD ACCOUNT: THE OIL GAME (separate C$10,000 account, separate scoreboard, from Thu Dec 17)
+- Only two TSX-listed BetaPro 2x daily crude oil funds, plus cash: HOU (crude oil up 2x) / HOD (crude oil down 2x).
+- Same rules otherwise: whole shares, cash only, 3:55 PM last trade, the referee fills at its own quote, stop-loss /
+  take-profit orders allowed. These funds reset daily, so over several days they drift away from 2x oil's move.
+- Decide this account on its own merits; holding cash is fine. Benchmark to beat: simply holding HOU from the start."""
+
+ASK_OIL = """Also decide the OIL account in the same JSON object, under "oil":
+ "oil": {{"trades": [{{"action": "Buy" or "Sell", "ticker": "HOU or HOD", "shares": whole number,
+   "reason": "one plain sentence"}}], "orders": [same format as above, optional]}}
+Use "oil": {{"trades": []}} to hold."""
+
+ASK_OIL_REPORT = """Also add, in the same JSON object, a SEPARATE report for your OIL account (its own trash talk and lesson,
+about the oil game only):
+ "oil": {"quote": "one short, friendly trash-talk line about the oil game", "lesson": "one lesson from today's oil trading",
+  "evidence": "what happened in the oil account today", "action": "what you'll do differently there tomorrow"}"""
+
+
 def lev_block(player, bot):
+    return side_block(player, bot, LEV, "leveraged", LEV_RULES, referee.LEVERAGED)
+
+
+def side_block(player, bot, G, sub, rules, tickers):
     import scorecard
-    me = next(s for s in LEV["standings"] if s["Player"] == player)
-    mine = [p for p in LEV["positions"] if p["Player"] == player]
-    out = ["", LEV_RULES, "", "LEVERAGED STANDINGS:"]
-    out += [f"  {s['Rank']}. {s['Player']}: ${s['Total value']:,.2f} ({s['Return']*100:+.2f}%)" for s in LEV["standings"]]
-    b2 = LEV.get("benchmark2")
+    word = sub.upper()
+    me = next(s for s in G["standings"] if s["Player"] == player)
+    mine = [p for p in G["positions"] if p["Player"] == player]
+    out = ["", rules, "", f"{word} STANDINGS:"]
+    out += [f"  {s['Rank']}. {s['Player']}: ${s['Total value']:,.2f} ({s['Return']*100:+.2f}%)" for s in G["standings"]]
+    b2 = G.get("benchmark2")
     if b2 and b2.get("Return") is not None:
         out += [f"  Benchmark to beat: {b2['Index']} since the start = {b2['Return']*100:+.2f}% (C${b2.get('Value (C$)', 0):,.2f})"]
-    out += [f"YOUR LEVERAGED ACCOUNT: cash ${me['Cash']:,.2f}"]
+    out += [f"YOUR {word} ACCOUNT: cash ${me['Cash']:,.2f}"]
     out += [f"  {p['Shares']:g} {p['Ticker']} @ {p['Price']} (cost ${p['Cost']:,.2f}, gain ${p['Gain']:,.2f})" for p in mine] or ["  no holdings"]
     held = {p["Ticker"] for p in mine}
     latest = {}
-    for r in referee.read_csv(f"bots/{bot}/leveraged/orders.csv"):
+    for r in referee.read_csv(f"bots/{bot}/{sub}/orders.csv"):
         latest[referee.norm_ticker(r.get("ticker"))] = r
     ords = [f"  {t}: stop {r.get('stop_loss') or '-'}, take-profit {r.get('take_profit') or '-'} (set {r.get('set_time_et', '')[5:16]})"
             for t, r in latest.items() if t in held and (r.get("stop_loss") or r.get("take_profit"))]
-    out += ["YOUR LEVERAGED ORDERS (fired orders drop off once the shares are sold):"] + (ords or ["  none"])
-    out += ["LEVERAGED FUND QUOTES (referee's, ~15 min delayed):"]
-    for t in sorted(referee.LEVERAGED):
+    out += [f"YOUR {word} ORDERS (fired orders drop off once the shares are sold):"] + (ords or ["  none"])
+    out += [f"{word} FUND QUOTES (referee's, ~15 min delayed):"]
+    for t in sorted(tickers):
         q = referee.quote(t)
         out.append(f"  {t}: {q['price']} at {q['time']:%-I:%M %p %b %-d}" if q else f"  {t}: no quote")
-    ll = [l for l in LEV.get("lessons", []) if l.get("Player") == player][-3:]
+    ll = [l for l in G.get("lessons", []) if l.get("Player") == player][-3:]
     if ll:
-        out += ["YOUR EARLIER LEVERAGED LESSONS:"] + [f"  - {l.get('Lesson')} -> {l.get('Action')}" for l in ll]
-    out += ["", scorecard.text(scorecard.card(LEV, player)).replace("YOUR TRADE SCORECARD", "YOUR LEVERAGED SCORECARD")]
+        out += [f"YOUR EARLIER {word} LESSONS:"] + [f"  - {l.get('Lesson')} -> {l.get('Action')}" for l in ll]
+    out += ["", scorecard.text(scorecard.card(G, player)).replace("YOUR TRADE SCORECARD", f"YOUR {word} SCORECARD")]
     return out
 
 
@@ -268,6 +293,8 @@ def build_prompt(player, game, scan_text, mode, now, bot=""):
         lines += ["", "YOUR MORNING BRIEF (you wrote it at 9:00 AM today; news may have moved since):", b]
     if LEV and mode in ("scan", "report"):
         lines += lev_block(player, bot)
+    if OIL and mode in ("scan", "report"):
+        lines += side_block(player, bot, OIL, "oil", OIL_RULES, referee.OIL)
     lines += ["", "MARKET PACKET (same for every player):", scan_text, "",
               "Use web search for news on the big movers, your holdings and today's events: at most 3 searches this turn "
               "(the referee pays for each one), so pick the ones that matter most.", "",
@@ -276,6 +303,10 @@ def build_prompt(player, game, scan_text, mode, now, bot=""):
         lines += [ASK_LEV.format()]
     if LEV and mode == "report":
         lines += [ASK_LEV_REPORT]
+    if OIL and mode == "scan":
+        lines += [ASK_OIL.format()]
+    if OIL and mode == "report":
+        lines += [ASK_OIL_REPORT]
     return "\n".join(lines), me, mine
 
 
@@ -377,9 +408,11 @@ def main():
             if any((r.get("date") or "")[:10] == today.isoformat() for r in referee.read_csv(f"bots/{bot}/daily.csv")):
                 print("Today's report is already in."); return 0
     game = json.load(open(referee.GAME, encoding="utf-8"))
-    global LEV
+    global LEV, OIL
     if os.path.exists(LEV_GAME):
         LEV = json.load(open(LEV_GAME, encoding="utf-8"))
+    if os.path.exists(OIL_GAME) and today.isoformat() >= referee.SIDE_GAMES["oil"]["start"]:
+        OIL = json.load(open(OIL_GAME, encoding="utf-8"))
     player = cfg["player"]
     me0 = next(s for s in game["standings"] if s["Player"] == player)
     hold = ",".join(f"{p['Ticker']}:{p['Shares']:g}" for p in game["positions"] if p["Player"] == player)
@@ -420,26 +453,30 @@ def main():
             f.write(json.dumps(rep, ensure_ascii=False) + "\n")
         append_csv(f"bots/{bot}/daily.csv", DAILY_HEAD, [[d, f"{me['Cash']:.2f}", f"{me['Shares value']:.2f}",
                                                           "0.00", f"{me['Total value']:.2f}", ans.get("summary", "")]])
-        lr = ans.get("leveraged") if isinstance(ans.get("leveraged"), dict) else None
-        if LEV and lr:
-            rep2 = {"Date": d, "Time": referee.iso(now), "Player": player, "Quote": lr.get("quote", ""),
-                    "Lesson": lr.get("lesson", ""), "Evidence": lr.get("evidence", ""), "Action": lr.get("action", "")}
-            os.makedirs(os.path.join(REPO, "bots", bot, "leveraged"), exist_ok=True)
-            with open(os.path.join(REPO, "bots", bot, "leveraged", "reports.jsonl"), "a", encoding="utf-8") as f:
-                f.write(json.dumps(rep2, ensure_ascii=False) + "\n")
-        if LEV:
-            lm = next(s for s in LEV["standings"] if s["Player"] == player)
-            append_csv(f"bots/{bot}/leveraged/daily.csv", DAILY_HEAD, [[d, f"{lm['Cash']:.2f}", f"{lm['Shares value']:.2f}",
-                                                                      "0.00", f"{lm['Total value']:.2f}", "leveraged game"]])
+        for sub, G in (("leveraged", LEV), ("oil", OIL)):
+            if not G:
+                continue
+            lr = ans.get(sub) if isinstance(ans.get(sub), dict) else None
+            os.makedirs(os.path.join(REPO, "bots", bot, sub), exist_ok=True)
+            if lr:
+                rep2 = {"Date": d, "Time": referee.iso(now), "Player": player, "Quote": lr.get("quote", ""),
+                        "Lesson": lr.get("lesson", ""), "Evidence": lr.get("evidence", ""), "Action": lr.get("action", "")}
+                with open(os.path.join(REPO, "bots", bot, sub, "reports.jsonl"), "a", encoding="utf-8") as f:
+                    f.write(json.dumps(rep2, ensure_ascii=False) + "\n")
+            lm = next(s for s in G["standings"] if s["Player"] == player)
+            append_csv(f"bots/{bot}/{sub}/daily.csv", DAILY_HEAD, [[d, f"{lm['Cash']:.2f}", f"{lm['Shares value']:.2f}",
+                                                                  "0.00", f"{lm['Total value']:.2f}", f"{sub} game"]])
         return 0
 
     n = place(bot, player, game, ans.get("trades"), ans.get("orders"), now, "")
-    if LEV and isinstance(ans.get("leveraged"), dict):
-        lev = ans["leveraged"]
-        bad = [t for t in lev.get("trades") or [] if referee.norm_ticker(t.get("ticker", "")) not in referee.LEVERAGED]
+    for sub, G, allowed in (("leveraged", LEV, referee.LEVERAGED), ("oil", OIL, referee.OIL)):
+        if not G or not isinstance(ans.get(sub), dict):
+            continue
+        side = ans[sub]
+        bad = [t for t in side.get("trades") or [] if referee.norm_ticker(t.get("ticker", "")) not in allowed]
         for t in bad:
-            print(f"  leveraged: skipped {t}, only {sorted(referee.LEVERAGED)} allowed")
-        n += place(bot, player, LEV, [t for t in lev.get("trades") or [] if t not in bad], lev.get("orders"), now, "leveraged/")
+            print(f"  {sub}: skipped {t}, only {sorted(allowed)} allowed")
+        n += place(bot, player, G, [t for t in side.get("trades") or [] if t not in bad], side.get("orders"), now, sub + "/")
     watch = [w for w in (ans.get("watch") or []) if isinstance(w, dict) and w.get("ticker")][:5]
     if "watch" in ans:
         with open(os.path.join(REPO, "bots", bot, "watchlist.csv"), "w", newline="", encoding="utf-8") as f:
