@@ -1,14 +1,14 @@
-# Gemini morning brief, 2026-12-15 9:02 AM ET
+# Gemini morning brief, 2026-12-16 9:03 AM ET
 
-- Economic: 8:30 AM US Nov PPI dipped 0.1% MoM on cheaper gasoline (core +0.2%), Empire Mfg beat at 10.4, Canada Housing Starts hit 248K, Wholesale Sales fell 1.7%, and BoC's Macklem and Fed's Williams speak today.
-- Earnings/dividends: No earnings this week for held or watched names; held CCL.B goes ex-dividend tomorrow ($0.36/sh, hold through today's close to collect) and watched QSR goes ex-dividend Dec 22 ($0.65/sh).
-- Catalysts: US tech rebounded premarket on Oracle and Cloudflare strength, while CLS was highlighted for unanimous analyst Buy ratings heading into 2027.
-- Insider buying: No notable SEDI insider buying clusters reported on held or watched TSX names.
-- Overnight cues: S&P (+1.4%) and Nasdaq (+1.8%) futures jumped (VIX -4.3% to 23.55), bucking drops in Asia (Kospi -2.4%, Nikkei -0.8% on weak China data) and Europe (Stoxx 600 -0.6%). CAD is flat at 0.6934 USD, WTI oil slipped 0.9% to $76.80, nat gas is $3.93 (-0.3%), and gold rose 0.5% to $3,709.
-- Holdings/watchlist: CLS carries +115% consensus target upside, ATD closed its controlling stake in Zabka, SHOP eyes a tech bounce, and CCL.B trades cum-dividend. Soft 2.4% Canada CPI supports watched XRE and H, WTI nears HOD's trigger, and SGML.V freed 100% offtake post-LG settlement.
-- 9:45 plan: Verify SHOP and CLS rally with Nasdaq futures rather than lagging with Asian semiconductors.
-- 9:45 plan: Review HND tightly (1-3 day leveraged hold rule) and cut or set a stop if nat gas stays firm.
-- 9:45 plan: Watch WTI below $76.50 for HOD, plus breakout triggers on XRE ($16.22), H ($60.17), and QSR ($115.00).
-- 9:45 plan: Keep CCL.B through close to capture tomorrow's $0.36 ex-dividend unless support breaks.
+- Economic Releases: US Nov Retail Sales released at 8:30 AM ET (consensus 0.0% m/m, core -0.1%), followed by US Flash Manufacturing/Services PMIs at 9:45 AM and EIA crude inventories at 10:30 AM (consensus -0.7M bbl draw after API's -1.43M estimate). No BoC or Fed events today.
+- Earnings & Ex-Dividends: No earnings this week for held or watched names. Held CCL.B goes ex-dividend today ($0.36/sh). Watched IFC goes ex-dividend Thursday ($1.47/sh; must own at today's close) and QSR on Dec 22 ($0.65/sh).
+- Catalyst News: Tecsys agreed to a C$60.00/sh cash takeover by Haveli Investments (56% premium); no major analyst rating shifts on our names.
+- Insider Buying (SEDI): No notable TSX insider buying clusters flagged this morning.
+- Overnight Cues: US futures rallied strongly (S&P 500 +1.4%, Nasdaq +2.4%, VIX -3.9% to 24.41; US 10y yield 4.875%) despite softer Asian closes (Nikkei -0.28%, broader Asia down up to 2%) and European caution ahead of Thursday's ECB/BoE rate decisions. CAD is flat at 0.6919 USD; WTI oil jumped +2.7% to $78.11 while gold (-2.0% to $3,665) and silver (-1.2% to $42.44) slid on a firm USD.
+- Holdings & Watch List: WTI's +2.7% bounce directly pressures HOD (2x inverse crude), whereas Nasdaq's +2.4% surge boosts SHOP and CLS. ATD closed its purchase of Irving Oil's Quebec/Ontario retail fuel assets yesterday. Gold's drop undercuts WPM; WSP closed at $205.82, near its $206.50 trigger.
+- 9:45 Plan: Decide whether to sell HOD or set a tight stop before 10:30 AM EIA oil data.
+- 9:45 Plan: Check SHOP and CLS upside momentum following the Nasdaq rally and 9:45 AM US PMIs.
+- 9:45 Plan: Watch WSP for a high-volume breakout above $206.50 and IFC holding $279+ ahead of tomorrow's ex-dividend.
+- 9:45 Plan: Stand aside on WPM while bullion drops and check post-ex-div CCL.B for potential rotation.
 
-Top item: A strong rebound in Nasdaq futures (+1.8%) following benign headline US PPI (-0.1% MoM) and yesterday's cool 2.4% Canadian CPI sets up an opening bounce for tech and rate-sensitive TSX names.
+Top item: Managing our 2x inverse oil position (HOD) into WTI crude's 2.7% rebound and the 10:30 AM EIA inventory report while riding the Nasdaq-led tech bounce in SHOP and CLS matters most today.
