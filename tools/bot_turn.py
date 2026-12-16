@@ -197,6 +197,15 @@ def side_block(player, bot, G, sub, rules, tickers):
     return out
 
 
+def oil_news():
+    """The shared Oil News feed (data/oil-news.json), a few short lines; every player sees the same."""
+    try:
+        import oilnews
+        return oilnews.packet()
+    except Exception as e:
+        print(f"Oil news skipped: {e}"); return ""
+
+
 def now_et():
     return datetime.now(ET)
 
@@ -276,8 +285,8 @@ def build_prompt(player, game, scan_text, mode, now, bot=""):
         lines += [f"  {w.get('ticker')} {w.get('name', '')}: {w.get('reason', '')}" for w in watch] or ["  empty"]
         packet = "\n\n".join(x for x in (section(scan_text, "MARKET DRIVERS"), section(scan_text, "SECTOR STRENGTH"),
                                           section(scan_text, "EX-DIVIDEND DATES")) if x)
-        lines += ["", "MARKET PACKET (overnight cues, sectors, ex-dividend dates; same for every player):", packet, "",
-                  BRIEF_CHECKLIST]
+        lines += ["", "MARKET PACKET (overnight cues, sectors, ex-dividend dates; same for every player):", packet]
+        lines += ["", oil_news(), "", BRIEF_CHECKLIST]
         return "\n".join(lines), me, mine
     lines += ["", "OTHER PLAYERS' HOLDINGS:"]
     lines += [f"  {p['Player']}: {p['Shares']:g} {p['Ticker']}" for p in others] or ["  none"]
@@ -295,7 +304,7 @@ def build_prompt(player, game, scan_text, mode, now, bot=""):
         lines += lev_block(player, bot)
     if OIL and mode in ("scan", "report"):
         lines += side_block(player, bot, OIL, "oil", OIL_RULES, referee.OIL)
-    lines += ["", "MARKET PACKET (same for every player):", scan_text, "",
+    lines += ["", "MARKET PACKET (same for every player):", scan_text, "", oil_news(), "",
               "Use web search for news on the big movers, your holdings and today's events: at most 3 searches this turn "
               "(the referee pays for each one), so pick the ones that matter most.", "",
               (ASK_REPORT.format() if mode == "report" else ASK_SCAN.format(when=now.strftime("%-I:%M %p")))]
@@ -411,7 +420,7 @@ def main():
     global LEV, OIL
     if os.path.exists(LEV_GAME):
         LEV = json.load(open(LEV_GAME, encoding="utf-8"))
-    if os.path.exists(OIL_GAME) and today.isoformat() >= referee.SIDE_GAMES["oil"]["start"]:
+    if "oil" in referee.SIDE_GAMES and os.path.exists(OIL_GAME) and today.isoformat() >= referee.SIDE_GAMES["oil"]["start"]:
         OIL = json.load(open(OIL_GAME, encoding="utf-8"))
     player = cfg["player"]
     me0 = next(s for s in game["standings"] if s["Player"] == player)
