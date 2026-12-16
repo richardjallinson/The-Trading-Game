@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-16T18:16:49",
+ "updated": "2026-12-16T18:27:13",
  "prices": [
   {
    "Name": "WTI crude",
    "Symbol": "CL=F",
-   "Price": 78.73,
-   "Change %": 0.5,
-   "As of (ET)": "2026-12-16T18:06:39"
+   "Price": 78.85,
+   "Change %": 0.65,
+   "As of (ET)": "2026-12-16T18:17:09"
   },
   {
    "Name": "Brent crude",
    "Symbol": "BZ=F",
-   "Price": 84.85,
-   "Change %": 0.3,
-   "As of (ET)": "2026-12-16T18:06:00"
+   "Price": 84.94,
+   "Change %": 0.4,
+   "As of (ET)": "2026-12-16T18:15:17"
   }
  ],
  "brief": null,
@@ -49,6 +49,12 @@
    "Previous": null,
    "Headlines": [
     {
+     "Time": "2026-12-16T13:21:10",
+     "Title": "US Oil Inventories Fall to 422.5Mln Barrels - EIA",
+     "Source": "www.nampa.org",
+     "URL": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rcUotZEZsVHkxSW1DS2FDV0xLZE9odHRodVpxRFNrZlZPQzEwN0xrREJCVHJGaFlJbGdJZnVtZDRPLUhWbzdQOTJUZw?oc=5"
+    },
+    {
      "Time": "2026-12-16T15:56:16",
      "Title": "EIA: US crude oil inventories down 2.1 million bbl",
      "Source": "Oil & Gas Journal",
@@ -59,12 +65,6 @@
      "Title": "US Crude Stocks Fall, Gasoline and Distillate Inventories Rise, EIA Says",
      "Source": "EnergyNow.com",
      "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZmVrYldYREozdWlUNldVNl9pZ09OX1ByQ1JDX1phd2V1ZUtvRkFzSUVsa1F3a05DUkJYMnVnLU5ldGFxVXZyUW1YYkJrOW5ZdWtRV1RDYmhNeFZWakZCMnY5V1JEVHQ0a1ZzLVpDdkp3d3pmOG5EVjNEMy14alE1RmhnVEt1N244OE9IY0lSTVRzUnY3N2hEUy1wMGhtWnhZMGMwcjRB?oc=5"
-    },
-    {
-     "Time": "2026-12-16T17:53:09",
-     "Title": "Grades mixed as crude stocks fall, product inventories rise, EIA says",
-     "Source": "TradingView",
-     "URL": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVjE2RXp2N1VfaEVhVTlOM3ZBd1ROSl9jcGJrRVdrTkxkWEVhWmtmcU5ETFVjUjR5MDA5RlBiaUhRSnl6cENyV21iTWdPN3p4c3JJd1d4T1ZNQWNZeXY1WjVQSi0yVDNkLXRjaWxFcWNfbzBsNF84VGlPN2JsQ0swWW9mUWJSYVhDNWdZY2ktWF8yUmxXYWZPNzFZM25Zd0J1MjVpekZNaThyOVZxeVFqa0syWHRCcDJxV3ZIdG5TNUtEZmdXVzhnemtxWjBkcDRsd2lJ?oc=5"
     }
    ],
    "Status": "Out",
@@ -270,6 +270,13 @@
    "Tag": "Inventory"
   },
   {
+   "Time": "2026-12-16T13:21:10",
+   "Title": "US Oil Inventories Fall to 422.5Mln Barrels - EIA",
+   "Source": "www.nampa.org",
+   "URL": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rcUotZEZsVHkxSW1DS2FDV0xLZE9odHRodVpxRFNrZlZPQzEwN0xrREJCVHJGaFlJbGdJZnVtZDRPLUhWbzdQOTJUZw?oc=5",
+   "Tag": "Inventory"
+  },
+  {
    "Time": "2026-12-16T13:17:17",
    "Title": "Crude Oil Surges 3%; Annexon Shares Plunge",
    "Source": "Benzinga",
@@ -296,13 +303,6 @@
    "Source": "www.tmgm.com",
    "URL": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeUZoa0gyY1VfbXpEVk5oNDJveUJpWXd5SFdueDF0UnNHM254VHFiSGl0UjhNNlNSZXFhTGNqWENsUGVhR0R4Q0Q4YXV3YlpCOU5yRUhZcHVZLTY5Vmpnb3ljT1lmN0tUU1dZU2NEWGZlZHBVLWpCRGs5QWw0RGFkZDhQLVBZZlk4bDBpb05IMUJKR0VNZ3BNM1VVbUM5WVhucTNJVjI1cjh5bFpEVGFSV3lWT1Iyc0ZNSVpadkpQcDg0bU9nU1hHeV9xb2lqZkt1MV9OdURR?oc=5",
    "Tag": "Inventory"
-  },
-  {
-   "Time": "2026-12-16T13:08:00",
-   "Title": "Dollar Rallies on Euro and Pound Weakness and Crude Oil Strength",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ0k2aUN1SDlucmt6aEFCRlhlc2FGTVJrWFlKenZ1LWtyQVFKQzkxMm4xbnlRRVZhYnVaUU81YVlJcmVZeDhnSnNYdlBWemZiWFgxZkNvZDZwelZLNmtkYkVaeFNTV0tuM1pRSGthclVnYzRTN2lXT1dvVFJGOUhGMUlIeXFtbjhYMmYwXzBUMFZUYkx1alVlRg?oc=5",
-   "Tag": "Price"
   }
  ],
  "sources": [
