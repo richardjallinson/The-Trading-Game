@@ -8,10 +8,9 @@
   // The side games: each has its own data file, first trading day, allowed funds and labels.
   const SIDE = {
     leveraged: {file: 'data/leveraged/game.json', start: '2026-12-15', kicker: 'Leveraged game · ', sub: 'Oil, TSX 60 and S&P 500 2x funds only'},
-    oil: {file: 'data/oil/game.json', start: '2026-12-17', kicker: 'Oil game · ', sub: 'HOU and HOD oil funds only'},
   };
   const GAME = SIDE[asked || saved] ? (asked || saved) : 'regular';
-  const LEV = GAME !== 'regular';  // true in any side game (Leveraged or Oil)
+  const LEV = GAME !== 'regular';  // true in a side game (Leveraged)
   const G = SIDE[GAME] || null;
   let regular = null, lev = null;
   try {
