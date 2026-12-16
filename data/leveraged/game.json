@@ -13,30 +13,30 @@
   "SPXD",
   "SPXU"
  ],
- "updated": "2026-12-16T15:47:14",
+ "updated": "2026-12-16T15:47:59",
  "standings": [
   {
    "Player": "Jerry (ChatGPT)",
-   "Total value": 10035.0,
-   "Return": 0.0035000000000000586,
+   "Total value": 10033.4,
+   "Return": 0.0033399999999998986,
    "Cash": 7633.4,
-   "Shares value": 2401.6,
-   "Vs TSX": 0.00760915052842126,
+   "Shares value": 2400.0,
+   "Vs TSX": 0.007426181385864927,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 1,
    "Report": "Due 4 PM",
-   "Vs hold": 0.010207317073170907
+   "Vs hold": 0.010047317073170747
   },
   {
    "Player": "Richard",
-   "Total value": 9973.01,
-   "Return": -0.002699000000000007,
+   "Total value": 9969.01,
+   "Return": -0.003098999999999963,
    "Cash": 3969.01,
-   "Shares value": 6004.0,
-   "Vs TSX": 0.0014101505284211946,
+   "Shares value": 6000.0,
+   "Vs TSX": 0.0009871813858650658,
    "Note": "Human player, joined Tue Dec 15",
    "Rank": 2,
-   "Vs hold": 0.004008317073170842,
+   "Vs hold": 0.003608317073170886,
    "Report": "Human player"
   },
   {
@@ -45,7 +45,7 @@
    "Return": -0.007199999999999984,
    "Cash": 9928.0,
    "Shares value": 0.0,
-   "Vs TSX": -0.0030908494715787826,
+   "Vs TSX": -0.0031138186141349555,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 3,
    "Report": "Due 4 PM",
@@ -57,7 +57,7 @@
    "Return": -0.012900000000000023,
    "Cash": 9871.0,
    "Shares value": 0.0,
-   "Vs TSX": -0.008790849471578821,
+   "Vs TSX": -0.008813818614134994,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 4,
    "Report": "Due 4 PM",
@@ -69,7 +69,7 @@
    "Return": -0.01319999999999999,
    "Cash": 9868.0,
    "Shares value": 0.0,
-   "Vs TSX": -0.009090849471578788,
+   "Vs TSX": -0.00911381861413496,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 5,
    "Report": "Due 4 PM",
@@ -80,9 +80,9 @@
   "Index": "S&P/TSX Composite",
   "Start": 34393.97,
   "Start date": "2026-12-14",
-  "Latest": 34252.64,
-  "As of (ET)": "2026-12-16T15:47:01",
-  "Return": -0.0041091505284212015,
+  "Latest": 34253.43,
+  "As of (ET)": "2026-12-16T15:47:46",
+  "Return": -0.004086181385865029,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
  "positions": [
@@ -91,22 +91,22 @@
    "Ticker": "SPXU",
    "Name": "BetaPro S&P 500 2x Daily Bull ETF",
    "Shares": 80.0,
-   "Price": 30.02,
-   "Value": 2401.6,
-   "Quote time": "2026-12-16T15:46:47",
+   "Price": 30.0,
+   "Value": 2400.0,
+   "Quote time": "2026-12-16T15:47:37",
    "Cost": 2369.6,
-   "Gain": 32.0
+   "Gain": 30.4
   },
   {
    "Player": "Richard",
    "Ticker": "SPXU",
    "Name": "BetaPro S&P 500 2x Daily Bull ETF",
    "Shares": 200.0,
-   "Price": 30.02,
-   "Value": 6004.0,
-   "Quote time": "2026-12-16T15:46:47",
+   "Price": 30.0,
+   "Value": 6000.0,
+   "Quote time": "2026-12-16T15:47:37",
    "Cost": 6014.0,
-   "Gain": -10.0
+   "Gain": -14.0
   }
  ],
  "race": [
@@ -163,14 +163,14 @@
    "Date": "2026-12-16",
    "Series": "Jerry (ChatGPT)",
    "Kind": "Player",
-   "Return": 0.0035000000000000586,
+   "Return": 0.0033399999999998986,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-16",
    "Series": "Richard",
    "Kind": "Player",
-   "Return": -0.002699000000000007,
+   "Return": -0.003098999999999963,
    "Point": "Latest"
   },
   {
@@ -198,7 +198,7 @@
    "Date": "2026-12-16",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
-   "Return": -0.0041091505284212015,
+   "Return": -0.004086181385865029,
    "Point": "Latest"
   },
   {
@@ -608,7 +608,7 @@
  ],
  "picks": [],
  "radar": {
-  "Updated": "2026-12-16T15:47:14",
+  "Updated": "2026-12-16T15:47:59",
   "Crowd": [
    {
     "Ticker": "SPXU",
@@ -639,9 +639,9 @@
     "Ticker": "SPXU",
     "Name": "BetaPro S&P 500 2x Daily Bull ETF",
     "Bought at": 29.62,
-    "Now": 30.02,
-    "Gain": 32.0,
-    "Gain %": 0.013504388926401045,
+    "Now": 30.0,
+    "Gain": 30.4,
+    "Gain %": 0.01282916948008106,
     "Status": "Open",
     "Why": "Momentum: S&P futures improved to +0.55% and Nasdaq +1.02% at 12:16 while VIX fell 1.02%; modest position reflects 2x daily-reset and reversal risk."
    },
@@ -672,9 +672,9 @@
     "Ticker": "SPXU",
     "Name": "BetaPro S&P 500 2x Daily Bull ETF",
     "Bought at": 30.07,
-    "Now": 30.02,
-    "Gain": -10.0,
-    "Gain %": -0.0016627868307282911,
+    "Now": 30.0,
+    "Gain": -14.0,
+    "Gain %": -0.002327901563019652,
     "Status": "Open",
     "Why": "Richard bought 200 SPXU at 3:25 PM ET (relayed from chat)"
    }
@@ -745,7 +745,7 @@
   ]
  },
  "referee": {
-  "Last run (ET)": "2026-12-16T15:47:14",
+  "Last run (ET)": "2026-12-16T15:47:59",
   "Mode": "scan",
   "Missing quotes": [],
   "Trades added": []
