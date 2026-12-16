@@ -13,7 +13,7 @@
   "SPXD",
   "SPXU"
  ],
- "updated": "2026-12-16T15:20:45",
+ "updated": "2026-12-16T15:22:21",
  "standings": [
   {
    "Player": "Jerry (ChatGPT)",
@@ -21,7 +21,7 @@
    "Return": 0.0039000000000000146,
    "Cash": 7633.4,
    "Shares value": 2405.6,
-   "Vs TSX": 0.006962455424599168,
+   "Vs TSX": 0.006763874103512979,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 1,
    "Report": "Due 4 PM",
@@ -31,9 +31,9 @@
    "Player": "Richard",
    "Total value": 9983.01,
    "Return": -0.001699000000000006,
-   "Cash": 5.26,
-   "Shares value": 9977.75,
-   "Vs TSX": 0.001363455424599147,
+   "Cash": 9983.01,
+   "Shares value": 0.0,
+   "Vs TSX": 0.0011648741035129584,
    "Note": "Human player, joined Tue Dec 15",
    "Rank": 2,
    "Vs hold": 0.004601813008130118,
@@ -45,7 +45,7 @@
    "Return": -0.007199999999999984,
    "Cash": 9928.0,
    "Shares value": 0.0,
-   "Vs TSX": -0.004137544575400831,
+   "Vs TSX": -0.00433612589648702,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 3,
    "Report": "Due 4 PM",
@@ -57,7 +57,7 @@
    "Return": -0.012900000000000023,
    "Cash": 9871.0,
    "Shares value": 0.0,
-   "Vs TSX": -0.00983754457540087,
+   "Vs TSX": -0.010036125896487058,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 4,
    "Report": "Due 4 PM",
@@ -69,7 +69,7 @@
    "Return": -0.01319999999999999,
    "Cash": 9868.0,
    "Shares value": 0.0,
-   "Vs TSX": -0.010137544575400836,
+   "Vs TSX": -0.010336125896487025,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 5,
    "Report": "Due 4 PM",
@@ -80,9 +80,9 @@
   "Index": "S&P/TSX Composite",
   "Start": 34393.97,
   "Start date": "2026-12-14",
-  "Latest": 34288.64,
-  "As of (ET)": "2026-12-16T15:20:31",
-  "Return": -0.003062455424599153,
+  "Latest": 34295.47,
+  "As of (ET)": "2026-12-16T15:22:16",
+  "Return": -0.0028638741035129645,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
  "positions": [
@@ -96,17 +96,6 @@
    "Quote time": "2026-12-16T15:07:57",
    "Cost": 2369.6,
    "Gain": 36.0
-  },
-  {
-   "Player": "Richard",
-   "Ticker": "HOD",
-   "Name": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
-   "Shares": 535.0,
-   "Price": 18.65,
-   "Value": 9977.75,
-   "Quote time": "2026-12-16T15:18:22",
-   "Cost": 10041.95,
-   "Gain": -64.2
   }
  ],
  "race": [
@@ -198,7 +187,7 @@
    "Date": "2026-12-16",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
-   "Return": -0.003062455424599153,
+   "Return": -0.0028638741035129645,
    "Point": "Latest"
   },
   {
@@ -521,6 +510,19 @@
    "Cash left (C$)": 9868.0,
    "Quote time and source": "2026-12-16 14:46, Yahoo Finance",
    "Notes": "Exiting our 2x inverse S&P 500 position (quoted at C$10.60 at 14:46 ET on Yahoo Finance, delayed ~15 min) because S&P 500 and Nasdaq futures remain firmly positive with the VIX down over 4%, invalidating immediate downside momentum."
+  },
+  {
+   "Player": "Richard",
+   "Decision time (ET)": "2026-12-16T15:21:00",
+   "Company or ETF": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
+   "Ticker": "HOD",
+   "Action": "Sell",
+   "Shares": 535.0,
+   "Price (C$)": 18.65,
+   "Total (C$)": 9977.75,
+   "Cash left (C$)": 9983.01,
+   "Quote time and source": "2026-12-16 15:18, Yahoo Finance (referee 1-minute quote; last trade before 3:21 PM)",
+   "Notes": "Richard sold all HOD at 3:21 PM ET (relayed from chat)"
   }
  ],
  "quotes": [
@@ -582,7 +584,7 @@
  ],
  "picks": [],
  "radar": {
-  "Updated": "2026-12-16T14:53:08",
+  "Updated": "2026-12-16T15:22:21",
   "Crowd": [],
   "Best calls": [
    {
@@ -646,9 +648,9 @@
    {
     "Ticker": "HOD",
     "Name": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
-    "Trades": 15,
+    "Trades": 16,
     "Buys": 8,
-    "Sells": 7,
+    "Sells": 8,
     "Players": [
      "Gemini",
      "Claude (AI)",
@@ -705,13 +707,12 @@
   ]
  },
  "referee": {
-  "Last run (ET)": "2026-12-16T14:53:08",
+  "Last run (ET)": "2026-12-16T15:22:21",
   "Mode": "scan",
   "Missing quotes": [],
   "Trades added": [
-   "Gemini: Sell 180 SPXD @ 10.6"
-  ],
-  "Last price refresh (ET)": "2026-12-16T15:20:45"
+   "Richard: Sell 535 HOD @ 18.65"
+  ]
  },
  "benchmark2": {
   "Index": "Hold CNDU (2x TSX 60)",
