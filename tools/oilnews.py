@@ -104,12 +104,12 @@ def merge_headlines(new, old, now):
     return keep[:MAX_HEADLINES]
 
 
-def fut(symbol, name):
+def fut(symbol, name, digits=2):
     try:
         r = json.loads(get(f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?interval=5m&range=1d"))
         m = r["chart"]["result"][0]["meta"]
         price, prev = m["regularMarketPrice"], m.get("chartPreviousClose") or m.get("previousClose")
-        return {"Name": name, "Symbol": symbol, "Price": round(price, 2),
+        return {"Name": name, "Symbol": symbol, "Price": round(price, digits),
                 "Change %": round((price / prev - 1) * 100, 2) if prev else None,
                 "As of (ET)": iso(datetime.fromtimestamp(m["regularMarketTime"], ET))}
     except Exception as e:
