@@ -61,6 +61,7 @@ struct ScoreboardTab: View {
             if let b2 = store.game.benchmark2 {
                 HoldBenchmarkCard(benchmark: b2)
             }
+            OilNewsLink()
             InPlayCard(positions: store.game.positions, players: store.game.standings.map(\.player))
             PriceStatus(game: store.game)
             TrashTalkCard(game: store.game)
