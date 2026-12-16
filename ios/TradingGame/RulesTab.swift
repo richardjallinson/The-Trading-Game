@@ -72,6 +72,14 @@ struct RulesTab: View {
             .card()
 
             VStack(alignment: .leading, spacing: 8) {
+                Text("The Oil game")
+                    .font(Theme.serif(18))
+                    .foregroundColor(Theme.gold)
+                Text("From Thu Dec 17 a third game runs alongside the other two. Every player gets another separate $10,000 that can only hold HOU (2x crude oil bull) or HOD (2x crude oil bear), or cash. Same hours, cutoff and logging rules; scores are kept apart. Pick Oil in the switch at the top of any page; its alerts start with [Oil].")
+                    .font(Theme.book(.subheadline))
+                    .foregroundColor(Theme.text)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.bottom, 6)
                 Text("The Leveraged game")
                     .font(Theme.serif(18))
                     .foregroundColor(Theme.gold)
