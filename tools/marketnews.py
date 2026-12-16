@@ -47,6 +47,9 @@ PRICES = [("ES=F", "S&P 500 futures"), ("NQ=F", "Nasdaq 100 futures"), ("YM=F", 
           ("^GSPTSE", "S&P/TSX Composite"), ("^VIX", "VIX (fear index)"), ("^TNX", "U.S. 10-year yield"),
           ("CADUSD=X", "Canadian dollar (US$)"), ("^N225", "Nikkei 225"), ("^STOXX50E", "Euro Stoxx 50")]
 MAX_HEADLINES = 30
+# Stock-pick clickbait isn't market news: skip it.
+JUNK = re.compile(r"\?$|\bI'd\b|\bI'm\b|\bto buy\b|buy (now|before|and hold)|too good|millionaire|should you|"
+                  r"\bforever\b|no-brainer|top \d+ (stocks|picks)|(stock|stocks) to (watch|own)", re.I)
 
 # Official dates (checked Dec 16, 2026): BLS 2027 schedule, StatCan 2026/2027 release calendars, Federal Reserve
 # FOMC calendar, Bank of Canada 2027 schedule. Add the next months' dates before Round 3.
@@ -94,7 +97,7 @@ def fetch_headlines():
                 when = parsedate_to_datetime(it.findtext("pubDate")).astimezone(ET)
             except Exception:
                 continue
-            if not title or not MARKET_WORDS.search(title):
+            if not title or not MARKET_WORDS.search(title) or JUNK.search(title):
                 continue
             tag = next((name for name, rx in TAGS if rx.search(title)), "Markets")
             out.append({"Time": iso(when), "Title": title, "Source": src, "URL": link, "Tag": tag})
@@ -208,7 +211,8 @@ def main():
         except (OSError, ValueError):
             continue
     fresh = fetch_headlines()
-    headlines = merge_headlines(fresh, old.get("headlines", []), now)[:MAX_HEADLINES]
+    old_h = [h for h in old.get("headlines", []) if not JUNK.search(h["Title"])]
+    headlines = merge_headlines(fresh, old_h, now)[:MAX_HEADLINES]
     prices = [p for p in (fut(s, n, 4 if s == "CADUSD=X" else 2) for s, n in PRICES) if p]
     if len(prices) < 3:
         prices = old.get("prices", prices)
