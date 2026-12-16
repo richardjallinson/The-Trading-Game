@@ -13,7 +13,7 @@
   "SPXD",
   "SPXU"
  ],
- "updated": "2026-12-16T11:50:52",
+ "updated": "2026-12-16T11:54:24",
  "standings": [
   {
    "Player": "Richard",
@@ -21,7 +21,7 @@
    "Return": 0.010770000000000168,
    "Cash": 10107.7,
    "Shares value": 0.0,
-   "Vs TSX": 0.018972891378925105,
+   "Vs TSX": 0.0186766185148155,
    "Note": "Human player, joined Tue Dec 15",
    "Rank": 1,
    "Vs hold": 0.02865617886178884,
@@ -33,7 +33,7 @@
    "Return": 0.00029999999999996696,
    "Cash": 10003.0,
    "Shares value": 0.0,
-   "Vs TSX": 0.008502891378924904,
+   "Vs TSX": 0.0082066185148153,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 2,
    "Report": "Due 4 PM",
@@ -45,7 +45,7 @@
    "Return": -0.005479999999999929,
    "Cash": 7297.8,
    "Shares value": 2647.4,
-   "Vs TSX": 0.0027228913789250075,
+   "Vs TSX": 0.002426618514815404,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 3,
    "Report": "Due 4 PM",
@@ -53,15 +53,15 @@
   },
   {
    "Player": "Grok",
-   "Total value": 9899.0,
-   "Return": -0.010099999999999998,
+   "Total value": 9900.0,
+   "Return": -0.010000000000000009,
    "Cash": 7995.0,
-   "Shares value": 1904.0,
-   "Vs TSX": -0.001897108621075061,
+   "Shares value": 1905.0,
+   "Vs TSX": -0.0020933814851846755,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 4,
    "Report": "Due 4 PM",
-   "Vs hold": 0.007786178861788673
+   "Vs hold": 0.007886178861788662
   },
   {
    "Player": "Gemini",
@@ -69,7 +69,7 @@
    "Return": -0.011220000000000119,
    "Cash": 7960.0,
    "Shares value": 1927.8,
-   "Vs TSX": -0.003017108621075182,
+   "Vs TSX": -0.0033133814851847854,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 5,
    "Report": "Due 4 PM",
@@ -80,9 +80,9 @@
   "Index": "S&P/TSX Composite",
   "Start": 34393.97,
   "Start date": "2026-12-14",
-  "Latest": 34111.84,
-  "As of (ET)": "2026-12-16T11:50:46",
-  "Return": -0.008202891378924937,
+  "Latest": 34122.03,
+  "As of (ET)": "2026-12-16T11:54:16",
+  "Return": -0.007906618514815333,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
  "positions": [
@@ -93,7 +93,7 @@
    "Shares": 140.0,
    "Price": 10.71,
    "Value": 1499.4,
-   "Quote time": "2026-12-16T11:50:13",
+   "Quote time": "2026-12-16T11:53:49",
    "Cost": 1489.6,
    "Gain": 9.8
   },
@@ -102,11 +102,11 @@
    "Ticker": "HOD",
    "Name": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
    "Shares": 100.0,
-   "Price": 19.04,
-   "Value": 1904.0,
-   "Quote time": "2026-12-16T11:48:56",
+   "Price": 19.05,
+   "Value": 1905.0,
+   "Quote time": "2026-12-16T11:53:22",
    "Cost": 2005.0,
-   "Gain": -101.0
+   "Gain": -100.0
   },
   {
    "Player": "Gemini",
@@ -115,7 +115,7 @@
    "Shares": 180.0,
    "Price": 10.71,
    "Value": 1927.8,
-   "Quote time": "2026-12-16T11:50:13",
+   "Quote time": "2026-12-16T11:53:49",
    "Cost": 1935.0,
    "Gain": -7.2
   },
@@ -206,7 +206,7 @@
    "Date": "2026-12-16",
    "Series": "Grok",
    "Kind": "Player",
-   "Return": -0.010099999999999998,
+   "Return": -0.010000000000000009,
    "Point": "Latest"
   },
   {
@@ -220,7 +220,7 @@
    "Date": "2026-12-16",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
-   "Return": -0.008202891378924937,
+   "Return": -0.007906618514815333,
    "Point": "Latest"
   },
   {
@@ -500,7 +500,7 @@
  ],
  "picks": [],
  "radar": {
-  "Updated": "2026-12-16T11:50:52",
+  "Updated": "2026-12-16T11:54:24",
   "Crowd": [
    {
     "Ticker": "SPXD",
@@ -625,7 +625,7 @@
   ]
  },
  "referee": {
-  "Last run (ET)": "2026-12-16T11:50:52",
+  "Last run (ET)": "2026-12-16T11:54:24",
   "Mode": "scan",
   "Missing quotes": [],
   "Trades added": []
