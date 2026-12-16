@@ -179,7 +179,7 @@ struct PlayerCard: View {
             .font(Theme.book(.subheadline))
             if let h = standing.vsHold {
                 (Text(Fmt.points(h)).bold().foregroundColor(PlayerStyle.tone(h))
-                    + Text(" vs holding CNDU").foregroundColor(Theme.muted))
+                    + Text(" vs holding " + PlayerStyle.holdTicker).foregroundColor(Theme.muted))
                     .font(Theme.book(.subheadline))
             }
             HStack(spacing: 14) {
@@ -333,7 +333,7 @@ struct HoldBenchmarkCard: View {
         VStack(alignment: .leading, spacing: 6) {
             HStack {
                 PlayerDot(name: benchmark.index, isBenchmark: true)
-                Text((benchmark.index.isEmpty ? "Hold CNDU (2x TSX 60)" : benchmark.index) + " (benchmark)")
+                Text((benchmark.index.isEmpty ? "Hold " + benchmark.ticker : benchmark.index) + " (benchmark)")
                     .font(Theme.book(.subheadline, .semibold))
                     .foregroundColor(Theme.cream)
             }
@@ -348,7 +348,7 @@ struct HoldBenchmarkCard: View {
                     .foregroundColor(Theme.muted)
             }
             .font(Theme.book(.subheadline))
-            Text("What $10,000 would be worth if it had simply bought and held the 2x TSX 60 fund from the start.")
+            Text("What $10,000 would be worth if it had simply bought and held " + (benchmark.ticker.isEmpty ? "the fund" : benchmark.ticker) + " from the start.")
                 .font(Theme.book(.footnote))
                 .foregroundColor(Theme.muted)
                 .fixedSize(horizontal: false, vertical: true)
