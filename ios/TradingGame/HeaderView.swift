@@ -227,6 +227,29 @@ struct OilNewsSheet: View {
                 Text("Updated " + Fmt.when(n.updated) + " ET")
                     .font(Theme.book(.footnote)).foregroundColor(Theme.muted)
             }
+            if !n.prices.isEmpty {
+                VStack(alignment: .leading, spacing: 6) {
+                    Text("Oil prices").font(Theme.serif(18)).foregroundColor(Theme.gold)
+                    ForEach(n.prices) { p in
+                        HStack(alignment: .firstTextBaseline) {
+                            Text(p.name).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
+                            Spacer(minLength: 6)
+                            if let v = p.price {
+                                Text(String(format: "US$%.2f", v)).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.text)
+                            }
+                            if let c = p.change {
+                                Text(String(format: "%+.1f%%", c)).font(Theme.book(.footnote))
+                                    .foregroundColor(c > 0 ? Theme.green : c < 0 ? Theme.red : Theme.muted)
+                            }
+                        }
+                    }
+                    if let t = n.prices.first?.asOf, !t.isEmpty {
+                        Text("As of " + Fmt.when(t) + " ET (delayed futures)").font(Theme.book(.caption)).foregroundColor(Theme.muted)
+                    }
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .card()
+            }
             if !n.brief.isEmpty {
                 VStack(alignment: .leading, spacing: 6) {
                     Text("Morning oil brief" + (n.briefTime.isEmpty ? "" : " · " + Fmt.when(n.briefTime)))
@@ -244,8 +267,9 @@ struct OilNewsSheet: View {
                     ForEach(n.calendar) { e in
                         VStack(alignment: .leading, spacing: 2) {
                             Text(e.event).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
-                            if !e.time.isEmpty {
-                                Text(Fmt.when(e.time) + " ET").font(Theme.book(.caption)).foregroundColor(Theme.muted)
+                            if !e.time.isEmpty || !e.status.isEmpty {
+                                Text([e.time.isEmpty ? "" : Fmt.when(e.time) + " ET", e.status].filter { !$0.isEmpty }.joined(separator: " · "))
+                                    .font(Theme.book(.caption)).foregroundColor(Theme.muted)
                             }
                             let nums = [("Actual", e.actual), ("Expected", e.expected), ("Previous", e.previous)].filter { !$0.1.isEmpty }
                             if !nums.isEmpty {
