@@ -391,45 +391,71 @@
     }
   }
 
-  // Oil News: the same public oil feed every bot sees (data/oil-news.json, written by the referee). Same in both games.
+  // News: the same public feeds every bot sees, written by the referee (data/oil-news.json, data/market-news.json).
+  // Two sections, Oil and Markets, picked with chips at the top; the same in both games.
   {
-    let N = null;
-    try { const res = await fetch('data/oil-news.json?t=' + Date.now(), {cache: 'no-store'}); if (res.ok) N = await res.json(); } catch (e) { /* not there */ }
-    const box = $('tg-news');
+    const fetchJ = async (u) => { try { const res = await fetch(u + '?t=' + Date.now(), {cache: 'no-store'}); if (res.ok) return await res.json(); } catch (e) { /* not there */ } return null; };
+    const [OIL, MKT] = await Promise.all([fetchJ('data/oil-news.json'), fetchJ('data/market-news.json')]);
     const arr = (x) => Array.isArray(x) ? x : [];
     const link = (h) => { const a = el('a', 'tg-nlink', h.Title || ''); if (/^https:\/\//.test(String(h.URL || ''))) { a.href = h.URL; a.target = '_blank'; a.rel = 'noopener noreferrer'; } return a; };
-    const mb = (v) => (num(v) ? (+v > 0 ? '+' : +v < 0 ? '−' : '') + Math.abs(+v).toFixed(1) + 'M bbl' : '—');
-    if (!N || typeof N !== 'object') box.append(el('p', 'tg-empty', 'Oil news is coming soon.'));
-    else {
-      if (N.updated) $('tg-news-upd').textContent = 'Updated ' + when(N.updated) + ' ET.';
+    const priceText = (q) => {
+      if (!num(q.Price)) return '—';
+      const nm = String(q.Name || '');
+      if (/yield/i.test(nm)) return fix(q.Price, 2) + '%';
+      if (/dollar/i.test(nm)) return 'US$' + fix(q.Price, 4);
+      if (/crude|oil/i.test(nm)) return 'US$' + fix(q.Price, 2);
+      return fix(q.Price, 2);
+    };
+    const FEEDS = {
+      oil: {data: OIL, title: 'Oil News', lead: 'The same oil news feed every bot sees.', sources: 'Google News, OilPrice.com, Yahoo Finance',
+        pricesH: 'Oil prices', pricesNote: 'Futures quotes from Yahoo Finance, for context. HOU moves about 2x oil up, HOD about 2x oil down.',
+        briefH: 'Morning oil brief', calH: 'Inventory reports', calNote: 'U.S. crude stocks: API (industry estimate) Tuesdays 4:30 PM, EIA (official) Wednesdays 10:30 AM ET. A bigger draw than expected usually lifts oil; a surprise build usually pushes it down.',
+        calDesc: true, val: (v) => (num(v) ? (+v > 0 ? '+' : +v < 0 ? '−' : '') + Math.abs(+v).toFixed(1) + 'M bbl' : '—')},
+      markets: {data: MKT, title: 'Markets News', lead: 'The same market news feed every bot sees.', sources: 'Google News, Yahoo Finance and official release calendars',
+        pricesH: 'Markets now', pricesNote: 'Futures, indexes, the fear index (VIX), the U.S. 10-year yield and the Canadian dollar, from Yahoo Finance, for context. Change is since the last close.',
+        briefH: 'Morning markets brief', calH: 'Economic calendar', calNote: 'U.S. and Canadian jobs, inflation, GDP, retail and rate decisions. These move the TSX 60 funds (CNDU/CNDD) and the S&P 500 funds (SPXU/SPXD).',
+        calDesc: false, val: null},
+    };
+    let newsTab = store.get('tg-news') === 'markets' ? 'markets' : 'oil';
+    const chips = $('tg-news-chips'), box = $('tg-news');
+    const renderNews = () => {
+      const F = FEEDS[newsTab], N = F.data; box.replaceChildren(); chips.replaceChildren();
+      [['oil', 'Oil'], ['markets', 'Markets']].forEach(([id, label]) => { const bt = el('button', 'tg-tab' + (id === newsTab ? ' is-on' : ''), label); bt.type = 'button'; bt.setAttribute('aria-pressed', id === newsTab ? 'true' : 'false');
+        bt.addEventListener('click', () => { newsTab = id; store.set('tg-news', id); renderNews(); }); chips.append(bt); });
+      $('tg-news-title').textContent = F.title;
+      $('tg-news-lead').textContent = F.lead;
+      $('tg-news-src').textContent = ' Public sources (' + F.sources + '), not investment advice.';
+      $('tg-news-upd').textContent = N && N.updated ? ' Updated ' + when(N.updated) + ' ET.' : '';
+      if (!N || typeof N !== 'object') { box.append(el('p', 'tg-empty', F.title + ' is coming soon.')); return; }
       const prices = arr(N.prices);
-      if (prices.length) { const c = el('div', 'tg-card'); c.append(el('h3', 'tg-radar-h tg-serif', 'Oil prices'));
+      if (prices.length) { const c = el('div', 'tg-card'); c.append(el('h3', 'tg-radar-h tg-serif', F.pricesH));
         const row = el('div', 'tg-nprices');
-        prices.forEach((q) => { const d = el('div', 'tg-nprice'); d.append(el('span', 'tg-small', q.Name || q.Symbol || ''), el('b', 'tg-serif', num(q.Price) ? 'US$' + fix(q.Price, 2) : '—'));
-          const ch = num(q['Change %']) ? +q['Change %'] : null; d.append(el('span', 'tg-small ' + tone(ch), ch == null ? '' : (ch > 0 ? '+' : ch < 0 ? '−' : '') + Math.abs(ch).toFixed(2) + '% today'));
+        prices.forEach((q) => { const d = el('div', 'tg-nprice'); d.append(el('span', 'tg-small', q.Name || q.Symbol || ''), el('b', 'tg-serif', priceText(q)));
+          const ch = num(q['Change %']) ? +q['Change %'] : null; d.append(el('span', 'tg-small ' + tone(ch), ch == null ? '' : (ch > 0 ? '+' : ch < 0 ? '−' : '') + Math.abs(ch).toFixed(2) + '%'));
           if (q['As of (ET)']) d.append(el('span', 'tg-small', when(q['As of (ET)']) + ' ET')); row.append(d); });
-        c.append(row, el('p', 'tg-note', 'Futures quotes from Yahoo Finance, for context. HOU moves about 2x oil up, HOD about 2x oil down.')); box.append(c); }
-      if (N.brief && N.brief.Text) { const c = el('div', 'tg-card'); c.append(el('h3', 'tg-radar-h tg-serif', 'Morning oil brief'));
+        c.append(row, el('p', 'tg-note', F.pricesNote)); box.append(c); }
+      if (N.brief && N.brief.Text) { const c = el('div', 'tg-card'); c.append(el('h3', 'tg-radar-h tg-serif', F.briefH));
         if (N.brief.Time) c.append(el('p', 'tg-note', when(N.brief.Time) + ' ET'));
         c.append(el('div', 'tg-nbrief', N.brief.Text)); box.append(c); }
       const cal = arr(N.calendar);
-      if (cal.length) { const c = el('div', 'tg-card'); c.append(el('h3', 'tg-radar-h tg-serif', 'Inventory reports'),
-          el('p', 'tg-note', 'U.S. crude stocks: API (industry estimate) Tuesdays 4:30 PM, EIA (official) Wednesdays 10:30 AM ET. A bigger draw than expected usually lifts oil; a surprise build usually pushes it down.'));
-        cal.slice().sort((a, b) => (String(a.Time) < String(b.Time) ? 1 : -1)).forEach((r) => { const rr = el('div', 'tg-rrow'); const top = el('div', 'tg-rtop');
+      if (cal.length) { const c = el('div', 'tg-card'); c.append(el('h3', 'tg-radar-h tg-serif', F.calH), el('p', 'tg-note', F.calNote));
+        cal.slice().sort((a, b) => (String(a.Time) < String(b.Time) ? (F.calDesc ? 1 : -1) : (F.calDesc ? -1 : 1))).forEach((r) => { const rr = el('div', 'tg-rrow'); const top = el('div', 'tg-rtop');
           const l = el('span'); l.append(el('b', null, r.Event || r.Kind || '')); l.append(el('span', 'tg-small', when(r.Time) + ' ET')); top.append(l);
           const st = String(r.Status || ''); top.append(el('span', 'tg-nstatus' + (st === 'Today' ? ' is-today' : st === 'Out' ? ' is-out' : ''), st)); rr.append(top);
-          if (num(r.Actual) || num(r.Expected) || num(r.Previous)) rr.append(el('div', 'tg-rwho', 'Actual ' + mb(r.Actual) + ' · Expected ' + mb(r.Expected) + ' · Previous ' + mb(r.Previous)));
+          const val = F.val || ((v) => (num(v) ? String(+v) + (r.Unit === '%' ? '%' : r.Unit ? ' ' + r.Unit : '') : '—'));
+          if (num(r.Actual) || num(r.Expected) || num(r.Previous)) rr.append(el('div', 'tg-rwho', 'Actual ' + val(r.Actual) + ' · Expected ' + val(r.Expected) + ' · Previous ' + val(r.Previous)));
           if (r.Note) rr.append(el('div', 'tg-rwhy', r.Note));
           arr(r.Headlines).slice(0, 3).forEach((h) => { const d = el('div', 'tg-nhl'); d.append(link(h)); d.append(el('span', 'tg-small', [h.Source, h.Time ? when(h.Time) + ' ET' : ''].filter(Boolean).join(' · '))); rr.append(d); });
           c.append(rr); });
         box.append(c); }
       const hl = arr(N.headlines);
       const c = el('div', 'tg-card'); c.append(el('h3', 'tg-radar-h tg-serif', 'Headlines'), el('p', 'tg-note', 'Newest first, last 36 hours. Tap a headline to open the story.'));
-      if (!hl.length) c.append(el('p', 'tg-empty', 'No oil headlines right now.'));
+      if (!hl.length) c.append(el('p', 'tg-empty', 'No headlines right now.'));
       hl.forEach((h) => { const rr = el('div', 'tg-rrow'); if (h.Tag) rr.append(el('span', 'tg-ntag', h.Tag)); rr.append(link(h));
         rr.append(el('span', 'tg-small', [h.Source, h.Time ? when(h.Time) + ' ET' : ''].filter(Boolean).join(' · '))); c.append(rr); });
       box.append(c);
-    }
+    };
+    renderNews();
   }
 
   // Radar: what the bots are doing (data from the referee's "radar" block; tolerate it being missing).
@@ -608,7 +634,7 @@
   // Tabs
   const show = (id) => {
     document.querySelectorAll('.tg-panel').forEach((s) => { s.hidden = s.id !== id; });
-    document.querySelectorAll('.tg-tab').forEach((b2) => { const on = b2.getAttribute('aria-controls') === id; b2.classList.toggle('is-on', on); b2.setAttribute('aria-selected', on ? 'true' : 'false'); });
+    document.querySelectorAll('.tg-tabs .tg-tab').forEach((b2) => { const on = b2.getAttribute('aria-controls') === id; b2.classList.toggle('is-on', on); b2.setAttribute('aria-selected', on ? 'true' : 'false'); });
     if (id === 'scoreboard') { lastW = 0; requestAnimationFrame(redraw); }
     const cog = $('tg-cog'); if (cog) cog.classList.toggle('is-on', id === 'rules');
   };
@@ -616,7 +642,7 @@
   const tabBar = document.querySelector('.tg-tabs');
   const tabsHome = tabBar ? tabBar.getBoundingClientRect().top + window.scrollY : 0;
   const openRules = () => { show('rules'); history.replaceState(null, '', '#rules'); window.scrollTo(0, tabsHome); };
-  document.querySelectorAll('.tg-tab').forEach((b2) => b2.addEventListener('click', () => {
+  document.querySelectorAll('.tg-tabs .tg-tab').forEach((b2) => b2.addEventListener('click', () => {
     if (window.scrollY > tabsHome) window.scrollTo(0, tabsHome);
     b2.scrollIntoView({block: 'nearest', inline: 'center'});
     show(b2.getAttribute('aria-controls')); history.replaceState(null, '', '#' + b2.getAttribute('aria-controls')); }));
