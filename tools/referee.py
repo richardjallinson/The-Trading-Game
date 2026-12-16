@@ -43,8 +43,8 @@ SIDE_GAMES = {
     "leveraged": {"allowed": LEVERAGED, "start": "2026-12-15", "end": "2026-12-24", "hold": "CNDU",
                   "hold_label": "Hold CNDU (2x TSX 60)",
                   "note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only"},
-    "oil": {"allowed": OIL, "start": "2026-12-17", "end": "2026-12-24", "hold": "HOU",
-            "hold_label": "Hold HOU (2x oil)", "note": "Oil game: HOU and HOD only"},
+    # "oil" (HOU/HOD only) was built Dec 16 and taken out the same evening at the person's ask; it may come back
+    # after Dec 24 as {"allowed": OIL, "start": ..., "end": ..., "hold": "HOU", "hold_label": "Hold HOU (2x oil)", ...}.
 }
 UA = {"User-Agent": "Mozilla/5.0"}
 INDEX = "S&P/TSX Composite"
@@ -842,6 +842,8 @@ def new_leveraged_game():
 
 def main():
     side = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--game=")), "regular")
+    if side != "regular" and side not in SIDE_GAMES:
+        print(f"There is no {side} game."); return 0
     if side != "regular":
         use_game(side)
         early = now_et().date().isoformat() < SIDE_GAMES[side]["start"] and now_et().hour < close_hour(now_et().date())
