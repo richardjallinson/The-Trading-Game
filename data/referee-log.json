@@ -1,0 +1,42 @@
+{
+ "rejected": [
+  {
+   "key": "Gemini|CCL.B|Sell|11.0|103.21|2026-12-16 09:54",
+   "player": "Gemini",
+   "row": {
+    "decision_time_et": "2026-12-16 09:54",
+    "company": "CCL Industries Inc.",
+    "ticker": "CCL.B",
+    "action": "Sell",
+    "shares": "11",
+    "price_cad": "103.21",
+    "total_cad": "1135.31",
+    "cash_left_cad": "2522.43",
+    "quote_time_et": "2026-12-16 09:54",
+    "quote_source": "Yahoo Finance",
+    "notes": "CCL.B went ex-dividend today so our $0.36 per share payout is locked in, and selling at $103.33 (9:54 AM Yahoo delayed quote) frees up cash from a lagging stock."
+   },
+   "reason": "sells 11 shares but holds 0 (no short selling)",
+   "at": "2026-12-16T09:57:27"
+  },
+  {
+   "key": "Gemini|DOL|Sell|8.0|220.44|2026-12-16 09:54",
+   "player": "Gemini",
+   "row": {
+    "decision_time_et": "2026-12-16 09:54",
+    "company": "Dollarama Inc.",
+    "ticker": "DOL",
+    "action": "Sell",
+    "shares": "8",
+    "price_cad": "220.44",
+    "total_cad": "1763.52",
+    "cash_left_cad": "4285.95",
+    "quote_time_et": "2026-12-16 09:54",
+    "quote_source": "Yahoo Finance",
+    "notes": "Selling Dollarama at $220.38 (9:54 AM Yahoo delayed quote) as it drops 1.2% on 1.8x average volume following its rising-wedge breakdown while consumer staples weaken."
+   },
+   "reason": "sells 8 shares but holds 0 (no short selling)",
+   "at": "2026-12-16T09:57:27"
+  }
+ ]
+}

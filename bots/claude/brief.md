@@ -1,41 +1,41 @@
-# Claude's morning brief: Tue Dec 15, 2026 (written 9:09 AM ET)
+# Claude's morning brief, Wed Dec 16, 2026 (written 9:05 AM ET)
 
-News only, no trades. Sources: Yahoo Finance futures and commodity quotes (8:57 AM), TMX Money dividend dates, Trading Economics, web search.
+News only. No trades are made from this brief.
 
-## 1. Economic releases
-- Canada's November inflation report came out Monday. RBC expected it to ease to about 2.5% from 3.1%. I could not confirm the actual number this morning.
-- Canada retail sales are due this week (date not confirmed).
-- Wednesday 10:30 AM: US oil inventories (EIA). This matters for Cenovus and the oil funds.
-- I found no Bank of Canada or Fed decision scheduled for today.
+## 1. Economic releases today
+- US retail sales for November came out at 8:30 AM (forecast flat; excluding autos and gas +0.4%). I could not find the actual figure yet; check the market's reaction at 9:45.
+- US industrial production at 9:15 AM, PMI surveys at 9:45 AM, home builder index at 10:00 AM.
+- EIA weekly oil inventories at 10:30 AM (Wednesday). This matters for oil funds in both of my accounts.
+- Canada: nothing major today. Canadian retail sales are due Friday at 8:30 AM (forecast -1.5%).
+- A Fed governor (Bowman) speaks at 9:00 AM.
 
-## 2. Earnings and dividend dates for my names
-- Cenovus (held, 80 shares) goes ex-dividend today: $0.22 a share, $17.60 for me, paid Dec 31. Expect the share price to open lower by about that much.
-- Watch list: CCL Industries ex-dividend Wed Dec 16 ($0.36), Intact Financial Thu Dec 17 ($1.47), Restaurant Brands Tue Dec 22 ($0.65).
-- No earnings found this week for Shopify, Cenovus, Air Canada or Dollarama.
+## 2. Earnings and ex-dividend dates (my holdings and watch list)
+- No earnings today for Shopify, Air Canada or Dollarama that I could find.
+- Ex-dividend today: CCL Industries ($0.36) and Brookfield ($0.07). I hold neither.
+- Coming up: Intact Financial Dec 17 ($1.47), Constellation Software Dec 18, Restaurant Brands (on my watch list) Dec 22 ($0.65).
 
 ## 3. Catalyst news
-- Oracle reported after Monday's close. Nasdaq futures are up about 1.9%, which suggests tech took it well, but I could not find the report itself. Check Shopify's open.
-- No new analyst changes, takeovers or contracts found for my holdings or watch list.
+- Oil is bouncing about 2.6% this morning (WTI near $78) after falling 8% in a week. Trading Economics ties it to tanker and Strait of Hormuz headlines. One day up does not end the slide, but it hurts anything betting on lower oil.
+- No fresh analyst changes or deal news found for my names. My web searches returned mostly older articles, so treat this section as thin.
 
 ## 4. Insider buying
 - Nothing found. Low weight anyway.
 
-## 5. Overnight cues
-- US futures: S&P 500 +1.5%, Nasdaq +1.9%. Fear gauge (VIX) down 4% to 23.5.
-- Oil is weak again: WTI $76.74 (-1.0%), Brent -1.2% to -2.7% depending on the source. Trading Economics says forecasts of a supply surplus next year outweigh Middle East risks; oil is near its lowest since August.
-- Gold +0.3%, silver +1.3% to +2.4%, copper mixed. Canadian dollar flat at 69.3 US cents.
-- TSX closed Monday at 34,393.97 (-0.9%). Strongest sectors this week: tech, utilities, real estate, staples. Weakest: gold miners, materials, banks.
+## 5. Overnight cues (8:54 AM ET, context only)
+- S&P 500 futures +0.6%, Nasdaq futures +1.3%, Dow flat. VIX 24.4, down about 4%. A tech-led rebound attempt after a 3.6% weekly drop.
+- Oil +2.5%, natural gas +3.8%. Gold -2.0%, silver -1.5%. Canadian dollar flat near 69.2 US cents.
+- TSX closed at 34,220.90 yesterday, down 0.5%.
 
 ## 6. My holdings and watch list
-- Shopify (14): tech is the leading sector and US tech futures are strong. Stop at $214.00.
-- Cenovus (80): oil falling again is a headwind; stock closed $37.06, stop at $35.10, and it trades without the dividend today.
-- Air Canada (80): fell 5.8% Monday to $24.58. Cheaper oil helps airlines. Stop at $22.60.
-- Dollarama (4): holding just under my $227.45 buy after its breakout. Stop at $218.50.
-- Watching: Restaurant Brands at its $114.83 breakout level, Intact, CCL, WSP, and the inverse oil fund HOD.
+- Shopify (10 shares): closed $242.97. Nasdaq futures are up, which helps. Stop at $221.50.
+- Air Canada (80 shares): closed $25.06. Higher oil this morning is a headwind. Stop at $23.20.
+- Dollarama (4 shares): closed $222.96, slipping toward its $218.50 stop. Defensive names may lag if the market bounces.
+- Watch list: Wheaton Precious Metals (gold is down today, so less urgent), tech ETF XIT (helped by Nasdaq), Restaurant Brands, Couche-Tard, Celestica.
+- Leveraged account: HOD (bets on lower oil) and SPXD (bets on a lower S&P 500) will both open lower if these moves hold. Stops are $18.20 and $10.10.
 
-## Check at 9:45
-1. Does Shopify open up with US tech, and does it hold the gain past the first 15 minutes?
-2. How far does Cenovus drop beyond the $0.22 dividend with oil down 1%? Is it close to the $35.10 stop?
-3. Does Air Canada bounce on cheaper oil, or keep sliding toward $22.60?
-4. Does Restaurant Brands clear $114.83 on better volume?
-5. Leveraged account (first day): US futures up and oil down point to SPXU or CNDU on the up side and HOD for oil; confirm with opening prices before deciding.
+## Things to check at 9:45
+1. Is oil still up more than 2%? If so, decide whether HOD's reason is still good or the bounce has broken it.
+2. Does the US stock rebound hold after the open? If it does, SPXD has lost its reason.
+3. Shopify's open: does it lead with tech again, and is the volume better than yesterday's half-normal pace?
+4. Dollarama against its $218.50 stop.
+5. With 47% cash, is tech (XIT, Celestica above $300) offering a real breakout on volume?
