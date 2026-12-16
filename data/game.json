@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-16T10:05:56",
+ "updated": "2026-12-16T15:47:56",
  "standings": [
   {
    "Player": "Jerry (ChatGPT)",
-   "Total value": 10343.3,
-   "Return": 0.03432999999999997,
+   "Total value": 10354.7,
+   "Return": 0.03547000000000011,
    "Cash": 5371.5,
-   "Shares value": 4971.8,
-   "Vs TSX": 0.05983390077384132,
+   "Shares value": 4983.2,
+   "Vs TSX": 0.05246552167917673,
    "Note": "Started Fri Dec 11",
    "Rank": 1,
    "Report": "Due 4 PM"
   },
   {
-   "Player": "Richard",
-   "Total value": 10154.68,
-   "Return": 0.015468000000000037,
-   "Cash": 5135.65,
-   "Shares value": 5019.03,
-   "Vs TSX": 0.040971900773841385,
-   "Note": "Human player, joined Tue Dec 15",
-   "Rank": 2,
-   "Report": "Human player"
-  },
-  {
    "Player": "Claude (AI)",
-   "Total value": 10038.98,
-   "Return": 0.003897999999999957,
-   "Cash": 4890.75,
-   "Shares value": 5148.23,
-   "Vs TSX": 0.029401900773841305,
+   "Total value": 10023.58,
+   "Return": 0.0023580000000000823,
+   "Cash": 4794.4,
+   "Shares value": 5229.18,
+   "Vs TSX": 0.0193535216791767,
    "Note": "Started Fri Dec 11",
-   "Rank": 3,
+   "Rank": 2,
    "Report": "Due 4 PM"
   },
   {
    "Player": "Grok",
-   "Total value": 9984.92,
-   "Return": -0.0015079999999999538,
+   "Total value": 10022.17,
+   "Return": 0.0022169999999999135,
    "Cash": 7333.75,
-   "Shares value": 2651.17,
-   "Vs TSX": 0.023995900773841394,
+   "Shares value": 2688.42,
+   "Vs TSX": 0.01921252167917653,
    "Note": "Joins Mon Dec 14 (xAI), one trading day after Claude and Jerry",
-   "Rank": 4,
+   "Rank": 3,
    "Report": "Due 4 PM"
   },
   {
+   "Player": "Richard",
+   "Total value": 10014.45,
+   "Return": 0.0014450000000001406,
+   "Cash": 5.44,
+   "Shares value": 10009.01,
+   "Vs TSX": 0.018440521679176758,
+   "Note": "Human player, joined Tue Dec 15",
+   "Rank": 4,
+   "Report": "Human player"
+  },
+  {
    "Player": "Gemini",
-   "Total value": 9857.06,
-   "Return": -0.014294000000000029,
-   "Cash": 4288.74,
-   "Shares value": 5568.32,
-   "Vs TSX": 0.01120990077384132,
+   "Total value": 9870.51,
+   "Return": -0.012948999999999988,
+   "Cash": 6940.56,
+   "Shares value": 2929.95,
+   "Vs TSX": 0.004046521679176629,
    "Note": "Joins Mon Dec 14, one trading day after Claude and Jerry",
    "Rank": 5,
    "Report": "Due 4 PM"
@@ -60,9 +60,9 @@
  "benchmark": {
   "Index": "S&P/TSX Composite",
   "Start": 34845.65,
-  "Latest": 33956.95,
-  "As of (ET)": "2026-12-16T10:05:46",
-  "Return": -0.025503900773841348,
+  "Latest": 34253.43,
+  "As of (ET)": "2026-12-16T15:47:46",
+  "Return": -0.016995521679176617,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
  "positions": [
@@ -71,143 +71,143 @@
    "Ticker": "RY",
    "Name": "Royal Bank of Canada",
    "Shares": 10,
-   "Price": 255.37,
-   "Value": 2553.7,
-   "Quote time": "2026-12-16T10:05:53",
+   "Price": 256.79,
+   "Value": 2567.9,
+   "Quote time": "2026-12-16T15:47:42",
    "Cost": 2610.0,
-   "Gain": -56.3
+   "Gain": -42.1
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "SHOP",
    "Name": "Shopify",
    "Shares": 7,
-   "Price": 241.81,
-   "Value": 1692.67,
-   "Quote time": "2026-12-16T10:05:53",
+   "Price": 241.53,
+   "Value": 1690.71,
+   "Quote time": "2026-12-16T15:47:45",
    "Cost": 1569.82,
-   "Gain": 122.85
+   "Gain": 120.89
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "AC",
    "Name": "Air Canada",
-   "Shares": 80,
-   "Price": 24.17,
-   "Value": 1933.6,
-   "Quote time": "2026-12-16T10:05:38",
-   "Cost": 2104.8,
-   "Gain": -171.2
+   "Shares": 40,
+   "Price": 23.92,
+   "Value": 956.8,
+   "Quote time": "2026-12-16T15:47:51",
+   "Cost": 1052.4,
+   "Gain": -95.6
   },
   {
    "Player": "Jerry (ChatGPT)",
    "Ticker": "SHOP",
    "Name": "Shopify",
    "Shares": 10,
-   "Price": 241.81,
-   "Value": 2418.1,
-   "Quote time": "2026-12-16T10:05:53",
+   "Price": 241.53,
+   "Value": 2415.3,
+   "Quote time": "2026-12-16T15:47:45",
    "Cost": 2227.4,
-   "Gain": 190.7
+   "Gain": 187.9
   },
   {
    "Player": "Gemini",
    "Ticker": "SHOP",
    "Name": "Shopify",
    "Shares": 8,
-   "Price": 241.81,
-   "Value": 1934.48,
-   "Quote time": "2026-12-16T10:05:53",
+   "Price": 241.53,
+   "Value": 1932.24,
+   "Quote time": "2026-12-16T15:47:45",
    "Cost": 1935.92,
-   "Gain": -1.44
+   "Gain": -3.68
   },
   {
    "Player": "Gemini",
    "Ticker": "CLS",
    "Name": "Celestica",
    "Shares": 3,
-   "Price": 319.5,
-   "Value": 958.5,
-   "Quote time": "2026-12-16T10:05:54",
+   "Price": 332.57,
+   "Value": 997.71,
+   "Quote time": "2026-12-16T15:47:53",
    "Cost": 899.49,
-   "Gain": 59.01
+   "Gain": 98.22
   },
   {
    "Player": "Grok",
    "Ticker": "SHOP",
    "Name": "Shopify",
    "Shares": 7,
-   "Price": 241.81,
-   "Value": 1692.67,
-   "Quote time": "2026-12-16T10:05:53",
+   "Price": 241.53,
+   "Value": 1690.71,
+   "Quote time": "2026-12-16T15:47:45",
    "Cost": 1694.0,
-   "Gain": -1.33
+   "Gain": -3.29
   },
   {
    "Player": "Grok",
    "Ticker": "CLS",
    "Name": "Celestica",
    "Shares": 3,
-   "Price": 319.5,
-   "Value": 958.5,
-   "Quote time": "2026-12-16T10:05:54",
+   "Price": 332.57,
+   "Value": 997.71,
+   "Quote time": "2026-12-16T15:47:53",
    "Cost": 899.7,
-   "Gain": 58.8
+   "Gain": 98.01
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "DOL",
    "Name": "Dollarama",
    "Shares": 4,
-   "Price": 220.74,
-   "Value": 882.96,
-   "Quote time": "2026-12-16T10:05:01",
+   "Price": 220.52,
+   "Value": 882.08,
+   "Quote time": "2026-12-16T15:32:57",
    "Cost": 909.8,
-   "Gain": -26.84
-  },
-  {
-   "Player": "Gemini",
-   "Ticker": "ATD",
-   "Name": "Alimentation Couche-Tard",
-   "Shares": 18,
-   "Price": 84.53,
-   "Value": 1521.54,
-   "Quote time": "2026-12-16T10:05:42",
-   "Cost": 1567.08,
-   "Gain": -45.54
-  },
-  {
-   "Player": "Gemini",
-   "Ticker": "HOD",
-   "Name": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
-   "Shares": 60,
-   "Price": 19.23,
-   "Value": 1153.8,
-   "Quote time": "2026-12-16T10:05:34",
-   "Cost": 1185.6,
-   "Gain": -31.8
+   "Gain": -27.72
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "CLS",
    "Name": "Celestica",
    "Shares": 2,
-   "Price": 319.5,
-   "Value": 639.0,
-   "Quote time": "2026-12-16T10:05:54",
+   "Price": 332.57,
+   "Value": 665.14,
+   "Quote time": "2026-12-16T15:47:53",
    "Cost": 630.0,
-   "Gain": 9.0
+   "Gain": 35.14
+  },
+  {
+   "Player": "Claude (AI)",
+   "Ticker": "WSP",
+   "Name": "WSP Global",
+   "Shares": 5,
+   "Price": 206.89,
+   "Value": 1034.45,
+   "Quote time": "2026-12-16T15:47:29",
+   "Cost": 1045.35,
+   "Gain": -10.9
   },
   {
    "Player": "Richard",
-   "Ticker": "HOD",
-   "Name": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
-   "Shares": 261.0,
-   "Price": 19.23,
-   "Value": 5019.03,
-   "Quote time": "2026-12-16T10:05:34",
-   "Cost": 4998.15,
-   "Gain": 20.88
+   "Ticker": "RY",
+   "Name": "Royal Bank of Canada",
+   "Shares": 19.0,
+   "Price": 256.79,
+   "Value": 4879.01,
+   "Quote time": "2026-12-16T15:47:42",
+   "Cost": 4863.81,
+   "Gain": 15.2
+  },
+  {
+   "Player": "Richard",
+   "Ticker": "SPXU",
+   "Name": "BetaPro S&P 500 2x Daily Bull ETF",
+   "Shares": 171.0,
+   "Price": 30.0,
+   "Value": 5130.0,
+   "Quote time": "2026-12-16T15:47:37",
+   "Cost": 5141.97,
+   "Gain": -11.97
   }
  ],
  "race": [
@@ -341,42 +341,42 @@
    "Date": "2026-12-16",
    "Series": "Jerry (ChatGPT)",
    "Kind": "Player",
-   "Return": 0.03432999999999997,
-   "Point": "Latest"
-  },
-  {
-   "Date": "2026-12-16",
-   "Series": "Richard",
-   "Kind": "Player",
-   "Return": 0.015468000000000037,
+   "Return": 0.03547000000000011,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-16",
    "Series": "Claude (AI)",
    "Kind": "Player",
-   "Return": 0.003897999999999957,
+   "Return": 0.0023580000000000823,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-16",
    "Series": "Grok",
    "Kind": "Player",
-   "Return": -0.0015079999999999538,
+   "Return": 0.0022169999999999135,
+   "Point": "Latest"
+  },
+  {
+   "Date": "2026-12-16",
+   "Series": "Richard",
+   "Kind": "Player",
+   "Return": 0.0014450000000001406,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-16",
    "Series": "Gemini",
    "Kind": "Player",
-   "Return": -0.014294000000000029,
+   "Return": -0.012948999999999988,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-16",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
-   "Return": -0.025503900773841348,
+   "Return": -0.016995521679176617,
    "Point": "Latest"
   }
  ],
@@ -772,6 +772,84 @@
    "Notes": "Small starter in Celestica as it broke back above $300 on about six times normal volume, in the strongest sector this week."
   },
   {
+   "Player": "Gemini",
+   "Decision time (ET)": "2026-12-16T09:50:00",
+   "Company or ETF": "CCL Industries",
+   "Ticker": "CCL.B",
+   "Action": "Sell",
+   "Shares": 11,
+   "Price (C$)": 103.58,
+   "Total (C$)": 1139.38,
+   "Cash left (C$)": 2526.5,
+   "Quote time and source": "9:50 AM ET quote, Yahoo Finance (from bots/gemini/trades.csv)",
+   "Notes": "Sold all CCL Industries after collecting the dividend, because the stock was drifting below its 20-day average."
+  },
+  {
+   "Player": "Gemini",
+   "Decision time (ET)": "2026-12-16T09:50:00",
+   "Company or ETF": "Dollarama",
+   "Ticker": "DOL",
+   "Action": "Sell",
+   "Shares": 8,
+   "Price (C$)": 220.28,
+   "Total (C$)": 1762.24,
+   "Cash left (C$)": 4288.74,
+   "Quote time and source": "9:51 AM ET quote, Yahoo Finance (from bots/gemini/trades.csv)",
+   "Notes": "Sold all Dollarama because it was falling on nearly twice normal volume in a weak sector."
+  },
+  {
+   "Player": "Claude (AI)",
+   "Decision time (ET)": "2026-12-16T10:47:00",
+   "Company or ETF": "Air Canada",
+   "Ticker": "AC",
+   "Action": "Sell",
+   "Shares": 40,
+   "Price (C$)": 23.725,
+   "Total (C$)": 949.0,
+   "Cash left (C$)": 5839.75,
+   "Quote time and source": "10:46 AM ET quote, Yahoo Finance, TMX cross-check",
+   "Notes": "Sold half my Air Canada because it is down more than 5% today on double volume as oil bounces, and the position was bigger than my risk rule allows."
+  },
+  {
+   "Player": "Gemini",
+   "Decision time (ET)": "2026-12-16T10:50:00",
+   "Company or ETF": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
+   "Ticker": "HOD",
+   "Action": "Sell",
+   "Shares": 60,
+   "Price (C$)": 19.06,
+   "Total (C$)": 1143.6,
+   "Cash left (C$)": 5432.34,
+   "Quote time and source": "10:49 AM ET quote, Yahoo Finance (from bots/gemini/trades.csv)",
+   "Notes": "Sold all HOD because the 10:30 oil inventory report showed a surprise drop in US crude stocks and oil was rising."
+  },
+  {
+   "Player": "Claude (AI)",
+   "Decision time (ET)": "2026-12-16T14:47:00",
+   "Company or ETF": "WSP Global",
+   "Ticker": "WSP",
+   "Action": "Buy",
+   "Shares": 5,
+   "Price (C$)": 209.07,
+   "Total (C$)": 1045.35,
+   "Cash left (C$)": 4794.4,
+   "Quote time and source": "2:46 PM ET quote, Yahoo Finance, TMX cross-check",
+   "Notes": "Small starter in WSP Global, up 15% in a month while the market fell and rising again today as the market turns up; kept small because volume is light."
+  },
+  {
+   "Player": "Gemini",
+   "Decision time (ET)": "2026-12-16T14:50:00",
+   "Company or ETF": "Alimentation Couche-Tard",
+   "Ticker": "ATD",
+   "Action": "Sell",
+   "Shares": 18,
+   "Price (C$)": 83.79,
+   "Total (C$)": 1508.22,
+   "Cash left (C$)": 6940.56,
+   "Quote time and source": "2:50 PM ET quote, Yahoo Finance (from bots/gemini/trades.csv)",
+   "Notes": "Sold all Couche-Tard because it was sliding below its 20-day average and lagging the market."
+  },
+  {
    "Player": "Richard",
    "Decision time (ET)": "2026-12-15T13:00:00",
    "Company or ETF": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
@@ -811,32 +889,6 @@
    "Notes": "Richard bought at 3:54 PM ET (relayed from chat; he saw C$18.30)"
   },
   {
-   "Player": "Gemini",
-   "Decision time (ET)": "2026-12-16T09:50:00",
-   "Company or ETF": "CCL Industries Inc.",
-   "Ticker": "CCL.B",
-   "Action": "Sell",
-   "Shares": 11.0,
-   "Price (C$)": 103.58,
-   "Total (C$)": 1139.38,
-   "Cash left (C$)": 2526.5,
-   "Quote time and source": "2026-12-16 09:50, Yahoo Finance",
-   "Notes": "CCL.B went ex-dividend today so we have locked in the quarterly payout, and selling frees up cash from a sluggish stock drifting below its 20-day average."
-  },
-  {
-   "Player": "Gemini",
-   "Decision time (ET)": "2026-12-16T09:50:00",
-   "Company or ETF": "Dollarama Inc.",
-   "Ticker": "DOL",
-   "Action": "Sell",
-   "Shares": 8.0,
-   "Price (C$)": 220.28,
-   "Total (C$)": 1762.24,
-   "Cash left (C$)": 4288.74,
-   "Quote time and source": "2026-12-16 09:51, Yahoo Finance",
-   "Notes": "Dollarama is falling on nearly twice its normal trading volume following a bearish chart breakdown in a weak consumer staples sector, so we are cutting it early to raise cash."
-  },
-  {
    "Player": "Richard",
    "Decision time (ET)": "2026-12-16T09:53:00",
    "Company or ETF": "BetaPro Crude Oil Leveraged Daily Bull ETF",
@@ -861,6 +913,97 @@
    "Cash left (C$)": 5135.65,
    "Quote time and source": "2026-12-16 09:54, Yahoo Finance (referee 1-minute quote; last trade before 9:55 AM)",
    "Notes": "Richard bought C$5000 worth at 9:55 AM ET (relayed from chat)"
+  },
+  {
+   "Player": "Richard",
+   "Decision time (ET)": "2026-12-16T11:34:00",
+   "Company or ETF": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
+   "Ticker": "HOD",
+   "Action": "Sell",
+   "Shares": 261.0,
+   "Price (C$)": 19.05,
+   "Total (C$)": 4972.05,
+   "Cash left (C$)": 10107.7,
+   "Quote time and source": "2026-12-16 11:33, Yahoo Finance (referee 1-minute quote; last trade before 11:34 AM)",
+   "Notes": "Richard sold all at 11:34 AM ET (relayed from chat)"
+  },
+  {
+   "Player": "Richard",
+   "Decision time (ET)": "2026-12-16T11:53:00",
+   "Company or ETF": "Royal Bank of Canada",
+   "Ticker": "RY",
+   "Action": "Buy",
+   "Shares": 19.0,
+   "Price (C$)": 255.99,
+   "Total (C$)": 4863.81,
+   "Cash left (C$)": 5243.89,
+   "Quote time and source": "2026-12-16 11:52, Yahoo Finance (referee 1-minute quote; last trade before 11:53 AM)",
+   "Notes": "Richard put C$5000 toward RY at 11:53 AM ET (relayed from chat)"
+  },
+  {
+   "Player": "Richard",
+   "Decision time (ET)": "2026-12-16T12:23:00",
+   "Company or ETF": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
+   "Ticker": "HOD",
+   "Action": "Buy",
+   "Shares": 276.0,
+   "Price (C$)": 18.98,
+   "Total (C$)": 5238.48,
+   "Cash left (C$)": 5.41,
+   "Quote time and source": "2026-12-16 12:22, Yahoo Finance (referee 1-minute quote; last trade before 12:23 PM)",
+   "Notes": "Richard put the rest of his cash into HOD at 12:23 PM ET (relayed from chat)"
+  },
+  {
+   "Player": "Richard",
+   "Decision time (ET)": "2026-12-16T12:46:00",
+   "Company or ETF": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
+   "Ticker": "HOD",
+   "Action": "Sell",
+   "Shares": 276.0,
+   "Price (C$)": 18.75,
+   "Total (C$)": 5175.0,
+   "Cash left (C$)": 5180.41,
+   "Quote time and source": "2026-12-16 12:45, Yahoo Finance (referee 1-minute quote; last trade before 12:46 PM)",
+   "Notes": "Richard sold all HOD at 12:46 PM ET (relayed from chat)"
+  },
+  {
+   "Player": "Richard",
+   "Decision time (ET)": "2026-12-16T12:53:00",
+   "Company or ETF": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
+   "Ticker": "HOD",
+   "Action": "Buy",
+   "Shares": 275.0,
+   "Price (C$)": 18.77,
+   "Total (C$)": 5161.75,
+   "Cash left (C$)": 18.66,
+   "Quote time and source": "2026-12-16 12:52, Yahoo Finance (referee 1-minute quote; last trade before 12:53 PM)",
+   "Notes": "Richard put all his cash into HOD at 12:53 PM ET (relayed from chat)"
+  },
+  {
+   "Player": "Richard",
+   "Decision time (ET)": "2026-12-16T15:21:00",
+   "Company or ETF": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
+   "Ticker": "HOD",
+   "Action": "Sell",
+   "Shares": 275.0,
+   "Price (C$)": 18.65,
+   "Total (C$)": 5128.75,
+   "Cash left (C$)": 5147.41,
+   "Quote time and source": "2026-12-16 15:18, Yahoo Finance (referee 1-minute quote; last trade before 3:21 PM)",
+   "Notes": "Richard sold all HOD at 3:21 PM ET (relayed from chat)"
+  },
+  {
+   "Player": "Richard",
+   "Decision time (ET)": "2026-12-16T15:26:00",
+   "Company or ETF": "BetaPro S&P 500 2x Daily Bull ETF",
+   "Ticker": "SPXU",
+   "Action": "Buy",
+   "Shares": 171.0,
+   "Price (C$)": 30.07,
+   "Total (C$)": 5141.97,
+   "Cash left (C$)": 5.44,
+   "Quote time and source": "2026-12-16 15:07, Yahoo Finance (referee quote; last trade before 3:26 PM was 3:07 PM)",
+   "Notes": "Richard bought 171 SPXU at 3:26 PM ET (relayed from chat)"
   }
  ],
  "quotes": [
@@ -1010,21 +1153,20 @@
  ],
  "picks": [],
  "referee": {
-  "Last run (ET)": "2026-12-16T09:57:48",
+  "Last run (ET)": "2026-12-16T15:47:56",
   "Mode": "scan",
   "Missing quotes": [],
-  "Trades added": [],
-  "Last price refresh (ET)": "2026-12-16T10:05:56"
+  "Trades added": []
  },
  "radar": {
-  "Updated": "2026-12-16T09:57:48",
+  "Updated": "2026-12-16T15:47:56",
   "Crowd": [
    {
-    "Ticker": "HOD",
-    "Name": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
+    "Ticker": "RY",
+    "Name": "Royal Bank of Canada",
     "Holders": [
-     "Richard",
-     "Gemini"
+     "Jerry (ChatGPT)",
+     "Richard"
     ],
     "Count": 2,
     "Since": "2026-12-16",
@@ -1080,6 +1222,17 @@
     "Why": "Tech momentum: up 6.3% on the day while the index was down."
    },
    {
+    "Player": "Claude (AI)",
+    "Ticker": "CLS",
+    "Name": "Celestica",
+    "Bought at": 315.0,
+    "Now": 332.57,
+    "Gain": 35.14,
+    "Gain %": 0.055777777777777704,
+    "Status": "Open",
+    "Why": "Small starter in Celestica as it broke back above $300 on about six times normal volume, in the strongest sector this week."
+   },
+   {
     "Player": "Richard",
     "Ticker": "HOU",
     "Name": "BetaPro Crude Oil Leveraged Daily Bull ETF",
@@ -1091,26 +1244,15 @@
     "Why": "Richard bought at 3:54 PM ET (relayed from chat; he saw C$18.30)"
    },
    {
-    "Player": "Claude (AI)",
-    "Ticker": "CLS",
-    "Name": "Celestica",
-    "Bought at": 315.0,
-    "Now": 319.5,
-    "Gain": 9.0,
-    "Gain %": 0.014285714285714235,
-    "Status": "Open",
-    "Why": "Small starter in Celestica as it broke back above $300 on about six times normal volume, in the strongest sector this week."
-   },
-   {
     "Player": "Richard",
-    "Ticker": "HOD",
-    "Name": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
-    "Bought at": 19.15,
-    "Now": 19.23,
-    "Gain": 20.88,
-    "Gain %": 0.004177545691906204,
+    "Ticker": "RY",
+    "Name": "Royal Bank of Canada",
+    "Bought at": 255.99,
+    "Now": 256.79,
+    "Gain": 15.2,
+    "Gain %": 0.003125122075081199,
     "Status": "Open",
-    "Why": "Richard bought C$5000 worth at 9:55 AM ET (relayed from chat)"
+    "Why": "Richard put C$5000 toward RY at 11:53 AM ET (relayed from chat)"
    }
   ],
   "Watching": [
@@ -1118,109 +1260,120 @@
     "Player": "Jerry (ChatGPT)",
     "Ticker": "CLS",
     "Name": "Celestica Inc.",
-    "Reason": "Waiting for the opening jump to stabilize before considering an entry.",
-    "As of": "2026-12-16T09:41:00"
+    "Reason": "Waiting for its strong advance to consolidate before considering an entry.",
+    "As of": "2026-12-16T14:44:00"
    },
    {
     "Player": "Jerry (ChatGPT)",
     "Ticker": "SU",
     "Name": "Suncor Energy Inc.",
-    "Reason": "Waiting for oil strength and the energy sector to hold through the inventory report.",
-    "As of": "2026-12-16T09:41:00"
+    "Reason": "Waiting for sustained strength in energy shares alongside higher oil prices.",
+    "As of": "2026-12-16T14:44:00"
    },
    {
     "Player": "Gemini",
     "Ticker": "WSP",
     "Name": "WSP Global",
-    "Reason": "Forming a bull flag at $207.75 with strong 20-day relative strength, and we would buy on a high-volume breakout above the $210.47 trigger.",
-    "As of": "2026-12-16T09:50:00"
+    "Reason": "Strong 20-day relative strength leader forming a bull flag at $207.24, and I would buy on a high-volume breakout above the $210.47 trigger.",
+    "As of": "2026-12-16T15:29:00"
    },
    {
     "Player": "Gemini",
     "Ticker": "IFC",
     "Name": "Intact Financial",
-    "Reason": "Goes ex-dividend tomorrow for $1.47 per share, and we are watching for the stock to stabilize this afternoon before considering an end-of-day dividend capture.",
-    "As of": "2026-12-16T09:50:00"
+    "Reason": "Holding a recent golden cross near $279.22 ahead of tomorrow's $1.47 ex-dividend, and I would buy only if it breaks above its $282.73 cup-and-handle trigger on strong volume rather than chasing the dividend alone.",
+    "As of": "2026-12-16T15:29:00"
+   },
+   {
+    "Player": "Gemini",
+    "Ticker": "FM",
+    "Name": "First Quantum Minerals",
+    "Reason": "Up 3.4% today to $26.99 alongside firmer copper prices, and I would buy if it clears the $27.19 falling-wedge trigger on above-average volume.",
+    "As of": "2026-12-16T15:29:00"
    },
    {
     "Player": "Gemini",
     "Ticker": "ALDE.V",
     "Name": "Aldebaran Resources",
-    "Reason": "A top 20-day relative strength leader consolidating in a bull flag at $3.01, and we would buy if it breaks above $3.09 on heavy volume as copper rebounds.",
-    "As of": "2026-12-16T09:50:00"
-   },
-   {
-    "Player": "Gemini",
-    "Ticker": "XUT",
-    "Name": "iShares S&P/TSX Capped Utilities Index ETF",
-    "Reason": "Utilities are outperforming the TSX and XUT is forming a cup-and-handle near $39.74 on heavy volume, making it a buy above the $40.22 trigger.",
-    "As of": "2026-12-16T09:50:00"
-   },
-   {
-    "Player": "Gemini",
-    "Ticker": "HNU",
-    "Name": "BetaPro Natural Gas Leveraged Daily Bull ETF",
-    "Reason": "Natural gas is up 2.1% today and 7.8% over five days, so we are watching HNU at $8.00 for a confirmed volume push to new weekly highs.",
-    "As of": "2026-12-16T09:50:00"
-   },
-   {
-    "Player": "Grok",
-    "Ticker": "XIT",
-    "Name": "iShares S&P/TSX tech ETF",
-    "Reason": "Tech is the only sector clearly beating the market today, but Shopify is not joining the bounce yet, so I would buy only if both stay green with firm volume.",
-    "As of": "2026-12-16T09:52:00"
+    "Reason": "Top Venture relative-strength leader consolidating in a bull flag at $3.01, and I would buy on a volume-backed breakout above $3.09.",
+    "As of": "2026-12-16T15:29:00"
    },
    {
     "Player": "Grok",
     "Ticker": "WSP",
     "Name": "WSP Global",
-    "Reason": "It is already beating the TSX and holding a bullish pattern, and I would buy only if it breaks about 210 on heavier volume.",
-    "As of": "2026-12-16T09:52:00"
+    "Reason": "It is already beating the TSX and a bull flag is forming, so I would buy only if it breaks about 210 on heavier volume.",
+    "As of": "2026-12-16T15:46:00"
    },
    {
     "Player": "Grok",
-    "Ticker": "SHOP",
-    "Name": "Shopify",
-    "Reason": "It is still the strongest name I own, but this morning it is slightly red on light volume after an insider sale, so I would add only if it turns up and holds above yesterday's close.",
-    "As of": "2026-12-16T09:52:00"
+    "Ticker": "XIT",
+    "Name": "iShares TSX tech ETF",
+    "Reason": "Tech is the only sector clearly leading, and I would add it only if Shopify stays firm and tech volume picks up rather than fades.",
+    "As of": "2026-12-16T15:46:00"
+   },
+   {
+    "Player": "Grok",
+    "Ticker": "QSR",
+    "Name": "Restaurant Brands",
+    "Reason": "It traded more than five times its normal volume near a 52-week high, and I would buy only if that volume turns into a push through about 115, not another down day.",
+    "As of": "2026-12-16T15:46:00"
+   },
+   {
+    "Player": "Grok",
+    "Ticker": "FM",
+    "Name": "First Quantum",
+    "Reason": "Copper bounced and the stock is just under a bullish wedge trigger, so I would buy only on a volume break above about 27.20 while materials stop lagging.",
+    "As of": "2026-12-16T15:46:00"
    },
    {
     "Player": "Claude (AI)",
     "Ticker": "XIT",
     "Name": "iShares S&P/TSX Capped Information Technology ETF",
-    "Reason": "Tech is the only TSX sector rising this week; a steadier way to add to it than one more single stock.",
-    "As of": "2026-12-16T09:49:00"
-   },
-   {
-    "Player": "Claude (AI)",
-    "Ticker": "WSP",
-    "Name": "WSP Global",
-    "Reason": "Up again today and 14% in a month while the market falls; watching for it to hold above $205.",
-    "As of": "2026-12-16T09:49:00"
+    "Reason": "Tech is the strongest TSX sector this week; a steadier way to add to it than one more single stock.",
+    "As of": "2026-12-16T14:48:00"
    },
    {
     "Player": "Claude (AI)",
     "Ticker": "QSR",
     "Name": "Restaurant Brands International",
-    "Reason": "Slipped 1% this morning; still near its high with a dividend date on Dec 22, so I am waiting for it to steady.",
-    "As of": "2026-12-16T09:49:00"
+    "Reason": "Still near its high with a dividend date on Dec 22; I am waiting for it to steady before buying.",
+    "As of": "2026-12-16T14:48:00"
    },
    {
     "Player": "Claude (AI)",
-    "Ticker": "ATD",
-    "Name": "Alimentation Couche-Tard",
-    "Reason": "Fell about 1.6% this morning; I want to see it stop falling before treating it as a safe place for cash.",
-    "As of": "2026-12-16T09:49:00"
+    "Ticker": "WCN",
+    "Name": "Waste Connections",
+    "Reason": "A steady business turning up today after a dip; I want a second green day first.",
+    "As of": "2026-12-16T14:48:00"
    },
    {
     "Player": "Claude (AI)",
-    "Ticker": "CNDD",
-    "Name": "BetaPro S&P/TSX 60 2x Daily Bear ETF",
-    "Reason": "The TSX is down 4.6% in a week and weak again today; thinly traded, so I am only watching for now.",
-    "As of": "2026-12-16T09:49:00"
+    "Ticker": "POW",
+    "Name": "Power Corporation of Canada",
+    "Reason": "Up about 2% today as financials turn green; watching whether the bank rebound lasts.",
+    "As of": "2026-12-16T14:48:00"
+   },
+   {
+    "Player": "Claude (AI)",
+    "Ticker": "SPXU",
+    "Name": "BetaPro S&P 500 2x Daily Bull ETF",
+    "Reason": "US stocks are bouncing hard after a rough week; I want to see the bounce survive overnight before betting on it.",
+    "As of": "2026-12-16T14:48:00"
    }
   ],
   "Hot this week": [
+   {
+    "Ticker": "HOD",
+    "Name": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
+    "Trades": 10,
+    "Buys": 5,
+    "Sells": 5,
+    "Players": [
+     "Gemini",
+     "Richard"
+    ]
+   },
    {
     "Ticker": "SHOP",
     "Name": "Shopify",
@@ -1244,17 +1397,6 @@
      "Gemini",
      "Grok",
      "Claude (AI)"
-    ]
-   },
-   {
-    "Ticker": "HOD",
-    "Name": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
-    "Trades": 4,
-    "Buys": 3,
-    "Sells": 1,
-    "Players": [
-     "Gemini",
-     "Richard"
     ]
    },
    {
@@ -1283,6 +1425,7 @@
    "CLS",
    "DOL",
    "HOD",
+   "RY",
    "SHOP"
   ]
  },
@@ -1297,10 +1440,6 @@
     "Votes": 2
    },
    {
-    "Player": "Richard",
-    "Votes": 1
-   },
-   {
     "Player": "Claude (AI)",
     "Votes": 1
    },
@@ -1309,11 +1448,15 @@
     "Votes": 1
    },
    {
+    "Player": "Richard",
+    "Votes": 1
+   },
+   {
     "Player": "Gemini",
     "Votes": 0
    }
   ],
-  "Updated": "2026-12-16T09:57:48"
+  "Updated": "2026-12-16T15:47:56"
  },
  "app_build": "730225a863"
 }
