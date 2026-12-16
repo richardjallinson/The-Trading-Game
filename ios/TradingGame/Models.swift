@@ -213,8 +213,10 @@ struct VoteTally: Hashable {
 /// The same feed every bot reads, so the game stays fair.
 struct OilNews {
     struct Headline: Identifiable { let id: Int; let time, title, source, url, note: String }
-    struct Event: Identifiable { let id: Int; let time, event, actual, expected, previous, note: String }
+    struct Event: Identifiable { let id: Int; let time, event, actual, expected, previous, note, status: String }
+    struct Price: Identifiable { let id: Int; let name: String; let price: Double?; let change: Double?; let asOf: String }
     var updated = ""
+    var prices: [Price] = []
     var briefTime = ""
     var brief = ""
     var calendar: [Event] = []
@@ -228,9 +230,22 @@ struct OilNews {
         } else {
             brief = J.text(root["brief"])
         }
+        prices = J.dicts(root["prices"]).enumerated().map { i, d in
+            Price(id: i, name: J.text(d["Name"]), price: (d["Price"] as? NSNumber)?.doubleValue,
+                  change: (d["Change %"] as? NSNumber)?.doubleValue, asOf: J.text(d["As of (ET)"]))
+        }.filter { !$0.name.isEmpty }
+        /// Inventory numbers are millions of barrels (negative = draw).
+        func barrels(_ v: Any?) -> String {
+            if let n = v as? NSNumber {
+                let x = n.doubleValue
+                return String(format: "%.1fM bbl", x) + (x < 0 ? " (draw)" : x > 0 ? " (build)" : "")
+            }
+            return J.text(v)
+        }
         calendar = J.dicts(root["calendar"]).enumerated().map { i, d in
-            Event(id: i, time: J.text(d["Time"]), event: J.text(d["Event"]), actual: J.text(d["Actual"]),
-                  expected: J.text(d["Expected"]), previous: J.text(d["Previous"]), note: J.text(d["Note"]))
+            Event(id: i, time: J.text(d["Time"]), event: J.text(d["Event"]), actual: barrels(d["Actual"]),
+                  expected: barrels(d["Expected"]), previous: barrels(d["Previous"]), note: J.text(d["Note"]),
+                  status: J.text(d["Status"]))
         }
         headlines = J.dicts(root["headlines"]).enumerated().map { i, d in
             Headline(id: i, time: J.text(d["Time"]), title: J.text(d["Title"]), source: J.text(d["Source"]),
