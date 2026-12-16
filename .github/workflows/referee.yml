@@ -69,6 +69,9 @@ jobs:
           fi
           git config user.name "Bots vs. Bay Street referee"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # 0) Shared Oil News feed (data/oil-news.json): every player and the app see the same file. Spec: OIL-NEWS-SPEC.md.
+          python3 -I tools/oilnews.py /tmp/oil-news.json || echo "Oil news failed"
+          if [ -f /tmp/oil-news.json ]; then cp /tmp/oil-news.json data/oil-news.json; fi
           # 1) Bots that play through their API take their turn (skipped if their key isn't set).
           BOTMODE=scan; [ "$MODE" = close ] && BOTMODE=report; [ "$MODE" = brief ] && BOTMODE=brief
           if [ -z "$DRY" ] && [ "$MODE" != prices ]; then
@@ -81,13 +84,13 @@ jobs:
             rm -f /tmp/orders-fired
             git fetch -q origin main && git reset -q --hard origin/main
             rm -rf bots && cp -r /tmp/bots-new bots
+            if [ -f /tmp/oil-news.json ]; then cp /tmp/oil-news.json data/oil-news.json; fi
             git show HEAD:data/game.json > /tmp/old.json
             git show HEAD:data/leveraged/game.json > /tmp/old-lev.json 2>/dev/null || echo '{}' > /tmp/old-lev.json
-            git show HEAD:data/oil/game.json > /tmp/old-oil.json 2>/dev/null || echo '{}' > /tmp/old-oil.json
             if [ "$MODE" = brief ]; then
               # Morning brief: the bots' own news notes only; no trades, prices or scores.
-              if [ -z "$(git status --porcelain bots)" ]; then echo "No briefs."; exit 0; fi
-              git add bots && git commit -q -m "Morning briefs $(TZ=America/Toronto date '+%b %-d')"
+              if [ -z "$(git status --porcelain bots data/oil-news.json)" ]; then echo "No briefs."; exit 0; fi
+              git add bots data/oil-news.json && git commit -q -m "Morning briefs $(TZ=America/Toronto date '+%b %-d')"
               if git push -q origin HEAD:main; then exit 0; fi
               sleep $((i * 10)); continue
             fi
@@ -96,8 +99,6 @@ jobs:
             python3 -I tools/build.py --json data/game.json
             # The leveraged game (second account per player, data/leveraged/game.json).
             python3 -I tools/referee.py "$MODE" --game=leveraged || echo "Leveraged referee failed"
-            # The oil game (third account per player, HOU/HOD only, data/oil/game.json; starts Thu Dec 17).
-            python3 -I tools/referee.py "$MODE" --game=oil || echo "Oil referee failed"
             if [ -z "$(git status --porcelain data index.html bots)" ]; then echo "No changes."; exit 0; fi
             git add data index.html bots
             git commit -q -m "Referee: scores at $(TZ=America/Toronto date '+%-I:%M %p ET %b %-d')"
@@ -122,7 +123,6 @@ jobs:
           pip install --quiet cryptography
           python3 tools/push_alerts.py /tmp/old.json data/game.json
           ALERT_PREFIX="[Leveraged] " python3 tools/push_alerts.py /tmp/old-lev.json data/leveraged/game.json || true
-          if [ -f data/oil/game.json ]; then ALERT_PREFIX="[Oil] " python3 tools/push_alerts.py /tmp/old-oil.json data/oil/game.json || true; fi
 
       - name: Rebuild the website
         if: steps.save.outputs.pushed == 'yes'
