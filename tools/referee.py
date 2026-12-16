@@ -37,6 +37,15 @@ TOOLS = os.path.join(REPO, "data", "bot-tools.json")
 GAME_NAME = "regular"
 ALLOWED = None          # None = the regular game's rules; a set = only these tickers (leveraged game)
 LEVERAGED = {"HOU", "HOD", "CNDU", "CNDD", "SPXU", "SPXD"}   # oil, S&P/TSX 60, S&P 500 2x bull/bear (BetaPro)
+OIL = {"HOU", "HOD"}                                          # the oil game: crude oil 2x bull/bear only
+# Side games (each player has a separate C$10,000 account in each). Spec: /mnt/project-files/automation/
+SIDE_GAMES = {
+    "leveraged": {"allowed": LEVERAGED, "start": "2026-12-15", "end": "2026-12-24", "hold": "CNDU",
+                  "hold_label": "Hold CNDU (2x TSX 60)",
+                  "note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only"},
+    "oil": {"allowed": OIL, "start": "2026-12-17", "end": "2026-12-24", "hold": "HOU",
+            "hold_label": "Hold HOU (2x oil)", "note": "Oil game: HOU and HOD only"},
+}
 UA = {"User-Agent": "Mozilla/5.0"}
 INDEX = "S&P/TSX Composite"
 START_CASH = 10000.0
@@ -292,7 +301,7 @@ def ingest(game, log, today, accepted=None):
             if accepted is None and when > trade_deadline(when.date()):
                 reject(f"decided at {when:%-I:%M %p} ET, after the {trade_deadline(when.date()):%-I:%M %p} ET last-trade time"); continue
             if ALLOWED is not None and ticker not in ALLOWED:
-                reject(f"{ticker} isn't allowed in the leveraged game (only {', '.join(sorted(ALLOWED))})"); continue
+                reject(f"{ticker} isn't allowed in the {GAME_NAME} game (only {', '.join(sorted(ALLOWED))})"); continue
             q = quote(ticker)
             if not q:
                 reject("not a TSX or TSX Venture symbol the referee can quote (CSE and other exchanges aren't allowed)"); continue
@@ -445,6 +454,7 @@ def _cues():
 
 
 HOLD_FUND = "CNDU"   # leveraged game's second benchmark: C$10,000 put in the S&P/TSX 60 2x bull fund at the start
+HOLD_LABEL = "Hold CNDU (2x TSX 60)"   # use_game() sets both per game (oil: Hold HOU)
 
 
 def hold_benchmark(game, mode, today):
@@ -465,7 +475,7 @@ def hold_benchmark(game, mode, today):
             start = round([c for d, c in closes if d < start_date][-1], 4)
         except Exception:
             return
-        b2 = game["benchmark2"] = {"Index": f"Hold {HOLD_FUND} (2x TSX 60)", "Ticker": HOLD_FUND, "Start": start,
+        b2 = game["benchmark2"] = {"Index": HOLD_LABEL, "Ticker": HOLD_FUND, "Start": start,
                                    "Start value (C$)": START_CASH}
     q = quote(HOLD_FUND)
     if not q:
@@ -485,7 +495,7 @@ def write_quotes(now):
     (the six leveraged funds, everything any player holds in either game, every watch list), so a player who
     can't reach Yahoo (Jerry) logs trades at the same prices the API bots fill at. Venture: buy/sell = last +/-1%."""
     tickers = set(LEVERAGED)
-    for g in ("game.json", os.path.join("leveraged", "game.json")):
+    for g in ("game.json", os.path.join("leveraged", "game.json"), os.path.join("oil", "game.json")):
         try:
             tickers |= {p["Ticker"] for p in json.load(open(os.path.join(REPO, "data", g), encoding="utf-8"))["positions"]}
         except (OSError, ValueError, KeyError):
@@ -777,44 +787,71 @@ def update_votes(game, now):
         print("Votes skipped:", e)
 
 
-def use_leveraged():
-    """Switch every path to the leveraged game (spec: /mnt/project-files/automation/LEVERAGED-SPEC.md)."""
-    global GAME, LOG, TOOLS, FILLS, BOT_FILES, WATCH_FILES, ALLOWED, GAME_NAME
-    GAME_NAME = "leveraged"
-    GAME = os.path.join(REPO, "data", "leveraged", "game.json")
-    LOG = os.path.join(REPO, "data", "leveraged", "referee-log.json")
-    TOOLS = os.path.join(REPO, "data", "leveraged", "bot-tools.json")
-    FILLS = os.path.join("data", "leveraged", "order-fills.csv")
-    BOT_FILES = {pl: (f"{os.path.dirname(t)}/leveraged/trades.csv", f"{os.path.dirname(d)}/leveraged/daily.csv")
+def use_game(name):
+    """Switch every path to a side game: data/<name>/ and each player's <folder>/<name>/ files
+    (specs: /mnt/project-files/automation/LEVERAGED-SPEC.md, OIL-SPEC.md)."""
+    global GAME, LOG, TOOLS, FILLS, BOT_FILES, WATCH_FILES, ALLOWED, GAME_NAME, HOLD_FUND, HOLD_LABEL
+    cfg = SIDE_GAMES[name]
+    GAME_NAME = name
+    GAME = os.path.join(REPO, "data", name, "game.json")
+    LOG = os.path.join(REPO, "data", name, "referee-log.json")
+    TOOLS = os.path.join(REPO, "data", name, "bot-tools.json")
+    FILLS = os.path.join("data", name, "order-fills.csv")
+    BOT_FILES = {pl: (f"{os.path.dirname(t)}/{name}/trades.csv", f"{os.path.dirname(d)}/{name}/daily.csv")
                  for pl, (t, d) in BOT_FILES.items()}
     WATCH_FILES = {}
-    ALLOWED = set(LEVERAGED)
+    ALLOWED = set(cfg["allowed"])
+    HOLD_FUND, HOLD_LABEL = cfg["hold"], cfg["hold_label"]
 
 
-def new_leveraged_game():
-    """A fresh data/leveraged/game.json: four C$10,000 accounts, benchmark from the TSX's last close."""
+def use_leveraged():
+    use_game("leveraged")
+
+
+def close_before(ticker, date_iso):
+    """Yahoo daily close of a ticker on the last trading day before date_iso, with that day's date."""
+    sym = ticker if ticker.startswith("^") else ticker + ".TO"
+    url = "https://query1.finance.yahoo.com/v8/finance/chart/" + sym + "?interval=1d&range=1mo"
+    r = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20))["chart"]["result"][0]
+    closes = [(datetime.fromtimestamp(t, ET).date().isoformat(), c) for t, c in
+              zip(r["timestamp"], r["indicators"]["quote"][0]["close"]) if c]
+    return [(d, round(c, 2)) for d, c in closes if d < date_iso][-1]
+
+
+def new_side_game(name):
+    """A fresh data/<name>/game.json: a C$10,000 account per player, TSX benchmark from the close before the start."""
+    cfg = SIDE_GAMES[name]
     reg = json.load(open(os.path.join(REPO, "data", "game.json"), encoding="utf-8"))
-    q = quote("^GSPTSE")
-    start = q["price"]
-    note = "Leveraged game: oil, TSX 60 and S&P 500 2x funds only"
-    return {"game": "leveraged", "round": {"Number": 1, "Start": "2026-12-15", "End": "2026-12-24"},
-            "allowed": sorted(LEVERAGED), "updated": iso(now_et()),
+    if name == "leveraged":
+        q = quote("^GSPTSE"); start, sdate, asof = q["price"], q["time"].date().isoformat(), iso(q["time"])
+    else:
+        sdate, start = close_before("^GSPTSE", cfg["start"]); asof = sdate + "T16:00:00"
+    return {"game": name, "round": {"Number": 1, "Start": cfg["start"], "End": cfg["end"]},
+            "allowed": sorted(cfg["allowed"]), "updated": iso(now_et()),
             "standings": [{"Player": s["Player"], "Total value": START_CASH, "Return": 0.0, "Cash": START_CASH,
-                           "Shares value": 0.0, "Vs TSX": 0.0, "Note": note, "Rank": i + 1,
+                           "Shares value": 0.0, "Vs TSX": 0.0, "Note": cfg["note"], "Rank": i + 1,
                            **({"Color": s["Color"]} if "Color" in s else {})} for i, s in enumerate(reg["standings"])],
-            "benchmark": {"Index": INDEX, "Start": start, "Start date": q["time"].date().isoformat(), "Latest": start,
-                          "As of (ET)": iso(q["time"]), "Return": 0.0, "Source": f"{q['source']} (^GSPTSE)"},
+            "benchmark": {"Index": INDEX, "Start": start, "Start date": sdate, "Latest": start,
+                          "As of (ET)": asof, "Return": 0.0, "Source": "Yahoo Finance (^GSPTSE)"},
             "positions": [], "race": [], "trades": [], "quotes": [], "lessons": [], "picks": []}
 
 
+def new_leveraged_game():
+    return new_side_game("leveraged")
+
+
 def main():
-    if any(a == "--game=leveraged" for a in sys.argv):
-        use_leveraged()
-        if not os.path.exists(GAME):
+    side = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--game=")), "regular")
+    if side != "regular":
+        use_game(side)
+        early = now_et().date().isoformat() < SIDE_GAMES[side]["start"] and now_et().hour < close_hour(now_et().date())
+        if not os.path.exists(GAME) and not early:     # before the start, create it only after today's close
             os.makedirs(os.path.dirname(GAME), exist_ok=True)
             with open(GAME, "w", encoding="utf-8") as f:
-                json.dump(new_leveraged_game(), f, indent=1, ensure_ascii=False); f.write("\n")
-            print("Started data/leveraged/game.json")
+                json.dump(new_side_game(side), f, indent=1, ensure_ascii=False); f.write("\n")
+            print(f"Started data/{side}/game.json")
+        if now_et().date().isoformat() < SIDE_GAMES[side]["start"] and "--force" not in sys.argv:
+            print(f"The {side} game starts {SIDE_GAMES[side]['start']}; nothing to score yet."); return 0
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     dry = "--dry" in sys.argv
     force = "--force" in sys.argv
@@ -849,7 +886,7 @@ def main():
             with open("/tmp/orders-fired", "a") as f:    # tells the workflow to send the usual trade alerts
                 f.write("\n".join(added) + "\n")
         missing = reprice(game, "scan", today)
-        if GAME_NAME == "leveraged":
+        if GAME_NAME != "regular":
             hold_benchmark(game, "scan", today)
         if game.get("radar"):     # refresh only Best calls' prices; crowd/alert state waits for the hourly run
             tmp = json.loads(json.dumps(game))
@@ -881,7 +918,7 @@ def main():
         added += ingest(game, log, today)
     merge_reports(game)
     missing = reprice(game, mode, today)
-    if GAME_NAME == "leveraged":
+    if GAME_NAME != "regular":
         hold_benchmark(game, mode, today)
     report_status(game, mode, today)
     build_radar(game, json.loads(before).get("radar"), now)
