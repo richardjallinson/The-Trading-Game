@@ -246,7 +246,11 @@ struct GameData {
             round = RoundInfo.forDay(day)
         }
         if let b = root["benchmark"] as? JSONDict { benchmark = Benchmark(b) }
-        if let b = root["benchmark2"] as? JSONDict { benchmark2 = Benchmark(b) }
+        if let b = root["benchmark2"] as? JSONDict {
+            let bm = Benchmark(b)
+            benchmark2 = bm
+            if !bm.ticker.isEmpty { PlayerStyle.holdTicker = bm.ticker }
+        }
         positions = J.dicts(root["positions"]).map(Position.init)
         race = J.dicts(root["race"]).compactMap(RacePoint.init)
         trades = J.dicts(root["trades"]).enumerated().map { Trade($0.element, index: $0.offset) }

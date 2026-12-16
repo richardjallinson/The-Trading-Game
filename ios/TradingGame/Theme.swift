@@ -230,6 +230,8 @@ enum PlayerStyle {
     static let benchmark = Color(hex: 0xB3B9C2)
     /// The leveraged game's second benchmark, "Hold CNDU (2x TSX 60)": steel blue.
     static let holdBenchmark = Color(hex: 0x8FB8DE)
+    /// The fund the shown game's second benchmark holds (CNDU in Leveraged, HOU in Oil); set from the data.
+    static var holdTicker = "CNDU"
 
     /// Short legend name for a benchmark line: "TSX", or "Hold CNDU" for the second one.
     static func benchLabel(_ name: String) -> String {
