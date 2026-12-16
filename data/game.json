@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-16T12:48:00",
+ "updated": "2026-12-16T12:50:42",
  "standings": [
   {
    "Player": "Jerry (ChatGPT)",
-   "Total value": 10346.0,
-   "Return": 0.034599999999999964,
+   "Total value": 10338.8,
+   "Return": 0.03387999999999991,
    "Cash": 5371.5,
-   "Shares value": 4974.5,
-   "Vs TSX": 0.052745736985821856,
+   "Shares value": 4967.3,
+   "Vs TSX": 0.05222260517453403,
    "Note": "Started Fri Dec 11",
    "Rank": 1,
    "Report": "Due 4 PM"
   },
   {
    "Player": "Richard",
-   "Total value": 10059.04,
-   "Return": 0.005904000000000131,
+   "Total value": 10055.81,
+   "Return": 0.005581000000000058,
    "Cash": 5180.41,
-   "Shares value": 4878.63,
-   "Vs TSX": 0.024049736985822023,
+   "Shares value": 4875.4,
+   "Vs TSX": 0.02392360517453418,
    "Note": "Human player, joined Tue Dec 15",
    "Rank": 2,
    "Report": "Human player"
   },
   {
    "Player": "Claude (AI)",
-   "Total value": 9991.23,
-   "Return": -0.0008770000000000167,
+   "Total value": 9992.1,
+   "Return": -0.0007899999999999574,
    "Cash": 5839.75,
-   "Shares value": 4151.48,
-   "Vs TSX": 0.017268736985821875,
+   "Shares value": 4152.35,
+   "Vs TSX": 0.017552605174534164,
    "Note": "Started Fri Dec 11",
    "Rank": 3,
    "Report": "Due 4 PM"
   },
   {
    "Player": "Grok",
-   "Total value": 9972.81,
-   "Return": -0.002719000000000027,
+   "Total value": 9970.16,
+   "Return": -0.0029839999999999867,
    "Cash": 7333.75,
-   "Shares value": 2639.06,
-   "Vs TSX": 0.015426736985821865,
+   "Shares value": 2636.41,
+   "Vs TSX": 0.015358605174534135,
    "Note": "Joins Mon Dec 14 (xAI), one trading day after Claude and Jerry",
    "Rank": 4,
    "Report": "Due 4 PM"
   },
   {
    "Player": "Gemini",
-   "Total value": 9831.1,
-   "Return": -0.01688999999999996,
+   "Total value": 9826.64,
+   "Return": -0.017336000000000018,
    "Cash": 5432.34,
-   "Shares value": 4398.76,
-   "Vs TSX": 0.0012557369858219314,
+   "Shares value": 4394.3,
+   "Vs TSX": 0.0010066051745341031,
    "Note": "Joins Mon Dec 14, one trading day after Claude and Jerry",
    "Rank": 5,
    "Report": "Due 4 PM"
@@ -60,10 +60,10 @@
  "benchmark": {
   "Index": "S&P/TSX Composite",
   "Start": 34845.65,
-  "Latest": 34213.35,
-  "As of (ET)": "2026-12-16T12:46:00",
-  "Return": -0.018145736985821892,
-  "Source": "Intraday quote, Yahoo Finance (^GSPTSE)"
+  "Latest": 34206.49,
+  "As of (ET)": "2026-12-16T12:50:31",
+  "Return": -0.01834260517453412,
+  "Source": "Yahoo Finance (^GSPTSE)"
  },
  "positions": [
   {
@@ -71,132 +71,132 @@
    "Ticker": "RY",
    "Name": "Royal Bank of Canada",
    "Shares": 10,
-   "Price": 256.77,
-   "Value": 2567.7,
-   "Quote time": "2026-12-16T12:47:11",
+   "Price": 256.6,
+   "Value": 2566.0,
+   "Quote time": "2026-12-16T12:50:35",
    "Cost": 2610.0,
-   "Gain": -42.3
+   "Gain": -44.0
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "SHOP",
    "Name": "Shopify",
    "Shares": 7,
-   "Price": 240.68,
-   "Value": 1684.76,
-   "Quote time": "2026-12-16T12:47:02",
+   "Price": 240.13,
+   "Value": 1680.91,
+   "Quote time": "2026-12-16T12:50:35",
    "Cost": 1569.82,
-   "Gain": 114.94
+   "Gain": 111.09
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "AC",
    "Name": "Air Canada",
    "Shares": 40,
-   "Price": 23.57,
-   "Value": 942.8,
-   "Quote time": "2026-12-16T12:47:04",
+   "Price": 23.68,
+   "Value": 947.2,
+   "Quote time": "2026-12-16T12:49:56",
    "Cost": 1052.4,
-   "Gain": -109.6
+   "Gain": -105.2
   },
   {
    "Player": "Jerry (ChatGPT)",
    "Ticker": "SHOP",
    "Name": "Shopify",
    "Shares": 10,
-   "Price": 240.68,
-   "Value": 2406.8,
-   "Quote time": "2026-12-16T12:47:02",
+   "Price": 240.13,
+   "Value": 2401.3,
+   "Quote time": "2026-12-16T12:50:35",
    "Cost": 2227.4,
-   "Gain": 179.4
+   "Gain": 173.9
   },
   {
    "Player": "Gemini",
    "Ticker": "SHOP",
    "Name": "Shopify",
    "Shares": 8,
-   "Price": 240.68,
-   "Value": 1925.44,
-   "Quote time": "2026-12-16T12:47:02",
+   "Price": 240.13,
+   "Value": 1921.04,
+   "Quote time": "2026-12-16T12:50:35",
    "Cost": 1935.92,
-   "Gain": -10.48
+   "Gain": -14.88
   },
   {
    "Player": "Gemini",
    "Ticker": "CLS",
    "Name": "Celestica",
    "Shares": 3,
-   "Price": 318.1,
-   "Value": 954.3,
-   "Quote time": "2026-12-16T12:46:44",
+   "Price": 318.5,
+   "Value": 955.5,
+   "Quote time": "2026-12-16T12:47:54",
    "Cost": 899.49,
-   "Gain": 54.81
+   "Gain": 56.01
   },
   {
    "Player": "Grok",
    "Ticker": "SHOP",
    "Name": "Shopify",
    "Shares": 7,
-   "Price": 240.68,
-   "Value": 1684.76,
-   "Quote time": "2026-12-16T12:47:02",
+   "Price": 240.13,
+   "Value": 1680.91,
+   "Quote time": "2026-12-16T12:50:35",
    "Cost": 1694.0,
-   "Gain": -9.24
+   "Gain": -13.09
   },
   {
    "Player": "Grok",
    "Ticker": "CLS",
    "Name": "Celestica",
    "Shares": 3,
-   "Price": 318.1,
-   "Value": 954.3,
-   "Quote time": "2026-12-16T12:46:44",
+   "Price": 318.5,
+   "Value": 955.5,
+   "Quote time": "2026-12-16T12:47:54",
    "Cost": 899.7,
-   "Gain": 54.6
+   "Gain": 55.8
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "DOL",
    "Name": "Dollarama",
    "Shares": 4,
-   "Price": 221.93,
-   "Value": 887.72,
-   "Quote time": "2026-12-16T12:46:31",
+   "Price": 221.81,
+   "Value": 887.24,
+   "Quote time": "2026-12-16T12:49:22",
    "Cost": 909.8,
-   "Gain": -22.08
+   "Gain": -22.56
   },
   {
    "Player": "Gemini",
    "Ticker": "ATD",
    "Name": "Alimentation Couche-Tard",
    "Shares": 18,
-   "Price": 84.39,
-   "Value": 1519.02,
-   "Quote time": "2026-12-16T12:46:32",
+   "Price": 84.32,
+   "Value": 1517.76,
+   "Quote time": "2026-12-16T12:50:37",
    "Cost": 1567.08,
-   "Gain": -48.06
+   "Gain": -49.32
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "CLS",
    "Name": "Celestica",
    "Shares": 2,
-   "Price": 318.1,
-   "Value": 636.2,
-   "Quote time": "2026-12-16T12:46:44",
+   "Price": 318.5,
+   "Value": 637.0,
+   "Quote time": "2026-12-16T12:47:54",
    "Cost": 630.0,
-   "Gain": 6.2
+   "Gain": 7.0
   },
   {
    "Player": "Richard",
    "Ticker": "RY",
    "Name": "Royal Bank of Canada",
    "Shares": 19.0,
-   "Price": 256.77,
-   "Value": 4878.63,
-   "Quote time": "2026-12-16T12:47:11",
+   "Price": 256.6,
+   "Value": 4875.4,
+   "Quote time": "2026-12-16T12:50:35",
    "Cost": 4863.81,
-   "Gain": 14.82
+   "Gain": 11.59
   }
  ],
  "race": [
@@ -330,35 +330,42 @@
    "Date": "2026-12-16",
    "Series": "Jerry (ChatGPT)",
    "Kind": "Player",
-   "Return": 0.03446,
+   "Return": 0.03387999999999991,
+   "Point": "Latest"
+  },
+  {
+   "Date": "2026-12-16",
+   "Series": "Richard",
+   "Kind": "Player",
+   "Return": 0.005581000000000058,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-16",
    "Series": "Claude (AI)",
    "Kind": "Player",
-   "Return": -0.000858,
+   "Return": -0.0007899999999999574,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-16",
    "Series": "Grok",
    "Kind": "Player",
-   "Return": -0.002867,
+   "Return": -0.0029839999999999867,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-16",
    "Series": "Gemini",
    "Kind": "Player",
-   "Return": -0.016961,
+   "Return": -0.017336000000000018,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-16",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
-   "Return": -0.018145736985821892,
+   "Return": -0.01834260517453412,
    "Point": "Latest"
   }
  ],
@@ -1070,15 +1077,13 @@
  ],
  "picks": [],
  "referee": {
-  "Last run (ET)": "2026-12-16T12:47:11",
+  "Last run (ET)": "2026-12-16T12:50:42",
   "Mode": "scan",
   "Missing quotes": [],
-  "Trades added": [
-   "Richard: Sell 276 HOD @ 18.75"
-  ]
+  "Trades added": []
  },
  "radar": {
-  "Updated": "2026-12-16T12:47:24",
+  "Updated": "2026-12-16T12:50:42",
   "Crowd": [
    {
     "Ticker": "RY",
@@ -1156,9 +1161,9 @@
     "Ticker": "CLS",
     "Name": "Celestica",
     "Bought at": 315.0,
-    "Now": 318.1,
-    "Gain": 6.2,
-    "Gain %": 0.009841269841269984,
+    "Now": 318.5,
+    "Gain": 7.0,
+    "Gain %": 0.011111111111111072,
     "Status": "Open",
     "Why": "Small starter in Celestica as it broke back above $300 on about six times normal volume, in the strongest sector this week."
    },
@@ -1167,9 +1172,9 @@
     "Ticker": "RY",
     "Name": "Royal Bank of Canada",
     "Bought at": 255.99,
-    "Now": 256.77,
-    "Gain": 14.82,
-    "Gain %": 0.003046994023203853,
+    "Now": 256.6,
+    "Gain": 11.59,
+    "Gain %": 0.002382905582249295,
     "Status": "Open",
     "Why": "Richard put C$5000 toward RY at 11:53 AM ET (relayed from chat)"
    }
@@ -1375,7 +1380,7 @@
     "Votes": 0
    }
   ],
-  "Updated": "2026-12-16T12:47:11"
+  "Updated": "2026-12-16T12:50:42"
  },
  "app_build": "730225a863"
 }
