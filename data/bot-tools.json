@@ -1,32 +1,23 @@
 {
- "Updated (ET)": "2026-12-16T09:53:38",
+ "Updated (ET)": "2026-12-16T09:57:27",
  "Sectors": [
   {
    "Sector": "Tech",
    "ETF": "XIT",
-   "Today %": 0.33,
-   "Week %": 1.41,
-   "Month %": 0.39,
-   "Vs TSX (week)": 6.28,
-   "Quote (ET)": "2026-12-16 09:53"
+   "Today %": 0.18,
+   "Week %": 1.26,
+   "Month %": 0.24,
+   "Vs TSX (week)": 6.21,
+   "Quote (ET)": "2026-12-16 09:54"
   },
   {
    "Sector": "Utilities",
    "ETF": "XUT",
-   "Today %": -0.67,
-   "Week %": -0.28,
-   "Month %": 5.95,
-   "Vs TSX (week)": 4.59,
-   "Quote (ET)": "2026-12-16 09:48"
-  },
-  {
-   "Sector": "Real estate",
-   "ETF": "XRE",
-   "Today %": -0.93,
-   "Week %": -1.12,
-   "Month %": 1.21,
-   "Vs TSX (week)": 3.75,
-   "Quote (ET)": "2026-12-16 09:53"
+   "Today %": -0.92,
+   "Week %": -0.53,
+   "Month %": 5.68,
+   "Vs TSX (week)": 4.42,
+   "Quote (ET)": "2026-12-16 09:56"
   },
   {
    "Sector": "Consumer staples",
@@ -34,8 +25,17 @@
    "Today %": -1.23,
    "Week %": -1.19,
    "Month %": -0.92,
-   "Vs TSX (week)": 3.68,
+   "Vs TSX (week)": 3.76,
    "Quote (ET)": "2026-12-16 09:49"
+  },
+  {
+   "Sector": "Real estate",
+   "ETF": "XRE",
+   "Today %": -1.06,
+   "Week %": -1.24,
+   "Month %": 1.08,
+   "Vs TSX (week)": 3.71,
+   "Quote (ET)": "2026-12-16 09:56"
   },
   {
    "Sector": "Industrials",
@@ -43,7 +43,7 @@
    "Today %": -0.71,
    "Week %": -3.35,
    "Month %": 1.43,
-   "Vs TSX (week)": 1.52,
+   "Vs TSX (week)": 1.6,
    "Quote (ET)": "2026-12-16 09:30"
   },
   {
@@ -52,7 +52,7 @@
    "Today %": -1.05,
    "Week %": -4.97,
    "Month %": -2.99,
-   "Vs TSX (week)": -0.1,
+   "Vs TSX (week)": -0.02,
    "Quote (ET)": "2026-12-16 09:31"
   },
   {
@@ -61,26 +61,26 @@
    "Today %": -0.61,
    "Week %": -5.37,
    "Month %": -6.25,
-   "Vs TSX (week)": -0.5,
+   "Vs TSX (week)": -0.42,
    "Quote (ET)": "2026-12-16 09:49"
   },
   {
    "Sector": "Banks",
    "ETF": "ZEB",
-   "Today %": -0.88,
-   "Week %": -5.98,
-   "Month %": -7.98,
-   "Vs TSX (week)": -1.11,
-   "Quote (ET)": "2026-12-16 09:53"
+   "Today %": -0.77,
+   "Week %": -5.88,
+   "Month %": -7.88,
+   "Vs TSX (week)": -0.93,
+   "Quote (ET)": "2026-12-16 09:57"
   },
   {
    "Sector": "Energy",
    "ETF": "XEG",
-   "Today %": -0.0,
-   "Week %": -8.42,
-   "Month %": -3.94,
-   "Vs TSX (week)": -3.55,
-   "Quote (ET)": "2026-12-16 09:52"
+   "Today %": 0.08,
+   "Week %": -8.35,
+   "Month %": -3.86,
+   "Vs TSX (week)": -3.4,
+   "Quote (ET)": "2026-12-16 09:57"
   },
   {
    "Sector": "Materials",
@@ -88,70 +88,70 @@
    "Today %": -1.82,
    "Week %": -9.35,
    "Month %": 0.52,
-   "Vs TSX (week)": -4.48,
+   "Vs TSX (week)": -4.4,
    "Quote (ET)": "2026-12-16 09:43"
   },
   {
    "Sector": "Gold miners",
    "ETF": "XGD",
-   "Today %": -2.17,
-   "Week %": -10.24,
-   "Month %": 0.58,
-   "Vs TSX (week)": -5.37,
-   "Quote (ET)": "2026-12-16 09:53"
+   "Today %": -2.41,
+   "Week %": -10.46,
+   "Month %": 0.33,
+   "Vs TSX (week)": -5.51,
+   "Quote (ET)": "2026-12-16 09:57"
   },
   {
    "Sector": "TSX index",
    "ETF": "^GSPTSE",
-   "Today %": -0.81,
-   "Week %": -4.87,
-   "Month %": -1.84,
+   "Today %": -0.9,
+   "Week %": -4.95,
+   "Month %": -1.92,
    "Vs TSX (week)": 0.0,
-   "Quote (ET)": "2026-12-16 09:53"
+   "Quote (ET)": "2026-12-16 09:57"
   }
  ],
  "Live cues": [
   {
    "Cue": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 6990.75,
-   "Day %": 0.45,
-   "Time (ET)": "2026-12-16 09:43"
+   "Price": 6980.75,
+   "Day %": 0.3,
+   "Time (ET)": "2026-12-16 09:47"
   },
   {
    "Cue": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 26345.25,
-   "Day %": 1.26,
-   "Time (ET)": "2026-12-16 09:43"
+   "Price": 26300.0,
+   "Day %": 1.09,
+   "Time (ET)": "2026-12-16 09:47"
   },
   {
    "Cue": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 48116.0,
-   "Day %": -0.06,
-   "Time (ET)": "2026-12-16 09:43"
+   "Price": 48018.0,
+   "Day %": -0.26,
+   "Time (ET)": "2026-12-16 09:47"
   },
   {
    "Cue": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 24.44,
-   "Day %": -3.78,
-   "Time (ET)": "2026-12-16 09:38"
+   "Price": 24.4,
+   "Day %": -3.94,
+   "Time (ET)": "2026-12-16 09:42"
   },
   {
    "Cue": "TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 33942.36,
-   "Day %": -0.81,
-   "Time (ET)": "2026-12-16 09:53"
+   "Price": 33914.06,
+   "Day %": -0.9,
+   "Time (ET)": "2026-12-16 09:57"
   },
   {
    "Cue": "WTI oil",
    "Symbol": "CL=F",
-   "Price": 78.12,
-   "Day %": 2.68,
-   "Time (ET)": "2026-12-16 09:43"
+   "Price": 78.03,
+   "Day %": 2.56,
+   "Time (ET)": "2026-12-16 09:47"
   }
  ],
  "Scorecards": {
@@ -177,12 +177,12 @@
     {
      "Ticker": "RY",
      "Kind": "Other",
-     "Gain %": -2.5
+     "Gain %": -2.41
     },
     {
      "Ticker": "SHOP",
      "Kind": "Momentum",
-     "Gain %": 8.31
+     "Gain %": 7.34
     }
    ],
    "Last closed": [
@@ -237,22 +237,22 @@
     {
      "Ticker": "SHOP",
      "Kind": "Dip/turnaround",
-     "Gain %": -0.31
+     "Gain %": -1.2
     },
     {
      "Ticker": "CLS",
      "Kind": "Dip/turnaround",
-     "Gain %": 4.32
+     "Gain %": 5.1
     },
     {
      "Ticker": "ATD",
      "Kind": "Momentum",
-     "Gain %": -2.91
+     "Gain %": -2.94
     },
     {
      "Ticker": "HOD",
      "Kind": "Commodity",
-     "Gain %": -3.09
+     "Gain %": -2.73
     }
    ],
    "Last closed": [
@@ -322,12 +322,12 @@
     {
      "Ticker": "SHOP",
      "Kind": "Other",
-     "Gain %": -0.31
+     "Gain %": -1.21
     },
     {
      "Ticker": "CLS",
      "Kind": "Dip/turnaround",
-     "Gain %": 4.29
+     "Gain %": 5.08
     }
    ],
    "Last closed": [
@@ -385,22 +385,22 @@
     {
      "Ticker": "SHOP",
      "Kind": "Momentum",
-     "Gain %": 7.57
+     "Gain %": 6.61
     },
     {
      "Ticker": "AC",
      "Kind": "Dip/turnaround",
-     "Gain %": -7.56
+     "Gain %": -7.72
     },
     {
      "Ticker": "DOL",
      "Kind": "Momentum",
-     "Gain %": -3.1
+     "Gain %": -3.03
     },
     {
      "Ticker": "CLS",
      "Kind": "Other",
-     "Gain %": -0.71
+     "Gain %": 0.04
     }
    ],
    "Last closed": [
@@ -453,27 +453,27 @@
   },
   "Richard": {
    "Player": "Richard",
-   "Closed trades": 1,
-   "Wins": 0,
+   "Closed trades": 2,
+   "Wins": 1,
    "Losses": 1,
-   "Win rate": 0.0,
-   "Average win %": null,
+   "Win rate": 0.5,
+   "Average win %": 5.13,
    "Average loss %": -0.3,
-   "Realized gain (C$)": -7.2,
+   "Realized gain (C$)": 133.8,
    "Dividends (C$)": 0.0,
    "By kind": [
     {
      "Kind": "Other",
-     "Closed": 1,
-     "Win rate": 0.0,
-     "Average %": -0.3
+     "Closed": 2,
+     "Win rate": 0.5,
+     "Average %": 2.42
     }
    ],
    "Open": [
     {
-     "Ticker": "HOU",
+     "Ticker": "HOD",
      "Kind": "Other",
-     "Gain %": 5.24
+     "Gain %": 0.37
     }
    ],
    "Last closed": [
@@ -485,6 +485,15 @@
      "Gain %": -0.3,
      "Sold (ET)": "2026-12-15T14:54:00",
      "How": "own sale"
+    },
+    {
+     "Ticker": "HOU",
+     "Kind": "Other",
+     "Shares": 150.0,
+     "Gain (C$)": 141.0,
+     "Gain %": 5.13,
+     "Sold (ET)": "2026-12-16T09:53:00",
+     "How": "own sale"
     }
    ]
   }
@@ -495,14 +504,14 @@
    "Ticker": "HOD",
    "Shares": 60,
    "Average cost": 19.76,
-   "Stop loss (C$)": 18.6,
-   "Take profit (C$)": 21.8,
-   "Set (ET)": "2026-12-16T09:50:49",
+   "Stop loss (C$)": 18.75,
+   "Take profit (C$)": 21.2,
+   "Set (ET)": "2026-12-16T09:54:07",
    "Order": {
-    "stop_loss": "18.60",
-    "take_profit": "21.80"
+    "stop_loss": "18.75",
+    "take_profit": "21.20"
    },
-   "Note": "Tighten stop just below $18.88 support ahead of the 10:30 AM ET EIA oil inventory report."
+   "Note": "Tighten stop under $18.88 chart support ahead of the 10:30 AM EIA oil report"
   },
   {
    "Player": "Gemini",
@@ -523,14 +532,14 @@
    "Ticker": "CLS",
    "Shares": 3,
    "Average cost": 299.83,
-   "Stop loss (C$)": 285.0,
+   "Stop loss (C$)": 282.0,
    "Take profit (C$)": null,
-   "Set (ET)": "2026-12-16T09:50:49",
+   "Set (ET)": "2026-12-16T09:54:07",
    "Order": {
-    "stop_loss": "285.00",
+    "stop_loss": "282.00",
     "take_profit": ""
    },
-   "Note": "Raise stop-loss after today's 6.4% high-volume breakout to protect gains."
+   "Note": "Raise stop behind today's 7.3% high-volume breakout to protect gains"
   },
   {
    "Player": "Gemini",
@@ -567,12 +576,12 @@
    "Average cost": 299.9,
    "Stop loss (C$)": 270.0,
    "Take profit (C$)": null,
-   "Set (ET)": "2026-12-16T09:52:19",
+   "Set (ET)": "2026-12-16T09:55:36",
    "Order": {
     "stop_loss": "270",
     "take_profit": ""
    },
-   "Note": "Raise the stop to about two normal daily swings under the price after the bounce, so a failed breakout does not give the gain all back."
+   "Note": "Raised the stop to about two normal daily swings under the price after the heavy-volume breakout."
   },
   {
    "Player": "Claude (AI)",
