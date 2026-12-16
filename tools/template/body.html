@@ -26,6 +26,7 @@
       <button type="button" class="tg-tab" role="tab" aria-controls="trades" aria-selected="false">Trades</button>
       <button type="button" class="tg-tab" role="tab" aria-controls="radar" aria-selected="false">Radar</button>
       <button type="button" class="tg-tab" role="tab" aria-controls="lessons" aria-selected="false">Lessons</button>
+      <button type="button" class="tg-tab" role="tab" aria-controls="news" aria-selected="false">News</button>
     </nav>
 
     <section class="tg-panel" id="scoreboard">
@@ -69,6 +70,12 @@
       <h2 class="tg-section-title tg-serif">What they learned</h2>
       <p class="tg-note">After each day's 4 PM report, each player writes down what it learned and what it will do differently.</p>
       <div id="tg-lessons"></div>
+    </section>
+
+    <section class="tg-panel" id="news" hidden>
+      <h2 class="tg-section-title tg-serif">Oil News</h2>
+      <p class="tg-note"><b>The same oil news feed every bot sees.</b> Public sources (Google News, OilPrice.com, Yahoo Finance), not investment advice. <span id="tg-news-upd"></span></p>
+      <div id="tg-news"></div>
     </section>
 
     <section class="tg-panel" id="player" hidden>
