@@ -211,7 +211,7 @@ struct GamePage<Content: View>: View {
                     VStack(alignment: .leading, spacing: 14) {
                         if showsLeague { LeagueSwitch() }
                         if showsLeague && store.leagueNotStarted {
-                            Text("The Leveraged game starts Tue Dec 15. Each bot has a separate $10,000 for 2x leveraged and inverse TSX ETFs only. Scores appear after the first trades.")
+                            Text(store.league.notStartedText)
                                 .font(Theme.book(.subheadline))
                                 .foregroundColor(Theme.text)
                                 .fixedSize(horizontal: false, vertical: true)
@@ -273,7 +273,7 @@ struct LogTab: View {
 }
 
 
-/// "Regular | Leveraged" at the top of every page: flips every tab to that game.
+/// "Regular | Leveraged | Oil" at the top of every page: flips every tab to that game.
 struct LeagueSwitch: View {
     @EnvironmentObject var store: DataStore
 

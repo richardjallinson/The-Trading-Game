@@ -3,9 +3,23 @@ import Foundation
 /// Which game the app shows: the regular $10,000 game, or the Leveraged one
 /// (2x leveraged/inverse TSX ETFs only). Chosen with the switch at the top of every page.
 enum League: String, CaseIterable {
-    case regular, leveraged
+    case regular, leveraged, oil
     static let key = "league"
-    var title: String { self == .leveraged ? "Leveraged" : "Regular" }
+    var title: String {
+        switch self {
+        case .regular: return "Regular"
+        case .leveraged: return "Leveraged"
+        case .oil: return "Oil"
+        }
+    }
+    /// Shown while this game's file isn't published yet.
+    var notStartedText: String {
+        switch self {
+        case .regular: return ""
+        case .leveraged: return "The Leveraged game starts Tue Dec 15. Each bot has a separate $10,000 for 2x leveraged and inverse TSX ETFs only. Scores appear after the first trades."
+        case .oil: return "The Oil game starts Thu Dec 17 at the 9:45 AM scan. Every player has a separate $10,000 that can only hold HOU, HOD or cash. Scores appear after the first trades."
+        }
+    }
     static var current: League {
         League(rawValue: UserDefaults.standard.string(forKey: key) ?? "") ?? .regular
     }
@@ -19,9 +33,15 @@ enum GameFeed {
     static let roundsURL = base + "data/rounds.json"
     /// The second game (Leveraged): same shape as game.json.
     static let leveragedPath = "data/leveraged/game.json"
+    /// The third game (Oil: HOU/HOD + cash): same shape as game.json.
+    static let oilPath = "data/oil/game.json"
 
     static func url(for league: League) -> String {
-        league == .leveraged ? base + leveragedPath : url
+        switch league {
+        case .regular: return url
+        case .leveraged: return base + leveragedPath
+        case .oil: return base + oilPath
+        }
     }
 
     enum Failure: Error {
@@ -39,7 +59,7 @@ enum GameFeed {
 
     private static func cacheURL(_ league: League = .regular) -> URL? {
         FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask).first?
-            .appendingPathComponent(league == .leveraged ? "game-leveraged.json" : "game.json")
+            .appendingPathComponent(league == .regular ? "game.json" : "game-\(league.rawValue).json")
     }
 
     /// The last copy that downloaded and read correctly, if any.

@@ -209,7 +209,8 @@ final class NotificationRouter: NSObject, ObservableObject, UNUserNotificationCe
             tab = t
         }
         // Leveraged alerts' titles start with "[Leveraged] "; every other alert is the regular game's.
-        let league: League = response.notification.request.content.title.hasPrefix("[Leveraged]") ? .leveraged : .regular
+        let title = response.notification.request.content.title
+        let league: League = title.hasPrefix("[Leveraged]") ? .leveraged : (title.hasPrefix("[Oil]") ? .oil : .regular)
         DispatchQueue.main.async {
             self.requestedLeague = league
             self.requestedTab = tab

@@ -9,7 +9,7 @@ enum Site {
     static let web = "https://richardjallinson.github.io/The-Trading-Game/"
     static let privacy = "https://richardjallinson.github.io/The-Trading-Game/privacy.html"
     /// The name of this build, shown in the Rules tab.
-    static let buildName = "v3B"
+    static let buildName = "v3C"
 }
 
 /// Downloads data/game.json, keeps the last good copy for offline use,
@@ -66,7 +66,7 @@ final class DataStore: ObservableObject {
                 _ = Alerts.news(in: g)
                 Alerts.reloadWidgets()
             }
-        case .failure(.http(404)) where wanted == .leveraged:
+        case .failure(.http(404)) where wanted != .regular:
             leagueNotStarted = true
             lastError = nil
         case .failure(.http(let code)):
