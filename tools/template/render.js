@@ -5,8 +5,14 @@
   // The switch at the top remembers the choice on this device; ?game=leveraged also works as a link.
   const saved = (() => { try { return localStorage.getItem('tg-game'); } catch (e) { return null; } })();
   const asked = new URLSearchParams(location.search).get('game');
-  const GAME = (asked || saved) === 'leveraged' ? 'leveraged' : 'regular';
-  const LEV = GAME === 'leveraged';
+  // The side games: each has its own data file, first trading day, allowed funds and labels.
+  const SIDE = {
+    leveraged: {file: 'data/leveraged/game.json', start: '2026-12-15', kicker: 'Leveraged game · ', sub: 'Oil, TSX 60 and S&P 500 2x funds only'},
+    oil: {file: 'data/oil/game.json', start: '2026-12-17', kicker: 'Oil game · ', sub: 'HOU and HOD oil funds only'},
+  };
+  const GAME = SIDE[asked || saved] ? (asked || saved) : 'regular';
+  const LEV = GAME !== 'regular';  // true in any side game (Leveraged or Oil)
+  const G = SIDE[GAME] || null;
   let regular = null, lev = null;
   try {
     const res = await fetch('data/game.json?t=' + Date.now(), {cache: 'no-store'});
@@ -25,18 +31,20 @@
   if (regular) D = regular;
   if (LEV) {
     try {
-      const res = await fetch('data/leveraged/game.json?t=' + Date.now(), {cache: 'no-store'});
+      const res = await fetch(G.file + '?t=' + Date.now(), {cache: 'no-store'});
       if (res.ok) { const fresh = await res.json(); if (fresh && Array.isArray(fresh.standings)) lev = fresh; }
     } catch (e) { /* not there yet */ }
     const base = D;
-    // Before the referee's first leveraged numbers arrive, everyone sits at $10,000 cash.
-    D = lev || {standings: (base.standings || []).map((r) => ({Player: r.Player, Rank: 1, 'Total value': 10000, Return: 0, 'Vs TSX': 0, Cash: 10000, 'Shares value': 0, Note: 'Leveraged game starts Tue Dec 15 at the 9:45 AM check'})),
-      benchmark: null, positions: [], race: [], trades: [], picks: [], radar: {}};
+    // Before the referee's first numbers for this game arrive, everyone sits at $10,000 cash.
+    const sm = G.start.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    const startTxt = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][new Date(Date.UTC(+sm[1], +sm[2] - 1, +sm[3])).getUTCDay()] + ' ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][+sm[2] - 1] + ' ' + (+sm[3]);
+    D = lev || {standings: (base.standings || []).map((r) => ({Player: r.Player, Rank: 1, 'Total value': 10000, Return: 0, 'Vs TSX': 0, Cash: 10000, 'Shares value': 0, Report: r.Report, Note: G.kicker.replace(' · ', '') + ' starts ' + startTxt + ' at the 9:45 AM check'})),
+      benchmark: null, positions: [], race: [], trades: [], picks: [], radar: {}, round: {Number: 1, Start: G.start, End: '2026-12-24'}};
     // Each game has its own trash talk and lessons (data/leveraged/game.json "quotes" and "lessons").
     D.quotes = Array.isArray(D.quotes) ? D.quotes : []; D.lessons = Array.isArray(D.lessons) ? D.lessons : [];
     D.votes = null;
   }
-  document.documentElement.classList.toggle('tg-lev', LEV);
+  document.documentElement.classList.toggle('tg-lev', LEV); document.documentElement.dataset.game = GAME;
   document.querySelectorAll('.tg-game button').forEach((bt) => {
     const on = bt.dataset.game === GAME; bt.classList.toggle('is-on', on); bt.setAttribute('aria-pressed', on ? 'true' : 'false');
     bt.addEventListener('click', () => {
@@ -89,7 +97,7 @@
 
   // Day counter
   const t = new Intl.DateTimeFormat('en-CA', {timeZone: 'America/Toronto', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date());
-  const rStart = (D.round && D.round.Start) || (LEV ? '2026-12-15' : days[0]);
+  const rStart = (D.round && D.round.Start) || (LEV ? G.start : days[0]);
   const rEnd = (D.round && D.round.End) || days[days.length - 1];
   const rDays = days.filter((d) => d >= rStart && d <= rEnd);
   // The race starts from the close of the trading day before the game's first day.
@@ -97,8 +105,8 @@
   const n = rDays.filter((d) => d <= t).length;
   $('tg-day').textContent = n === 0 ? 'Starts ' + when(rDays[0], true) : t > rDays[rDays.length - 1] ? 'Round finished' : rDays.includes(t) ? 'Trading day ' + n + ' of ' + rDays.length : 'After day ' + n + ' of ' + rDays.length;
   if (LEV) {
-    $('tg-kicker-game').textContent = 'Leveraged game · ';
-    $('tg-sub-game').textContent = 'Oil, TSX 60 and S&P 500 2x funds only · $10,000 of pretend money each';
+    $('tg-kicker-game').textContent = G.kicker;
+    $('tg-sub-game').textContent = G.sub + ' · $10,000 of pretend money each';
     $('tg-since').textContent = 'the ' + when(startDate, true) + ' close';
     const pk = $('picks'); if (pk) pk.hidden = true;
   }
