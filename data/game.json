@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-16T15:31:22",
+ "updated": "2026-12-16T15:35:34",
  "standings": [
   {
    "Player": "Jerry (ChatGPT)",
-   "Total value": 10348.3,
-   "Return": 0.03482999999999992,
+   "Total value": 10345.7,
+   "Return": 0.03456999999999999,
    "Cash": 5371.5,
-   "Shares value": 4976.8,
-   "Vs TSX": 0.05071290073509893,
+   "Shares value": 4974.2,
+   "Vs TSX": 0.050813347447959845,
    "Note": "Started Fri Dec 11",
    "Rank": 1,
    "Report": "Due 4 PM"
   },
   {
    "Player": "Richard",
-   "Total value": 10026.99,
-   "Return": 0.002699000000000007,
+   "Total value": 10022.43,
+   "Return": 0.002242999999999995,
    "Cash": 5.44,
-   "Shares value": 10021.55,
-   "Vs TSX": 0.018581900735099022,
+   "Shares value": 10016.99,
+   "Vs TSX": 0.01848634744795985,
    "Note": "Human player, joined Tue Dec 15",
    "Rank": 2,
    "Report": "Human player"
   },
   {
    "Player": "Claude (AI)",
-   "Total value": 10024.18,
-   "Return": 0.0024180000000000312,
+   "Total value": 10020.92,
+   "Return": 0.0020919999999999828,
    "Cash": 4794.4,
-   "Shares value": 5229.78,
-   "Vs TSX": 0.018300900735099046,
+   "Shares value": 5226.52,
+   "Vs TSX": 0.018335347447959838,
    "Note": "Started Fri Dec 11",
    "Rank": 3,
    "Report": "Due 4 PM"
   },
   {
    "Player": "Grok",
-   "Total value": 10014.51,
-   "Return": 0.001451000000000091,
+   "Total value": 10013.74,
+   "Return": 0.0013739999999999863,
    "Cash": 7333.75,
-   "Shares value": 2680.76,
-   "Vs TSX": 0.017333900735099106,
+   "Shares value": 2679.99,
+   "Vs TSX": 0.01761734744795984,
    "Note": "Joins Mon Dec 14 (xAI), one trading day after Claude and Jerry",
    "Rank": 4,
    "Report": "Due 4 PM"
   },
   {
    "Player": "Gemini",
-   "Total value": 9862.0,
-   "Return": -0.013800000000000034,
+   "Total value": 9861.12,
+   "Return": -0.0138879999999999,
    "Cash": 6940.56,
-   "Shares value": 2921.44,
-   "Vs TSX": 0.0020829007350989803,
+   "Shares value": 2920.56,
+   "Vs TSX": 0.0023553474479599545,
    "Note": "Joins Mon Dec 14, one trading day after Claude and Jerry",
    "Rank": 5,
    "Report": "Due 4 PM"
@@ -60,9 +60,9 @@
  "benchmark": {
   "Index": "S&P/TSX Composite",
   "Start": 34845.65,
-  "Latest": 34292.2,
-  "As of (ET)": "2026-12-16T15:31:16",
-  "Return": -0.015882900735099015,
+  "Latest": 34279.64,
+  "As of (ET)": "2026-12-16T15:35:31",
+  "Return": -0.016243347447959855,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
  "positions": [
@@ -71,55 +71,55 @@
    "Ticker": "RY",
    "Name": "Royal Bank of Canada",
    "Shares": 10,
-   "Price": 257.0,
-   "Value": 2570.0,
-   "Quote time": "2026-12-16T15:31:02",
+   "Price": 256.85,
+   "Value": 2568.5,
+   "Quote time": "2026-12-16T15:35:30",
    "Cost": 2610.0,
-   "Gain": -40.0
+   "Gain": -41.5
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "SHOP",
    "Name": "Shopify",
    "Shares": 7,
-   "Price": 240.68,
-   "Value": 1684.76,
-   "Quote time": "2026-12-16T15:31:20",
+   "Price": 240.57,
+   "Value": 1683.99,
+   "Quote time": "2026-12-16T15:35:32",
    "Cost": 1569.82,
-   "Gain": 114.94
+   "Gain": 114.17
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "AC",
    "Name": "Air Canada",
    "Shares": 40,
-   "Price": 23.97,
-   "Value": 958.8,
-   "Quote time": "2026-12-16T15:31:02",
+   "Price": 23.96,
+   "Value": 958.4,
+   "Quote time": "2026-12-16T15:35:28",
    "Cost": 1052.4,
-   "Gain": -93.6
+   "Gain": -94.0
   },
   {
    "Player": "Jerry (ChatGPT)",
    "Ticker": "SHOP",
    "Name": "Shopify",
    "Shares": 10,
-   "Price": 240.68,
-   "Value": 2406.8,
-   "Quote time": "2026-12-16T15:31:20",
+   "Price": 240.57,
+   "Value": 2405.7,
+   "Quote time": "2026-12-16T15:35:32",
    "Cost": 2227.4,
-   "Gain": 179.4
+   "Gain": 178.3
   },
   {
    "Player": "Gemini",
    "Ticker": "SHOP",
    "Name": "Shopify",
    "Shares": 8,
-   "Price": 240.68,
-   "Value": 1925.44,
-   "Quote time": "2026-12-16T15:31:20",
+   "Price": 240.57,
+   "Value": 1924.56,
+   "Quote time": "2026-12-16T15:35:32",
    "Cost": 1935.92,
-   "Gain": -10.48
+   "Gain": -11.36
   },
   {
    "Player": "Gemini",
@@ -128,7 +128,7 @@
    "Shares": 3,
    "Price": 332.0,
    "Value": 996.0,
-   "Quote time": "2026-12-16T15:31:12",
+   "Quote time": "2026-12-16T15:35:06",
    "Cost": 899.49,
    "Gain": 96.51
   },
@@ -137,11 +137,11 @@
    "Ticker": "SHOP",
    "Name": "Shopify",
    "Shares": 7,
-   "Price": 240.68,
-   "Value": 1684.76,
-   "Quote time": "2026-12-16T15:31:20",
+   "Price": 240.57,
+   "Value": 1683.99,
+   "Quote time": "2026-12-16T15:35:32",
    "Cost": 1694.0,
-   "Gain": -9.24
+   "Gain": -10.01
   },
   {
    "Player": "Grok",
@@ -150,7 +150,7 @@
    "Shares": 3,
    "Price": 332.0,
    "Value": 996.0,
-   "Quote time": "2026-12-16T15:31:12",
+   "Quote time": "2026-12-16T15:35:06",
    "Cost": 899.7,
    "Gain": 96.3
   },
@@ -159,11 +159,11 @@
    "Ticker": "DOL",
    "Name": "Dollarama",
    "Shares": 4,
-   "Price": 221.88,
-   "Value": 887.52,
-   "Quote time": "2026-12-16T15:31:21",
+   "Price": 221.07,
+   "Value": 884.28,
+   "Quote time": "2026-12-16T15:35:01",
    "Cost": 909.8,
-   "Gain": -22.28
+   "Gain": -25.52
   },
   {
    "Player": "Claude (AI)",
@@ -172,7 +172,7 @@
    "Shares": 2,
    "Price": 332.0,
    "Value": 664.0,
-   "Quote time": "2026-12-16T15:31:12",
+   "Quote time": "2026-12-16T15:35:06",
    "Cost": 630.0,
    "Gain": 34.0
   },
@@ -181,33 +181,33 @@
    "Ticker": "WSP",
    "Name": "WSP Global",
    "Shares": 5,
-   "Price": 206.94,
-   "Value": 1034.7,
-   "Quote time": "2026-12-16T15:30:19",
+   "Price": 207.17,
+   "Value": 1035.85,
+   "Quote time": "2026-12-16T15:35:25",
    "Cost": 1045.35,
-   "Gain": -10.65
+   "Gain": -9.5
   },
   {
    "Player": "Richard",
    "Ticker": "RY",
    "Name": "Royal Bank of Canada",
    "Shares": 19.0,
-   "Price": 257.0,
-   "Value": 4883.0,
-   "Quote time": "2026-12-16T15:31:02",
+   "Price": 256.85,
+   "Value": 4880.15,
+   "Quote time": "2026-12-16T15:35:30",
    "Cost": 4863.81,
-   "Gain": 19.19
+   "Gain": 16.34
   },
   {
    "Player": "Richard",
    "Ticker": "SPXU",
    "Name": "BetaPro S&P 500 2x Daily Bull ETF",
    "Shares": 171.0,
-   "Price": 30.05,
-   "Value": 5138.55,
-   "Quote time": "2026-12-16T15:31:06",
+   "Price": 30.04,
+   "Value": 5136.84,
+   "Quote time": "2026-12-16T15:35:19",
    "Cost": 5141.97,
-   "Gain": -3.42
+   "Gain": -5.13
   }
  ],
  "race": [
@@ -341,42 +341,42 @@
    "Date": "2026-12-16",
    "Series": "Jerry (ChatGPT)",
    "Kind": "Player",
-   "Return": 0.03482999999999992,
+   "Return": 0.03456999999999999,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-16",
    "Series": "Richard",
    "Kind": "Player",
-   "Return": 0.002699000000000007,
+   "Return": 0.002242999999999995,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-16",
    "Series": "Claude (AI)",
    "Kind": "Player",
-   "Return": 0.0024180000000000312,
+   "Return": 0.0020919999999999828,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-16",
    "Series": "Grok",
    "Kind": "Player",
-   "Return": 0.001451000000000091,
+   "Return": 0.0013739999999999863,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-16",
    "Series": "Gemini",
    "Kind": "Player",
-   "Return": -0.013800000000000034,
+   "Return": -0.0138879999999999,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-16",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
-   "Return": -0.015882900735099015,
+   "Return": -0.016243347447959855,
    "Point": "Latest"
   }
  ],
@@ -1156,7 +1156,8 @@
   "Last run (ET)": "2026-12-16T15:31:22",
   "Mode": "scan",
   "Missing quotes": [],
-  "Trades added": []
+  "Trades added": [],
+  "Last price refresh (ET)": "2026-12-16T15:35:34"
  },
  "radar": {
   "Updated": "2026-12-16T15:31:22",
@@ -1248,9 +1249,9 @@
     "Ticker": "RY",
     "Name": "Royal Bank of Canada",
     "Bought at": 255.99,
-    "Now": 257.0,
-    "Gain": 19.19,
-    "Gain %": 0.003945466619789784,
+    "Now": 256.85,
+    "Gain": 16.34,
+    "Gain %": 0.003359506230712128,
     "Status": "Open",
     "Why": "Richard put C$5000 toward RY at 11:53 AM ET (relayed from chat)"
    }
