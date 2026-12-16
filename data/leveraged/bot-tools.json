@@ -1,5 +1,5 @@
 {
- "Updated (ET)": "2026-12-16T09:57:29",
+ "Updated (ET)": "2026-12-16T09:57:51",
  "Sectors": [
   {
    "Sector": "Tech",
@@ -7,17 +7,17 @@
    "Today %": 0.18,
    "Week %": 1.26,
    "Month %": 0.24,
-   "Vs TSX (week)": 6.21,
+   "Vs TSX (week)": 6.22,
    "Quote (ET)": "2026-12-16 09:54"
   },
   {
    "Sector": "Utilities",
    "ETF": "XUT",
-   "Today %": -0.92,
-   "Week %": -0.53,
-   "Month %": 5.68,
-   "Vs TSX (week)": 4.42,
-   "Quote (ET)": "2026-12-16 09:56"
+   "Today %": -0.95,
+   "Week %": -0.55,
+   "Month %": 5.65,
+   "Vs TSX (week)": 4.41,
+   "Quote (ET)": "2026-12-16 09:57"
   },
   {
    "Sector": "Consumer staples",
@@ -25,7 +25,7 @@
    "Today %": -1.23,
    "Week %": -1.19,
    "Month %": -0.92,
-   "Vs TSX (week)": 3.76,
+   "Vs TSX (week)": 3.77,
    "Quote (ET)": "2026-12-16 09:49"
   },
   {
@@ -34,7 +34,7 @@
    "Today %": -1.06,
    "Week %": -1.24,
    "Month %": 1.08,
-   "Vs TSX (week)": 3.71,
+   "Vs TSX (week)": 3.72,
    "Quote (ET)": "2026-12-16 09:56"
   },
   {
@@ -43,7 +43,7 @@
    "Today %": -0.71,
    "Week %": -3.35,
    "Month %": 1.43,
-   "Vs TSX (week)": 1.6,
+   "Vs TSX (week)": 1.61,
    "Quote (ET)": "2026-12-16 09:30"
   },
   {
@@ -52,7 +52,7 @@
    "Today %": -1.05,
    "Week %": -4.97,
    "Month %": -2.99,
-   "Vs TSX (week)": -0.02,
+   "Vs TSX (week)": -0.01,
    "Quote (ET)": "2026-12-16 09:31"
   },
   {
@@ -61,7 +61,7 @@
    "Today %": -0.61,
    "Week %": -5.37,
    "Month %": -6.25,
-   "Vs TSX (week)": -0.42,
+   "Vs TSX (week)": -0.41,
    "Quote (ET)": "2026-12-16 09:49"
   },
   {
@@ -70,7 +70,7 @@
    "Today %": -0.77,
    "Week %": -5.88,
    "Month %": -7.88,
-   "Vs TSX (week)": -0.93,
+   "Vs TSX (week)": -0.92,
    "Quote (ET)": "2026-12-16 09:57"
   },
   {
@@ -79,7 +79,7 @@
    "Today %": 0.08,
    "Week %": -8.35,
    "Month %": -3.86,
-   "Vs TSX (week)": -3.4,
+   "Vs TSX (week)": -3.39,
    "Quote (ET)": "2026-12-16 09:57"
   },
   {
@@ -88,7 +88,7 @@
    "Today %": -1.82,
    "Week %": -9.35,
    "Month %": 0.52,
-   "Vs TSX (week)": -4.4,
+   "Vs TSX (week)": -4.39,
    "Quote (ET)": "2026-12-16 09:43"
   },
   {
@@ -97,15 +97,15 @@
    "Today %": -2.41,
    "Week %": -10.46,
    "Month %": 0.33,
-   "Vs TSX (week)": -5.51,
+   "Vs TSX (week)": -5.5,
    "Quote (ET)": "2026-12-16 09:57"
   },
   {
    "Sector": "TSX index",
    "ETF": "^GSPTSE",
-   "Today %": -0.9,
-   "Week %": -4.95,
-   "Month %": -1.92,
+   "Today %": -0.91,
+   "Week %": -4.96,
+   "Month %": -1.93,
    "Vs TSX (week)": 0.0,
    "Quote (ET)": "2026-12-16 09:57"
   }
@@ -114,43 +114,43 @@
   {
    "Cue": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 6981.0,
-   "Day %": 0.31,
+   "Price": 6977.25,
+   "Day %": 0.25,
    "Time (ET)": "2026-12-16 09:47"
   },
   {
    "Cue": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 26302.0,
-   "Day %": 1.1,
+   "Price": 26278.25,
+   "Day %": 1.01,
    "Time (ET)": "2026-12-16 09:47"
   },
   {
    "Cue": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 48018.0,
-   "Day %": -0.26,
+   "Price": 48010.0,
+   "Day %": -0.28,
    "Time (ET)": "2026-12-16 09:47"
   },
   {
    "Cue": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 24.4,
-   "Day %": -3.94,
+   "Price": 24.37,
+   "Day %": -4.06,
    "Time (ET)": "2026-12-16 09:42"
   },
   {
    "Cue": "TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 33914.06,
-   "Day %": -0.9,
+   "Price": 33909.45,
+   "Day %": -0.91,
    "Time (ET)": "2026-12-16 09:57"
   },
   {
    "Cue": "WTI oil",
    "Symbol": "CL=F",
-   "Price": 78.03,
-   "Day %": 2.56,
+   "Price": 77.96,
+   "Day %": 2.47,
    "Time (ET)": "2026-12-16 09:47"
   }
  ],
@@ -321,14 +321,14 @@
    "Ticker": "HOD",
    "Shares": 150.0,
    "Average cost": 19.76,
-   "Stop loss (C$)": 18.75,
-   "Take profit (C$)": 21.2,
-   "Set (ET)": "2026-12-16T09:54:07",
+   "Stop loss (C$)": 18.6,
+   "Take profit (C$)": 21.8,
+   "Set (ET)": "2026-12-16T09:50:49",
    "Order": {
-    "stop_loss": "18.75",
-    "take_profit": "21.20"
+    "stop_loss": "18.60",
+    "take_profit": "21.80"
    },
-   "Note": "Tighten stop ahead of 10:30 AM ET EIA crude oil inventory report"
+   "Note": "Tighten stop below $18.88 wedge support ahead of 10:30 AM EIA crude inventory data while energy stocks remain flat."
   },
   {
    "Player": "Gemini",
@@ -336,13 +336,13 @@
    "Shares": 180.0,
    "Average cost": 10.75,
    "Stop loss (C$)": 10.5,
-   "Take profit (C$)": 11.4,
-   "Set (ET)": "2026-12-16T09:54:07",
+   "Take profit (C$)": 11.6,
+   "Set (ET)": "2026-12-16T09:50:49",
    "Order": {
     "stop_loss": "10.50",
-    "take_profit": "11.40"
+    "take_profit": "11.60"
    },
-   "Note": "Tighten stop to protect capital while US tech futures bounce"
+   "Note": "Tighten stop to protect capital as S&P 500 gains fade to 0.3% at the open while keeping upside if the weak bounce rolls over."
   },
   {
    "Player": "Grok",
