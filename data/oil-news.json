@@ -1,0 +1,314 @@
+{
+ "updated": "2026-12-16T18:14:34",
+ "prices": [
+  {
+   "Name": "WTI crude",
+   "Symbol": "CL=F",
+   "Price": 78.78,
+   "Change %": 0.56,
+   "As of (ET)": "2026-12-16T18:04:20"
+  },
+  {
+   "Name": "Brent crude",
+   "Symbol": "BZ=F",
+   "Price": 84.87,
+   "Change %": 0.32,
+   "As of (ET)": "2026-12-16T18:04:20"
+  }
+ ],
+ "brief": null,
+ "calendar": [
+  {
+   "Time": "2026-12-09T10:30:00",
+   "Event": "EIA Weekly Petroleum Status Report (official)",
+   "Kind": "EIA",
+   "Actual": null,
+   "Expected": null,
+   "Previous": null,
+   "Headlines": [],
+   "Status": "Out",
+   "Note": "Out: waiting for the first headlines."
+  },
+  {
+   "Time": "2026-12-15T16:30:00",
+   "Event": "API weekly crude inventories (industry estimate)",
+   "Kind": "API",
+   "Actual": null,
+   "Expected": null,
+   "Previous": null,
+   "Headlines": [],
+   "Status": "Out",
+   "Note": "Out: waiting for the first headlines."
+  },
+  {
+   "Time": "2026-12-16T10:30:00",
+   "Event": "EIA Weekly Petroleum Status Report (official)",
+   "Kind": "EIA",
+   "Actual": null,
+   "Expected": null,
+   "Previous": null,
+   "Headlines": [
+    {
+     "Time": "2026-12-16T15:56:16",
+     "Title": "EIA: US crude oil inventories down 2.1 million bbl",
+     "Source": "Oil & Gas Journal",
+     "URL": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZGxkUzlVM2VNSFl3UjJNb200TG1Gc2x3Y3JiWUk5UVhUeTBiNEhoa1NsNUZCXzVha2I4VS1hWEd3V2VIVmxIeDk2dmozU25CODc3VDA3YWx2bk1hYXVPWF9kOUlUeXBJYm9faGpLYmh3RnRnMEltWVVnOS1EQzhaTEhJQ1NkSlJKVHdNUzUyNEFlTlhncWFRQW9TV01zZ0RUb0tEWWRVUFdZeUQyWHNJT21nbEd6R1Jj?oc=5"
+    },
+    {
+     "Time": "2026-12-16T17:29:17",
+     "Title": "US Crude Stocks Fall, Gasoline and Distillate Inventories Rise, EIA Says",
+     "Source": "EnergyNow.com",
+     "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZmVrYldYREozdWlUNldVNl9pZ09OX1ByQ1JDX1phd2V1ZUtvRkFzSUVsa1F3a05DUkJYMnVnLU5ldGFxVXZyUW1YYkJrOW5ZdWtRV1RDYmhNeFZWakZCMnY5V1JEVHQ0a1ZzLVpDdkp3d3pmOG5EVjNEMy14alE1RmhnVEt1N244OE9IY0lSTVRzUnY3N2hEUy1wMGhtWnhZMGMwcjRB?oc=5"
+    },
+    {
+     "Time": "2026-12-16T17:53:09",
+     "Title": "Grades mixed as crude stocks fall, product inventories rise, EIA says",
+     "Source": "TradingView",
+     "URL": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVjE2RXp2N1VfaEVhVTlOM3ZBd1ROSl9jcGJrRVdrTkxkWEVhWmtmcU5ETFVjUjR5MDA5RlBiaUhRSnl6cENyV21iTWdPN3p4c3JJd1d4T1ZNQWNZeXY1WjVQSi0yVDNkLXRjaWxFcWNfbzBsNF84VGlPN2JsQ0swWW9mUWJSYVhDNWdZY2ktWF8yUmxXYWZPNzFZM25Zd0J1MjVpekZNaThyOVZxeVFqa0syWHRCcDJxV3ZIdG5TNUtEZmdXVzhnemtxWjBkcDRsd2lJ?oc=5"
+    }
+   ],
+   "Status": "Out",
+   "Note": "Out: see the headlines."
+  },
+  {
+   "Time": "2026-12-22T16:30:00",
+   "Event": "API weekly crude inventories (industry estimate)",
+   "Kind": "API",
+   "Actual": null,
+   "Expected": null,
+   "Previous": null,
+   "Headlines": [],
+   "Status": "Upcoming",
+   "Note": "API report Tue Dec 22 at 4:30 PM ET. A bigger crude draw than expected usually lifts oil (good for HOU); a surprise build usually pushes oil down (good for HOD)."
+  },
+  {
+   "Time": "2026-12-23T10:30:00",
+   "Event": "EIA Weekly Petroleum Status Report (official)",
+   "Kind": "EIA",
+   "Actual": null,
+   "Expected": null,
+   "Previous": null,
+   "Headlines": [],
+   "Status": "Upcoming",
+   "Note": "EIA report Wed Dec 23 at 10:30 AM ET. A bigger crude draw than expected usually lifts oil (good for HOU); a surprise build usually pushes oil down (good for HOD)."
+  }
+ ],
+ "headlines": [
+  {
+   "Time": "2026-12-16T18:13:54",
+   "Title": "Middle East tensions steady oil prices amid supply concerns",
+   "Source": "Crypto Briefing",
+   "URL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY1Jhd1hjT1JSdF9UN0hLczNxMllBSHhMX3d2RmFtcTUxOHJ0ckpiSmgwUWRnc0M5X0pRN1pHZFJMcG40dHB1S3BJcVZKNFNpbXpOeHRLenZyZEdIamN6RmZrRVhzRHptY1RybkcwQUhPQmFNWUxDdEZ2Ui1BNnVVbHF0RlBXQmFTNXVjTkNxbEc?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-16T18:01:02",
+   "Title": "ASX Eyes A Bounce As Oil Prices Firm Up",
+   "Source": "Finimize",
+   "URL": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GYkYzekoyRzZIS2JzTnIzWEZBeml0MUxkVDZsWmhrZEFzY1dTU01UV0JjZmpOYnYzMnNoVmFwZFcyNVZiYUlyM2pCTlZiQW5YTEpiTjdpUnlGME9FS1h2SEpCVUdFVjQxbktkUlBTd1ZrWENfYnpJ?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-16T18:00:00",
+   "Title": "Oil Glut Forecasts Face a Major Wild Card in 2027",
+   "Source": "OilPrice.com",
+   "URL": "https://oilprice.com/Energy/Crude-Oil/Oil-Glut-Forecasts-Face-a-Major-Wild-Card-in-2027.html",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-16T17:53:09",
+   "Title": "Grades mixed as crude stocks fall, product inventories rise, EIA says",
+   "Source": "TradingView",
+   "URL": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVjE2RXp2N1VfaEVhVTlOM3ZBd1ROSl9jcGJrRVdrTkxkWEVhWmtmcU5ETFVjUjR5MDA5RlBiaUhRSnl6cENyV21iTWdPN3p4c3JJd1d4T1ZNQWNZeXY1WjVQSi0yVDNkLXRjaWxFcWNfbzBsNF84VGlPN2JsQ0swWW9mUWJSYVhDNWdZY2ktWF8yUmxXYWZPNzFZM25Zd0J1MjVpekZNaThyOVZxeVFqa0syWHRCcDJxV3ZIdG5TNUtEZmdXVzhnemtxWjBkcDRsd2lJ?oc=5",
+   "Tag": "Inventory"
+  },
+  {
+   "Time": "2026-12-16T17:29:17",
+   "Title": "US Crude Stocks Fall, Gasoline and Distillate Inventories Rise, EIA Says",
+   "Source": "EnergyNow.com",
+   "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZmVrYldYREozdWlUNldVNl9pZ09OX1ByQ1JDX1phd2V1ZUtvRkFzSUVsa1F3a05DUkJYMnVnLU5ldGFxVXZyUW1YYkJrOW5ZdWtRV1RDYmhNeFZWakZCMnY5V1JEVHQ0a1ZzLVpDdkp3d3pmOG5EVjNEMy14alE1RmhnVEt1N244OE9IY0lSTVRzUnY3N2hEUy1wMGhtWnhZMGMwcjRB?oc=5",
+   "Tag": "Inventory"
+  },
+  {
+   "Time": "2026-12-16T17:17:00",
+   "Title": "Dollar Soars on Crude Oil Strength and Higher T-Note Yields",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSDdzdkhFUmpJM1NBUXdtVmxISVFtZ3pjbExMQjFJZ0ZrTEtBMVRYUjdsU0t5bEFoMDRvbVNnY2Z1Z1pwWDVLcEdYVWRwNlNvcjhDdzZ1ZUlFSmhvX01WbzVsTU5GOXlseW9lZ29SdGN2NDZZMFJxMjVpRER2VWk4RXR2ZkotYkFLVzNIanpmd0cyQQ?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-16T17:05:00",
+   "Title": "CFTC Roundtable Sparks Debate Over 24-Hour Commodity Trading as Industry Clashes Over Expanding Crude Oil Hours",
+   "Source": "BigGo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2bW9fS3Y0ZnFQeFVFRklsV0g3SXdNWUxUc2hMUEt6aHVRU1ExYXN1Skhva3ktMy1meHBsMkc5elFpbktRU0l5MlpGX2tMU29TWURubGluOEk0bjRrQkFSOERkN0t2V05nelJZM05NRFFSbWNYeWc?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-16T16:54:00",
+   "Title": "Crude Prices Surge as Iran Broadens Attacks on Persian Gulf Shipping",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2xpODM2TVl5UmQxTmVjM0tCcmo4NEg0OU9qRUtrM2N3bG1uXzlhcFZ6V21PbFVwOHRFR0ZPTzZQNElzOFJrVm9IclRaS1Nya2dCSmFPNjVGaHdiTHRzQjZIM2ZWdTlIbGpzN2VlNkZBVWhuRE9PckxVYzc4TUw3aF9Sby1CcGlMbkNwNnZsQmpVNGZfTS16WURB?oc=5",
+   "Tag": "Geopolitics"
+  },
+  {
+   "Time": "2026-12-16T15:56:16",
+   "Title": "EIA: US crude oil inventories down 2.1 million bbl",
+   "Source": "Oil & Gas Journal",
+   "URL": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZGxkUzlVM2VNSFl3UjJNb200TG1Gc2x3Y3JiWUk5UVhUeTBiNEhoa1NsNUZCXzVha2I4VS1hWEd3V2VIVmxIeDk2dmozU25CODc3VDA3YWx2bk1hYXVPWF9kOUlUeXBJYm9faGpLYmh3RnRnMEltWVVnOS1EQzhaTEhJQ1NkSlJKVHdNUzUyNEFlTlhncWFRQW9TV01zZ0RUb0tEWWRVUFdZeUQyWHNJT21nbEd6R1Jj?oc=5",
+   "Tag": "Inventory"
+  },
+  {
+   "Time": "2026-12-16T15:55:56",
+   "Title": "Higher oil prices and policy changes fuel Canadian energy acquisitions",
+   "Source": "Oil & Gas 360",
+   "URL": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNlVmZi1sSzBhV1hnUEtGS0tScHUzQTRDS1ZGeE1ESmxTSVVLckNBZFpVbk9XaGhpVlFJNDFETGRBUXlUc182OE0zZW5Ddi1LamNxODZyODlzajRrVGFhQjJIR1FldFY2NWtfaXpYM2ZNOEFtcVZEWWxpS0NWYWM4U0x5VU01MG11Mll2SnluX2hTMEdRVFdsS0V5bThUVVJsc2c?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-16T15:44:08",
+   "Title": "CBOT soybeans close mixed; surge in crude oil lifts soyoil futures",
+   "Source": "TradingView",
+   "URL": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPakFvMlRzMzJPS0paTHZPUUUwYnJNU0ZuelNEcERZSW5LdTczVGFvWVZmMmJrM2oxM0F1c0pBeFJJNUtsU2k5RnBqMmFFdWdtd01VSjlfZGxjSGxid0FOMzh2TWc3SkNWYW5feDI1OVBKSV9BWV9XeEhNNkdOcF85QkxmOUtOSUFqOTVGdW1BWDZSaEM4RzU3bE5FelFxekpNX0NlTXkyMG42NFVDcTNIdGNkWkRfNXRtM0k3Q1FYVmFET29RTk9aZ2pFblBuT2Vm?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-16T15:29:25",
+   "Title": "US Crude Stockpiles Drop 2.1 Million Barrels, Lifting Oil Prices",
+   "Source": "Dosya Haber",
+   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOenR1U2ZWSWhnTXgxQWp5VjRkTF8zQTFmSThnMXFVdTR6Q20zamNnVEo3WE40ZFFuLXM4bTgtaER0WDBRZGZ3RDkzRnd2ZU5rckZBRjFRQ2lFMEtTS1lnQWtqbzBiMjM1Y1pIcWhsX2RUZDhSVFF3QUgzVkNKVFE0WUVuajlHUXJ6U0FLcHo1ZjN0VFZjRS1sQXgyZEZhYmM0QnJtNXlXRUgwUQ?oc=5",
+   "Tag": "Inventory"
+  },
+  {
+   "Time": "2026-12-16T15:15:54",
+   "Title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
+   "Tag": "Inventory"
+  },
+  {
+   "Time": "2026-12-16T15:10:17",
+   "Title": "Argentine crude oil exports surpass soybean meal in value for first time in decades",
+   "Source": "DatamarNews",
+   "URL": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMFM1Z1ctZHdpbVZQUTFuRUx6SlJMVEJURGhPcUM2SmdGWWp1OWRlT3dOcEd0WUZGYV9xNFpVVXlfRlRxVGhtMU8xRDRIVzNOQlQtOWxQSUVPN1pyaG1taEVRczU4NUU0V0ZuUFI4N3hTcm1oZ0s1R05nLTk0RzBBSXI4TXJYVG9CbVhhQUhNY3M3ajhzMVcyNVZYZEFfeVdSTmk0ODB3M19QaFM1aDY4eElJc21XRnJs?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-16T15:01:23",
+   "Title": "OPEC Pushes Back Against IEA's Oil Glut Forecast for 2027",
+   "Source": "Caspian Post",
+   "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM3gxRlJIZUxDM09HWGJRRHhsQ2VxSkNxTnB3VFk0TjliZGdUa2cwN1R4cWFwZXVRNGV2N1BrYl8xZWFGTnhtdXB2V050cThITFRhQlE5bnl1Sy0xUnF0UlpQMnlfV3dTc2VkejFOc1JDLWJGS2JRVG1VZ2plZ19ZUFJqOTFNam5lcXBXdkE2c3RIUQ?oc=5",
+   "Tag": "OPEC"
+  },
+  {
+   "Time": "2026-12-16T15:00:00",
+   "Title": "Oil Jumps as Drones Hit Tankers Off Iraq for a Second Day",
+   "Source": "Crude Oil Prices Today | OilPrice.com",
+   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV3lGamFLT1VRczN5c29vclhrTFZoQTJnQVJUUU5FSmFwdDZIdDBBZ0tZc3ROQ1VMZlhheERhTlpFQm1wS1BlZ0dEYVMwelZWUk5ZTjRCYi0tcVlYdS1UNWFjS04yTWlFa2hvTk14YmxRU3F4SXJJZ3FCOWVGa1lrQ1RvNUtRM0VZWjNxSUs4LXdEa3NaUzhpZ0hLbGxPamdsUVZwR3NTVmNBd0lzdi1oR3lyY9IBuAFBVV95cUxPYVRfdE9OTnFYT2J6T1FfeXJJMjl3dUtQc2J1cHpOR21yMGZINzNWVkhxS3NqN0Nyam9JMjVCb3cwZ211UXYxbEpOblRpUWdpQ0dzcy1VUEFzcDN4bnFrNGI3aFd1UmlQc0dSbEhWd0pIdFRhWkJwZTJPR1QweHdyWGRxUEZoV3ZqUTZFSldWd2liNXpTdmZZMzctTXlrVFlBMmJnWW11YnprUUFJejFKck93ai1ySFBQ?oc=5",
+   "Tag": "Geopolitics"
+  },
+  {
+   "Time": "2026-12-16T14:51:51",
+   "Title": "US yields rise as stocks recover, oil prices gain",
+   "Source": "TradingView",
+   "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeDVvUGVIM1JXWlBYcXVfN2g1VzlfZnIxTFZtTTRjS1BZdmdwOGFiMWtWSlFWZDJadkNuYmRQeC05MTU4OWZlazl1Y0RBZGRvZG85U0drQ0pBU0ZvZUJsS2hoR1BxMy1GVVNHZlY4cTJnd0lpeFg2eTBTRVRhLUVnbzIxSUg0cXVMeXdwTktWU1ducU82dE5jUmVEM09VVm5ucFlaeWlHVnhLTUdmcnhSS29mdUtPcVBIZ3c?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-16T14:50:00",
+   "Title": "Crude Oil Soars As Concerns Of U.S.-Iran Re-escalation Increase",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQckN5TG8wWWU4ajk0V2liT1FUcHpGRVFoaU41ZThsQ0Q0elpqQVhNb2tJV2ZGTmlhVHpodVhtcm00cGpOZXJQSmx1bWlMRFNXa0pvRjF0NUJpY0NMc09sWVFybzNnczdXOFAtdW1KTFBQZHFUc2NYbWFvYm1BZ0h0NkFtUkx3Smdhd2pINUtpRFo?oc=5",
+   "Tag": "Geopolitics"
+  },
+  {
+   "Time": "2026-12-16T14:27:33",
+   "Title": "Vista Energy vs. American Electric Power: Peter Thiel’s $123M Shale Bet Signals a Utility Pullback",
+   "Source": "Yahoo Finance",
+   "URL": "https://247wallst.com/investing/2026/12/16/vista-energy-vs-american-electric-power-peter-thiels-123m-shale-bet-signals-a-utility-pullback/?.tsrc=rss",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-16T13:49:16",
+   "Title": "Crude oil hits 4-month low despite West Asia tensions: What falling prices mean for India’s economy, inflation and rupee",
+   "Source": "Livemint",
+   "URL": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZ0U1ZkNhR2VaLWFjMlV6U1pJOWkwTnZQU2lOejBaUTBGRXg1ZTBkT1hYaS14NmppcVVDQ2RncnRxQmNpb0UtcFh5RThQS3J5YmRDVUlfYnV2Zm15VHJrdkFRS3Y1UHRzMVFYTU5sVmlxdXppaDFXSFBoYlExU2JtNDltdlhWY1QyMk9VWkRKczRma1EyS3dfd0tmekJNTW83QllWSjRyX3BkdjMyOHZMaVBzYmpRclViaUUyMnNqV0x4c1pENUtSbk9NSFR6SmExTU1sdGwwSXNiQ0xXZ00ycGd6dGNVWWQzM2FjRFZ5d3VKSWlHY0hFYTZaYlNIWkdVeElfTNIBigJBVV95cUxNamZSTUJGWE9hQzlXVldZbE1JVTMxelRJdnJueGZENHRDbTU0dlppVVdjU09wWENuaWdMTFdOV01xbVQxcE91VlpkRUdFR3NYUTZacFlSUjgtNFRXY1l3ZGtpV3hRS0RSMGVyYUpMMWFvOXZJcm1ZZExPRXFUYU5iVklPTm9Xb3huS0t3Y0VlMElPaUN0b2tUb2FmSXN0c1loSGcyREtjakt4T3ZnX3ZwYkcwTHNvOThrdE9Vc3VKNGRLYUV2NzBfMDlLUEo5TWZLel93QVdJb0hIZk9hQktIUTBTWjBuNWN3c3pjTEYtOFBTZThnVXJua3ZmY1MtQlJSU1ZhY1V4bHZLZw?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-16T13:41:00",
+   "Title": "Gold Slumps As USD Advances Following A Surge In Crude Oil Prices",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWEI1WUE5bkc1YTdIMGlLcWJoOUxBRmdZb25sMkJINTRfSFl2SE9fZDk0XzNPbzh0b01YdFdqczZwbzRGZDNmbER3MGZqYTg0a3NlV0JhalAtUkJrM2prdTFrNzlxRDYyRG1WdFhuRnJkSjN3bGR1UWwyYlAtQzJoYUJMLVVZV292aEJNd09LbWs4VmM?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-16T13:28:55",
+   "Title": "Pakistan reduces fuel prices despite slight surge in crude oil rates, supply risks",
+   "Source": "Arab News PK",
+   "URL": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMEpWYUdvQkt0RFlKcndicWk2WGZXUUpYODkwYkJFQ0Y4NGZpVWlZX0RjMm16TkZ0S2VhWmh0OEc0YTA1OUJBZHJ4Yng0d3FXN3hsS1pieUtxSm55VWp2MWZXOFJlbzlROU1NZEk5ekZNcW51STRlbTJhTjlkOEdjTG9ucGM5NS1LdU15QmhOSUZpblhSckxKOGpabVprMm5JOWExQTFsT0NzVHhweGtWREpPbjEwSGdkQUFUODVNbw?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-16T13:28:38",
+   "Title": "Oil climbs over 3% on surprise US crude draw, Middle East tanker attacks",
+   "Source": "Yahoo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaTR6ZjZGaWxPYkNaVUdFMlBuVHVQZWVQbWtTdlMwaDZ0MEJ5WGRabzN6QTVfM21OOEw1ZzVyNm1xdEcwVlhZTUJKUlJ0ODJfQWV5VDdlbG9uVVpQTjZ1djRYRjVtZDFESDJ5UFR1aXd4RC1HemZzeFpWMlBwRzh4NEQxOEFRUi1RVEE?oc=5",
+   "Tag": "Inventory"
+  },
+  {
+   "Time": "2026-12-16T13:25:47",
+   "Title": "Oil prices rise more than 2% as U.S. crude inventories decline and Middle East tanker attacks renew supply concerns",
+   "Source": "Oil & Gas 360",
+   "URL": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOXR4S2FhVnBkVVZocE1HTERYVExWN2s1QXZHV3ZaT0xQaTNBX01pajlaQ3FtTzNDaGtxLTlXMVhTSFE2VTFucmNGaUwzajdXX0hvNlEyVTBkM2h2OW9LQXFPVThBNld3S3hHenQ4UmxFRzNSbGloODlvRjJJeHRYUjFaYUJxamJ0UktHbmJrUnlkOUt2ZXVyNEM2UmQ4dWotZjRvSmtJeU4zMG9aZ0ZVLVExUU0tNk1ONC1iTVlIeXhKSzY3a2x5b3ZGSk5Eb1ZWTl9fOWRYc3JfNDQ?oc=5",
+   "Tag": "Inventory"
+  },
+  {
+   "Time": "2026-12-16T13:23:33",
+   "Title": "Oil prices jump more than 3% as US crude inventories fall and supply concerns intensify",
+   "Source": "Economies.com",
+   "URL": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTUQtU2k2SGdUOXFWZ2dESkRwTk5qYVRuTFVpeTVRR0FiYlpXdTNPcXZYdVhVZC13RjBFbE50dTRxdkFia2M3NUtaTVlPdm5lX2hhRUFKWHNCaXJnemMzOHRuSHZ4U0VpTENNYUV5OUZYcl9EQlFkVVJ5UHdSQ2RCT0Y4SkRPNXQzVFFPTl9pTC01QW1BM0M0Rm9HNVppdUdIVFB1R3JMR0d2bEJkNTZIcTZkQU1YQXcyS2l5cUpWRDRVaENrWFJSMkxIZDdpNFBTUnBlN2hn?oc=5",
+   "Tag": "Inventory"
+  },
+  {
+   "Time": "2026-12-16T13:17:17",
+   "Title": "Crude Oil Surges 3%; Annexon Shares Plunge",
+   "Source": "Benzinga",
+   "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGIyMzZyMGdLRTlJNFNNVzVoeXlBWk95ZzBEZVZmaEtQMVgzYlRrTDdsTGRwZDZfa2NUdzdETGtDeVhUQ0U4Y0NSWWNBa1V1c0poMXlhZTFLbE91TTY0ekpsQlE0X1Fzd1BCV3RnVEpYeXRyd1BLZWtaT0Jlc2lHRzdCYmlMTC1UUFhSa1R1OVduT2V3dk41OW9GdkFBaDRCRXBmMDNR?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-16T13:17:00",
+   "Title": "2027 Plans Land Across the Oil Patch, From Guyana's Stabroek Block to a Western Pipeline",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/news/2027-plans-land-across-oil-181700137.html?.tsrc=rss",
+   "Tag": "Geopolitics"
+  },
+  {
+   "Time": "2026-12-16T13:14:00",
+   "Title": "Crude Prices Jump on Fresh Attacks on Persian Gulf Shipping",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSTB4Y0NQNFotQkV3b1IwRUd2elA3LUZ3UnJwNjVFaTBBMjNTQzNubHlzLUJUVHJCZzE1TE9RUU5QUlNtMktsVUF0TlRPOEJqZUo3TV9PU0pEWFNDbHdvV0xLU1pKVW1pNWc0RlAwamdJSU5YVEIwRDFYR2ljRnVKLWFNekhZQk5YM0UyTVJn?oc=5",
+   "Tag": "Geopolitics"
+  },
+  {
+   "Time": "2026-12-16T13:13:24",
+   "Title": "Over 3% gain for WTI on Middle East tanker attacks; US crude inventories decline",
+   "Source": "www.tmgm.com",
+   "URL": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeUZoa0gyY1VfbXpEVk5oNDJveUJpWXd5SFdueDF0UnNHM254VHFiSGl0UjhNNlNSZXFhTGNqWENsUGVhR0R4Q0Q4YXV3YlpCOU5yRUhZcHVZLTY5Vmpnb3ljT1lmN0tUU1dZU2NEWGZlZHBVLWpCRGs5QWw0RGFkZDhQLVBZZlk4bDBpb05IMUJKR0VNZ3BNM1VVbUM5WVhucTNJVjI1cjh5bFpEVGFSV3lWT1Iyc0ZNSVpadkpQcDg0bU9nU1hHeV9xb2lqZkt1MV9OdURR?oc=5",
+   "Tag": "Inventory"
+  },
+  {
+   "Time": "2026-12-16T13:08:00",
+   "Title": "Dollar Rallies on Euro and Pound Weakness and Crude Oil Strength",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ0k2aUN1SDlucmt6aEFCRlhlc2FGTVJrWFlKenZ1LWtyQVFKQzkxMm4xbnlRRVZhYnVaUU81YVlJcmVZeDhnSnNYdlBWemZiWFgxZkNvZDZwelZLNmtkYkVaeFNTV0tuM1pRSGthclVnYzRTN2lXT1dvVFJGOUhGMUlIeXFtbjhYMmYwXzBUMFZUYkx1alVlRg?oc=5",
+   "Tag": "Price"
+  }
+ ],
+ "sources": [
+  "Google News",
+  "OilPrice.com",
+  "Yahoo Finance"
+ ],
+ "about": "Shared oil news for every player: same feed for all bots, Jerry, Claude and the app."
+}
