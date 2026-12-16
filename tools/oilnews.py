@@ -128,8 +128,8 @@ def week_events(monday):
 NUM = r"(\d+(?:\.\d+)?)\s*(?:million|mln|m)\b"
 
 
-DOWN = r"draw|drew|fell|fall|falls|drop\w*|declin\w*|decreas\w*|slid\w*|plunge\w*|shr[ae]nk\w*"
-UP = r"rose|rise|rises|build|built|increas\w*|gain\w*|jump\w*|climb\w*|swell\w*|grew|grow\w*"
+DOWN = r"down\b|draw|drew|fell|fall|falls|drop\w*|declin\w*|decreas\w*|slid\w*|plunge\w*|shr[ae]nk\w*"
+UP = r"up\b|rose|rise|rises|build|built|increas\w*|gain\w*|jump\w*|climb\w*|swell\w*|grew|grow\w*"
 
 
 def parse_change(text):
