@@ -33,6 +33,8 @@ enum GameFeed {
     static let leveragedPath = "data/leveraged/game.json"
     /// Oil news for everyone (headlines, inventory calendar, 9 AM oil brief).
     static let oilNewsURL = base + "data/oil-news.json"
+    /// Market news for everyone (economic calendar, 9 AM market brief, headlines).
+    static let marketNewsURL = base + "data/market-news.json"
 
     static func url(for league: League) -> String {
         switch league {
@@ -89,13 +91,17 @@ enum GameFeed {
     }
 
     /// The shared oil news feed (nil when it isn't published or can't be reached).
-    static func fetchOilNews() async -> OilNews? {
-        let cache = FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask).first?.appendingPathComponent("oil-news.json")
-        if case .success(let data) = await download(oilNewsURL), let n = OilNews(data: data) {
+    static func fetchOilNews() async -> OilNews? { await fetchNews(oilNewsURL, cacheName: "oil-news.json", oil: true) }
+    /// The shared market news feed (nil when it isn't published or can't be reached).
+    static func fetchMarketNews() async -> OilNews? { await fetchNews(marketNewsURL, cacheName: "market-news.json", oil: false) }
+
+    private static func fetchNews(_ address: String, cacheName: String, oil: Bool) async -> OilNews? {
+        let cache = FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask).first?.appendingPathComponent(cacheName)
+        if case .success(let data) = await download(address), let n = OilNews(data: data, oil: oil) {
             if let cache { try? data.write(to: cache, options: .atomic) }
             return n
         }
-        if let cache, let data = try? Data(contentsOf: cache) { return OilNews(data: data) }
+        if let cache, let data = try? Data(contentsOf: cache) { return OilNews(data: data, oil: oil) }
         return nil
     }
 

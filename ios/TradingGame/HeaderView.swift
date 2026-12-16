@@ -57,12 +57,12 @@ struct HeaderView: View {
                 Button {
                     NotificationRouter.shared.showOilNews = true
                 } label: {
-                    Image(systemName: "drop.fill")
+                    Image(systemName: "newspaper.fill")
                         .font(Theme.book(.body, .semibold))
                         .foregroundColor(Theme.gold)
                 }
                 .frame(width: 40, height: 34)
-                .accessibilityLabel("Oil news")
+                .accessibilityLabel("News")
                 Button {
                     Task { await alerts.toggle() }
                 } label: {
@@ -139,23 +139,23 @@ struct PosterSheet: View {
     }
 }
 
-// MARK: - Oil news
+// MARK: - News (Oil | Markets)
 
-/// "Oil news" link card for the Scoreboard, so the page is easy to find.
+/// "News" link card for the Scoreboard, so the page is easy to find.
 struct OilNewsLink: View {
     var body: some View {
         Button {
             NotificationRouter.shared.showOilNews = true
         } label: {
             HStack(spacing: 12) {
-                Image(systemName: "drop.fill")
+                Image(systemName: "newspaper.fill")
                     .font(.title3)
                     .foregroundColor(Theme.gold)
                 VStack(alignment: .leading, spacing: 2) {
-                    Text("Oil news")
+                    Text("News: Oil and Markets")
                         .font(Theme.serif(18))
                         .foregroundColor(Theme.gold)
-                    Text("Breaking headlines, inventory reports and the 9 AM oil brief. The bots see the same news.")
+                    Text("Breaking headlines, oil inventory reports, economic data and the 9 AM briefs. The bots see the same news.")
                         .font(Theme.book(.footnote))
                         .foregroundColor(Theme.muted)
                         .multilineTextAlignment(.leading)
@@ -167,20 +167,25 @@ struct OilNewsLink: View {
             .card()
         }
         .buttonStyle(.plain)
-        .accessibilityHint("Opens the oil news page")
+        .accessibilityHint("Opens the news page")
     }
 }
 
-/// The oil news page: the 9 AM brief, the inventory calendar and breaking headlines.
+/// The news page, Oil | Markets: the 9 AM brief, the calendar and breaking headlines.
 struct OilNewsSheet: View {
+    enum NewsSection: String, CaseIterable { case oil = "Oil", markets = "Markets" }
     @Environment(\.dismiss) private var dismiss
-    @State private var news: OilNews?
+    @AppStorage("newsSection") private var sectionRaw = NewsSection.oil.rawValue
+    @State private var oilNews: OilNews?
+    @State private var marketNews: OilNews?
     @State private var loading = true
+    private var section: NewsSection { NewsSection(rawValue: sectionRaw) ?? .oil }
+    private var news: OilNews? { section == .oil ? oilNews : marketNews }
 
     var body: some View {
         VStack(spacing: 0) {
             HStack {
-                Text("Oil news")
+                Text("News")
                     .font(Theme.serif(22))
                     .foregroundColor(Theme.gold)
                 Spacer()
@@ -190,11 +195,16 @@ struct OilNewsSheet: View {
                         .foregroundColor(Theme.gold)
                 }
                 .frame(minWidth: 44, minHeight: 44)
-                .accessibilityLabel("Close oil news")
+                .accessibilityLabel("Close news")
             }
             .padding(.horizontal, 18)
             .padding(.top, 8)
             .background(Theme.bgTop)
+            sectionSwitch
+                .padding(.horizontal, 18)
+                .padding(.vertical, 8)
+                .frame(maxWidth: .infinity)
+                .background(Theme.bgTop)
             ZStack {
                 ScreenBackground()
                 ScrollView {
@@ -215,13 +225,39 @@ struct OilNewsSheet: View {
 
     private func load() async {
         loading = true
-        news = await GameFeed.fetchOilNews()
+        async let o = GameFeed.fetchOilNews()
+        async let m = GameFeed.fetchMarketNews()
+        oilNews = await o
+        marketNews = await m
         loading = false
+    }
+
+    private var sectionSwitch: some View {
+        HStack(spacing: 0) {
+            ForEach(NewsSection.allCases, id: \.self) { s in
+                let on = section == s
+                Button { sectionRaw = s.rawValue } label: {
+                    Text(s.rawValue)
+                        .font(Theme.book(.subheadline, on ? .bold : .regular))
+                        .foregroundColor(on ? Theme.ink : Theme.cream)
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, 7)
+                        .background(Capsule().fill(on ? Theme.gold : Color.clear))
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel(s.rawValue + " news")
+                .accessibilityAddTraits(on ? .isSelected : [])
+            }
+        }
+        .padding(3)
+        .background(Capsule().fill(Theme.inset))
+        .overlay(Capsule().stroke(Theme.goldTrim, lineWidth: 1))
+        .frame(maxWidth: 360)
     }
 
     @ViewBuilder
     private var content: some View {
-        Note("The same oil news every bot reads before it trades, so it's a fair game. Pull down to refresh.")
+        Note(section == .oil ? "The same oil news every bot reads before it trades, so it's a fair game. Pull down to refresh." : "The same market news every bot reads before it trades: economic data, the 9 AM market brief and breaking headlines. Pull down to refresh.")
         if let n = news {
             if !n.updated.isEmpty {
                 Text("Updated " + Fmt.when(n.updated) + " ET")
@@ -229,13 +265,13 @@ struct OilNewsSheet: View {
             }
             if !n.prices.isEmpty {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text("Oil prices").font(Theme.serif(18)).foregroundColor(Theme.gold)
+                    Text(section == .oil ? "Oil prices" : "Markets").font(Theme.serif(18)).foregroundColor(Theme.gold)
                     ForEach(n.prices) { p in
                         HStack(alignment: .firstTextBaseline) {
                             Text(p.name).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
                             Spacer(minLength: 6)
                             if let v = p.price {
-                                Text(String(format: "US$%.2f", v)).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.text)
+                                Text(String(format: section == .oil ? "US$%.2f" : "%.2f", v)).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.text)
                             }
                             if let c = p.change {
                                 Text(String(format: "%+.1f%%", c)).font(Theme.book(.footnote))
@@ -244,7 +280,7 @@ struct OilNewsSheet: View {
                         }
                     }
                     if let t = n.prices.first?.asOf, !t.isEmpty {
-                        Text("As of " + Fmt.when(t) + " ET (delayed futures)").font(Theme.book(.caption)).foregroundColor(Theme.muted)
+                        Text("As of " + Fmt.when(t) + (section == .oil ? " ET (delayed futures)" : " ET (delayed)")).font(Theme.book(.caption)).foregroundColor(Theme.muted)
                     }
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
@@ -252,7 +288,7 @@ struct OilNewsSheet: View {
             }
             if !n.brief.isEmpty {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text("Morning oil brief" + (n.briefTime.isEmpty ? "" : " · " + Fmt.when(n.briefTime)))
+                    Text(section == .oil ? "Morning oil brief" : "Morning market brief" + (n.briefTime.isEmpty ? "" : " · " + Fmt.when(n.briefTime)))
                         .font(Theme.serif(18)).foregroundColor(Theme.gold)
                     Text(n.brief)
                         .font(Theme.book(.subheadline)).foregroundColor(Theme.text)
@@ -263,7 +299,7 @@ struct OilNewsSheet: View {
             }
             if !n.calendar.isEmpty {
                 VStack(alignment: .leading, spacing: 8) {
-                    Text("Oil calendar").font(Theme.serif(18)).foregroundColor(Theme.gold)
+                    Text(section == .oil ? "Oil calendar" : "Economic calendar").font(Theme.serif(18)).foregroundColor(Theme.gold)
                     ForEach(n.calendar) { e in
                         VStack(alignment: .leading, spacing: 2) {
                             Text(e.event).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
@@ -288,9 +324,9 @@ struct OilNewsSheet: View {
                 .card()
             }
             VStack(alignment: .leading, spacing: 8) {
-                Text("Breaking oil news").font(Theme.serif(18)).foregroundColor(Theme.gold)
+                Text(section == .oil ? "Breaking oil news" : "Breaking market news").font(Theme.serif(18)).foregroundColor(Theme.gold)
                 if n.headlines.isEmpty {
-                    Text("No oil headlines yet today.").font(Theme.book(.subheadline)).foregroundColor(Theme.muted)
+                    Text(section == .oil ? "No oil headlines yet today." : "No market headlines yet today.").font(Theme.book(.subheadline)).foregroundColor(Theme.muted)
                 }
                 ForEach(n.headlines) { h in
                     VStack(alignment: .leading, spacing: 2) {
@@ -317,7 +353,7 @@ struct OilNewsSheet: View {
         } else if loading {
             ProgressView().frame(maxWidth: .infinity).padding(.top, 30)
         } else {
-            Text("The oil news feed isn't up yet. Check back soon.")
+            Text(section == .oil ? "The oil news feed isn't up yet. Check back soon." : "The market news feed isn't up yet. Check back soon.")
                 .font(Theme.book(.subheadline)).foregroundColor(Theme.muted)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .card()

@@ -191,7 +191,7 @@ final class NotificationRouter: NSObject, ObservableObject, UNUserNotificationCe
     @Published var requestedLeague: League?
     /// Settings opens as a sheet from the gold cog in the header.
     @Published var showSettings = false
-    /// Opens the Oil news page (header drop button or the Scoreboard link).
+    /// Opens the News page, Oil | Markets (header newspaper button or the Scoreboard link).
     @Published var showOilNews = false
 
     func userNotificationCenter(_ center: UNUserNotificationCenter,
