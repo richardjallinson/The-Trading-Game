@@ -206,6 +206,15 @@ def oil_news():
         print(f"Oil news skipped: {e}"); return ""
 
 
+def market_news():
+    """The shared Markets News feed (data/market-news.json): calendar + a few headlines; every player sees the same."""
+    try:
+        import marketnews
+        return marketnews.packet()
+    except Exception as e:
+        print(f"Market news skipped: {e}"); return ""
+
+
 def now_et():
     return datetime.now(ET)
 
@@ -286,7 +295,7 @@ def build_prompt(player, game, scan_text, mode, now, bot=""):
         packet = "\n\n".join(x for x in (section(scan_text, "MARKET DRIVERS"), section(scan_text, "SECTOR STRENGTH"),
                                           section(scan_text, "EX-DIVIDEND DATES")) if x)
         lines += ["", "MARKET PACKET (overnight cues, sectors, ex-dividend dates; same for every player):", packet]
-        lines += ["", oil_news(), "", BRIEF_CHECKLIST]
+        lines += ["", oil_news(), "", market_news(), "", BRIEF_CHECKLIST]
         return "\n".join(lines), me, mine
     lines += ["", "OTHER PLAYERS' HOLDINGS:"]
     lines += [f"  {p['Player']}: {p['Shares']:g} {p['Ticker']}" for p in others] or ["  none"]
@@ -304,7 +313,7 @@ def build_prompt(player, game, scan_text, mode, now, bot=""):
         lines += lev_block(player, bot)
     if OIL and mode in ("scan", "report"):
         lines += side_block(player, bot, OIL, "oil", OIL_RULES, referee.OIL)
-    lines += ["", "MARKET PACKET (same for every player):", scan_text, "", oil_news(), "",
+    lines += ["", "MARKET PACKET (same for every player):", scan_text, "", oil_news(), "", market_news(), "",
               "Use web search for news on the big movers, your holdings and today's events: at most 3 searches this turn "
               "(the referee pays for each one), so pick the ones that matter most.", "",
               (ASK_REPORT.format() if mode == "report" else ASK_SCAN.format(when=now.strftime("%-I:%M %p")))]
