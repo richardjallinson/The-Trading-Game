@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-17T11:05:34",
+ "updated": "2026-12-17T11:13:12",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7198.0,
+   "Price": 7197.75,
    "Change %": 2.35,
-   "As of (ET)": "2026-12-17T10:55:35"
+   "As of (ET)": "2026-12-17T11:03:12"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27374.25,
-   "Change %": 3.22,
-   "As of (ET)": "2026-12-17T10:55:35"
+   "Price": 27361.5,
+   "Change %": 3.17,
+   "As of (ET)": "2026-12-17T11:03:12"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49051.0,
-   "Change %": 1.51,
-   "As of (ET)": "2026-12-17T10:55:33"
+   "Price": 49052.0,
+   "Change %": 1.52,
+   "As of (ET)": "2026-12-17T11:03:08"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34486.71,
-   "Change %": 0.72,
-   "As of (ET)": "2026-12-17T11:05:31"
+   "Price": 34521.34,
+   "Change %": 0.82,
+   "As of (ET)": "2026-12-17T11:13:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 21.13,
-   "Change %": -11.11,
-   "As of (ET)": "2026-12-17T10:50:31"
+   "Price": 21.21,
+   "Change %": -10.77,
+   "As of (ET)": "2026-12-17T10:58:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 4.97,
    "Change %": 1.47,
-   "As of (ET)": "2026-12-17T10:50:25"
+   "As of (ET)": "2026-12-17T10:58:05"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6921,
-   "Change %": 0.2,
-   "As of (ET)": "2026-12-17T11:05:35"
+   "Price": 0.692,
+   "Change %": 0.19,
+   "As of (ET)": "2026-12-17T11:13:13"
   },
   {
    "Name": "Nikkei 225",
@@ -60,9 +60,9 @@
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 6047.59,
-   "Change %": 1.66,
-   "As of (ET)": "2026-12-17T10:50:30"
+   "Price": 6042.43,
+   "Change %": 1.58,
+   "As of (ET)": "2026-12-17T10:58:00"
   }
  ],
  "brief": {
@@ -170,6 +170,27 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-17T11:11:47",
+   "Title": "Trump is losing Republicans on inflation, but not on immigration",
+   "Source": "YouGov",
+   "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZi1PZmZ5RjJSVDNRbW80S1RtNnFTSzVYUXQ3cXJkb0U5MWZ1RExxZVdnYVRvR3MwV1VoY3M3RVA1TE5tSTFhZE5pYUJ6ekpvb0hMS05SVlVrcWVJdnlHZUZiYWxOVDlpdC0zTGxLN0tOcTRWT1pVYlF0N29XbFNCX2xoMk14U3FqSl8yM2Rud3VhTFdTZEl3czBsMDZtWXVRMlJXTlZ3?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T11:05:08",
+   "Title": "ECB officials weigh further rate hikes in 2027 as inflation remains sticky",
+   "Source": "Investing.com Canada",
+   "URL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcFNVcFRRYzd4bW42MFNERWhLQ3B2WXpmRmxXdFFaZzdsLVozWk1ua3lOUVJ1Vktrd1dZaGxsVXBSRDN3ZW1EVlMxVzhCb1RsTTBSN0JKM283eHRHNGdHRTBJdWF2ajl3am9QQ3JIZ1FDQjdONy1xWkJTaVNQWWNMY2dpMWNObFEwSEFFcEhKWnF1a0RFSk5iVFZSWGVsS1pPTnRfem81MlN4emVUVlVxRXl6WV9zVDc3eGtrQUt2SVpVa2M?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-17T11:05:01",
+   "Title": "Nvidia Stock Could Be Worth This Much If It Hits Wall Street's $725 Billion Revenue Forecast",
+   "Source": "The Motley Fool",
+   "URL": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeVRLczFadzZ2d2ZoejA3RDZ2NzNvTFZQMHVjQXlJV3gtamx0d1BnMDBoN2hhYXVjWVM2YmZrU09tY05YOUNjZ1dKX3J2MnZYS2tiWmw5TU8xcVJJU3dNczBXVWNEaTFhRFBFZWhSTjE5WFFqVUZFWkJVV19JSEdiLWRwMXFLZFhhQlVQY05pNHFJYUFsODB0RmJJQmFzeE4wRTBnbEluS1h4UXBQTmFfTEt5b1N6aUR1aWlsaUR4ZGQzU2pFcFlUVndkdnRJOFJsV2Vj?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-17T11:03:02",
    "Title": "Bank Holds Rate At 4% But Says Increase Could Happen ‘As Soon As February’",
    "Source": "Forbes",
@@ -184,11 +205,25 @@
    "Tag": "Markets"
   },
   {
+   "Time": "2026-12-17T10:59:45",
+   "Title": "3Q26 GDP Slows to 0.9%, Neobank Charters: The Week in Finance",
+   "Source": "Mexico Business News",
+   "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUZpS1dkSWZ0WERVdDFfTjJIakhpMEdGMl9JbmkzX1BWQUFyaVVVZXZNd21ibHI0RkxHd1R1NkZtX2VscVhEV1JWVXJpUk1NQ1VBQVNLRDVlSFNlNTlpczI4bjZfbzBQS041WFd2Tm1hcW5VSVl6WkpQMG0yUzRubFVaN1dHSWVkZmwwNk5VLXVyZw?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-17T10:59:29",
    "Title": "Aquitaine Metals commences trading on the TSX Venture exchange and announces private Placement with Kinross Gold",
    "Source": "Mining.com",
    "URL": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeG9MMW9zVzVCSWJWVTRtSDhUZkJUbHVLRDN4Ykx5VlJaS2l6S3k3OG5kS3NaTHp3SlIzVFcyQUFMQW1HSnhMWUNpWEdXbmM2QjJVWWVJMWxraVE4TThJek9SLWVRSUxpbWhqckxpYXpHdFJpVEtIcjBnRzFnQm14Qmd5QWwySFV6c2hvTW4yN20xOEN1b0xBbk5ONGF6Vjg0SXpDZWR2T0RfcWV6Vy1yQk9YdHB5SnFsYzR5U2dSRW5KUHQyM1lPalJnTnlVUThXaGFoQUQ3ZVR3WmdLenBZcnBoSllqOG9HSlE?oc=5",
    "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T10:57:00",
+   "Title": "The S&P 500 Fell Nearly 12% From Its Record. Apollo's Chief Economist Warns of 2 AI Bubble Risks. Here's What to Do Now.",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdFlhN0lZVHY2MDFTbG9NLWwxU1lZSjJBMEpwQjBRQTBuQmVkVlNVM1gwZlZKZ2cyZlVyLTZWTjBib3FEZzUxRlJsNDFCTmNITWxGRlI5eEgwc0JQVzMxaVhtNkZCdWFsYXRjcWNYUFB3Z0pJRTh5QVRRdlNpZDRUQkIxMmRzc1lMUF9hc1JLbDRad2NUQllKZU9JUmJqZF9YNDlJVUNHYTRZN2tnR2M4YlpuRkltbVl5MEE?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-17T10:51:34",
@@ -217,6 +252,13 @@
    "Source": "ing think",
    "URL": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc1l1Tnl0YUtpSTFWQnB2aTI2bUU2MXlYZGFQRFJyUWR0bTVSWktCOU81bENBbndNVG1qRkJkY0dNT1NnUE9MLUhLOUt5UFFuX19PWG9JQmQwa2RBN2ZweVhOMHNmcEliSUZKalhsSXRjV3ZFR2pIYzRfbEN0MXpuLVNtOWIzNHN3UnJXODloYw?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T10:48:00",
+   "Title": "IRSA Inversiones y Representaciones Sociedad Anónima Reports Common Shares Acquisition",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3RVd2pDUmhSSUxxYjdMZll3LU5JaThYdWZOY2hNSjJaWVdSV1Fsb1RpeEJDc2cwYXVDOTlFYUhxTTkwWU9mdWRHVEZ3M0hEY282aXptbW1pVngtWTZXLVYtTkZKV3VPVE52MWtfRTNyb1ZpR2FxaTBTX0NjQ2RoN0RuTElQdnBjN0h5WkRWYU1NMWtiZGp0QnBKVDY3YWhvNlY5VEhJclNWXzU3YjhhamRuZE9HTXM1V1E?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-17T10:47:21",
@@ -248,6 +290,13 @@
   },
   {
    "Time": "2026-12-17T10:45:00",
+   "Title": "NVDA SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds NVIDIA (NASDAQ: NVDA) Investors of Securities Class Action Lawsuit Deadline on January 8, 2027",
+   "Source": "Morningstar",
+   "URL": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNd3VwQUNjM0x2ODNGWTljQi1maG5zSkdLbGthN083eHlGR1kzSl9EZ05jbXNDMldjMzkzZk15MTYwWkc5V0s0eFRCTWdTYWtYTUhhaHdhM2tQM1V0R1oyeWQ0T0pnemxOWHIwWWs4dHRubkl6VE5BazNQNzh2R1NFUnl3V1pLMXBVd2ZVQzZLbFZNbno5Tkd3dWU0Smh5QTFhSjRsUVVpSWxxZnJGeFNNaWVycVFaZWYzci1yX2ZxY2xmcml2WlY3SGVDMDVtdmdiSC0zbmtQSEktNU9jT2hPcjRRLVVHc2ctNjJCTG5mNUZYTlA4NF9TRDdhZE83ODVZWWpfMUVROHY3RjNkS0w4MTRUaTBQSUNhMjllSC1KVElHaW5YdEJHeFhyRkswRXYzbzU1Rw?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T10:45:00",
    "Title": "TSX trades higher amid upbeat AI sentiment, rising commodity prices",
    "Source": "Investing.com",
    "URL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV2RjNm9ZY1RUTUpTYTAyNlBIanNHVjZLc05kUkRQajR4anZUZy1TOE1zdTQ5a29tdm00Z1dIcl9KX1RMWHplLTR0OUZING00VnN1cUp6NDZDQlEyVkw1bnRudHdfT1NkNlNEYjVSTk5PQmF6U0NqYVZMUE9JUHZaRHBleVEwSHNrU1VwRWpsQ2hLM3FqeGlDLW1ISExtSnRCd1J3QVk5NFZRbWtrY3E0Q3VOekROYkFKeWFsWmpZR2Q3bW8?oc=5",
@@ -268,13 +317,6 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-17T10:37:54",
-   "Title": "The S&P 500 Fell Nearly 12% From Its Record. Apollo's Chief Economist Warns of 2 AI Bubble Risks. Here's What to Do Now.",
-   "Source": "The Motley Fool",
-   "URL": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdDFUQ3Y1RjNZOEE5MmxXWlFiTGdaTGhrcEQxWkFOa0xJU3gtVk5SQ0Y3STNBaVdHbllJVlI3bTJKbkRYT2FOQ2xDZW9xWV9TNW1ZTFVwUk1md1NGR3lWdlRfZ2RveG1BVGM3dVh0ZWFzbk5YV3BqNmExcDJFeG1VUm5VU3QyV1N0dERvWng4MDhFQU1LS0ltaFhIZGJBYU1aVmVwT2QxaUxKUTUtSjZzNXd6ZEplMjhWRFlRckhXdVJKQ1diMnpGSVhGVGZsTjZhcTg0Mk9WZmFKYmZPUF9sUHdRTTZ4U1pVZ2xHN3dUOUpiejZyM1E?oc=5",
-   "Tag": "Markets"
-  },
-  {
    "Time": "2026-12-17T10:35:00",
    "Title": "MORE BOE'S BAILEY: ENERGY INFLATION IS NOT PASSING THROUGH, BUT IT'S EARLY DAYS",
    "Source": "TradingView",
@@ -282,10 +324,10 @@
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-17T10:34:01",
+   "Time": "2026-12-17T10:34:58",
    "Title": "The Stock Market Just Started December in a Way Seen Only 7 Times in 99 Years. History Says What Comes Next.",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.fool.com/investing/2026/12/17/the-stock-market-just-started-december-in-a-way-seen-only-7-times-in-99-years-history-says-what-comes-next/?.tsrc=rss",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPc1ZSbjFsUEE5X0M0eTgxVUU2OUVkX183dk9SSXBaM05vaXEyZVdxMzhGUTR2NXB0M2ozNmZOUjhva2RhQTlMSTlTNWlwN21zeC1Sc0dUd05QS2ZGZXpuWFk0QWl2dXEtbENKUEkwNnBuRXRxZ0xmRERLMUxPVGNCSE9oNk11QWM1OXlVWGpoUnhQOGNHZVB4WDRyTHF3ek56eTlFb2ZWVEtOZmczUnNSc2l6bThjV2U4ZmVpekU0U09QSkpHbnZlZ0ZkNzU2QmdSOUxjeVM0LWVTT1k2bTRnS2JHQ0pyMFJUSHgwWWZZUEJuY21SVm03OVJuV0RUbEZ5MkZRc2UxLUowMTVLcDhWdVBLMzNZcmx0VWdhZQ?oc=5",
    "Tag": "Markets"
   },
   {
@@ -335,48 +377,6 @@
    "Title": "Fed 'loosened tremendously' the same week it raised rates, and inflation is 'baked in the cake' – Steve Hanke",
    "Source": "Kitco",
    "URL": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQm5fTnZ5bFZoY3FBQ2JqSkVWcUZQdGhsQVdjbG1XYVVMa0luOVNaUVRabE8wcmxkN19zRXN4RFdndlVZcjljbFNQVlRMMnpweVEzMWtBeVRQZ1JDMzliSHFkekcxQllwcHJSSlBuYXlvbUkwZTNQU3lPOXFEUmtOQTBDODd4MGdNWUxKUl8yYkN0OW42ZVdycl9kY0p2c19KZE8yRno4X21QSzNUMG5zeVBuUEk3VTJW?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-17T10:13:00",
-   "Title": "Nvidia and Anthropic: The Unlikely Dream Team Saving the Stock Market",
-   "Source": "Barron's",
-   "URL": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY2VTaU9sMEZqSW4tTTBkdmJtYmtoc0xxMmtXQVVoX2xNT2tJTjhFRUZuLU12LUttMnN3aFZHVlZ5dnNLekZ3UDRCU1dhT0xkRk5jdzJSVHg2dEFFNEp2Rm9yTTNURUNrY2NwckphWlVTWkM0d2h1Q0Y1R01MM1pKNw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T10:09:21",
-   "Title": "Nvidia and other AI stocks lead Wall Street higher again",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVVBqZjdyY1k0WV9ISmZxZXVuOHVldkNRQ1ZGSWdzR2Z4T2d5R3Vsb1FyVU4yWlR3NjEtXzFIVGJUcF82VUhkSV9JbHhmZzJiR1ozX0xqWkh2NmY2aWNMLWNqNUg3Zm9jTzdLM3VDU3Uxa3ptQjRsellQR29KTlA1V2p6R1BfMV9nNzh0ZHgxcGw3UmJHdUtYZ2huUnk2ZVo0NUUyM1lpNVpxeXZaVkcxamNqV3U4RWt2c25tdWFTa3Nvb0RVWVV5S3FhNndsdEdBWkdQX0o0bGpSU1NGODlnenpQOExLYjRJYk84RDFwUXhZbVE?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T10:08:37",
-   "Title": "Nasdaq 100 and S&P500: Nvidia and AMD Gains Fuel Stock Market Rebound",
-   "Source": "FXEmpire",
-   "URL": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMW1qa3VIZU91blFQOWtyRFdUTHJoX1U5MWZFVjdqc1BkallEMVQ4R0hYVlhGWllZcDh3VTZxb3YtZVVvN0xfcTlGdXMyZ2U3WXJVdGY3OHBVdFZGTHB4RTN5Y2ZsTk4wak5kamhvVUJhZDBUeHFXWUlFV0ZMZ3VLYXBzU092ZDJUOEFncFRMMVFQaDhabERlaGNxbDhockpGeUdMX1hjQVNybkkwYlljc3lpSUE3ckRfVnRQTmJ6OVpaQm8yRzYzMVZkeUF6UEtHbE1wWVhXMGJ3Q3dsMEtGUkVRM0dXS0tUQWc?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T10:06:54",
-   "Title": "Tourism Growth, the Gulf Fall Behind, and Receipts Inflation Impact",
-   "Source": "Hospitality Net",
-   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVVaX1AwVW4yU1hDc1lEdGd2M0hiNlI1LWhEYURuNWtyM3o0M2hkR2dWT2thb09VaHNwYXdMRVhEZjlsbDA4N0M3cVBicE9FMFY4aWdOR2pqSElWMnBoRDlIbUNYSDdkMDB0bGNzTTRuWGdGUERTRHVuaTRmRHZnc000TnJjSDB5UkFyWW5qQ3V0UU9ubzctUW5aSmU0QzJPaHV0V3Y5T1NsdzRHMTllV3VB?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-17T10:05:00",
-   "Title": "Chicago Fed President Says Rate Hike Size Hinges on Inflation Cooling, Warns of AI Investment Overheating",
-   "Source": "BigGo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BN0xMRS1VN1RMd0ZaZ1VwbG42cnhtVk4yTWk1MjdKYlBmRXBSenlwa1FESjBET1hRYkhaS0ZVWDd3ZFRDSmZBMEdHczBldWtBeC01U1Jxa0ZXSzlpdV9JUzJtNzdzb3NkTmRVNm5Ba0hxVkxzRnc?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-17T10:05:00",
-   "Title": "Chicago Fed President: Size of Rate Hikes Depends on Inflation, Warns of Prolonged \"Low-Hire, Low-Fire\" Labor Market",
-   "Source": "BigGo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iS2dYTUZ1Sk56d29NdnZNTThLOVBWbWZjQTY4VjhEZXEyV2FadWlxQ0R2Sy02R0diOHZJblAwQms3UUtUbW92Umtidkc0aUx3YTFUNGxCVHlxWk85QzlMV3F6TS04bXRsSFljSkJjUUlPZkhuVUE?oc=5",
    "Tag": "Central banks"
   }
  ],
