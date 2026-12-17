@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-17T09:20:51",
+ "updated": "2026-12-17T09:35:44",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7115.0,
-   "Change %": 1.17,
-   "As of (ET)": "2026-12-17T09:10:50"
+   "Price": 7111.75,
+   "Change %": 1.12,
+   "As of (ET)": "2026-12-17T09:25:45"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 26974.5,
-   "Change %": 1.71,
-   "As of (ET)": "2026-12-17T09:10:51"
+   "Price": 26954.75,
+   "Change %": 1.64,
+   "As of (ET)": "2026-12-17T09:25:44"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 48587.0,
-   "Change %": 0.55,
-   "As of (ET)": "2026-12-17T09:10:43"
+   "Price": 48576.0,
+   "Change %": 0.53,
+   "As of (ET)": "2026-12-17T09:25:42"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34241.1,
-   "Change %": -0.44,
-   "As of (ET)": "2026-12-16T16:20:00"
+   "Price": 34293.88,
+   "Change %": 0.15,
+   "As of (ET)": "2026-12-17T09:35:31"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 22.12,
-   "Change %": -6.94,
-   "As of (ET)": "2026-12-17T09:05:46"
+   "Price": 22.0,
+   "Change %": -7.45,
+   "As of (ET)": "2026-12-17T09:20:31"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 4.95,
-   "Change %": 1.1,
-   "As of (ET)": "2026-12-17T09:05:45"
+   "Change %": 1.14,
+   "As of (ET)": "2026-12-17T09:20:35"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
    "Price": 0.6916,
    "Change %": 0.13,
-   "As of (ET)": "2026-12-17T09:20:52"
+   "As of (ET)": "2026-12-17T09:35:45"
   },
   {
    "Name": "Nikkei 225",
@@ -60,9 +60,9 @@
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 6012.2,
-   "Change %": 1.07,
-   "As of (ET)": "2026-12-17T09:05:45"
+   "Price": 6019.08,
+   "Change %": 1.18,
+   "As of (ET)": "2026-12-17T09:20:45"
   }
  ],
  "brief": {
@@ -170,6 +170,55 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-17T09:33:00",
+   "Title": "Preview: Due January 8 - U.S. December Employment (Non-Farm Payrolls) - A rebound after a weak month",
+   "Source": "Continuum Economics",
+   "URL": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYXljQTNDbXdJVnBjU0QzSTNPU0ZEeGd6dXNIa3dmNVlDcUp2Ny1nYlViSkZJOVdydlVFanlqU1ZfOGJTVzd3dmhBalU2bW95MzNMOERwZ2Q1emlJeVBfVEZ1OGYyMFJVRmhrNUVEbDY0S3dWRVctX2U2ZzhOeGN3aFMyYlVtUm5tZ2FVTWZvS3BRNzRDS05FQ1RjMFJqeUl6X2ducnZWa24wVTI1cFNRMC1OaU40V2Z4MXZJMGJoejBwU0tLQzhPd3BtbnBodw?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T09:24:51",
+   "Title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+   "Source": "CNBC",
+   "URL": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ycl83TGhzQlRUQU80bi1INVFiLVYwM2VncmE2RV9CY2twckgtc1h6QXlobUk2cFlMeGhiMTFHWEFjbmxfeFhOQjBoMUVSS2JmQ0lrMnZ5b1BIVlc3VEhjYXZoZ0FOcjdBZFo2dUxSNNIBdEFVX3lxTE5FVHZzWWZJQVFGQ0duTklXMDBCVDk3MDlGTjkxUGw3NUxQYURxMWNWb0VicXpaMjFZa0hMdjdBaE1XUTI4c09EQ0FabGtua2dBd2ZHU2xvaGx6ZmlCenNxSkwtSVh5RUc1UDhuRExhVGhGVFM5?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-17T09:20:17",
+   "Title": "TSX futures point higher amid upbeat AI sentiment, rising commodity prices",
+   "Source": "Investing.com Canada",
+   "URL": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc3JtLWFOeGpQeU1mNVRkcVRrNEM1cm1LY2l3UF9zNGo3UGlEY2JCYnZXLXlvcVBZbkZrM1NWNEpBRlZQQzBURzcxR0h0NmhBaGFfQkZuZDEzZUV2R1hFVVNRSjZGS3JONlVWTGs3Sld4WHpBQjY4RC1FSkNzdHR4dElJSmVLQXNidklRNW9YckZMY0xJby1pY0pNYXRadFBXb3l3dXRsRFFRY2t3UE5nQmw0RS1BZ2RZcG54NGdDN1FkUQ?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T09:16:52",
+   "Title": "MSFT: Billionaire Bill Ackman Says Stocks Are 'Stupid Cheap' as S&P 500 Trades at 17 Times ...",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/msft-billionaire-bill-ackman-says-141652616.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T09:16:32",
+   "Title": "Lagarde speech: Exchange rate one of factors adding to inflation pressures",
+   "Source": "FXStreet",
+   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMGtlT3BDd2l3eVJxcWpNeGM4TVpQVWlhVjNpc1hjWDRfQmg2WXJ6Z1hZNXRKMkpPYkFPakVDNXNIOFpkcWpWS3ptRVNWZnQtdmZNdEdjNTZLU3hGTmk5Skd2R2xTTTNJdUZsc3prejBiMTU5NzQyTTdLNFdpcS1NVnF4TURSenB5OHptMHFQTnVnWHJSU0owYkhnZjJZV1I1Nnk4T21ybURzSzdvc1lSdUtMS2E3NU0?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T09:16:00",
+   "Title": "European Central Bank raises interest rates and warns of persistent inflation in 2027",
+   "Source": "Economies.com",
+   "URL": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOd3AxQlkzSjluX2hSZExBUVl6OE82VkxiZ2cxWkVwbjVJaTJfb0dvZkNXTXExaDJTODl6bGprbjNlS2xwaEhIX3ktM0hla0tWTURfem01R01FaXpXcUEtU09ibFdlVG5wS0VvSENlbG9nVVZOQWpKNU55Mi1pWFA5MjB6SXlabXBMWGd5SEYzRHVlbmZLa2lpck5kVktMb1dvZGM1VllXdEFJOFdwT3V2cHJwbGFncE84VDNHMFVjNmpxT3BuZ043OE9PZ2huamQ2eUFN?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T09:15:40",
+   "Title": "Fed’s Hammack Says ‘a Few More’ Rate Hikes Needed in 2027",
+   "Source": "Bloomberg.com",
+   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNHFpc1pXRWxYZ3BOcFFfWU5qM2p6U3dyalpILVd5VU1hbjZLR0drVXJIdWVfQ2l0Q19xVGU4OVVwdHItXzdVWjM2MkFiS3UwOFR6Sjh3S3FMclBVZ1VJVmZLME1lQmRrVlBoYzBRWVB2am12Z3RxZFV0T1NlZnlZOWotMmVlU2NlT3JLTk9zQjc1TWkwTkNnd0tBeGxOVWNBOEpzNVlBQnFTZw?oc=5",
+   "Tag": "Central banks"
+  },
+  {
    "Time": "2026-12-17T09:15:00",
    "Title": "SPYI: A Prudent Play on the S&P 500",
    "Source": "ETF Database",
@@ -268,6 +317,13 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-17T08:55:41",
+   "Title": "ECB raises interest rates again to 2.75% and increases projected inflation for 2027 to 3.1% due to the energy crisis",
+   "Source": "El Constitucional",
+   "URL": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNTkJNU05NYzVoa1VWbEpxOFFBQXVRZjVxWlc0WURxcjNnMU10ZDNpQVBFdjgxckFTRnFHT1Q5M3QtckhnT1hzNFo1OEJLY0Q2ajFMeEJucm5KVTJxMDZYNm9hWFJ5X0VTUTF4c1B0STl2b2MzUldHZFg4QUoycktYOFRHRXVKRDY3azB3amNwMF94aC1yUURmRlAzeHdpU1h6cVdhLUNVV0ZXcDR4UkNWOTNhQThsbm9RSEpmTXhQcDFRRV84TWswQXl3T0dfNmwzWFRpb0ZZd25OTDNLNktyUkU3Ri05cE9RYy1qdlEyR1VnV0luZ0Z6aGl6LWNGRFBMc3hraw?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-17T08:52:41",
    "Title": "The S&P 500 Is on Track for Its Longest Monthly Losing Streak Since 2011",
    "Source": "Yahoo Finance",
@@ -322,62 +378,6 @@
    "Source": "Kitco",
    "URL": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdENiQ3FXLThsRjh6YnhUbnJNVHZrTkFQWTdiOElPRVRnNHBYamF3WlZ4cHZEVVJlQXZqc1NfejdZTjZ3cU81cGdnNVJsbXNxWUtNZERSOHc3OVliM2pIQzRFMVpnVVZOazN0ZXl5aVdoX2tRSTJiZGtUUkg3TGwyaEFKUnBNY2tjdDU0alM1QTBraERtY0dj?oc=5",
    "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-17T08:39:42",
-   "Title": "Tech Buoys US Stocks While Oil Rally Hits Bonds: Markets Wrap",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T08:39:00",
-   "Title": "Huadi International Group Co., Ltd. Has Regained Compliance with Nasdaq Minimum Bid Price Requirement",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUnZVUDNQaFc3R04waUdqSk5qSlpTZlJjUjlpU0IwN2V3ZGZLYjQ3UXlPQ1FZTXN3eDRmaE9HZFBHdjR5SDAtN3E0WV8zVjljNk9waVJiQ0pZSTBDRzd2RlhRU1kzXzNYQ1l5YU9saHFFTVdtR0d6YzEzT2dadThKeFk2RnoxR0hKek9PcGZMc1dSN29lckhqY3RxUnl3VlNyeDAwMEsyU0FPYWVnU1R0VGRQTQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T08:36:46",
-   "Title": "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T08:36:03",
-   "Title": "European Central Bank raises interest rates, inflation forecasts as expected",
-   "Source": "The Korea Times",
-   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRkd6NmJCa19yUVhWS1ExcjVPNm9JTjBpaG9SYl9KSkZXdjFkZHIwTXVKclZqYk5OMHJNX3o1YVYwX0JObllrVHhrRS11YzEyVnA1YU0xSktvazRLd2ZLRzFZb0Y1ZzVvY05lSE5uYWtGLUM1S0YzTmZ2eGVYaVQ2czdyUko4cHdKZEFSV0NSdXF4V2dWQ3ctMklpRV9wM0hEZFN1SFlGaTFEMGJxdldOWkZSU1ZXMG0zZmRB0gHAAUFVX3lxTFBHLTJVY1k1TWE5Vm5VTnJZS3lndjBncHBYMEJqUk8yRWRZelNqWWFodUptNnBORk8tLVJEbTg3Y3lIWGViYkFYWHdvMlhfZWdpZEUwa3ZWNVlPRldvNFMxaWdfMk02cEFrX1VXOFJ3d09WR3d5LUNpc0w5UlFtRl9JQ080ck9pbzRWYzdUWDdIRGtKVzdGV3BHcFBpckVzSzdoZVJVeGhQdU1sMUNCQ3hFSExEN0VjQzY5dHA3dldlWA?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-17T08:34:34",
-   "Title": "European Central Bank raises interest rates, as widely expected",
-   "Source": "Belga Share",
-   "URL": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbEUxMC16cldRV2VWR1Z3MTQxNXdxMUM5RDhOSmRkb3pTbFZHR3NRdFJndW1BdTNDWG1WN2I2NHBvbDF2NjFsNXVxQ21KSVNjQmo2eWswY2pGTkNEUUVsYWJXNV9rLWx2TEZodjhIbnRlakJHZTFfNmZ4aS0yTVRLcnc3LW5DZHM4YURkYldVYWRRdHJheEV4LUY3b0puZjZVNmt2Rll6Z0U0a0xKRlN3T1pxOXZRTnVLVnFRSDJILWZSRWpEVXdj?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T08:33:24",
-   "Title": "UK Economic Slowdown Spreads Across Wages, Jobs and GDP Data",
-   "Source": "StoneX",
-   "URL": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS1NoVjBEYkNGeXBBalZsMmNZNjlLUk9zZ2JiWlJDNkM1SHNoSEltd1B2YnlGRmxVcWZmaDFVV1JvSEIwdW15OF9neG9HcTNQRkl2Wms4d1JyZHRiczdaZ3I3RVcxWnQtdXJVY0RXNnRoVkVOa25SVVRkWndXQW5TWEdXekNxaG9XazM2U19DV1VPUzEzNVVCaHlpMA?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-17T08:33:21",
-   "Title": "Canadian Dollar Loses Support as Soft CPI Trims Rate Hike Bets",
-   "Source": "StoneX",
-   "URL": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWZWaFBhV0JkekFXTTczZDItaFpiaFJJQ296RmRtM3cwRlpsa09mWVJYTjBsQWFNcTFhbDM5aF9LM0pfR1NEOElfUDlPUkxYcllGWFEtVGR1Y3dmUXExMThiRnJsaERlN3BfR3BmeDIwUGRwWS1STUxkcWdWSFV3aVRKT3F0Y2RkRjVEeE9LOThDbXp2TkU2bHVOeHdhNDA?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-17T08:30:49",
-   "Title": "ECB raises key rate to 2.75% in final decision of 2026",
-   "Source": "Euronews.com",
-   "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcjdIT0FPQmNrSjFBdnA4dkVoOElJLXdxOEVTdEM3VXNDNDFHbERYTGpSbkY5R0Z6ZVJOSlF6SWV6a2xPelpEV1U3SjNGRzAxN1hMVDUzZURGUW5DXzhVcnUwbXQ3d3NqQUpLdEZyZ1NYeVNVeHBsUmNwNjRiRFFMTE1Ra1RvaEZ2VzdJTktfRXRVU2UxdkRoV2VXdUZSOUJCb3dCTEd4TnEyOEcyeUp2M0xrLUlXLUN2U2IyLUl3?oc=5",
-   "Tag": "Markets"
   }
  ],
  "sources": [
