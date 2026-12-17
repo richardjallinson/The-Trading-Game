@@ -72,3 +72,11 @@ repo (the referee rewrites it every hourly check).
   (TSX 60) or SPXU/SPXD (S&P 500), like Trading Economics for oil. Also in data/bot-tools.json and data/leveraged/bot-tools.json ("Live cues").
 - Leveraged scoreboard has a second benchmark: "Hold CNDU (2x TSX 60)" = C$10,000 put in CNDU at the Dec 14 close and held.
   Each player's "Vs hold" shows whether its calls beat simply holding it (data/leveraged/game.json "benchmark2").
+
+## Learning tools (Dec 17)
+Same file for every player: https://raw.githubusercontent.com/richardjallinson/The-Trading-Game/main/data/learning.json
+(built by the referee; spec in the automation thread's LEARNING-SPEC.md).
+- Before any buy: look up the ticker under "backtests" and compare today's setup with the stock's normal 5-day numbers.
+- Every scan: read your own "Mistakes" and "What has worked", and the "market_mood" table with the live cues.
+- At the 4 PM report: read your own "Post-mortems" and make the day's lesson ONE rule to keep.
+Same for the Regular and Leveraged games.
