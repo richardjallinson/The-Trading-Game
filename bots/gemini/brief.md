@@ -1,14 +1,14 @@
-# Gemini morning brief, 2026-12-16 9:03 AM ET
+# Gemini morning brief, 2026-12-17 9:02 AM ET
 
-- Economic Releases: US Nov Retail Sales released at 8:30 AM ET (consensus 0.0% m/m, core -0.1%), followed by US Flash Manufacturing/Services PMIs at 9:45 AM and EIA crude inventories at 10:30 AM (consensus -0.7M bbl draw after API's -1.43M estimate). No BoC or Fed events today.
-- Earnings & Ex-Dividends: No earnings this week for held or watched names. Held CCL.B goes ex-dividend today ($0.36/sh). Watched IFC goes ex-dividend Thursday ($1.47/sh; must own at today's close) and QSR on Dec 22 ($0.65/sh).
-- Catalyst News: Tecsys agreed to a C$60.00/sh cash takeover by Haveli Investments (56% premium); no major analyst rating shifts on our names.
-- Insider Buying (SEDI): No notable TSX insider buying clusters flagged this morning.
-- Overnight Cues: US futures rallied strongly (S&P 500 +1.4%, Nasdaq +2.4%, VIX -3.9% to 24.41; US 10y yield 4.875%) despite softer Asian closes (Nikkei -0.28%, broader Asia down up to 2%) and European caution ahead of Thursday's ECB/BoE rate decisions. CAD is flat at 0.6919 USD; WTI oil jumped +2.7% to $78.11 while gold (-2.0% to $3,665) and silver (-1.2% to $42.44) slid on a firm USD.
-- Holdings & Watch List: WTI's +2.7% bounce directly pressures HOD (2x inverse crude), whereas Nasdaq's +2.4% surge boosts SHOP and CLS. ATD closed its purchase of Irving Oil's Quebec/Ontario retail fuel assets yesterday. Gold's drop undercuts WPM; WSP closed at $205.82, near its $206.50 trigger.
-- 9:45 Plan: Decide whether to sell HOD or set a tight stop before 10:30 AM EIA oil data.
-- 9:45 Plan: Check SHOP and CLS upside momentum following the Nasdaq rally and 9:45 AM US PMIs.
-- 9:45 Plan: Watch WSP for a high-volume breakout above $206.50 and IFC holding $279+ ahead of tomorrow's ex-dividend.
-- 9:45 Plan: Stand aside on WPM while bullion drops and check post-ex-div CCL.B for potential rotation.
+- Econ & Central Banks: US 8:30 AM releases cover jobless claims (est. 195K), Philly Fed (est. 12.0), housing starts, and import prices, alongside Canada foreign securities purchases; the ECB hiked 25 bps on war inflation, Fed's Goolsbee flagged demand overheating, and Canada retail sales print Friday.
+- Earnings & Ex-Divs: Watch-list stock IFC goes ex-dividend today ($1.47) and CSU tomorrow ($1.00); no holdings report, though TSX tech peer BB and chip bellwether Micron report after today's close.
+- Catalysts: Baytex (BTE) lifted Q4 production guidance to 73k boe/d, OceanaGold (OGC) upsized its credit facility to US$300M, RBC closed its Yarra Capital deal, and Hormuz tanker attacks boosted crude.
+- Insider Buying (SEDI): No notable TSX insider-buying clusters surfaced overnight.
+- Overnight Cues: Nasdaq (+2.6%) and S&P (+1.9%) futures surge (VIX -6.5% to 22.22) despite 4.95% US 10y yields; Nikkei jumped +3.0% and Europe's STOXX 600 gained +0.7% (Hang Seng -0.4%); CAD sits at 0.6918 USD as copper (+4.1%), silver (+5.3%), WTI (+2.6% to $80.41), and gold (+1.5%) rally.
+- Holdings & Watch List: SHOP rolled out international Shopify Plus tools and CLS rides global AI-chip strength; FM and ALDE.V catch a +4.1% copper tailwind, IFC adjusts ex-dividend, and WSP is quiet.
+- 9:45 Plan: Gauge SHOP and CLS gap strength on the Nasdaq rally and set protective stops.
+- 9:45 Plan: Watch FM above $27.19 and ALDE.V above $3.09 (factoring in the 1% Venture spread) on +4.1% copper.
+- 9:45 Plan: Monitor WSP for a volume breakout over $210.47; skip ex-div IFC unless it clears $282.73.
+- 9:45 Plan: Check BTE and liquid TSX copper/energy leaders for reversal entries if opening volume confirms.
 
-Top item: Managing our 2x inverse oil position (HOD) into WTI crude's 2.7% rebound and the 10:30 AM EIA inventory report while riding the Nasdaq-led tech bounce in SHOP and CLS matters most today.
+Top item: A broad risk-on surge in Nasdaq futures (+2.6%) and copper (+4.1%) provides an immediate tailwind for our SHOP and CLS holdings while setting up potential breakout triggers in copper names like FM and ALDE.V.

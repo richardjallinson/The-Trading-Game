@@ -1,0 +1,392 @@
+{
+ "updated": "2026-12-17T13:05:39",
+ "prices": [
+  {
+   "Name": "S&P 500 futures",
+   "Symbol": "ES=F",
+   "Price": 7241.75,
+   "Change %": 2.97,
+   "As of (ET)": "2026-12-17T12:55:39"
+  },
+  {
+   "Name": "Nasdaq 100 futures",
+   "Symbol": "NQ=F",
+   "Price": 27571.25,
+   "Change %": 3.96,
+   "As of (ET)": "2026-12-17T12:55:39"
+  },
+  {
+   "Name": "Dow futures",
+   "Symbol": "YM=F",
+   "Price": 49298.0,
+   "Change %": 2.03,
+   "As of (ET)": "2026-12-17T12:55:36"
+  },
+  {
+   "Name": "S&P/TSX Composite",
+   "Symbol": "^GSPTSE",
+   "Price": 34582.65,
+   "Change %": 1.0,
+   "As of (ET)": "2026-12-17T13:05:31"
+  },
+  {
+   "Name": "VIX (fear index)",
+   "Symbol": "^VIX",
+   "Price": 20.57,
+   "Change %": -13.46,
+   "As of (ET)": "2026-12-17T12:50:31"
+  },
+  {
+   "Name": "U.S. 10-year yield",
+   "Symbol": "^TNX",
+   "Price": 4.97,
+   "Change %": 1.63,
+   "As of (ET)": "2026-12-17T12:50:35"
+  },
+  {
+   "Name": "Canadian dollar (US$)",
+   "Symbol": "CADUSD=X",
+   "Price": 0.6922,
+   "Change %": 0.22,
+   "As of (ET)": "2026-12-17T13:05:41"
+  },
+  {
+   "Name": "Nikkei 225",
+   "Symbol": "^N225",
+   "Price": 59765.96,
+   "Change %": 2.99,
+   "As of (ET)": "2026-12-17T01:45:03"
+  },
+  {
+   "Name": "Euro Stoxx 50",
+   "Symbol": "^STOXX50E",
+   "Price": 6051.28,
+   "Change %": 1.72,
+   "As of (ET)": "2026-12-17T12:00:00"
+  }
+ ],
+ "brief": {
+  "Time": "2026-12-17T09:02:39",
+  "Date": "2026-12-17",
+  "Text": "S&P 500 futures 7,103.75 (+1.01%).\nNasdaq 100 futures 26,922.50 (+1.52%).\nDow futures 48,528.00 (+0.43%).\nS&P/TSX Composite 34,241.10 (-0.44%).\nVIX (fear index) 22.22 (-6.52%).\nU.S. 10-year yield 4.95 (+1.06%).\nCanadian dollar (US$) 0.6918 (+0.16%).\nNikkei 225 59,765.96 (+2.99%).\nEuro Stoxx 50 6,009.25 (+1.02%).\nNext: Canada retail sales (Oct), Fri Dec 18 8:30 AM ET.\n- European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war (KVUE)\n- Lagarde speech: Headline inflation to remain somewhat above target in 2028 (FXStreet)\n- Fed's Goolsbee: Inflation drivers shifting from supply shocks to demand overheating (investingLive)\n- ECB raises key inflation projection (KELO-AM)\n- U.S. futures poised to extend rally after Wall Street posts its best day in weeks (BNN Bloomberg)"
+ },
+ "calendar": [
+  {
+   "Time": "2026-12-18T08:30:00",
+   "Event": "Canada retail sales (Oct)",
+   "Kind": "CA-RETAIL",
+   "Unit": "%",
+   "Actual": null,
+   "Expected": null,
+   "Previous": null,
+   "Headlines": [],
+   "Status": "Upcoming",
+   "Note": "Heads-up: Canada retail sales (Oct), Fri Dec 18 at 8:30 AM ET. Stronger than expected is usually good for Canadian stocks (CNDU); weaker is good for CNDD."
+  },
+  {
+   "Time": "2026-12-23T08:30:00",
+   "Event": "Canada GDP by industry (Oct)",
+   "Kind": "CA-GDP",
+   "Unit": "%",
+   "Actual": null,
+   "Expected": null,
+   "Previous": null,
+   "Headlines": [],
+   "Status": "Upcoming",
+   "Note": "Canada GDP by industry (Oct), Wed Dec 23 at 8:30 AM ET. Stronger than expected is usually good for Canadian stocks (CNDU); weaker is good for CNDD."
+  },
+  {
+   "Time": "2027-01-08T08:30:00",
+   "Event": "U.S. jobs report (Dec payrolls)",
+   "Kind": "US-JOBS",
+   "Unit": "K jobs",
+   "Actual": null,
+   "Expected": null,
+   "Previous": null,
+   "Headlines": [],
+   "Status": "Upcoming",
+   "Note": "U.S. jobs report (Dec payrolls), Fri Jan 8 at 8:30 AM ET. A much stronger or weaker number than expected can swing stocks and rate-cut bets either way."
+  },
+  {
+   "Time": "2027-01-08T08:30:00",
+   "Event": "Canada Labour Force Survey (Dec)",
+   "Kind": "CA-JOBS",
+   "Unit": "K jobs",
+   "Actual": null,
+   "Expected": null,
+   "Previous": null,
+   "Headlines": [],
+   "Status": "Upcoming",
+   "Note": "Canada Labour Force Survey (Dec), Fri Jan 8 at 8:30 AM ET. A much stronger or weaker number than expected can swing stocks and rate-cut bets either way."
+  },
+  {
+   "Time": "2027-01-13T08:30:00",
+   "Event": "U.S. CPI inflation (Dec)",
+   "Kind": "US-CPI",
+   "Unit": "%",
+   "Actual": null,
+   "Expected": null,
+   "Previous": null,
+   "Headlines": [],
+   "Status": "Upcoming",
+   "Note": "U.S. CPI inflation (Dec), Wed Jan 13 at 8:30 AM ET. Hotter than expected usually hurts stocks (good for CNDD/SPXD); cooler usually helps (good for CNDU/SPXU)."
+  },
+  {
+   "Time": "2027-01-18T08:30:00",
+   "Event": "Canada CPI inflation (Dec)",
+   "Kind": "CA-CPI",
+   "Unit": "%",
+   "Actual": null,
+   "Expected": null,
+   "Previous": null,
+   "Headlines": [],
+   "Status": "Upcoming",
+   "Note": "Canada CPI inflation (Dec), Mon Jan 18 at 8:30 AM ET. Hotter than expected usually hurts stocks (good for CNDD/SPXD); cooler usually helps (good for CNDU/SPXU)."
+  },
+  {
+   "Time": "2027-01-27T09:45:00",
+   "Event": "Bank of Canada rate decision",
+   "Kind": "BOC",
+   "Unit": "%",
+   "Actual": null,
+   "Expected": null,
+   "Previous": null,
+   "Headlines": [],
+   "Status": "Upcoming",
+   "Note": "Bank of Canada rate decision, Wed Jan 27 at 9:45 AM ET. A surprise cut usually lifts stocks (CNDU/SPXU); a surprise hold or hike, or a tough tone, usually hurts (CNDD/SPXD)."
+  },
+  {
+   "Time": "2027-01-27T14:00:00",
+   "Event": "U.S. Federal Reserve (FOMC) rate decision",
+   "Kind": "FED",
+   "Unit": "%",
+   "Actual": null,
+   "Expected": null,
+   "Previous": null,
+   "Headlines": [],
+   "Status": "Upcoming",
+   "Note": "U.S. Federal Reserve (FOMC) rate decision, Wed Jan 27 at 2:00 PM ET. A surprise cut usually lifts stocks (CNDU/SPXU); a surprise hold or hike, or a tough tone, usually hurts (CNDD/SPXD)."
+  }
+ ],
+ "headlines": [
+  {
+   "Time": "2026-12-17T12:53:16",
+   "Title": "ECB raises rates and opens door to further hike as inflation rises By Reuters",
+   "Source": "Investing.com",
+   "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeUI2MEhGZ3JsaE1kaFJSdGxlTXQ4ZDYxZHVnWkg5LWV0QkI2TEp2WEVsN3Qwb0JhNHc3UG8yckhfbmpZOXI0N3JnNnJGXzBHR1B5ZlZWVjJCekZ3Z3c0VEtFcVhmeWgxUU5PWExTbzBodmE1TG9OaFAxeF83Y19FZ2RPM2NjSnk4aWV2Y3Y0UGJ5QnNBMUN0X08zTF9yZ0VuZTREelR6UDl0ODdybzFCUEdiWjNzcEtnS0E?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T12:48:31",
+   "Title": "Whitecap Resources Inc. (TSX:WCP) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWUFjSm5VSWFUSFdfNjVXM3BwcnFXWDY5akdMdjlFdHBTcmg5ZVNPZjN3V3VhcjQ2ZlRudzhGZlh1ZkZBUzBWa3ZxYnE5aVRJTVIwdDlmc1h3TWxNTHJaVExlb25oM0hBM1Y5WGxXRVJ4aFZadG16R1lrQzcwRUZMTTdsUnhjSTFUbzdzUVFSaGNNVnMtQ1IzSFM5Uk54WGtDcWlKOWE2ckJSMWlydGxz?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:48:23",
+   "Title": "Waste Connections, Inc. (TSX:WCN) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS2s2SDRONjJkQjI2d1o4a19iWnFabTVoN1hTUGdyUFJZWGk1Q0tKdWg3aUV4V2l1OW1JUGRwaTkzYmFyVS1HUzNKcWx1cDNzUHR4X1NRTFRBTkR0N1ZXSEJEdU9oWk5ZQTlBVE5EQUhPbU5iRFlaazUxRFNEbjkwOWlaWm1lSUZCdm5QeWlFTGZvX2F5NnJfd01PbFFYS1J2QzdBcjFGbE95N3hQSjdrcmwyMkI?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:48:08",
+   "Title": "TC Energy Corporation (TSX:TRP) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaDRjTElhS1gweHBXYmRCWGdvZzB0c0lwdndmOG13VlE1MFZiVE5VNGFhcTRxYnlQamZlVy1lTExHV01zOG9KNE9rSHBzYlJEUzNOeXJLSTFSenk3TkJxd1lqcUFOYW82MnFGU1QyRG5QbE9vQVBEMnhBYjJ3dkVHdk40blpCcEFqS1BmTVYxRWJMdXJEc28weDV0Rk9uNlVkUXJ6NGJaTVJQUDJWRXc?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:48:00",
+   "Title": "Trinity Biotech plc Announces Transfer to OTC Market",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNm90bnA5RTJCNFV5LWpkdDVvZGxPSy1PZklaWU01aVF2Zi1QY0YzX05fWHFlWDZ1RHlpc1djcVJSTFBjZ2VkejNlVlpkTmNLS0FZOWNnYmJDYVZqMFhpOTgzb1dyMHMyRHR3b0poSzlCUlh4SXJla0Y0TWVtNjhuVmI4bHRVTU10?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T12:47:31",
+   "Title": "Saputo Inc. (TSX:SAP) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbXV3QV80ZkV4N0VNOWN1Wl82VWtCVjZ0NkxfRVRiS1pHUmd3Wi05UE5QTnhUR3VwT1NHT3ZZT18zLWNNMW83aXJpX0hKSUVib2txcFJEOGg3THFTdEFYUG9BaGR0U01NWkxtSjlPUmRINGFjNDhGRldhWUVPVlc1d01WZDRYclJxdmpGaVNvNUxLWVdSZWFDZTZ0bjJPRW1tSHc?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:46:55",
+   "Title": "MDA Space Ltd. (TSX:MDA) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMTY2MEhSMEthQjd0ODVRTEdEd0VrcDZtTVd6YXNvTUNCVUt4b2Q5d3F0SjZfaHhsV3poS1FVNTFPcTNWNE9WN2Fsb0pVbmdaNmZTSjVDckJmc1ZQYlBfRXhIUWtRdklobmNrU3IzdTFKaUlGWEVSd1J1c2pVSzNudFZDVHoza1RrbXptMldOM2lscVk3UnFjVWdTZEZWcFBKU1dvb2h1Y3pqdw?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:46:30",
+   "Title": "Loblaw Companies Limited (TSX:L) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX1U5QnBXemdYSjc1YWFQXzVwcmhOeTFlOExNY2Q0VnFiUFVOUXpweVFtak5ERWRMamxaMm9weERUQVdXcThMdXVVWTRRSEZ1bTFDalIxWFpUVE81WmU3MXNWZURlZFZmTmdhdzRIeUtjNHFjNjRaTHdsUVFtOGtlWDJnUjNEWktEUWRDRVhhMEtWOTJTODBVQjZlSm1kSmVpZmtjb0RBZkwxc3R0OFhj?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:45:39",
+   "Title": "Hydro One Limited (TSX:H) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc2ZwNUVwdVlLckt6bHZaWm83Z3RyWE5oZ2hlVlJrR1FUc2JkeDQ2a0JSSXNUNUpKMHR6UUxUZkIwY0lWZEZqcmVNM25oTjJVWmZ0OS0xY1JDMmJqQUdKLVkxRmZ5dkYwYlNGcW9iTXpDYXBMM2FUQ2JlRFZ2OUNMb0VsZnBVcmJaLUpxd2doOGVha3JWQnBWSGJ1Z1VrTkxQcW5NUnhxXzI3Zw?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:45:32",
+   "Title": "CGI Inc. (TSX:GIB.A) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWnRDeWlCOFlmR0QyTUV6NG8zR1dVSnJSSlZMX0FvUGkxWl9nb1ZLTDBqcmMxeG1nbFpXeFdtWFhYQ0JCUWhFWjFaVGJMSUpsWnp6ZHlGZXZlZlFoZ0RyaVZlb0xvbzVpajQxS2NwSktBRU1tc1gtRXpsNW9yT2pJV0lrRkpKNnlMcU1PODI0M3ctU2otaEhNN3RRNnJLOE1fakE?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:45:24",
+   "Title": "Fortis Inc. (TSX:FTS) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMXF0OFRUaDB3N2d4ZWZBTjA0dm4yeWVLTEtjbTZvM0pqOWtJQW80QzJFdmJfLVpZb3pTeG50QXNzbTVjSHhBLVpnRkJkeTdNdk5yc1RaSm1RM0NuMUs3SGZYMkJaeWY1d2U5blJHLWMydGhyQ0laRThMdlVscExJT1dMQUVDbGsxcjBHX2hsWHBGaGR1MFhqdjZJMmpBNDN1RkZN?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:45:10",
+   "Title": "Fairfax Financial Holdings Limited (TSX:FFH) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSmlYNjl4dVpmY09fTy00UDRqOFZxZG12YTR4RHU3UV94d2xUYi1tQ3J6d19QM1d6UHdQVUF4Yk1VSTFnN2xvS3UtcEcwM0pTN0RfZHA5Qk1fWjA2TmpFMXdHUmVZTkRxUklvTlI4TFhjVHRVdHhGSzNRZnY2TV8yU01WbFZtcVoyMmVrenpYM25STy1td214aVBtNzVrYm0yajMwU0tHX2FsdUx0QnRCX0thcUV2MC1obGNxQWNTcjRsUWs?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:44:41",
+   "Title": "Endeavour Silver Corp. (TSX:EDR) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ21sdHdrOTg5MUFGUXQ2Q1hlcVUzTC1vUlNmd0U0MFRHOGMxdWYzWUUyUTVYNm1PVzlQX2trbmNUdmkwbTJsM1F1ZFhROTNpdF9QVl9tT3Z0ZXVnRTZmYmFXWE5yQ0VTek9idEQtSWp4UTA4VE9zVDhzV3JuMEZ0X3ZPMlYzalU4bE5BRlRScFFNLW1PYlJGS1oyb1g1NTJ0UVBRTnpjbzk5OXlQenc?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:44:33",
+   "Title": "Dollarama Inc. (TSX:DOL) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMmxkR0xUNjNHVVpXWnk3UUhTcVFvbmVhM21lZGlNWXYtaDRtcG5NSlUzRG90TzZSalBLMjdDWVg0aWtIZDdtNnAxY1ZFN2NSU1RLR3VqZ3FrSEMtUXFDRFg2YS1ocWVaSlFkQThWRzdTN2xRdVQyUWEzTUN4ZHdQRkJ3Y3FKWmdBMjQyNkM5RUZ2VmpfZ1lPTnZkYU9VR0lVR1Q4?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:44:12",
+   "Title": "Capital Power Corporation (TSX:CPX) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUXZRTzlQU2Jid0JmZnE5VndQMnZ2bGZVUlRYTjA3eVptQTVySlRxS21IYkZfel8zV1ZXanUtanBZWkhUSUZMWFRwdUpJbE5JNGRkTllWMFlpZUcxRHhZVkRGWTFvRkFZZTMtTmNtNVB1cHdGeXNuVHZWR3RLTXdYZTZiNFdZOXdmSEZYNkpEdWtwRHBveVh1a2tqV0MwV0pnZ1c5VF9nR0ZGUTNSXzB3b0pSVDB3clU?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:44:06",
+   "Title": "ECB raises deposit rate to 2.75% as inflation stays high",
+   "Source": "www.dukagjini.com",
+   "URL": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaFlxcFpNOE1jWHpZR3dqaG91b0hsOG1kNE5sMlhiWDNjTjVpSGVkUnV6UWZvQ2lxdjFseGpJQzVUZmpqYWJCdVhzTUVyTWdjVnFuWjgzQzJfRjNwbjB2UTR5RGJpaU1fV2VtNm1iczN2MEtoR1hISENqX1l1QUhqOFplR1QzMlZGaU9UNlFsUHRQWjA?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T12:44:05",
+   "Title": "Canadian Pacific Kansas City Limited (TSX:CP) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVjNOQlRlVzNaWC1Md3V2dkp2NXhHTTdXQ1A5Wlp3Zm9IYy1seHVhcDZkc0dUUDQwdWpBbzk3U005VHducEdtQ1REOUNHVWp0LUpZNEZXVkVJd2dhaDZ2eFZvVzdjd0kzSThNam41YlU4WnVVWjhaY0Z5UVAtZnQ0Qi0xVkVaVUtPZE03QmhfTllFc1JWV1ZtSjlpMlRpaGtEQ0dFT3BQbnJhRXo0S2N6Q3BycXIzcEhKSFBOMndrdHU0YWhSWmdZ?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:43:57",
+   "Title": "Canadian National Railway Company (TSX:CNR) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVVJqVEJnWkJDN2ZTMDZNZ0VNbkNJVTA5VGltQ2JLcDBfcXlSZ2t5TUFkNGotaDIwMGpRczFQOFhlQU1EOGVOdjNCeGlUMTBzVUtweWQ5ZjRid0EyVHZZNlBPOU5ISUppSzZpNklCTHZ5Mi1xQzB5d2hIYVBxNUhYMkRaNlRzSk5rRTROSURWaUFzYUR1dG1EWUFLd1I5eDgydE5tMmxQdXJFVFNmdjc4UC1JTktONEdWaTBMYmpEdmVDVVpN?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:43:53",
+   "Title": "Fed officials united on inflation fight, but keeping rate view cards close",
+   "Source": "TradingView",
+   "URL": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcmczVDNxRmRoYlNZSHByTTFyRjlrSzRvUVgtSEdaNldfTUhWTm9lQ2RFMXUxSzY3NkVyTzBoRnFKaUdwUUIwc1pkWlZ1RUhaQUljS0dmYmtSSDN1bTJYb2FEM0FfYzhQa1lHc25rYjlRcDlJV2hGN3BNWUR5a0w5VnVQX1pBQVhEVHdkSG1IaWtOcVk2SWNzUDdFNUdRRUYtYmlseHJBWFNhNEQtNUVkbkh4OFIyNWJPc1VURGZDX0R3bkNJeFNkeEdWNXFMM2tNLXlSX1BCTXVEaVU?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-17T12:43:42",
+   "Title": "Canadian Imperial Bank of Commerce (TSX:CM) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNalNVa0R4SGwzOWpjZEJiZXQwQWpHRWtKZ3BZYmJ5U3dyd2lYQzV6SW4temJWR1dFaTRDdExSU1BuRE9fWThRLVFseE1KdnZGWmdIZnJxRWZ4akloMHpVMmZpbVJmTEMxQjhSb2JFVkJGWlpQV3A5Um1oUzNNdVlYeGpWX3VJVXlPa210d2l4NHN4cDZEUzZId0J3TXoxd0xoZHlHZHExTmxmWi1icTZyT0VnNmlxd2Q2bU5Jc2FPS2pTUQ?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:43:35",
+   "Title": "Celestica Inc. (TSX:CLS) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb3FQNENEUnVkYlRLdFQtTW9fdTJNWFpYOVIwMVhBZFNyYkRnQUlQZ05lVjBLQzZlTm1JQjBtUGRqb1lLOGx1NFoxLWxxQmMzZUozTzRpSm1OckZFbXJBSTBQVl9oOEFsbVhublgtZTh2a2tLd0FHWGZxNERjRTJhNnI2MnNpUnJCWTA4aUNDTUYyREF5ZHRFS2REWFVOcXdWYzNDU3VBRDM?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:43:21",
+   "Title": "The Bank of Nova Scotia (TSX:BNS) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWEJDVjgwVkItaWVRNWVxVmgyeDdyRnZZMUhkTl9HSHVrSTJ6N193b1BIQkhIbXVCY3I2SS04WXdoU1UxTVBDR0p5dUhoc1FwTXI2WlZZSHV5bG4wN0RkUVk3MC1FaXFpUTdpRVFWdzhWd0t3QS1Vek84T1ZDSU1oZVlwVDAySmIzSV9nUExMMnV1c00tZ1BDZF9JMmR2aWNfdklpYVVRRFo4Ym5pZXZuUUVnaUg?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:43:13",
+   "Title": "Brookfield Corporation (TSX:BN) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnBMbTVOQU92ald2Q2pjX25oRGZzUVhvZ1RXRHcxaC1GcW5mb29vZXVobF9Tcl9ya0dsZzlaNC1WdjlrNUR1dldNMkF2T2NzUm50emlkcmEtU3I1S0ZBUU5QaG9ra20td2F4OGc3TnROYkhlNzFNU3hhYnVvZEQ4bEFyampfdzZ6MWszSE5BbWt6MTBqZVo4QW1ZNmRXYjIwOFpkay1BWXEtbkZmdDZEQjRR?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:42:51",
+   "Title": "BlackBerry Limited (TSX:BB) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFNrMlNkS0x6dWlmWFdUVWRwNlJGNlB0X09sUU9FRzhsNlVLcEdlcDhQZTFqbHN1LVhQYjhfWUhhaW1tdDk4UGNoeldURWl6ejhKUEZBU0puTmRTd1JEVU5aQnJsby1qTzNNUDlpWnlUMVBfY1FCQ2Q1Tkp1RDA3NE9HQ0FoZ2tDbE93a0s4UUNDZVpPaFBKdkhPb1JKNXk2d0ltY3M1RjltSGx3MGc?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:42:44",
+   "Title": "Aya Gold & Silver Inc. (TSX:AYA) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV1ByczhxX1pmd2ljVnNRazhBMnQtLXhZbGN6ejZNdGs0SHRDelhsTjNfVVhuaUFaQlBwS1RydTVjalYtM0NZcDV0aHc5ckQ4WFRaUHpDOWd4MWJlQXh0WjVsM3FJeW80Y3lNeGJUMGRqTThRVGhZZlJJT184cHJFQWRrWnNGLTd1bWE3TV9BSFZnTWVpTEdiQ21JZ1JocVBzd3lpYWptcHI0bnc?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:42:36",
+   "Title": "Aritzia Inc. (TSX:ATZ) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS3hMZ29qbGk2TDhjd29wWFlkLURpRThjWmZZRm1IRURub1VuZXNiYlJmN2xMOGRYenM5Rnlwc1d5UFJNTDhiSkRCbjQ3LXp4VWd6WWtRaXIwbmFDM0FXVTlmU3MyaHdEOWJtUEpNOGxXUWlCN1BYSFlDWUthQXA2ai1vTThZUXJMRV9jczBoOHZRV3NpSVNhMUVEblJMdkw5?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:42:28",
+   "Title": "Alimentation Couche-Tard Inc. (TSX:ATD) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNnFwNkpUS0N1ODd4a2FSTmpnakQzZnRYNVg4NTF0YWVoblM2dnRCTjAtRUVuT0p2OVhhZjY0NG0zRE14WmtpNlI2QW1pYU82b2hyMTM5Z1NxMXRZU21SZ2dDTGJ0dnZ5NzFzQ2VDT1ZVM0xHYWpUX05GT0FyMFpoR01fZ3I1R2U2dEdNZXZuQzNKbHFrc0ZWamNSYmx4bkNUcE01aXBpTW9QTUdDWFcwbnlVNDJUNUE?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:42:20",
+   "Title": "Altagas Ltd. (TSX:ALA) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRzVKcTRSa1hNZmYzUkktTlNDSnVvcjVORThLYXowVnFBX2FrOW9NV1FfWVBKMjgzd3ZmMVNRRFB2SXpkbXExdk1IczNGSVRpaXoxYTB1c3hCNTBqcno2ZXVXazhldUx1UV95cEhuZ3FUSlh5UW56RE9lX2tJSU51bDg2OHVfWDcwTi1DdnZjLWoxdTJMdl9iSnFqNDFibmNsSmRsaA?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:42:13",
+   "Title": "First Majestic Silver Corp. (TSX:AG) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZlEzeXY3c0NmU1RsR0VGSlE2ZXJ5VXlZMXRYUUF0clEtbDZsODdIcjBpUHdob2x0UkVPeUd3T3E3SnZXdTNFNmZENzc3czRlZmlTRnRxeV9mZF9ycFlIRmpQUTAzbGtNNUw2SEE3dVIwbHNYUV9Ec1o0Q3JBMUlFSU9GMlk2M0JPWnFEcGlHT3lyUzIyQ0Z3WUZLUUU5eVo2dE1wcVEwcFNLWjhxVHlWTVMzRQ?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:42:06",
+   "Title": "Agnico Eagle Mines Limited (TSX:AEM) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeDIwWDRsQ0phcFpWTjlNOFBORVpyUWVYSFY5MlFqWVVrM2pRTVNlR2VfTHFBUnNFTzBTU095TFliQmJvbUdxSWdlSjI1OVZhWjMxNXFwMmdIalFJelE3VE5ObUV5Qm4tTkZkZlBaS01HWE1CMHhMUXVGZERidE9idGloTjNjVGVVQ1ZjV0wtbmR3SUpLSFhIZkE0WG9JLXRpODdqMnR3RE9LMWpFczJPX2cxbFI?oc=5",
+   "Tag": "TSX"
+  }
+ ],
+ "sources": [
+  "Google News",
+  "Yahoo Finance",
+  "BLS",
+  "Statistics Canada",
+  "Federal Reserve",
+  "Bank of Canada"
+ ],
+ "about": "Shared markets news for every player: same feed for all bots, Jerry, Claude and the app."
+}

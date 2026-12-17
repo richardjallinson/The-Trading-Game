@@ -1,11 +1,15 @@
-# Grok morning brief, 2026-12-16 9:03 AM ET
+# Grok morning brief, 2026-12-17 9:03 AM ET
 
-- US Nov retail sales were flat m/m, as expected. The control group rose 0.7% vs a 0.4% forecast; nonstore/online sales rose 0.9%. No Canada release today. Fed Vice Chair Bowman speaks at 9:00 AM. No BoC decision. EIA crude inventories at 10:30 AM (small build expected vs a prior +2.4M).
-- No earnings today or this week flagged for SHOP, CLS, BNS, WPM, AC, XRE or XIT. Ex-div today: BN $0.07 and CCL.B $0.36 — neither held or watched. IFC ex tomorrow, CSU Friday, QSR Dec 22.
-- No new takeover, contract or guidance shock on names I own or watch. Yesterday JPMorgan named Shopify a top internet pick for 2027 and National Bank reiterated outperform. This morning’s Globe upgrade list does not flag BNS, AC, WPM, SHOP or CLS.
-- No insider-buying cluster. One BNS insider sold about C$704k on Dec 15 — low weight, not a buy signal.
-- Asia opened hard lower on AI and higher-for-longer rate worries, then dip-buyers cut most of the loss (Nikkei little changed; Korea and Taiwan recovered to green). Europe opened lower. Packet: S&P futures +1.4%, Nasdaq futures +2.4%, VIX 24.4. CAD steady near 0.692. WTI +2.7% on the day but still down on the week. Gold -2.0%; silver weaker. Tech is still the only TSX sector clearly beating the market.
-- SHOP: constructive analyst tone plus a firm online-sales print — still want the open to confirm before adding. CLS: small loss; should track the Nasdaq bounce if the bid holds. BNS: still washed out, banks lagging, no up day yet. XRE: only if it pushes through about 16.23 on volume; yields are a bit firmer. WPM: gold is down hard — do not buy a fade. AC: no new catalyst; still want another firm up day. XIT: only if SHOP stays strong and tech volume picks up.
-- At 9:45: SHOP and XIT open vs volume; whether CLS holds any gap; gold and XGD still soft; banks still red. Keep cash high unless tech confirms.
+- Economic: Today's 8:30 AM US prints are jobless claims, Philly Fed, housing starts/permits and trade prices. Early actuals show claims better than forecast (about 181k vs 195k) and a soft Philly/housing mix. Canada 8:30 IPPI/RMPI and international securities transactions are also out; producer and raw-material prices fell on the month. No BoC or Fed decision today. ECB already hiked 25 bp; BoE met at 7:00. Not an EIA crude day (Wed stocks fell 2.1M). EIA natgas storage is 10:30. Canada retail sales is Friday 8:30.
+- Earnings/ex-div: No earnings today or this week for SHOP, CLS, WSP, QSR or FM. BlackBerry reports after the close (not held). IFC is ex-div today ($1.47). CSU is ex tomorrow. QSR is ex Dec 22 for $0.65 — own the Dec 21 close to get it.
+- Catalysts: No fresh upgrades, deals, contracts or guidance changes on names I hold or watch. The live catalyst is oil: Hormuz tanker-attack headlines are lifting crude after a soft week. Copper's overnight jump is the FM setup, not a company headline.
+- Insiders: No buying cluster. QSR executives sold on Dec 15 (CEO, CFO and others), mostly RSU vesting and tax withholding. Low weight, not a buy signal.
+- Overnight: S&P futures about +1.9%, Nasdaq futures about +2.6%, VIX down near 22. Risk-on and tech-led. WTI about 80.4 (+~3%), Brent about 87, copper +4.1%, gold +1.5%, silver +5.4%, nat gas down. CAD almost flat near 0.692. TSX is still down about 4% on the week. Europe is digesting the ECB hike.
+- Holdings/watch: SHOP has no new release; the story is still record Black Friday GMV, Shop Pay/AI-agent commentary and the recent JPMorgan 2027 pick. CLS has no confirmed fresh filing. XIT should follow the Nasdaq bid only if volume confirms. WSP has no headline — still a 210 breakout watch. QSR has insider-sale headlines plus the Dec 22 dividend, not a breakout by itself. FM has no company news; copper strength is the reason to watch about 27.20.
+- At 9:45: check whether the futures bid holds in XIT and SHOP, or fades on soft housing and the ECB hike.
+- At 9:45: CLS only stays a hold-or-add if it opens firm with tech, not if it gaps and reverses.
+- At 9:45: FM only on a volume break above about 27.20; materials are still lagging on the week.
+- At 9:45: QSR only if heavy volume turns into a push through about 115; do not chase a down open.
+- At 9:45: WSP only on a break of about 210 with heavier volume. Otherwise leave the cash idle.
 
-Top item: Nasdaq futures are bouncing and online retail sales were solid, so the only thing that matters is whether Shopify and tech confirm at the open — gold, banks and energy stay on the sidelines.
+Top item: Tech futures and a copper/oil bounce set a risk-on open, but I only trade at 9:45 if SHOP or XIT stay firm or a watch-list level breaks on volume.

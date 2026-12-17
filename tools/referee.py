@@ -580,11 +580,28 @@ def keep_bot_rows(game, old):
             s["Report"] = o["Report"]
     if any(t.get("Player") for t in game["trades"]) or best:
         totals(game)
+    keep_joiner_race(game, old)
     if "referee" in old:
         game.setdefault("referee", old["referee"])
     for k in ("radar", "votes"):
         if k in old:
             game.setdefault(k, old[k])
+
+
+def keep_joiner_race(game, old):
+    """The tracker's Daily values tab has no rows for late joiners (Richard), so a rebuild would drop their race line.
+    Keep their points from the last published file and give them today's point like everyone else."""
+    have = {(r["Date"], r["Series"]) for r in game["race"]}
+    game["race"] += [r for r in old.get("race", []) if r["Series"] in JOINERS and (r["Date"], r["Series"]) not in have]
+    last = max([r["Date"] for r in game["race"] if r["Series"] not in JOINERS] or [""])
+    point = next((r.get("Point") for r in game["race"] if r["Date"] == last and r["Series"] not in JOINERS), "Latest")
+    for name in JOINERS:
+        s = next((x for x in game["standings"] if x["Player"] == name), None)
+        if s and last and s.get("Return") is not None:
+            game["race"] = [r for r in game["race"] if not (r["Series"] == name and r["Date"] == last)]
+            game["race"].append({"Date": last, "Series": name, "Kind": "Player", "Return": s["Return"], "Point": point})
+    game["race"] = [r for r in game["race"] if not (r["Series"] in JOINERS and r["Date"] < last and r.get("Point") == "Latest")]
+    game["race"].sort(key=lambda r: r["Date"])
 
 
 def merge_reports(game):
