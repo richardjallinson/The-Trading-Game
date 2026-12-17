@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-17T14:05:53",
+ "updated": "2026-12-17T14:20:48",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7247.0,
-   "Change %": 3.05,
-   "As of (ET)": "2026-12-17T13:55:54"
+   "Price": 7240.25,
+   "Change %": 2.95,
+   "As of (ET)": "2026-12-17T14:10:49"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27609.25,
-   "Change %": 4.11,
-   "As of (ET)": "2026-12-17T13:55:54"
+   "Price": 27560.5,
+   "Change %": 3.92,
+   "As of (ET)": "2026-12-17T14:10:49"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49279.0,
-   "Change %": 1.99,
-   "As of (ET)": "2026-12-17T13:55:52"
+   "Price": 49230.0,
+   "Change %": 1.89,
+   "As of (ET)": "2026-12-17T14:10:45"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34540.48,
-   "Change %": 0.87,
-   "As of (ET)": "2026-12-17T14:05:46"
+   "Price": 34553.81,
+   "Change %": 0.91,
+   "As of (ET)": "2026-12-17T14:20:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 20.49,
-   "Change %": -13.8,
-   "As of (ET)": "2026-12-17T13:50:46"
+   "Price": 20.48,
+   "Change %": -13.84,
+   "As of (ET)": "2026-12-17T14:05:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 4.98,
    "Change %": 1.72,
-   "As of (ET)": "2026-12-17T13:50:45"
+   "As of (ET)": "2026-12-17T14:05:45"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.692,
-   "Change %": 0.19,
-   "As of (ET)": "2026-12-17T14:05:53"
+   "Price": 0.6924,
+   "Change %": 0.25,
+   "As of (ET)": "2026-12-17T14:20:50"
   },
   {
    "Name": "Nikkei 225",
@@ -170,11 +170,25 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-17T14:04:38",
+   "Title": "Update: Chipmakers Send US Equity Indexes Higher Amid Thin Trading Volumes, Soaring Treasury Yields",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/chipmakers-send-us-equity-indexes-190438028.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-17T13:57:00",
    "Title": "S&P 500 leaps 3% toward one of Wall Street’s best days of the year as Nvidia and other AI stocks jump again",
    "Source": "The Globe and Mail",
    "URL": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPWDVfaWxlUTJPcXZwOEp6dTd3aVI5RkdIRzdJenpWR2g5aWtWTXhlc2tQRHVOMkJUV183R1o3TkJNN1FZQUd1d0dYTzBzTkdTMWJqZnRBMmJBMzNrRzk4c29GYUhNZmIwNWlpQXR2NW1aTTNwa3cxdXV5cndoVjBNejhObTQ4VmREMks4UmwwSVFwOW9tTnNyOGFnY0VKWXVrRlZnbk9mX2dtMjVha0M4dzlFYkZ5YXFYY25QdjdtY0Z5U3NxYUZpTmF1czcyYkVjTmtnSHdfTXdFWXhPbTFwRWJzWHJscTg3MWkybG9KMEhsRU1UNmhBb25vVjJzUXhVQ3BhMkFVaTE4RFJu?oc=5",
    "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T13:55:28",
+   "Title": "Czech National Bank review: Core inflation is the key to rate stability",
+   "Source": "ING Think",
+   "URL": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc1l1Tnl0YUtpSTFWQnB2aTI2bUU2MXlYZGFQRFJyUWR0bTVSWktCOU81bENBbndNVG1qRkJkY0dNT1NnUE9MLUhLOUt5UFFuX19PWG9JQmQwa2RBN2ZweVhOMHNmcEliSUZKalhsSXRjV3ZFR2pIYzRfbEN0MXpuLVNtOWIzNHN3UnJXODloYw?oc=5",
+   "Tag": "Economy"
   },
   {
    "Time": "2026-12-17T13:54:00",
@@ -189,6 +203,13 @@
    "Source": "PYMNTS.com",
    "URL": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWWszbkJvNEItVG85ZUszRWh3ZndkeFFOa0J4b1YtSnhzdndTSmtiTU9abU5MeTU4TXFvcjVqZmtJX2wxZTVoNjhCY21jQXZkUUJ5ZXVkU3FIczhEeVItRFZpM1NWV3lfd2d3dUM3ZHVNZzlabXBDSkgyWHJKSnBQTGkzS2FqQktpZUZJUnpjWlZVT2dFNnBJ?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T13:47:37",
+   "Title": "This Overlooked Semiconductor Dividend Stock Turned $1,000 Into Nearly $4,700 in 10 Years",
+   "Source": "Yahoo Finance",
+   "URL": "https://247wallst.com/investing/2026/12/17/this-overlooked-semiconductor-dividend-stock-turned-1000-into-nearly-4700-in-10-years/?.tsrc=rss",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-17T13:47:00",
@@ -237,6 +258,13 @@
    "Title": "MillerKnoll Stock: 3 Insights Investors Should Know",
    "Source": "Nasdaq",
    "URL": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTXdkMGZqa2k5WVBJazN3TnVBRkRtMVJjaW53YkJWRHNjcGtsN1QzeVpHTEFDaGUxS3ZYc2d0b3NPNDlyX3EycHNFaTV4Qkk0WGt4MVphQWVDZUQzc29lT1FmQWdIeDJaMGcxLXpaam1pb2JMbWp4VnYtVnhFckY1U3FvTVJGQnZMRnc?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T13:23:34",
+   "Title": "3 Worrying Signs For Stock Market Bulls",
+   "Source": "Seeking Alpha",
+   "URL": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUS05NGZaQzVocEpPUS1rak05UG1TM0NfajhmdzYzMHFfakZRaEZQaVc3d2Zjb0dWTVpTWmF5cU9DcFBoSFRHSnpCTTltbFJJdGpCWnlhX2ZQT0ZncHhBZHFXTzV2Si11eW5CVTNYWS1xdzBKcU5sTm5ORGdhVnM0UGNsYjFJUHM?oc=5",
    "Tag": "Markets"
   },
   {
@@ -349,34 +377,6 @@
    "Title": "TC Energy Corporation (TSX:TRP) | S&P/TSX Composite and TSX Venture Composite outlook",
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaDRjTElhS1gweHBXYmRCWGdvZzB0c0lwdndmOG13VlE1MFZiVE5VNGFhcTRxYnlQamZlVy1lTExHV01zOG9KNE9rSHBzYlJEUzNOeXJLSTFSenk3TkJxd1lqcUFOYW82MnFGU1QyRG5QbE9vQVBEMnhBYjJ3dkVHdk40blpCcEFqS1BmTVYxRWJMdXJEc28weDV0Rk9uNlVkUXJ6NGJaTVJQUDJWRXc?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-17T12:48:00",
-   "Title": "Trinity Biotech plc Announces Transfer to OTC Market",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNm90bnA5RTJCNFV5LWpkdDVvZGxPSy1PZklaWU01aVF2Zi1QY0YzX05fWHFlWDZ1RHlpc1djcVJSTFBjZ2VkejNlVlpkTmNLS0FZOWNnYmJDYVZqMFhpOTgzb1dyMHMyRHR3b0poSzlCUlh4SXJla0Y0TWVtNjhuVmI4bHRVTU10?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T12:47:38",
-   "Title": "20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Utility Giants You Never Sell",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVWs4c0VLMHpHOEV5YTNHWVlpSGZHei1CVlpGcmZFdnNsQ3VzQzdxNzdXUWZFR2hlUkU0S2RtUHZrbUtFT3ljZGdRNmMxTF9Gand5cUZSTGxIVzgzVHVTeWxtNEdWZWxWVXQ4cXJ5a0xCb1BSd1VWVkxPTFNXYkh6YmdaUG1OTnUzdWNfWERTRUh4emNONjZPOGVJRUl2MUpaXzhEZTI2R09rTmlqZlFZdXQxZXE2UkVFZXRudXNfQ0ZIcFg1YlNUbWF5Mk1OaFBveklXVFFveU12LTMtb3B1aXJjYzFqX2VBUnNqYWpiaFN0QnZaeWhmV2RXRkN3ajA?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T12:47:31",
-   "Title": "Saputo Inc. (TSX:SAP) | S&P/TSX Composite and TSX Venture Composite outlook",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbXV3QV80ZkV4N0VNOWN1Wl82VWtCVjZ0NkxfRVRiS1pHUmd3Wi05UE5QTnhUR3VwT1NHT3ZZT18zLWNNMW83aXJpX0hKSUVib2txcFJEOGg3THFTdEFYUG9BaGR0U01NWkxtSjlPUmRINGFjNDhGRldhWUVPVlc1d01WZDRYclJxdmpGaVNvNUxLWVdSZWFDZTZ0bjJPRW1tSHc?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-17T12:46:55",
-   "Title": "MDA Space Ltd. (TSX:MDA) | S&P/TSX Composite and TSX Venture Composite outlook",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMTY2MEhSMEthQjd0ODVRTEdEd0VrcDZtTVd6YXNvTUNCVUt4b2Q5d3F0SjZfaHhsV3poS1FVNTFPcTNWNE9WN2Fsb0pVbmdaNmZTSjVDckJmc1ZQYlBfRXhIUWtRdklobmNrU3IzdTFKaUlGWEVSd1J1c2pVSzNudFZDVHoza1RrbXptMldOM2lscVk3UnFjVWdTZEZWcFBKU1dvb2h1Y3pqdw?oc=5",
    "Tag": "TSX"
   }
  ],
