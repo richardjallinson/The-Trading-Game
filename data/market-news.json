@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-17T11:50:44",
+ "updated": "2026-12-17T12:05:38",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7225.5,
-   "Change %": 2.74,
-   "As of (ET)": "2026-12-17T11:40:43"
+   "Price": 7234.0,
+   "Change %": 2.86,
+   "As of (ET)": "2026-12-17T11:55:37"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27505.5,
-   "Change %": 3.72,
-   "As of (ET)": "2026-12-17T11:40:43"
+   "Price": 27549.0,
+   "Change %": 3.88,
+   "As of (ET)": "2026-12-17T11:55:39"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49202.0,
-   "Change %": 1.83,
-   "As of (ET)": "2026-12-17T11:40:45"
+   "Price": 49230.0,
+   "Change %": 1.89,
+   "As of (ET)": "2026-12-17T11:55:36"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34528.23,
-   "Change %": 0.84,
-   "As of (ET)": "2026-12-17T11:50:31"
+   "Price": 34558.87,
+   "Change %": 0.93,
+   "As of (ET)": "2026-12-17T12:05:31"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 20.89,
-   "Change %": -12.12,
-   "As of (ET)": "2026-12-17T11:35:31"
+   "Price": 20.83,
+   "Change %": -12.37,
+   "As of (ET)": "2026-12-17T11:50:31"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 4.98,
    "Change %": 1.72,
-   "As of (ET)": "2026-12-17T11:35:35"
+   "As of (ET)": "2026-12-17T11:50:35"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6921,
-   "Change %": 0.2,
-   "As of (ET)": "2026-12-17T11:50:45"
+   "Price": 0.6922,
+   "Change %": 0.22,
+   "As of (ET)": "2026-12-17T12:05:39"
   },
   {
    "Name": "Nikkei 225",
@@ -170,6 +170,55 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-17T12:01:50",
+   "Title": "S&P/TSX composite up nearly 300 points, U.S. stock markets also rally",
+   "Source": "CP24",
+   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTAwS0ZjeUxNWXRuTEdaZ2pBNTRfd1ZWMWxkQzFUM3ZFTkZLaldQSXNhUVFDUnhRSk82dkpXM0EzMXEwSl85NXZxV2UxUjEzRzI1V2FjQkNTS2QzMHVwMlQtdXlXRmV1ZkNkQzN1Z25rTXpIWUtaa25BTXU1Y0c0QU50WXM1dzlvOHJRRjE4dzJrYTlQQTBIdW9RT3RlWXhuMXd6ZklibmgwSDJF?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:00:06",
+   "Title": "The Week Ahead: Inflation, GDP Data Close Out Christmas Week",
+   "Source": "Schaeffer's Investment Research",
+   "URL": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR0RVSlFELVRyT2h1MFd4bjhuek5tSHQ4dzB4eTBjTEtVWE9CRHd6SHpwdjhXdDlGMTF5Q3J3bmxMNEMwaGtGeFNMZGVqWEZjYUlXc1hieG90anZwYTlxSmI1bFQ2N0drMkdySE5hc3dRRE5UeDExSXJncjE2Z1d4dXE5Q2pkdnhGbDFKMW92dXZNR1lVbm5WOEVCOXNiSVVlbXJqeEpSTGVhN3Noc1N0bTBwQnRIOVNv?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T11:59:38",
+   "Title": "Iran’s Half-Year GDP Contracts 10.8 Percent Amid War with US",
+   "Source": "ASHARQ AL-AWSAT English",
+   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORG1CWnhrdTYzc3VaSE5HQ0ZlU2Mzc0hseF9MeUhKaTB2Wjk3eHRFR0p0MGxXMU9KNXRBVXhqNThzTFJTaGpPMFZIQndXWEQzNVd1SVBEZ01iTkFtN0pGX1R0cThrZ1hTb29DREcwejQ0SnZsTy1oZFpkaE1Kb1J5M05oM3lYRm1iakFxcFV6a1kxamh1MzVSelFEM0tDZUd4cWFwZnNsQnFhUQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T11:56:03",
+   "Title": "House of Doge to be delisted from Nasdaq following default notice and withdrawal",
+   "Source": "Investing.com Canada",
+   "URL": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOak5WSFE1Zk9NS2tlMmlkUHdTYXhpSWY1LVdvSTdEcXFEX2JwMThJY0x1bXRSOHZaeFk5R2xQUjN6OGZJUTBnQXRJU19HUVBfY25NU2F3aFdybGJzbk1FaTlLd1VkYldqWUx2ZFBIS1I0WExOQkQtSGtwdk5WQk9PaW8tVHVDcVRoTDZRTmFFSGR1TTRSdEZaelZualBGTVpuTDI1ZGZqMmdnU3VRT2Znc0hua0pOazAxUmU0M1NmZW9CNm1GWEhiZlVCM1Jia1BwN3ppQTQ5WlY?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T11:50:05",
+   "Title": "Traders brace for more rate hikes as ECB and BoE flag inflation risks",
+   "Source": "TradingView",
+   "URL": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV29XMXpGcG8xenA1Qlo4cXd5YS1pbUM0Z1dJY3N3cGV3U1laNzJjQWRNLTdwcFk4YlZFQ3puRlF3Z1ItRXhJUUhxb1k1RVU1cVBtYXI3R1k2YnlTNkt0MUtnbzd2S1dlVF8xQnhJcjUtOVF4MU00dHFqOUxSemQxUHF3WUUxUThaemxENXNxUVZRd1RLUVRPdUQ2aW1HaHNKUkRaRnFVbjI1S3ZIQnNYeXU2S0VaX0RqZk9aRWRJbXV4MkJpcU5GdERKTEFpVWtMTlVIYU9B?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-17T11:47:00",
+   "Title": "Stocks Rally on Strength in Chipmakers",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DZ280NG4wTzlONzl6VlN3RXZyRXV5NVJENVA0LWhCSHdSMk1DU2dZWHlWZ05xbm01WVZ0eEIxbXJmcTZ0dUlKZFhxbVgwaE9OR0NYU0RqX08wN3N5cElIUFFzdm9kTVhVNEFKNy01WkZFQQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T11:45:00",
+   "Title": "TSX Today: Index Jumps Nearly 300 Points as Mining Stocks Rally and Shopify Slides",
+   "Source": "The Motley Fool Canada",
+   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORDZ2TnFfMTEyNjYtZjVOdmlvQ2NWS21VbjI0UjB0MDE4Y0drN0xyeEVudF9DU3BpakliOG8ybGk0SV9ONTdUdDRBX29kYXV6S3dndmtvT2lYcjJOU0YxeG5aMTJlS3ExaXo1VkJybmZNODN6dFN2MHIxRFhvN0NwSmx4aFVybnJkSm9seFZpR0ZnNkxwVUxEbzlTM2hYQmRHdUdXd1dWOWNianNFcHVfSHl2WQ?oc=5",
+   "Tag": "TSX"
+  },
+  {
    "Time": "2026-12-17T11:39:43",
    "Title": "U.S. Initial Unemployment Claims Dropped in the Week of December 12",
    "Source": "Haver Analytics",
@@ -195,6 +244,20 @@
    "Title": "Why AST SpaceMobile Stock Just Popped",
    "Source": "Nasdaq",
    "URL": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QdnNPTHZrTTE3YUVXVk9PQ0Z0UVMzQmpxNTFpdXE2cmVZTmJqSWRzc0dFVnRZSk9pN3NqV3NCMEtfMHpkYjUyQm8xOElmQUxVRURvTU5GNE5lbkRfWFFIOEloQkp4OFFYNXFhUzQwR0k3RGI1VWVKR2lfSQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T11:31:28",
+   "Title": "New Zealand Dollar hits a fresh 17-year record low near 0.5300 after weak GDP",
+   "Source": "FXStreet",
+   "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZV9qZkpQTHFULVBZdVExTjQwRTBrcUdpejRSRlJkdllzUkFtNjZQVTRmNzE0eUxjaktnNXNUbDdEQ3VKbWJpT3lkd05UemhuMzY0TXVZUUdZeGh5MHhsTUJTdDY3OEVUY0NWX193VXhkZmp0VEpKZy1PRkJwdmJBcVlBZVpMTTcteVcwbkN0c1J4RkZiLVBUaUpHMHNjUi15cEJRTEFvNldrRDJSZEJqcDRSR0dDZlFzSFR2OGtlT24?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T11:30:58",
+   "Title": "Nvidia, AMD and Dell Lead Broad Market Rally as Nasdaq Climbs 3%",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-dell-lead-broad-163058354.html?.tsrc=rss",
    "Tag": "Markets"
   },
   {
@@ -240,6 +303,13 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-17T11:07:31",
+   "Title": "What the Market Needs to Fuel New Highs as Stocks Skyrocket",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/m/3c604727-8e7d-32b3-af7c-af06a2d74d81/what-the-market-needs-to-fuel.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-17T11:05:18",
    "Title": "ECB officials weigh further rate hikes in 2027 as inflation remains sticky",
    "Source": "Investing.com Canada",
@@ -259,6 +329,13 @@
    "Source": "The Globe and Mail",
    "URL": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNYndtRDVZc0ZILXM1ODZPU1JtcEJJd1o2cmphcmZhQk4yaXgzNEFDNV9JWUlwamRBNVhEVjkwVmtacnlXNzFvQjBfclBkcGpaeDlQeG9XOVRGaEc4RE90SkVSQkQtbVBhZUUxc0tBbjFXYVV4aUpSMHlmNmpDcWxzRVF2WVl4MFRnT1g5RzJtTkdHaTMwRUQwUWFKNkVIeENmVjFkc0ZCUXFHOFJzUnYwQ3l4LTduX0xFSmpacnFzbnY2Mkx4akliUElCZVktRmxkMjZVV0trNUdUY25fYVUyT245RXBhSjB3UVczVnhqdG0xMndxVUo4dGxPS3VmUHJzYXZVeGZLNmxQdHZ4V2VibFZ5NlNlN3JCcnBqVXFyZjR5c2ZjekVuQlU3T3RqSURDQkRxVjVRcGhiWG9NOFp0RXl5dkJvaWNUSkRLWld5ZERJeVB6M2VBWVl2dlBiQ1QwVnVv?oc=5",
    "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T11:00:00",
+   "Title": "Wall Street’s Biggest Warning About the Economy Isn’t Coming From Stocks",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/m/dec63d0b-cfa5-35df-a285-a35a08136571/wall-street%E2%80%99s-biggest-warning.html?.tsrc=rss",
+   "Tag": "Economy"
   },
   {
    "Time": "2026-12-17T10:59:45",
@@ -300,83 +377,6 @@
    "Title": "S&P 500 rallies 2% as Nvidia and other AI stocks lead Wall Street higher again",
    "Source": "BNN Bloomberg",
    "URL": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd25fUUlDdHM0dm56dUpFaWZBWGw4YVdNR2NBcnRObkt2SExoWWl2ZXpaOHUtc29tSUxOMlZMWTEtVWc5czRta003YnJ5NmNCS2NsMlo5UlBkMG5WVXptNmxUazh2NE0yX05Lc2xDUWwycDA1cmVVWnQ1V3I5aE1SamtIUGJVUkhUM2hadFhIOThfaW9IcEJGc20wUDZYY1FsdmZMcWU0dnpweWFYbllPWTE4V25PajJ4aFkzRnh2WndHYkJ2MWc?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T10:50:00",
-   "Title": "Battered Broadcom Stock Looks Like a Buy on Custom Chip Boom",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUXFwcEZoM08wMDROa0lpRE8wLUNlQ2lGQ0VSLTZkTVNkUElEc2dfekJfaVl2a0pCRWMyNGlWUVZ4WGg4QllDSU5zakExRkY2TUEzSUZMbk95TUFTcGpqMU9yNXNDSGNLajlsd2RTQy1mNzNySEpacnZVLUgyTGs2UXNwcWxkUEgtQXc?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T10:49:55",
-   "Title": "Egypt rate decision keeps key rate at 20% as inflation climbs",
-   "Source": "DNE Africa",
-   "URL": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxanZiUVUwazc5TmRIZHJKVzhpYng2a2tlS1JfclFqWEEtMGNxVG1uREYzSVFNa1J1aUNYeHVYOVhuSzg4ZU1mX3NKeFJlb3V1QjZZVnpuTEdWTEFiTXpOZXBDSTlQOE1SS1NTNzNnUGo?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-17T10:48:42",
-   "Title": "Czech National Bank review: Core inflation is the key to rate stability",
-   "Source": "ING Think",
-   "URL": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc1l1Tnl0YUtpSTFWQnB2aTI2bUU2MXlYZGFQRFJyUWR0bTVSWktCOU81bENBbndNVG1qRkJkY0dNT1NnUE9MLUhLOUt5UFFuX19PWG9JQmQwa2RBN2ZweVhOMHNmcEliSUZKalhsSXRjV3ZFR2pIYzRfbEN0MXpuLVNtOWIzNHN3UnJXODloYw?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-17T10:48:00",
-   "Title": "IRSA Inversiones y Representaciones Sociedad Anónima Reports Common Shares Acquisition",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3RVd2pDUmhSSUxxYjdMZll3LU5JaThYdWZOY2hNSjJaWVdSV1Fsb1RpeEJDc2cwYXVDOTlFYUhxTTkwWU9mdWRHVEZ3M0hEY282aXptbW1pVngtWTZXLVYtTkZKV3VPVE52MWtfRTNyb1ZpR2FxaTBTX0NjQ2RoN0RuTElQdnBjN0h5WkRWYU1NMWtiZGp0QnBKVDY3YWhvNlY5VEhJclNWXzU3YjhhamRuZE9HTXM1V1E?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T10:46:37",
-   "Title": "ECB Officials Weigh Further Tightening on Sticky Inflation",
-   "Source": "Bloomberg",
-   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVDBzeVk4cDcyRi1PMUhLbWRLU3F1LXVCY2hkaU5kdVA1R2h0dGNoeGM1U2tDVkdzSVNkeU10aGVkNFVkTk9aS3dFX05rNEN1YmFLRVJUeVh2MlpyZFVNLWpHdWlnSTg1eXVVd2tLbzdrY012bHFyZmpZVzlqVlBaZ3ZvMGhuRjdkNWZXV013NkRDQVllQ2pzaXNlWVlsTDh6cjdCLVZYTk9JM2tRWnc?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-17T10:45:18",
-   "Title": "Fed’s Goolsbee warns AI-driven demand is fueling persistent inflation risks",
-   "Source": "Investing.com Canada",
-   "URL": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZG8tSGk1eUZwWDRmWEJHM3FhRE15bXBUdzRxSGtnSFI1eU9IZ0EwdjBid0FJM1pvWHlja0o4eHZjRFg3Zl9FQTFkN0c5cUpoNHRNOUFaeEdCQThhYUl3WU92N3JjeU9Hb05uYTZZMmo1WVJCdnM1cVNjcGtIcnhyTm1nMGVybTNHUzlvaXFlZkNqU2FGSHVLa0VXV3pZcGdMWkQ0QmRQc3h1Y1g0SFpnYjlCRzd0ODZtWkViNVlUaXBXdw?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-17T10:45:01",
-   "Title": "Fitch affirms Japan at ’A’ as inflation supports debt decline By Investing.com",
-   "Source": "Investing.com Canada",
-   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNU1jc3UwYmJGYW9LUmRrQWEwXzFxX04tRWRtNlZqQjJ4TXN2MDE3dDM0Z05nRGxWNWg5cUpfS0JKSmJtb0ZTNnBIa2g4ZmxJbjRNN05vQjFRQUN1eXd6aXpORi1paUNXcG0xV0V0SVhqVjBaVXk4d0FQQlUzbTNHUDBxeWduUDBLSHdtQTRfeTRaa2NSR1hPNjBwVHRiWVBBZ0t0MmZJdHh5aUZj?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-17T10:45:00",
-   "Title": "NVDA SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds NVIDIA (NASDAQ: NVDA) Investors of Securities Class Action Lawsuit Deadline on January 8, 2027",
-   "Source": "Morningstar",
-   "URL": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNd3VwQUNjM0x2ODNGWTljQi1maG5zSkdLbGthN083eHlGR1kzSl9EZ05jbXNDMldjMzkzZk15MTYwWkc5V0s0eFRCTWdTYWtYTUhhaHdhM2tQM1V0R1oyeWQ0T0pnemxOWHIwWWs4dHRubkl6VE5BazNQNzh2R1NFUnl3V1pLMXBVd2ZVQzZLbFZNbno5Tkd3dWU0Smh5QTFhSjRsUVVpSWxxZnJGeFNNaWVycVFaZWYzci1yX2ZxY2xmcml2WlY3SGVDMDVtdmdiSC0zbmtQSEktNU9jT2hPcjRRLVVHc2ctNjJCTG5mNUZYTlA4NF9TRDdhZE83ODVZWWpfMUVROHY3RjNkS0w4MTRUaTBQSUNhMjllSC1KVElHaW5YdEJHeFhyRkswRXYzbzU1Rw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T10:45:00",
-   "Title": "TSX trades higher amid upbeat AI sentiment, rising commodity prices",
-   "Source": "Investing.com",
-   "URL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV2RjNm9ZY1RUTUpTYTAyNlBIanNHVjZLc05kUkRQajR4anZUZy1TOE1zdTQ5a29tdm00Z1dIcl9KX1RMWHplLTR0OUZING00VnN1cUp6NDZDQlEyVkw1bnRudHdfT1NkNlNEYjVSTk5PQmF6U0NqYVZMUE9JUHZaRHBleVEwSHNrU1VwRWpsQ2hLM3FqeGlDLW1ISExtSnRCd1J3QVk5NFZRbWtrY3E0Q3VOekROYkFKeWFsWmpZR2Q3bW8?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-17T10:44:54",
-   "Title": "SS Innovations International (NASDAQ: SSII) Signs MOU for Planned $108M Surgical Robotics Manufacturing Facility in India",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNWWJFUkNQS2dnUnpwNUJIV2xGalc3WWZKNU1PbTBNTUtKZ3Iyc3VBZWxNWGNzd1ZDbVNIS2I0SVNlN2JZVkxSWVc1cEJLNkotWDZUWUhxSEt5TUhRa3F1WDJpb0laY2FXNkYxWDlQREk1bDNsRHhjRlhFRUFpVjA1UmZVZGVveEloQm9yTm1JZmpUYlJMNERUbWxzQ0ZWa2ZkRGN0b0tkbHZ6aE91T0FORzNJZ1U4T3ZKRm5rZmV3b0FpTm41OC1SSTFBRDdZUm16S0xiSk5XVEFybkl0MV9sZTBlaTdyYXc4OEVTZDlmNXpyUGIyeWx6WGtYaFE4SFU0bzd1MmJ3YUxSMi00dzBaT0FBMTZVSElWeWlXaVN0UUQ2akxFc0ZYdQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T10:42:35",
-   "Title": "GM Joins the Nasdaq-100 on Monday. Here’s Why I’m Still Buying in 2027.",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQzk3d0k4eXN4cVJsSlY1WE5Jb2p3NmtfQXBxQmlNUThmdEpXcVV6NzZBRWRLVS1qX2FSc2JnV3dSdExXMFVObEg4U1JYSlJWaVFON0M4aUppaWdXblhTOUg4Z2ZfeXJPNk04UXgwY0VXQ25FVGtldTFVcXdTVmRxMEc1SmM5OTNzUHJHSkNFa09rMTdFTHN3Rnd4alM4dnV4dFhUekNGbU5yck1xSkJMZk1pdHZNS1FkeDZ2dVFLdlcya3RTM0lObm5fRFphdXVoZG8tcmZwUmpzREhOWmNhQ2JFbDRsVlNHZ1E?oc=5",
    "Tag": "Markets"
   }
  ],
