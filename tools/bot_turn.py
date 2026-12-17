@@ -31,6 +31,7 @@ ET = ZoneInfo("America/Toronto")
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
+sys.path.insert(0, os.path.join(HERE, "scan"))
 import referee  # noqa: E402  (same folder; quotes and game helpers)
 
 BOTS = {
@@ -206,6 +207,16 @@ def oil_news():
         print(f"Oil news skipped: {e}"); return ""
 
 
+def learning(player, mode, game):
+    """Shared learning tools (data/learning.json): post-mortem (report), mistake memory, backtests, market mood."""
+    try:
+        import learn
+        held = [p["Ticker"] for g in (game, LEV or {}) for p in g.get("positions", []) if p.get("Player") == player]
+        return learn.block(player, mode, held)
+    except Exception as e:
+        print(f"Learning skipped: {e}"); return ""
+
+
 def market_news():
     """The shared Markets News feed (data/market-news.json): calendar + a few headlines; every player sees the same."""
     try:
@@ -313,6 +324,7 @@ def build_prompt(player, game, scan_text, mode, now, bot=""):
         lines += lev_block(player, bot)
     if OIL and mode in ("scan", "report"):
         lines += side_block(player, bot, OIL, "oil", OIL_RULES, referee.OIL)
+    lines += ["", learning(player, mode, game)]
     lines += ["", "MARKET PACKET (same for every player):", scan_text, "", oil_news(), "", market_news(), "",
               "Use web search for news on the big movers, your holdings and today's events: at most 3 searches this turn "
               "(the referee pays for each one), so pick the ones that matter most.", "",
