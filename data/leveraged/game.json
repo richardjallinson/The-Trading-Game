@@ -13,7 +13,7 @@
   "SPXD",
   "SPXU"
  ],
- "updated": "2026-12-17T15:46:45",
+ "updated": "2026-12-17T15:47:22",
  "standings": [
   {
    "Player": "Richard",
@@ -21,7 +21,7 @@
    "Return": 0.025878999999999985,
    "Cash": 6369.19,
    "Shares value": 3889.6,
-   "Vs TSX": 0.0206525024482489,
+   "Vs TSX": 0.020585630261060306,
    "Note": "Human player, joined Tue Dec 15",
    "Rank": 1,
    "Vs hold": 0.015716398373983642,
@@ -33,7 +33,7 @@
    "Return": 0.01757999999999993,
    "Cash": 7633.4,
    "Shares value": 2542.4,
-   "Vs TSX": 0.012353502448248843,
+   "Vs TSX": 0.01228663026106025,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 2,
    "Report": "Due 4 PM",
@@ -43,9 +43,9 @@
    "Player": "Claude (AI)",
    "Total value": 9977.7,
    "Return": -0.0022299999999999542,
-   "Cash": 7435.3,
-   "Shares value": 2542.4,
-   "Vs TSX": -0.00745649755175104,
+   "Cash": 8388.7,
+   "Shares value": 1589.0,
+   "Vs TSX": -0.007523369738939634,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 3,
    "Report": "Due 4 PM",
@@ -57,7 +57,7 @@
    "Return": -0.006800000000000028,
    "Cash": 4466.0,
    "Shares value": 5466.0,
-   "Vs TSX": -0.012026497551751114,
+   "Vs TSX": -0.012093369738939708,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 4,
    "Report": "Due 4 PM",
@@ -69,7 +69,7 @@
    "Return": -0.012900000000000023,
    "Cash": 9871.0,
    "Shares value": 0.0,
-   "Vs TSX": -0.01812649755175111,
+   "Vs TSX": -0.018193369738939702,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 5,
    "Report": "Due 4 PM",
@@ -80,9 +80,9 @@
   "Index": "S&P/TSX Composite",
   "Start": 34393.97,
   "Start date": "2026-12-14",
-  "Latest": 34573.73,
-  "As of (ET)": "2026-12-17T15:46:31",
-  "Return": 0.005226497551751086,
+  "Latest": 34576.03,
+  "As of (ET)": "2026-12-17T15:47:16",
+  "Return": 0.0052933697389396794,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
  "positions": [
@@ -101,12 +101,12 @@
    "Player": "Claude (AI)",
    "Ticker": "SPXU",
    "Name": "BetaPro S&P 500 2x Daily Bull ETF",
-   "Shares": 80.0,
+   "Shares": 50.0,
    "Price": 31.78,
-   "Value": 2542.4,
+   "Value": 1589.0,
    "Quote time": "2026-12-17T15:44:13",
-   "Cost": 2492.7,
-   "Gain": 49.7
+   "Cost": 1557.94,
+   "Gain": 31.06
   },
   {
    "Player": "Gemini",
@@ -287,7 +287,7 @@
    "Date": "2026-12-17",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
-   "Return": 0.005226497551751086,
+   "Return": 0.0052933697389396794,
    "Point": "Latest"
   },
   {
@@ -740,6 +740,19 @@
    "Cash left (C$)": 6369.19,
    "Quote time and source": "2026-12-17 15:26, Yahoo Finance (referee quote; last trade before 3:35 PM was 3:26 PM)",
    "Notes": "Richard sold all SPXU at 3:35 PM ET (relayed from chat)"
+  },
+  {
+   "Player": "Claude (AI)",
+   "Decision time (ET)": "2026-12-17T15:47:00",
+   "Company or ETF": "BetaPro S&P 500 2x Daily Bull ETF",
+   "Ticker": "SPXU",
+   "Action": "Sell",
+   "Shares": 30.0,
+   "Price (C$)": 31.78,
+   "Total (C$)": 953.4,
+   "Cash left (C$)": 8388.7,
+   "Quote time and source": "2026-12-17 15:44, Yahoo Finance, TMX cross-check",
+   "Notes": "Sold 30 SPXU to take some profit before the close: US stocks are up 3% in a day and a 2x fund can give that back overnight. Kept 50."
   }
  ],
  "quotes": [
@@ -854,7 +867,7 @@
  ],
  "picks": [],
  "radar": {
-  "Updated": "2026-12-17T15:46:45",
+  "Updated": "2026-12-17T15:47:22",
   "Crowd": [
    {
     "Ticker": "HOU",
@@ -922,7 +935,7 @@
     "Now": 31.78,
     "Gain": 36.5,
     "Gain %": 0.02351046698872783,
-    "Status": "Open",
+    "Status": "Sold",
     "Why": "Bought SPXU because US stocks are rallying for a second day, futures are up more than 1.5% and the fear index is falling fast."
    },
    {
@@ -956,9 +969,9 @@
    {
     "Ticker": "SPXU",
     "Name": "BetaPro S&P 500 2x Daily Bull ETF",
-    "Trades": 6,
+    "Trades": 7,
     "Buys": 5,
-    "Sells": 1,
+    "Sells": 2,
     "Players": [
      "Jerry (ChatGPT)",
      "Richard",
@@ -1007,10 +1020,12 @@
   ]
  },
  "referee": {
-  "Last run (ET)": "2026-12-17T15:46:45",
+  "Last run (ET)": "2026-12-17T15:47:22",
   "Mode": "scan",
   "Missing quotes": [],
-  "Trades added": []
+  "Trades added": [
+   "Claude (AI): Sell 30 SPXU @ 31.78"
+  ]
  },
  "benchmark2": {
   "Index": "Hold CNDU (2x TSX 60)",
