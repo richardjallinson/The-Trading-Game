@@ -271,7 +271,7 @@ struct OilNewsSheet: View {
                             Text(p.name).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
                             Spacer(minLength: 6)
                             if let v = p.price {
-                                Text(String(format: section == .oil ? "US$%.2f" : "%.2f", v)).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.text)
+                                Text(String(format: section == .oil ? "US$%.2f" : (v < 5 ? "%.4f" : "%.2f"), v)).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.text)
                             }
                             if let c = p.change {
                                 Text(String(format: "%+.1f%%", c)).font(Theme.book(.footnote))

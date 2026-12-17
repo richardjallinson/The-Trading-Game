@@ -12,6 +12,10 @@ struct TradingGameApp: App {
 
     init() {
         UNUserNotificationCenter.current().delegate = NotificationRouter.shared
+        // Every launch opens the Regular game (person's ask, Dec 17); "-startTab" screenshots keep their own choice.
+        if UserDefaults.standard.string(forKey: "startTab") == nil {
+            UserDefaults.standard.set(League.regular.rawValue, forKey: League.key)
+        }
 
         Theme.applyUIKit()
     }

@@ -34,7 +34,6 @@ struct AppTextSize: ViewModifier {
 /// The Display card at the top of the Settings tab.
 struct TextSizeCard: View {
     @AppStorage(DisplayPrefsKeys.textSize) private var textSize = "m"
-    @AppStorage(DisplayPrefsKeys.openTab) private var openTab = "scoreboard"
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
@@ -59,20 +58,12 @@ struct TextSizeCard: View {
                 .font(Theme.book(.footnote))
                 .foregroundColor(Theme.muted)
                 .fixedSize(horizontal: false, vertical: true)
-            Text("Open the app on")
-                .font(Theme.book(.subheadline, .semibold))
-                .foregroundColor(Theme.cream)
-            Picker("Open the app on", selection: $openTab) {
-                Text("Scores").tag("scoreboard")
-                Text("Holdings").tag("holdings")
-                Text("Trades").tag("trades")
-                Text("Radar").tag("radar")
-                Text("Records").tag("records")
-            }
-            .pickerStyle(.segmented)
+            Text("The app always opens on the Scoreboard in the Regular game.")
+                .font(Theme.book(.footnote))
+                .foregroundColor(Theme.muted)
+                .fixedSize(horizontal: false, vertical: true)
             Button("Reset display settings") {
                 textSize = "m"
-                openTab = "scoreboard"
             }
             .font(Theme.book(.subheadline, .semibold))
             .frame(minHeight: 44, alignment: .leading)

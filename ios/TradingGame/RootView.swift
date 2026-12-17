@@ -51,11 +51,13 @@ struct RootView: View {
     /// First launch shows How it works once (not when screenshots pass -startTab).
     @AppStorage("seenHowItWorks") private var seenHowItWorks = false
     @State private var showWelcome = false
+    /// When the app last went to the background, and when an alert tap last picked a tab.
+    @State private var backgroundAt: Date?
+    @State private var alertTapAt: Date?
 
     init() {
-        // "-startTab" on launch (screenshots) wins; otherwise the tab chosen in Settings.
-        let start = UserDefaults.standard.string(forKey: "startTab")
-            ?? UserDefaults.standard.string(forKey: DisplayPrefsKeys.openTab) ?? "scoreboard"
+        // "-startTab" on launch (screenshots) wins; otherwise always the Scoreboard.
+        let start = UserDefaults.standard.string(forKey: "startTab") ?? "scoreboard"
         startOnLessons = start == "lessons"
         // Settings is no longer a tab: "rules" opens the Scoreboard with Settings on top.
         if start == "rules" { NotificationRouter.shared.showSettings = true }
@@ -117,7 +119,17 @@ struct RootView: View {
                 .environmentObject(store)
         }
         .onChange(of: scenePhase) { phase in
+            if phase == .background { backgroundAt = Date() }
             if phase == .active {
+                // Back after 2+ minutes away: start again on the Regular Scoreboard,
+                // unless the app was opened by tapping an alert (that goes to its own page).
+                if let away = backgroundAt, Date().timeIntervalSince(away) > 120,
+                   router.requestedTab == nil,
+                   alertTapAt.map({ Date().timeIntervalSince($0) > 10 }) ?? true {
+                    selection = "scoreboard"
+                    store.setLeague(.regular)
+                }
+                backgroundAt = nil
                 Task {
                     await store.refreshIfStale()
                     await alerts.recheck()
@@ -132,6 +144,7 @@ struct RootView: View {
         }
         .onReceive(router.$requestedTab) { tab in
             if let tab {
+                alertTapAt = Date()
                 if tab == "rules" { router.showSettings = true } else { selection = tab }
                 router.requestedTab = nil
             }
