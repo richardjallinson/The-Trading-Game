@@ -20,11 +20,40 @@ struct HoldingsTab: View {
                     player: name,
                     positions: store.game.positions.filter { $0.player == name },
                     cash: store.game.standings.first { $0.player == name }?.cash,
-                    note: store.game.standings.first { $0.player == name }?.note ?? ""
+                    note: store.game.standings.first { $0.player == name }?.note ?? "",
+                    trades: store.game.trades.filter { $0.player == name }
                 )
             }
         }
     }
+}
+
+/// When the shares held now were bought: the buys since the player last held none of this stock.
+/// Returns (first buy, last buy, number of buys), times as in the data (Eastern).
+func purchaseTimes(_ trades: [Trade], ticker: String) -> (first: String, last: String, count: Int)? {
+    func norm(_ s: String) -> String {
+        var t = s.uppercased()
+        for suf in [".TO", ":V", ".V"] where t.hasSuffix(suf) { t = String(t.dropLast(suf.count)) }
+        return t
+    }
+    let key = norm(ticker)
+    let mine = trades.filter { norm($0.ticker) == key }
+        .sorted { $0.decisionTime == $1.decisionTime ? $0.id < $1.id : $0.decisionTime < $1.decisionTime }
+    var held = 0.0
+    var buys: [String] = []
+    for t in mine {
+        let a = t.action.lowercased()
+        if a == "buy" {
+            if held <= 0.0001 { buys = [] }
+            held += t.shares ?? 0
+            buys.append(t.decisionTime)
+        } else if a == "sell" {
+            held -= t.shares ?? 0
+            if held <= 0.0001 { held = 0; buys = [] }
+        }
+    }
+    guard let f = buys.first, let l = buys.last else { return nil }
+    return (f, l, buys.count)
 }
 
 /// Price now minus price paid, treated as 0 when they match to the cent (for the Paid colour).
@@ -39,6 +68,8 @@ struct HoldingsCard: View {
     let positions: [Position]
     let cash: Double?
     var note: String = ""
+    /// This player's trades, used to show when each holding was bought.
+    var trades: [Trade] = []
 
     // Same fonts and colours as the GitHub Pages Holdings table.
     private let row = Theme.serif(16, weight: .regular)
@@ -112,8 +143,21 @@ struct HoldingsCard: View {
                                         .lineLimit(1)
                                         .fixedSize()
                                 }
+                                if let b = purchaseTimes(trades, ticker: p.ticker) {
+                                    // When the shares were bought (person's ask, Dec 17).
+                                    Text("Bought " + Fmt.when(b.first) + (Fmt.when(b.first).contains(":") ? " ET" : ""))
+                                        .font(small).foregroundColor(Theme.cream)
+                                        .multilineTextAlignment(.trailing)
+                                        .fixedSize(horizontal: false, vertical: true)
+                                    if b.count > 1 {
+                                        Text("Last buy " + Fmt.when(b.last) + (Fmt.when(b.last).contains(":") ? " ET" : "") + " (\(b.count) buys)")
+                                            .font(small).foregroundColor(Theme.cream)
+                                            .multilineTextAlignment(.trailing)
+                                            .fixedSize(horizontal: false, vertical: true)
+                                    }
+                                }
                                 if !p.quoteTime.isEmpty {
-                                    Text(Fmt.when(p.quoteTime)).font(small).foregroundColor(Theme.muted)
+                                    Text("Price at " + Fmt.when(p.quoteTime)).font(small).foregroundColor(Theme.muted)
                                         .multilineTextAlignment(.trailing)
                                     if QuoteKind.isStale(p.quoteTime) {
                                         Text("EARLIER QUOTE")

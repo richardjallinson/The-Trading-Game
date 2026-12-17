@@ -1016,7 +1016,8 @@ struct PlayerPage: View {
 
     private var holdings: some View {
         HoldingsCard(player: name, positions: game.positions.filter { $0.player == name },
-                     cash: current.cash, note: current.note)
+                     cash: current.cash, note: current.note,
+                     trades: game.trades.filter { $0.player == name })
     }
 
     @ViewBuilder
