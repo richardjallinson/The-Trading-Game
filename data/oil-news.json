@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-17T13:21:04",
+ "updated": "2026-12-17T13:35:50",
  "prices": [
   {
    "Name": "WTI crude",
    "Symbol": "CL=F",
-   "Price": 80.74,
-   "Change %": 3.59,
-   "As of (ET)": "2026-12-17T13:11:02"
+   "Price": 80.73,
+   "Change %": 3.58,
+   "As of (ET)": "2026-12-17T13:25:51"
   },
   {
    "Name": "Brent crude",
    "Symbol": "BZ=F",
-   "Price": 87.34,
-   "Change %": 3.24,
-   "As of (ET)": "2026-12-17T13:10:40"
+   "Price": 87.3,
+   "Change %": 3.19,
+   "As of (ET)": "2026-12-17T13:23:38"
   }
  ],
  "brief": {
@@ -88,10 +88,45 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-17T13:33:48",
+   "Title": "Oil prices up more than $3 as Middle East tanker attacks fan supply concerns",
+   "Source": "شبكة تواصل الإخبارية",
+   "URL": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUWExYWEV3VUl5cFBvVnZwWXdLQS16VHRXczdDOTBaVkZVeEJwbXU1bGFKX290ZFljSjJYbnBvZVNZOXZURm1PcUx4VWdvQzlDVW5n?oc=5",
+   "Tag": "Geopolitics"
+  },
+  {
+   "Time": "2026-12-17T13:15:36",
+   "Title": "Peru Secures $2 Billion Lifeline for Its Struggling State Oil Giant",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/energy/articles/peru-secures-2-billion-lifeline-181536643.html?.tsrc=rss",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-17T13:13:47",
+   "Title": "Crude Oil Rises Sharply; Accenture Shares Fall After Q1 Results",
+   "Source": "Benzinga",
+   "URL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWVlDbnhYLUNTaEdDdVB5WmxmUkxwNy1mQVlrelpjaC0yX1h3bzZtY2dreFo3XzlSeEE3N21MZ2FQenJmLUN6clowdGpKalZZd0FtbWRrTkpzQ29uNHVXMjFQUldwR0V3REpZQk9PWWI0RF9tT1ctMk1mNUhuWkNDYTRCTTUybmpHUnRWS08xak9kZ0hja3VNRzNUSWVUOVBMdlFma3lVcGREeFRaU2xUZEFQbVROSHhVY2hlREM2Sk1wVUk?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-17T13:11:53",
+   "Title": "Crude Oil Prices Rise on Hormuz Risk, 17 Dec 2026",
+   "Source": "CMB News",
+   "URL": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFdHVmRud19HT2U4dC1nQktLRnBXNzdoQ2Z4c2pERlBMMTRaR2txZHNHTXhGb25DZ18wOTlUN0N2N295Y19HbEJqR2tuR2ZlTXNvN3BSYVFMZjlLbmxoMHVha1E1a1NiS1ZfOUJwS0tlQzZ3bUpoT0N2aDBYYmZhSGR2TzFuV2FHdXNwaWJlblByRU15SEdSUXZpMUVCOEk?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-17T13:09:54",
+   "Title": "3 Canadian Oil And Gas Stocks If Export Growth Reshapes The Market",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/energy/articles/3-canadian-oil-gas-stocks-180954993.html?.tsrc=rss",
+   "Tag": "Price"
+  },
+  {
    "Time": "2026-12-17T12:56:11",
    "Title": "Chevron Stocks Rise 2.06% as Gulf Tanker Attacks Lift Oil Prices",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/chevron-stocks-rise-2-06-175611430.html?.tsrc=rss",
+   "Source": "TradingView",
+   "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZUsyVFNCOG9sSms0b180WHhPWUQ2eVVpUV9NdWxBLTJoOEV3THVqR1pyd0tyNUFLLXNVNjdJVFJLVC03R0xSTmxIRUVpLVNzSGlvNmlJd2JVcXhuYUUyMWtkUk5vZmprZ0FuNHgzX0hJSG5UVm5zWEJfQ01vc0U3YWlBdjNBZEhaTS1NWXYycldBUUJfWnpnUENJbVlOOVZoaENIdDBUeFZOR3lON1BZbkFYb2RPZTRyek9uMFhqblE?oc=5",
    "Tag": "Geopolitics"
   },
   {
@@ -102,18 +137,11 @@
    "Tag": "Price"
   },
   {
-   "Time": "2026-12-17T12:34:27",
+   "Time": "2026-12-17T12:35:38",
    "Title": "Exxon Mobil’s $20 Billion Buyback Plan Could Face More Pressure Than Its Dividend as Oil Prices Fall",
    "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNRTFtZl8ybHRkRndicXlNYUtpNlhEQ0tzaFNid2V4ejBOa0toRkk0VWdBdUwxR2syQ3FxM2pNczVrSXJ0THcxMlFjWGdqenMxTWVpNV9Xa284cGRGb3Bwd2JBekRhaTM4UUVJalpXS2ZRR1BNMkpoOWotZlhvR2RaT3V1d2E3dWpFaDdIaTMxbXRENjV6bjhLZ201ZGlrTXFNajBTY2JxODNkV3pLTEdXdWdqYU9fbmZmaHJhMGZiZ0RhRk1FU0t2Q1RhakRRVnRQNkFGUXdBSE9pa1NFQWdXbTZCb1Y5a09lSkZZVlFhaVZKc2ZfdENsMlZKMFgySWJqM01BV2g4N0VFc3E5bkhB?oc=5",
+   "URL": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOeVF6SmJoU2RkQk5PLUZqTGVSTkRNZnFXYUxNdzF1ZWZiWkRCMXpuN0t3Q1hPdE9DODJ6NlJHMThXM3NlbUM4YzRoazR6TG01VXR6djV1bGdUTDNNYlZ2SFNraUNnOWZNdWFweUk1a1dhTHdoYV9HUU1tTzljN0xuSjNwRXFNaE1hWHdrQ3JkSE5NQTF6Q2R5TmEzR2hHOEFlMzFleXFhdmJhUzhWT0pfZHV6YklybC1xVS1OcllMLW5LUEpncjR2QTkxOXV5OVdUckxpNnhLd2JZNC1ZQVFiUjFwRHdVX2VuS3JiZWpUVGpMcUNzSkt4VVRnLW9PaE93dlVXemJyakpReDNDRXNZ?oc=5",
    "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-17T12:17:02",
-   "Title": "Oil prices up more than 3% as Middle East tanker attacks fan supply concerns",
-   "Source": "Reuters",
-   "URL": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-   "Tag": "Geopolitics"
   },
   {
    "Time": "2026-12-17T11:59:04",
@@ -267,34 +295,6 @@
    "Title": "Malaysian palm oil prices continue to rise",
    "Source": "УкрАгроКонсалт",
    "URL": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbnA5czdqcnNEOGJsQkJNQ1hnN2NpT0IyRWpXeUFzbHc0WW0zV3ZISy1GVDREUG9CTkhISHdHbXQzT2c2TmZRNkM3RmNLNkROTnFhcGZFMWhIOVZNZXFXWWplbnV3WDZ1c2pqbFlSS21jUG1pT1k0T3AxRVlJV3YyOW5fNnk?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-17T09:14:00",
-   "Title": "Oil Climbs 3% as Shipping Attacks Threaten Resilient Gulf Flows",
-   "Source": "WSJ",
-   "URL": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnJfWENLRC1GX0NpQS15S0dfWWFOeXJScy1FNWZBamZhd2lLUXcybm9HTDFER241V0M5Zlk0bTVKVGF5SndLWHJValRoY21MVVVVdXR3dHIzdGEzQWxNZERIYzd0NVloYXMzczh0emZGRy10T2xXdE1ZcTBXLV8yWDBrZ1huUHpXMWFBeW5RbmFCTDIyUDZ3a2Y5b0RINmhYVXNfNmlEOG1TLXozTkpaTmx2X0FMTmtfcEZ2akZrUmJrS2Vh?oc=5",
-   "Tag": "Geopolitics"
-  },
-  {
-   "Time": "2026-12-17T09:13:12",
-   "Title": "Gold and silver recover as bargain hunters return, crude oil and equity futures rally – Kitco AM Report",
-   "Source": "Kitco",
-   "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT0tsT2NXemJwb2k2UnUycUFqSGZCNGN5cG0tS1Q5MDBQTHF4VWIwRU5HUEVzeGN1VTVCOVpVYWtpNDIwTGs0S0VWQVhFVkpKcU1iOHFmUmZjb1ZwME90RndGRjRRZDV0RDAyWDMwUnctOTl1MVAtX0h0Q2hndXFzQ1V5am1jYm52TXh1Q3hZTlZfTllSa1ByMlhLb0YwcWNLRXNVUTFIeVJNNHF1N3lNR2l6WENnUjdqNlZ0Rk93?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-17T09:02:51",
-   "Title": "Oil Prices Rise as Gulf Shipping Risks Disrupt Supply Routes",
-   "Source": "FXEmpire",
-   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSWhYcGowNjByOFBjazFvRjE0N2xOUjVGcmM2TnliYmF6VFZ6YldOdENDTFpSR1VxdmZzR2VPa0xJa0cxdTlIWkU4WUFWQWdubEFyRmpCcE5fWTM3U2xPcTFqZEJ0TUFfSlFOZl9hcVU1SVFlcDRaOG5zRmF1VU1ScVdRWXNmeXBzVGJ0YlNGYi1GSTZzcHhMZjctQlJrdnMyYjBDcVZ0cGZ2dDFOSU8wSw?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-17T09:01:15",
-   "Title": "Oil Prices Jumped, Lifting Energy Stocks In Early Trading",
-   "Source": "Finimize",
-   "URL": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdGMxejZ5a28zMVJFNktHRU9yTzRYN1o4UGVVSE14bVdkUGs2WGZ0UjM1OWp5TUd3emVOSjZHMW9jc2ZNRFpISnZkdWJLYkF0bWo3ODRhY2NaRkQtTnNZLVBaaENmMm9pRTlxekcwN0hoSUtrRFA1bXczd05nWmkyQXZkelltZGhxcWxhNWV3?oc=5",
    "Tag": "Price"
   }
  ],

@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-17T13:21:06",
+ "updated": "2026-12-17T13:35:52",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7247.5,
-   "Change %": 3.05,
-   "As of (ET)": "2026-12-17T13:11:06"
+   "Price": 7251.25,
+   "Change %": 3.11,
+   "As of (ET)": "2026-12-17T13:25:53"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27595.0,
-   "Change %": 4.05,
-   "As of (ET)": "2026-12-17T13:11:06"
+   "Price": 27616.5,
+   "Change %": 4.13,
+   "As of (ET)": "2026-12-17T13:25:53"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49302.0,
-   "Change %": 2.03,
-   "As of (ET)": "2026-12-17T13:11:05"
+   "Price": 49318.0,
+   "Change %": 2.07,
+   "As of (ET)": "2026-12-17T13:25:50"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34582.99,
-   "Change %": 1.0,
-   "As of (ET)": "2026-12-17T13:21:01"
+   "Price": 34576.02,
+   "Change %": 0.98,
+   "As of (ET)": "2026-12-17T13:35:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 20.61,
-   "Change %": -13.29,
-   "As of (ET)": "2026-12-17T13:06:01"
+   "Price": 20.51,
+   "Change %": -13.71,
+   "As of (ET)": "2026-12-17T13:20:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 4.98,
    "Change %": 1.72,
-   "As of (ET)": "2026-12-17T13:06:05"
+   "As of (ET)": "2026-12-17T13:20:45"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
    "Price": 0.692,
    "Change %": 0.19,
-   "As of (ET)": "2026-12-17T13:21:07"
+   "As of (ET)": "2026-12-17T13:35:54"
   },
   {
    "Name": "Nikkei 225",
@@ -170,11 +170,60 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-17T13:22:30",
+   "Title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
+   "Source": "ABC News - Breaking News, Latest News and Videos",
+   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb05VX0trRmdTaXdXdUFZWngwS2N5RXl3YWlDdVY3U1hGT0ctdE1kX19oRXUyNDRfNFhtODk1LXVWSHpiY2VCUUpwTUdlRFpycmRfNmpoak0tTnltRWFadnFBY28tZC05WlBXeko4NlFyWVFnalM0ZmpnNFBDVkRBYjQ5cGNPNG9sUjZzWXJkQk81V0dNbEpaM3Q1R3BRUF9FdldhZE1vY3ZtSmRLdXBROEVn0gG3AUFVX3lxTE9TYWdmeHZIZEtZUDJGeUNkNk5mRU9vNXJuZDFscF9fME1zTkhHcjNuN09NZ0ZZX1kwQUZ5ZjRGdnJTUC1uMlQzOWZuekZUUlZvVGFfSXlDckJCQV9wMThtWmowUk9lY0U4NE0yUUR5NzZUM2pKaDFiWWdqcjhVQzlhNVU2Wm9mWnFsd0tKUFh6ZXhpTUItXzVGRlYySDlaLV9YMW1ITHRVNlJXNjJHemlqX0lqREhuVQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T13:21:43",
+   "Title": "Egypt central bank holds rates steady as inflation accelerates",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDdFQmF5LUhBNEIwblBIeGV4RFVOdXRjZjBrNzhtRTh3NjdpUkVoaVdzV0FHRFpTOFRnb0Nwa25MaUhnV2Y4QkNSV2R0YWN5aWpjYkZWX1dCRURFSGxFQmNRcU10eWhjYkg5VFRnYXZ4Z2FMc1JpTTZ1SHZlQ0R4aUR0UEdhTFBSakRsVmFvRnRwS2hHdnRkMk9DS3haZG9YZGQ3Qnc5eGRZQ05D?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T13:18:25",
+   "Title": "Update: Equity Markets Rally Intraday as Nvidia Leads Tech Higher",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/equity-markets-rally-intraday-nvidia-181825405.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T13:08:56",
+   "Title": "Fed officials united on inflation fight, but keeping rate view cards close",
+   "Source": "Kitco",
+   "URL": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX1ZpeU85M19uY1BoYWVralpDdFpsNzJKQWZsTlJyUDFMdHB6dTNISzNOWkdCSHFSWUlFcU5QcUN1VFVONzZQblprTGVBdkxuTnBFcWJkUkplUVhXTHZjemo2N0hHQlBfZXZtZTJPSndBcXdHMlBWV1cydXJOWWt3VGdnYUN2dk1FeTJ1bENxOC10UzlpQ2FSNW9iQ0d5Z0k2cks2RnoxZ2lnS3lhV2xBN0t1RjJkVURk?oc=5",
+   "Tag": "Central banks"
+  },
+  {
    "Time": "2026-12-17T13:08:31",
    "Title": "Stock Market Today: Dow Index Soars 1,000 Points; Micron, Western Digital Rallies Strengthen (Live Coverage)",
    "Source": "Yahoo Finance",
    "URL": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-index.html?.tsrc=rss",
    "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T13:05:49",
+   "Title": "Egypt’s Central Bank Held Rates At 20%-21% After Inflation Picked Up",
+   "Source": "Finimize",
+   "URL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWJuMzl4NnU4MW9mZFNZZFJTZEY4TEhJQW9waGJDSVJCMzJLQTRrOC13VnlncDdYWnJUX0YtXzJaUmlxZ3NiX3pCTWNRcm5CeVVVaWdjWVdpSWE5Qk9CM29VdWhWcnpsa2RjUTVQZy14NXVhMGJBQWh1SnhSNVM4NWM4azFzUGhySzY5enFJSkNjOGoyc21Rbnh3?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T13:01:14",
+   "Title": "Exxon Mobil Has Beaten the S&P 500 by More Than $1,000 Per $1,000 Invested Over Five Years, Even After Falling More Than 8% Since October",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOdDNhVXBqV1N3UjZfa0g3cE1VOHgwNlBHWmtXWVBDQzRIQmtOWV9mSVpxblJnRmZNYVlWeno3aFhlajVMOEFESWtxalRGNnY1cWllZ3p4UkdhbTZvTkZiNzlsQ1BRcjdDQXJaelNCRjdDTkZrX3Q0MHVNZ3RVU09BYlpkZE9HUWJ6aWhPcUlqaU45ZlRZNnpBY1VoS2hRa0t2OEcyUGJlbi11ZkZPRjlzUWNacE55UHU5UE5IYVlCTWdXNzdES1dvQzl2TFR1ZEF3LU5YNmlKTWtTV1NhQ3pvYTBTbm4tT1RXSnhtSWowNXdUazUxLUNmdGZaQnkwNV9MZUg3N1dlZ0ZhbFZYZERqdnJ0SVF6bWxrNFRTaUZMd0tuWHA4NUNKLUdKdGJRWndlTkFleW54ZTY4UQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T12:57:57",
+   "Title": "BCE Inc. (TSX:BCE) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQnJDMHJZV3lwNmhSQmswaXJPVmRzY2VFTEphMGVYUHFzLV9MSXd5bjdDNE1SdGVWbnAtb21GQ0pCRl91N0FjMW1uSGhQSGdEZWxoS01IMXhjRmhKS3lRQVYzWm5Ea2w2ODc2Ql9FYmJSYkJhNFpQQU0zYWRRQzJCQ0JTZ2hfT0RYVEM0RDU0Ujc1WVpzYldkRGY5MVNPV3Q0NENV?oc=5",
+   "Tag": "TSX"
   },
   {
    "Time": "2026-12-17T12:54:20",
@@ -223,6 +272,13 @@
    "Title": "Trinity Biotech plc Announces Transfer to OTC Market",
    "Source": "Nasdaq",
    "URL": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNm90bnA5RTJCNFV5LWpkdDVvZGxPSy1PZklaWU01aVF2Zi1QY0YzX05fWHFlWDZ1RHlpc1djcVJSTFBjZ2VkejNlVlpkTmNLS0FZOWNnYmJDYVZqMFhpOTgzb1dyMHMyRHR3b0poSzlCUlh4SXJla0Y0TWVtNjhuVmI4bHRVTU10?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T12:47:38",
+   "Title": "20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Utility Giants You Never Sell",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVWs4c0VLMHpHOEV5YTNHWVlpSGZHei1CVlpGcmZFdnNsQ3VzQzdxNzdXUWZFR2hlUkU0S2RtUHZrbUtFT3ljZGdRNmMxTF9Gand5cUZSTGxIVzgzVHVTeWxtNEdWZWxWVXQ4cXJ5a0xCb1BSd1VWVkxPTFNXYkh6YmdaUG1OTnUzdWNfWERTRUh4emNONjZPOGVJRUl2MUpaXzhEZTI2R09rTmlqZlFZdXQxZXE2UkVFZXRudXNfQ0ZIcFg1YlNUbWF5Mk1OaFBveklXVFFveU12LTMtb3B1aXJjYzFqX2VBUnNqYWpiaFN0QnZaeWhmV2RXRkN3ajA?oc=5",
    "Tag": "Markets"
   },
   {
@@ -321,62 +377,6 @@
    "Title": "Canadian National Railway Company (TSX:CNR) | S&P/TSX Composite and TSX Venture Composite outlook",
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVVJqVEJnWkJDN2ZTMDZNZ0VNbkNJVTA5VGltQ2JLcDBfcXlSZ2t5TUFkNGotaDIwMGpRczFQOFhlQU1EOGVOdjNCeGlUMTBzVUtweWQ5ZjRid0EyVHZZNlBPOU5ISUppSzZpNklCTHZ5Mi1xQzB5d2hIYVBxNUhYMkRaNlRzSk5rRTROSURWaUFzYUR1dG1EWUFLd1I5eDgydE5tMmxQdXJFVFNmdjc4UC1JTktONEdWaTBMYmpEdmVDVVpN?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-17T12:43:53",
-   "Title": "Fed officials united on inflation fight, but keeping rate view cards close",
-   "Source": "TradingView",
-   "URL": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcmczVDNxRmRoYlNZSHByTTFyRjlrSzRvUVgtSEdaNldfTUhWTm9lQ2RFMXUxSzY3NkVyTzBoRnFKaUdwUUIwc1pkWlZ1RUhaQUljS0dmYmtSSDN1bTJYb2FEM0FfYzhQa1lHc25rYjlRcDlJV2hGN3BNWUR5a0w5VnVQX1pBQVhEVHdkSG1IaWtOcVk2SWNzUDdFNUdRRUYtYmlseHJBWFNhNEQtNUVkbkh4OFIyNWJPc1VURGZDX0R3bkNJeFNkeEdWNXFMM2tNLXlSX1BCTXVEaVU?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-17T12:43:51",
-   "Title": "Update: US Equity Indexes Jump as Chipmakers Rebound Second Day Amid Thin Trading Volumes",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-chipmakers-174351759.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T12:43:42",
-   "Title": "Canadian Imperial Bank of Commerce (TSX:CM) | S&P/TSX Composite and TSX Venture Composite outlook",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNalNVa0R4SGwzOWpjZEJiZXQwQWpHRWtKZ3BZYmJ5U3dyd2lYQzV6SW4temJWR1dFaTRDdExSU1BuRE9fWThRLVFseE1KdnZGWmdIZnJxRWZ4akloMHpVMmZpbVJmTEMxQjhSb2JFVkJGWlpQV3A5Um1oUzNNdVlYeGpWX3VJVXlPa210d2l4NHN4cDZEUzZId0J3TXoxd0xoZHlHZHExTmxmWi1icTZyT0VnNmlxd2Q2bU5Jc2FPS2pTUQ?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-17T12:43:35",
-   "Title": "Celestica Inc. (TSX:CLS) | S&P/TSX Composite and TSX Venture Composite outlook",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb3FQNENEUnVkYlRLdFQtTW9fdTJNWFpYOVIwMVhBZFNyYkRnQUlQZ05lVjBLQzZlTm1JQjBtUGRqb1lLOGx1NFoxLWxxQmMzZUozTzRpSm1OckZFbXJBSTBQVl9oOEFsbVhublgtZTh2a2tLd0FHWGZxNERjRTJhNnI2MnNpUnJCWTA4aUNDTUYyREF5ZHRFS2REWFVOcXdWYzNDU3VBRDM?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-17T12:43:21",
-   "Title": "The Bank of Nova Scotia (TSX:BNS) | S&P/TSX Composite and TSX Venture Composite outlook",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWEJDVjgwVkItaWVRNWVxVmgyeDdyRnZZMUhkTl9HSHVrSTJ6N193b1BIQkhIbXVCY3I2SS04WXdoU1UxTVBDR0p5dUhoc1FwTXI2WlZZSHV5bG4wN0RkUVk3MC1FaXFpUTdpRVFWdzhWd0t3QS1Vek84T1ZDSU1oZVlwVDAySmIzSV9nUExMMnV1c00tZ1BDZF9JMmR2aWNfdklpYVVRRFo4Ym5pZXZuUUVnaUg?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-17T12:43:13",
-   "Title": "Brookfield Corporation (TSX:BN) | S&P/TSX Composite and TSX Venture Composite outlook",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnBMbTVOQU92ald2Q2pjX25oRGZzUVhvZ1RXRHcxaC1GcW5mb29vZXVobF9Tcl9ya0dsZzlaNC1WdjlrNUR1dldNMkF2T2NzUm50emlkcmEtU3I1S0ZBUU5QaG9ra20td2F4OGc3TnROYkhlNzFNU3hhYnVvZEQ4bEFyampfdzZ6MWszSE5BbWt6MTBqZVo4QW1ZNmRXYjIwOFpkay1BWXEtbkZmdDZEQjRR?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-17T12:42:51",
-   "Title": "BlackBerry Limited (TSX:BB) | S&P/TSX Composite and TSX Venture Composite outlook",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFNrMlNkS0x6dWlmWFdUVWRwNlJGNlB0X09sUU9FRzhsNlVLcEdlcDhQZTFqbHN1LVhQYjhfWUhhaW1tdDk4UGNoeldURWl6ejhKUEZBU0puTmRTd1JEVU5aQnJsby1qTzNNUDlpWnlUMVBfY1FCQ2Q1Tkp1RDA3NE9HQ0FoZ2tDbE93a0s4UUNDZVpPaFBKdkhPb1JKNXk2d0ltY3M1RjltSGx3MGc?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-17T12:42:44",
-   "Title": "Aya Gold & Silver Inc. (TSX:AYA) | S&P/TSX Composite and TSX Venture Composite outlook",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV1ByczhxX1pmd2ljVnNRazhBMnQtLXhZbGN6ejZNdGs0SHRDelhsTjNfVVhuaUFaQlBwS1RydTVjalYtM0NZcDV0aHc5ckQ4WFRaUHpDOWd4MWJlQXh0WjVsM3FJeW80Y3lNeGJUMGRqTThRVGhZZlJJT184cHJFQWRrWnNGLTd1bWE3TV9BSFZnTWVpTEdiQ21JZ1JocVBzd3lpYWptcHI0bnc?oc=5",
    "Tag": "TSX"
   }
  ],
