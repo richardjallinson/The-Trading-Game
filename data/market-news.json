@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-17T11:35:46",
+ "updated": "2026-12-17T11:50:44",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7219.0,
-   "Change %": 2.65,
-   "As of (ET)": "2026-12-17T11:25:46"
+   "Price": 7225.5,
+   "Change %": 2.74,
+   "As of (ET)": "2026-12-17T11:40:43"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27479.0,
-   "Change %": 3.62,
-   "As of (ET)": "2026-12-17T11:25:45"
+   "Price": 27505.5,
+   "Change %": 3.72,
+   "As of (ET)": "2026-12-17T11:40:43"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49142.0,
-   "Change %": 1.7,
-   "As of (ET)": "2026-12-17T11:25:45"
+   "Price": 49202.0,
+   "Change %": 1.83,
+   "As of (ET)": "2026-12-17T11:40:45"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34514.59,
-   "Change %": 0.8,
-   "As of (ET)": "2026-12-17T11:35:46"
+   "Price": 34528.23,
+   "Change %": 0.84,
+   "As of (ET)": "2026-12-17T11:50:31"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 20.94,
-   "Change %": -11.91,
-   "As of (ET)": "2026-12-17T11:20:46"
+   "Price": 20.89,
+   "Change %": -12.12,
+   "As of (ET)": "2026-12-17T11:35:31"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 4.97,
-   "Change %": 1.55,
-   "As of (ET)": "2026-12-17T11:20:45"
+   "Price": 4.98,
+   "Change %": 1.72,
+   "As of (ET)": "2026-12-17T11:35:35"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6923,
-   "Change %": 0.23,
-   "As of (ET)": "2026-12-17T11:35:46"
+   "Price": 0.6921,
+   "Change %": 0.2,
+   "As of (ET)": "2026-12-17T11:50:45"
   },
   {
    "Name": "Nikkei 225",
@@ -60,9 +60,9 @@
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 6050.64,
-   "Change %": 1.71,
-   "As of (ET)": "2026-12-17T11:20:45"
+   "Price": 6051.28,
+   "Change %": 1.72,
+   "As of (ET)": "2026-12-17T11:30:00"
   }
  ],
  "brief": {
@@ -170,6 +170,34 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-17T11:39:43",
+   "Title": "U.S. Initial Unemployment Claims Dropped in the Week of December 12",
+   "Source": "Haver Analytics",
+   "URL": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMWtyR3lfZk16R3MyRFVqSWs2Y3FRaVNvQ0tpbjF3UWg4bHF5cW1BNW5ncVQxcjNTVmEtQk1BQV85eG5tTS1LMERoeVpHS1A0ZjV4MEZNaDloQXdaUjBMODUxODc2SERjbWdiazF6LThFd2RrSmRvSkxDRkh2dTU4QU9iQ2xVaklQYzdVSzF5RFc1RTduc0xIMXNzWkpPQQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T11:35:00",
+   "Title": "PepsiCo Stock: 3 Things to Know Before You Buy in 2027",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41a3NPN21wREZYSXJYSmt5VVYta3hzYkpMbFZYaDJoZldVVFdEMU9Jcm0wUFhYRmlBNTk1U0szZFM5OFJtOWYtY1ROSGcwVUs3YzBvV21lbzk0UlBxTUlSb05sZlppbFlmUDZhQ1JOMVdmTDdEVmdYeDQwRVo?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T11:34:00",
+   "Title": "Nvidia shares jump as Lutnick testimony offers investors some reassurance",
+   "Source": "Proactive financial news",
+   "URL": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUkhMZXRGdEZGVFpheXU1X1J3MlFJYzZHNEFFZ3hTRUtGM1dtSFpZSG5uN1JqZzZnZDN0XzFJdHJEVjI5OEpfeEhKWWFtSDBLUHB4Mk8waHFZbnhlM2RTZ0Ffbkxia2NLMkFNZkpfOVN3MFRnaGNHRjVjNTBFc1hvaTVxemFuZ1VybW9LMS1HWG04VXJQS2Ryd1hNS0Z4QUQwNEF2RWhzQjFVWnlhQlBhZkRnci1yY09tLVY3MzVOZWhvWmRNQ3FrXzM2SUpmY3M2Z3NJaTdrLWRCNFd3?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T11:32:00",
+   "Title": "Why AST SpaceMobile Stock Just Popped",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QdnNPTHZrTTE3YUVXVk9PQ0Z0UVMzQmpxNTFpdXE2cmVZTmJqSWRzc0dFVnRZSk9pN3NqV3NCMEtfMHpkYjUyQm8xOElmQUxVRURvTU5GNE5lbkRfWFFIOEloQkp4OFFYNXFhUzQwR0k3RGI1VWVKR2lfSQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-17T11:30:05",
    "Title": "The Money Supply and Its Evolving Role in Viewing Inflation",
    "Source": "Federal Reserve Bank of Atlanta",
@@ -184,6 +212,27 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-17T11:26:49",
+   "Title": "The S&P 500 Fell Nearly 12% From Its Record. Apollo's Chief Economist Warns of 2 AI Bubble Risks. Here's What to Do Now.",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOSE1EaGh6amtIbVZVQkNmTzFoNnhHbzBDeUtqOXhTSVNWTzlOSEJVcDJoajJ4VWRYQ1pwOGF4RTl6M3lZZk1IMUkxZ0R5RFdrNktyTDBkTmoxUmVRRFVwYUJBZ1N0SVQ1MlhaVUhKcTQ0clQ3UmY4ZjBkY09oaVNNUThiZ0dfeDdCMUJ6dUZmb0k2dUFaeVdQZmk4Wk51T3FXVjdjU1FBeENzVVVuM25IcGU0UjhVbDNqS3I2YmFGdl9hS3lRMnUtWW8wMGhTSzhOVkVTbTVHcF9Ic3pCZy16enZIX2RBX2hGampfZ0pOSVRWdHJwbm5fNlhyMDROR0hQY1RZdXJibG9mQ01YTXRycmJFYjU3TVJVaXdFWjkxT1ZJYjc1?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T11:25:03",
+   "Title": "Nvidia Stock Could Be Worth This Much If It Hits Wall Street's $725 Billion Revenue Forecast",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNVVfZ1RfZm9MQjVKY191YVNSWXFGWlVWRU5PcHhPTEUzZFFJUVBKamJ6VHRmRGhERWM5MkgwaHQtRlY0ZjlsSExHYnd5c1JIeDFDQWc0eUdhR2s3OHVFaGhnLURpdUpScUw1ak9KdElXM3l5Z2pPbjdWVWZ3VDJVOEN6aW5OTTg4djZYSk1PWUREbTdadUNIajNQLWVGZTNITm9ueTZsNVhLblZ5dy1aSGUwVXEtREM1bk1GdEVqTGw0UklVOHc5X3lsZkE4V1U1WHRDVlRRUm5IZlU0UzV2ejdNWHliX0doRWlqNnBkT3hvclZ5Wlh6SGlwazZIV0FicldxTWRtU29hdw?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T11:20:54",
+   "Title": "Stock Market Today: Dow Jumps 750 Points As Lutnick Testifies; Chips, AI Stocks Lead (Live Coverage)",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-17T11:11:47",
    "Title": "Trump is losing Republicans on inflation, but not on immigration",
    "Source": "YouGov",
@@ -196,13 +245,6 @@
    "Source": "Investing.com Canada",
    "URL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcFNVcFRRYzd4bW42MFNERWhLQ3B2WXpmRmxXdFFaZzdsLVozWk1ua3lOUVJ1Vktrd1dZaGxsVXBSRDN3ZW1EVlMxVzhCb1RsTTBSN0JKM283eHRHNGdHRTBJdWF2ajl3am9QQ3JIZ1FDQjdONy1xWkJTaVNQWWNMY2dpMWNObFEwSEFFcEhKWnF1a0RFSk5iVFZSWGVsS1pPTnRfem81MlN4emVUVlVxRXl6WV9zVDc3eGtrQUt2SVpVa2M?oc=5",
    "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-17T11:05:01",
-   "Title": "Nvidia Stock Could Be Worth This Much If It Hits Wall Street's $725 Billion Revenue Forecast",
-   "Source": "The Motley Fool",
-   "URL": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeVRLczFadzZ2d2ZoejA3RDZ2NzNvTFZQMHVjQXlJV3gtamx0d1BnMDBoN2hhYXVjWVM2YmZrU09tY05YOUNjZ1dKX3J2MnZYS2tiWmw5TU8xcVJJU3dNczBXVWNEaTFhRFBFZWhSTjE5WFFqVUZFWkJVV19JSEdiLWRwMXFLZFhhQlVQY05pNHFJYUFsODB0RmJJQmFzeE4wRTBnbEluS1h4UXBQTmFfTEt5b1N6aUR1aWlsaUR4ZGQzU2pFcFlUVndkdnRJOFJsV2Vj?oc=5",
-   "Tag": "Markets"
   },
   {
    "Time": "2026-12-17T11:03:02",
@@ -231,13 +273,6 @@
    "Source": "Mining.com",
    "URL": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeG9MMW9zVzVCSWJWVTRtSDhUZkJUbHVLRDN4Ykx5VlJaS2l6S3k3OG5kS3NaTHp3SlIzVFcyQUFMQW1HSnhMWUNpWEdXbmM2QjJVWWVJMWxraVE4TThJek9SLWVRSUxpbWhqckxpYXpHdFJpVEtIcjBnRzFnQm14Qmd5QWwySFV6c2hvTW4yN20xOEN1b0xBbk5ONGF6Vjg0SXpDZWR2T0RfcWV6Vy1yQk9YdHB5SnFsYzR5U2dSRW5KUHQyM1lPalJnTnlVUThXaGFoQUQ3ZVR3WmdLenBZcnBoSllqOG9HSlE?oc=5",
    "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-17T10:57:54",
-   "Title": "The S&P 500 Fell Nearly 12% From Its Record. Apollo's Chief Economist Warns of 2 AI Bubble Risks. Here's What to Do Now.",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.fool.com/investing/2026/12/17/the-s-and-p-500-fell-nearly-12-from-its-record-apollo-s-chief-economist-warns-of-2-ai-bubble-risks-here-s-what-to-do-now/?.tsrc=rss",
-   "Tag": "Markets"
   },
   {
    "Time": "2026-12-17T10:52:41",
@@ -284,7 +319,7 @@
   {
    "Time": "2026-12-17T10:48:42",
    "Title": "Czech National Bank review: Core inflation is the key to rate stability",
-   "Source": "ing think",
+   "Source": "ING Think",
    "URL": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc1l1Tnl0YUtpSTFWQnB2aTI2bUU2MXlYZGFQRFJyUWR0bTVSWktCOU81bENBbndNVG1qRkJkY0dNT1NnUE9MLUhLOUt5UFFuX19PWG9JQmQwa2RBN2ZweVhOMHNmcEliSUZKalhsSXRjV3ZFR2pIYzRfbEN0MXpuLVNtOWIzNHN3UnJXODloYw?oc=5",
    "Tag": "Economy"
   },
@@ -331,53 +366,18 @@
    "Tag": "TSX"
   },
   {
+   "Time": "2026-12-17T10:44:54",
+   "Title": "SS Innovations International (NASDAQ: SSII) Signs MOU for Planned $108M Surgical Robotics Manufacturing Facility in India",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNWWJFUkNQS2dnUnpwNUJIV2xGalc3WWZKNU1PbTBNTUtKZ3Iyc3VBZWxNWGNzd1ZDbVNIS2I0SVNlN2JZVkxSWVc1cEJLNkotWDZUWUhxSEt5TUhRa3F1WDJpb0laY2FXNkYxWDlQREk1bDNsRHhjRlhFRUFpVjA1UmZVZGVveEloQm9yTm1JZmpUYlJMNERUbWxzQ0ZWa2ZkRGN0b0tkbHZ6aE91T0FORzNJZ1U4T3ZKRm5rZmV3b0FpTm41OC1SSTFBRDdZUm16S0xiSk5XVEFybkl0MV9sZTBlaTdyYXc4OEVTZDlmNXpyUGIyeWx6WGtYaFE4SFU0bzd1MmJ3YUxSMi00dzBaT0FBMTZVSElWeWlXaVN0UUQ2akxFc0ZYdQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-17T10:42:35",
    "Title": "GM Joins the Nasdaq-100 on Monday. Here’s Why I’m Still Buying in 2027.",
    "Source": "The Globe and Mail",
    "URL": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQzk3d0k4eXN4cVJsSlY1WE5Jb2p3NmtfQXBxQmlNUThmdEpXcVV6NzZBRWRLVS1qX2FSc2JnV3dSdExXMFVObEg4U1JYSlJWaVFON0M4aUppaWdXblhTOUg4Z2ZfeXJPNk04UXgwY0VXQ25FVGtldTFVcXdTVmRxMEc1SmM5OTNzUHJHSkNFa09rMTdFTHN3Rnd4alM4dnV4dFhUekNGbU5yck1xSkJMZk1pdHZNS1FkeDZ2dVFLdlcya3RTM0lObm5fRFphdXVoZG8tcmZwUmpzREhOWmNhQ2JFbDRsVlNHZ1E?oc=5",
    "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T10:38:20",
-   "Title": "Why is Vanguard S&P 500 ETF rallying today? By Investing.com",
-   "Source": "Investing.com Canada",
-   "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNDF1T2gySDJURFctNmxpRTNNaTRkT0sxTFhvOElvalRjVXkxMmY3M0NKRHFVTzBrcGJlc3p5QmFZVUVqUkxzN2tIRkpPSmhMR3g4MGVRZGpCd3JzbVhSNFROWnB4ajlZVmt0U2hrbXhfU3JFaklHbXN2dFNObGxzM0lzdHV1elc3UUEtQlhaZXhMLWZqRHZKZlhLLWxnS0ZxeFdINA?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T10:35:00",
-   "Title": "MORE BOE'S BAILEY: ENERGY INFLATION IS NOT PASSING THROUGH, BUT IT'S EARLY DAYS",
-   "Source": "TradingView",
-   "URL": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVjlKTlZWczlQWmhTa25kRDdwMWxaZ1lPLVpDTk1FazdNOG5FdHJBVnQ4Rk83cjBFN1pKZWVwcHlhVE5tMzFGYXZVNTAtbmpqTlRTdU5iSTdraDRHamY3NnhyMHhzY1BQeDRKUWoyZUZTTldndjlTM3cxUV9Jd1ZYN1ZQbHI1SHpxdF9Ody0zeGxVUjJxekh6eTJrUGljZTMwNDZFSXEzNTlxaWdfMXMyV0JFSmpWM3lmYVRQVkhYbjdYVEc5NWlFbGFJUE04bmk1THc?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-17T10:34:58",
-   "Title": "The Stock Market Just Started December in a Way Seen Only 7 Times in 99 Years. History Says What Comes Next.",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPc1ZSbjFsUEE5X0M0eTgxVUU2OUVkX183dk9SSXBaM05vaXEyZVdxMzhGUTR2NXB0M2ozNmZOUjhva2RhQTlMSTlTNWlwN21zeC1Sc0dUd05QS2ZGZXpuWFk0QWl2dXEtbENKUEkwNnBuRXRxZ0xmRERLMUxPVGNCSE9oNk11QWM1OXlVWGpoUnhQOGNHZVB4WDRyTHF3ek56eTlFb2ZWVEtOZmczUnNSc2l6bThjV2U4ZmVpekU0U09QSkpHbnZlZ0ZkNzU2QmdSOUxjeVM0LWVTT1k2bTRnS2JHQ0pyMFJUSHgwWWZZUEJuY21SVm03OVJuV0RUbEZ5MkZRc2UxLUowMTVLcDhWdVBLMzNZcmx0VWdhZQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T10:33:00",
-   "Title": "The Stock Market Is Flashing Warning Signs. Here's Why I Just Invested $3,000 in This Dividend ETF.",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQd0E4MHJiajJEelNOejViYnpKQ0Rvb2IzOGV2ODEyajZBOUFnWXczWFdjeXRzaUJ5U3A1UmpCYllMQzRJTWxOUWVLRnVaeTItMXhFclVTWkUtR3Z0LTlaVXkzWXd3WWwwU0dGdjJxeThuZUtmMlpaZXA2SDRZU3BydUxxU1NPWGptRmliTjdvNW5RbzlnMGRNbzdoV3pEQjdBZUhaaXAwc1VOYkg3YTRUWE5sX1o5Y01JdjBKdlRFUzltNEFuWmhaZ0dZc2wtLUk0NV82dl9FSjFjd1RpWkJVaVduTnlHVDFCbnI5Sk11aFVDQUtXdkpnUnVlemVqT3JIWHNlWDF3?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T10:31:31",
-   "Title": "Why is SPDR S&P 500 ETF Trust rallying today? By Investing.com",
-   "Source": "Investing.com Canada",
-   "URL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbkxxSlJPSV9KQnowZmo4bU43bnZsVlBRRUlST0lPVHNkakloMUtuUFdkSlppZEpfSS1zd0xTdVp6eDlaMTlGckJFU0dteF83V0tRZi1MT1JBNFRpWERVdTJnQ3hLOWp5dzFnSHh5VFVJU3Y0UVJKWkN2QzZaY3ByWEcydTBNY3Y5c01QU0JCYUhlZElZNWhkMWNGcTVyU3lEUERvYTJjMA?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T10:31:23",
-   "Title": "ECB Raises Rates; Boosted Inflation Forecast Strengthens Case for Further Hikes",
-   "Source": "Morningstar",
-   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaURCR1FLQlg5RUJpbTVxSnVrZTlZTWVYaDRna042LUozSmFwdzBLeko4a3pRZm02Tl94cjRlUFZKME05NXQxV25oQ1F0a1d0R2VITDlQUTVuNVRYRy04dXk0V3hpcG9RYVhPQ2tza25DT1JwOF8zeTEydVFxUWE4bDdGQm12RVc5UDIzY0p1TE9XMnlMQ04xNU9KVmh5blY0QTdGNnR1alpjb0NteklYQ1VUUURHQjkwWmNF?oc=5",
-   "Tag": "Economy"
   }
  ],
  "sources": [
