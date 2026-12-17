@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-17T14:36:16",
+ "updated": "2026-12-17T14:50:43",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
    "Price": 7242.75,
    "Change %": 2.99,
-   "As of (ET)": "2026-12-17T14:26:15"
+   "As of (ET)": "2026-12-17T14:40:43"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27562.75,
-   "Change %": 3.93,
-   "As of (ET)": "2026-12-17T14:26:15"
+   "Price": 27581.75,
+   "Change %": 4.0,
+   "As of (ET)": "2026-12-17T14:40:43"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49258.0,
-   "Change %": 1.94,
-   "As of (ET)": "2026-12-17T14:26:15"
+   "Price": 49251.0,
+   "Change %": 1.93,
+   "As of (ET)": "2026-12-17T14:40:41"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34545.86,
-   "Change %": 0.89,
-   "As of (ET)": "2026-12-17T14:36:16"
+   "Price": 34613.68,
+   "Change %": 1.09,
+   "As of (ET)": "2026-12-17T14:50:31"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 20.42,
-   "Change %": -14.09,
-   "As of (ET)": "2026-12-17T14:21:16"
+   "Price": 20.45,
+   "Change %": -13.97,
+   "As of (ET)": "2026-12-17T14:35:31"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 4.98,
    "Change %": 1.68,
-   "As of (ET)": "2026-12-17T14:21:15"
+   "As of (ET)": "2026-12-17T14:35:35"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6922,
-   "Change %": 0.22,
-   "As of (ET)": "2026-12-17T14:36:17"
+   "Price": 0.6924,
+   "Change %": 0.25,
+   "As of (ET)": "2026-12-17T14:50:45"
   },
   {
    "Name": "Nikkei 225",
@@ -170,6 +170,34 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-17T14:45:57",
+   "Title": "Washington’s unemployment rate drops for fifth straight month",
+   "Source": "My Bellingham Now",
+   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb2NUQlZ1cmhCem5uWk1YZUtvbEFhaDFNNWI2YzFWTDYxcGxUM01MUFJiNThXOGJMV0VfWk9VN3RNX3hJX2RaUkJpS3NSYVBrS1RCSzk2bnBfb3E1V2Z2N2s5aF9DNWp1U2U3MEM4dEZpQ3RJSXZRb0I2TG1Cbi1LU01oVTRfb3A0T1RpYkloTFV3ZTNraUhoLUkzQk1Ca3dJT2JB?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T14:44:26",
+   "Title": "NASDAQ Index, SP500, Dow Jones Forecasts – NASDAQ Rallies As Nvidia Soars 11%",
+   "Source": "FXEmpire",
+   "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU2ZNWkFBWDJQMGptV094LVBDMGRQUEtDT204WTNhQ2pIOWttMzd3REhTSEtyVnpUZEZDSnZZUllqbVBKWUlDU1dUZlg0ZzZTYjVxb3JVY2NhVTJucTZDYzJSVGRfWTZOenVXdlhzSGN5dlJLOUtlV2poWnZtR1hMQWw4WGRtRENIWkN3OE5VRDgyaXZOdDBESkstSjF4eGZWQmYxRmNmNkFWU2pyUERwTExWc1Z3YWpkZW1WN2xaVi0?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T14:39:00",
+   "Title": "The S&P 500 Could Do Something in December It Hasn't Done in 85 Years. Here’s What That Means for Investors",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN3BFMUZ6SThMWjIwaDVBeHN5NUt6cTEyVlkxV0lCd2F0d1ItNTF5WDE5QlFRNjg4aGo3bjJZZ0Q4LW9GSXFqSmNTTHRuWjZLMTBua0pUWld3cnoyZkRUclZHaUsxWXhWbWdLbWx4WTJaQldSMV9HM2lqSXhfRkNxX2FRTmVtQWVDTU9fdUtXUHBUZmVxV2xicjB5OHZVRkFfWE1hZ3BWQ1ZYc1cyWHJwYzlHT1BrNzA?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T14:36:52",
+   "Title": "Tennessee Unemployment Rate Remains Well Below U.S. Rate",
+   "Source": "TN.gov",
+   "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObkxkQ2NzbjdTZ1p1cG53TEtUVDRVcE54YmtSTURtVW1xb2NNM1Z3TzdHcWdEVW54X3NLNENqdmF5aEItSXgwWEhJYld0UGpwbzhNMmRIR1F3c29pZzhtRzFtU1BxdG9Za1I2YXFIa1BSUnJ0cUtlSHlVTHFoT2tTU0ZicUFpM3hGY3owQWpNZ0xVN3E5RHE2Y0ZlT29SNTZwd2pKcl9UVkgtZnJsTVZETXRnMEczbWtVeU9fOWZOSVo?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-17T14:23:00",
    "Title": "Huckleberry.ai (NASDAQ:HUCK) Books a USD 417,249 Thousand Gain From Selling Its Operating Business to Progress Software",
    "Source": "kalkine.ca",
@@ -184,11 +212,11 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-17T14:19:02",
-   "Title": "The S&P 500 Could Do Something in December It Hasn't Done in 85 Years. Here’s What That Means for Investors",
-   "Source": "The Motley Fool",
-   "URL": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWDRYQmhuRHhxbE16SUlWRFY0SENrRWl6TFA3dE5PTTBTXzhhTVIzd0twQkR0RnpNMjFOc0hRb0FYc3ZVS25nRkttaHNuUF9tNGpUNDVLaHA2SWUtZDRDMU9YQ2N3VGQtWGxNa2xQSmVBNFFGQVJNV0dKRnA4Mms0eXNIUHU2T29tNWhIUnlCdHB4aC1HbjdLZnh1LXBneU01V1lSUnBibHJPT1hoOURWR1ppRWZUNFJNdVpGTDFPTk1Jd05iNi16U0d1dXo5b1U4RU45eTlnczlnQXpaVTloSFp2c1pJdHk3?oc=5",
-   "Tag": "Markets"
+   "Time": "2026-12-17T14:18:00",
+   "Title": "ONS Says Data Assets Could Make UK GDP up to 3.1% Bigger",
+   "Source": "Briefs Finance",
+   "URL": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUnMwdWItSS1nclBfc05sQndPbUxXaTVRckFnX0JTd3dKTUkwQXRBYkpLY3hseEVXLWZ2dEdxekh2RGtxaWZ4NkZ1X01PY0FwbVFMQmtNM2l1U1ZCOGV0NWtVUHpyTWV6bzFNYmtOQVk0LUxtaG5RdUZ1R09kSzRGeVQwR2U1TUFsTlow?oc=5",
+   "Tag": "Economy"
   },
   {
    "Time": "2026-12-17T14:18:00",
@@ -349,34 +377,6 @@
    "Title": "Stock Market Today: Dow Index Soars 1,000 Points; Micron, Western Digital Rallies Strengthen (Live Coverage)",
    "Source": "Yahoo Finance",
    "URL": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-index.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T13:06:17",
-   "Title": "Retirement and Inflation: Protecting Purchasing Power Over a 25-Year Retirement",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTUJjZEIzdUVrRHdiendtam5FLTBpS2ZielBjcWllVVUzZEFna3NNVE5tTUluOU8wMG8wX0tMTTM2cHNBMDJkSEFQbzRzQWh6dlRaVFYzMDhMeGRDdmpEVkVleE1YcmY5Q2xFX285bmM0eGs2NkNFNThERjlQTGIyZHl4Njd2VkphRXZlS21kdW9RRUNBTnN6Z3lkdjdwM0M0U2xWVmZhSnlEV3FEZ1FNbHdwZHc2RG5jYXp1X1d1QktOMUFQV1E?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-17T13:05:49",
-   "Title": "Egypt’s Central Bank Held Rates At 20%-21% After Inflation Picked Up",
-   "Source": "Finimize",
-   "URL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWJuMzl4NnU4MW9mZFNZZFJTZEY4TEhJQW9waGJDSVJCMzJLQTRrOC13VnlncDdYWnJUX0YtXzJaUmlxZ3NiX3pCTWNRcm5CeVVVaWdjWVdpSWE5Qk9CM29VdWhWcnpsa2RjUTVQZy14NXVhMGJBQWh1SnhSNVM4NWM4azFzUGhySzY5enFJSkNjOGoyc21Rbnh3?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-17T13:03:53",
-   "Title": "Investors Have Bought $2 Trillion of U.S. Stocks With This Type of Fund in 2026",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWVY5UC0yMTFaS25CaFVIb0hQc3FJUzZLNS1EMEVkTHF1WEdRd2Z3amVvZDBHWUQtbjB1ZGhTWWpyYnpESGRFUTdNMllqYXJPcVh5cmhwamlUTGZzdmZDMGlHalczN3Fac2x3Tk5kSUI4NGdVV2JvZUlTZFZUT3ZrQU8yOXRqbUdKZkpsaTVVNnBUMk1nNjNIaEI2M21pbHRjV0JkNU9DS3EyOG5FOFlNdnZxNDRJT2JzZzUwOGpIaE9YeEJDekE1VFU3cWs1eW1femJ2OTJLVzZINTdnQS0xRF9TaXFJUW43dHJLLVBuRzZwQTdGTVE?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T13:01:14",
-   "Title": "Exxon Mobil Has Beaten the S&P 500 by More Than $1,000 Per $1,000 Invested Over Five Years, Even After Falling More Than 8% Since October",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOdDNhVXBqV1N3UjZfa0g3cE1VOHgwNlBHWmtXWVBDQzRIQmtOWV9mSVpxblJnRmZNYVlWeno3aFhlajVMOEFESWtxalRGNnY1cWllZ3p4UkdhbTZvTkZiNzlsQ1BRcjdDQXJaelNCRjdDTkZrX3Q0MHVNZ3RVU09BYlpkZE9HUWJ6aWhPcUlqaU45ZlRZNnpBY1VoS2hRa0t2OEcyUGJlbi11ZkZPRjlzUWNacE55UHU5UE5IYVlCTWdXNzdES1dvQzl2TFR1ZEF3LU5YNmlKTWtTV1NhQ3pvYTBTbm4tT1RXSnhtSWowNXdUazUxLUNmdGZaQnkwNV9MZUg3N1dlZ0ZhbFZYZERqdnJ0SVF6bWxrNFRTaUZMd0tuWHA4NUNKLUdKdGJRWndlTkFleW54ZTY4UQ?oc=5",
    "Tag": "Markets"
   }
  ],
