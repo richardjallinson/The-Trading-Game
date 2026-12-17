@@ -13,55 +13,55 @@
   "SPXD",
   "SPXU"
  ],
- "updated": "2026-12-17T10:05:42",
+ "updated": "2026-12-17T10:20:54",
  "standings": [
   {
    "Player": "Richard",
-   "Total value": 10214.77,
-   "Return": 0.02147699999999997,
+   "Total value": 10248.69,
+   "Return": 0.02486900000000003,
    "Cash": 13.17,
-   "Shares value": 10201.6,
-   "Vs TSX": 0.018659354930239402,
+   "Shares value": 10235.52,
+   "Vs TSX": 0.022031002525442656,
    "Note": "Human player, joined Tue Dec 15",
    "Rank": 1,
-   "Vs hold": 0.01781846341463411,
+   "Vs hold": 0.017551926829268316,
    "Report": "Human player"
   },
   {
    "Player": "Jerry (ChatGPT)",
-   "Total value": 10132.6,
-   "Return": 0.01326000000000005,
+   "Total value": 10139.0,
+   "Return": 0.013900000000000023,
    "Cash": 7633.4,
-   "Shares value": 2499.2,
-   "Vs TSX": 0.010442354930239484,
+   "Shares value": 2505.6,
+   "Vs TSX": 0.011062002525442649,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 2,
    "Report": "Due 4 PM",
-   "Vs hold": 0.009601463414634193
+   "Vs hold": 0.00658292682926831
   },
   {
    "Player": "Claude (AI)",
-   "Total value": 9937.5,
-   "Return": -0.006249999999999978,
+   "Total value": 9941.5,
+   "Return": -0.005850000000000022,
    "Cash": 8375.5,
-   "Shares value": 1562.0,
-   "Vs TSX": -0.009067645069760544,
+   "Shares value": 1566.0,
+   "Vs TSX": -0.008687997474557396,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 3,
    "Report": "Due 4 PM",
-   "Vs hold": -0.009908536585365835
+   "Vs hold": -0.013167073170731736
   },
   {
    "Player": "Gemini",
-   "Total value": 9872.5,
-   "Return": -0.012750000000000039,
+   "Total value": 9872.8,
+   "Return": -0.012720000000000065,
    "Cash": 4466.0,
-   "Shares value": 5406.5,
-   "Vs TSX": -0.015567645069760605,
+   "Shares value": 5406.8,
+   "Vs TSX": -0.015557997474557439,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 4,
    "Report": "Due 4 PM",
-   "Vs hold": -0.016408536585365896
+   "Vs hold": -0.02003707317073178
   },
   {
    "Player": "Grok",
@@ -69,20 +69,20 @@
    "Return": -0.012900000000000023,
    "Cash": 9871.0,
    "Shares value": 0.0,
-   "Vs TSX": -0.01571764506976059,
+   "Vs TSX": -0.015737997474557397,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 5,
    "Report": "Due 4 PM",
-   "Vs hold": -0.01655853658536588
+   "Vs hold": -0.020217073170731736
   }
  ],
  "benchmark": {
   "Index": "S&P/TSX Composite",
   "Start": 34393.97,
   "Start date": "2026-12-14",
-  "Latest": 34490.88,
-  "As of (ET)": "2026-12-17T10:05:31",
-  "Return": 0.002817645069760566,
+  "Latest": 34491.58,
+  "As of (ET)": "2026-12-17T10:20:46",
+  "Return": 0.0028379974745573744,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
  "positions": [
@@ -91,66 +91,66 @@
    "Ticker": "SPXU",
    "Name": "BetaPro S&P 500 2x Daily Bull ETF",
    "Shares": 80.0,
-   "Price": 31.24,
-   "Value": 2499.2,
-   "Quote time": "2026-12-17T10:05:23",
+   "Price": 31.32,
+   "Value": 2505.6,
+   "Quote time": "2026-12-17T10:18:42",
    "Cost": 2369.6,
-   "Gain": 129.6
+   "Gain": 136.0
   },
   {
    "Player": "Richard",
    "Ticker": "SPXU",
    "Name": "BetaPro S&P 500 2x Daily Bull ETF",
    "Shares": 200.0,
-   "Price": 31.24,
-   "Value": 6248.0,
-   "Quote time": "2026-12-17T10:05:23",
+   "Price": 31.32,
+   "Value": 6264.0,
+   "Quote time": "2026-12-17T10:18:42",
    "Cost": 6014.0,
-   "Gain": 234.0
+   "Gain": 250.0
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "SPXU",
    "Name": "BetaPro S&P 500 2x Daily Bull ETF",
    "Shares": 50.0,
-   "Price": 31.24,
-   "Value": 1562.0,
-   "Quote time": "2026-12-17T10:05:23",
+   "Price": 31.32,
+   "Value": 1566.0,
+   "Quote time": "2026-12-17T10:18:42",
    "Cost": 1552.5,
-   "Gain": 9.5
+   "Gain": 13.5
   },
   {
    "Player": "Gemini",
    "Ticker": "SPXU",
    "Name": "BetaPro S&P 500 2x Daily Bull ETF",
    "Shares": 100.0,
-   "Price": 31.24,
-   "Value": 3124.0,
-   "Quote time": "2026-12-17T10:05:23",
+   "Price": 31.32,
+   "Value": 3132.0,
+   "Quote time": "2026-12-17T10:18:42",
    "Cost": 3114.0,
-   "Gain": 10.0
+   "Gain": 18.0
   },
   {
    "Player": "Gemini",
    "Ticker": "HOU",
    "Name": "BetaPro Crude Oil Daily Bull ETF",
    "Shares": 110.0,
-   "Price": 20.75,
-   "Value": 2282.5,
-   "Quote time": "2026-12-17T10:05:21",
+   "Price": 20.68,
+   "Value": 2274.8,
+   "Quote time": "2026-12-17T10:20:50",
    "Cost": 2288.0,
-   "Gain": -5.5
+   "Gain": -13.2
   },
   {
    "Player": "Richard",
    "Ticker": "HOD",
    "Name": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
    "Shares": 224.0,
-   "Price": 17.65,
-   "Value": 3953.6,
-   "Quote time": "2026-12-17T10:05:28",
+   "Price": 17.73,
+   "Value": 3971.52,
+   "Quote time": "2026-12-17T10:20:34",
    "Cost": 3955.84,
-   "Gain": -2.24
+   "Gain": 15.68
   }
  ],
  "race": [
@@ -256,28 +256,28 @@
    "Date": "2026-12-17",
    "Series": "Richard",
    "Kind": "Player",
-   "Return": 0.02147699999999997,
+   "Return": 0.02486900000000003,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-17",
    "Series": "Jerry (ChatGPT)",
    "Kind": "Player",
-   "Return": 0.01326000000000005,
+   "Return": 0.013900000000000023,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-17",
    "Series": "Claude (AI)",
    "Kind": "Player",
-   "Return": -0.006249999999999978,
+   "Return": -0.005850000000000022,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-17",
    "Series": "Gemini",
    "Kind": "Player",
-   "Return": -0.012750000000000039,
+   "Return": -0.012720000000000065,
    "Point": "Latest"
   },
   {
@@ -291,14 +291,14 @@
    "Date": "2026-12-17",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
-   "Return": 0.002817645069760566,
+   "Return": 0.0028379974745573744,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-17",
    "Series": "Hold CNDU (2x TSX 60)",
    "Kind": "Benchmark2",
-   "Return": 0.003658536585365857,
+   "Return": 0.007317073170731714,
    "Point": "Latest"
   }
  ],
@@ -823,9 +823,9 @@
     "Ticker": "SPXU",
     "Name": "BetaPro S&P 500 2x Daily Bull ETF",
     "Bought at": 29.62,
-    "Now": 31.24,
-    "Gain": 129.6,
-    "Gain %": 0.05469277515192439,
+    "Now": 31.32,
+    "Gain": 136.0,
+    "Gain %": 0.05739365293720455,
     "Status": "Open",
     "Why": "Momentum: S&P futures improved to +0.55% and Nasdaq +1.02% at 12:16 while VIX fell 1.02%; modest position reflects 2x daily-reset and reversal risk."
    },
@@ -845,9 +845,9 @@
     "Ticker": "SPXU",
     "Name": "BetaPro S&P 500 2x Daily Bull ETF",
     "Bought at": 30.07,
-    "Now": 31.24,
-    "Gain": 234.0,
-    "Gain %": 0.03890921183904217,
+    "Now": 31.32,
+    "Gain": 250.0,
+    "Gain %": 0.04156967076820761,
     "Status": "Open",
     "Why": "Richard bought 200 SPXU at 3:25 PM ET (relayed from chat)"
    },
@@ -856,9 +856,9 @@
     "Ticker": "SPXU",
     "Name": "BetaPro S&P 500 2x Daily Bull ETF",
     "Bought at": 31.05,
-    "Now": 31.24,
-    "Gain": 9.5,
-    "Gain %": 0.006119162640901621,
+    "Now": 31.32,
+    "Gain": 13.5,
+    "Gain %": 0.008695652173912993,
     "Status": "Open",
     "Why": "Bought SPXU because US stocks are rallying for a second day, futures are up more than 1.5% and the fear index is falling fast."
    },
@@ -867,9 +867,9 @@
     "Ticker": "SPXU",
     "Name": "BetaPro S&P 500 2x Daily Bull ETF",
     "Bought at": 31.14,
-    "Now": 31.24,
-    "Gain": 10.0,
-    "Gain %": 0.0032113037893384266,
+    "Now": 31.32,
+    "Gain": 18.0,
+    "Gain %": 0.005780346820809301,
     "Status": "Open",
     "Why": "S&P 500 futures are up 1.67% and the VIX fear gauge plunged 8.5% after low US jobless claims, confirming a post-open rebound at $31.145 (9:50 AM ET delayed Yahoo quote)."
    }
@@ -949,17 +949,17 @@
   "Trades added": [
    "Richard: Buy 224 HOD @ 17.66"
   ],
-  "Last price refresh (ET)": "2026-12-17T10:05:42"
+  "Last price refresh (ET)": "2026-12-17T10:20:54"
  },
  "benchmark2": {
   "Index": "Hold CNDU (2x TSX 60)",
   "Ticker": "CNDU",
   "Start": 49.2,
   "Start value (C$)": 10000.0,
-  "Latest": 49.38,
-  "As of (ET)": "2026-12-17T10:04:03",
-  "Return": 0.003658536585365857,
-  "Value (C$)": 10036.59,
+  "Latest": 49.56,
+  "As of (ET)": "2026-12-17T10:10:39",
+  "Return": 0.007317073170731714,
+  "Value (C$)": 10073.17,
   "Source": "Yahoo Finance (CNDU)"
  }
 }
