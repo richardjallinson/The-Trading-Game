@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-17T15:05:31",
+ "updated": "2026-12-17T15:21:00",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7252.75,
-   "Change %": 3.13,
-   "As of (ET)": "2026-12-17T14:55:31"
+   "Price": 7258.25,
+   "Change %": 3.21,
+   "As of (ET)": "2026-12-17T15:11:01"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27614.75,
-   "Change %": 4.13,
-   "As of (ET)": "2026-12-17T14:55:31"
+   "Price": 27656.25,
+   "Change %": 4.28,
+   "As of (ET)": "2026-12-17T15:11:01"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49318.0,
-   "Change %": 2.07,
-   "As of (ET)": "2026-12-17T14:55:26"
+   "Price": 49313.0,
+   "Change %": 2.06,
+   "As of (ET)": "2026-12-17T15:11:00"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34639.69,
-   "Change %": 1.16,
-   "As of (ET)": "2026-12-17T15:05:31"
+   "Price": 34631.47,
+   "Change %": 1.14,
+   "As of (ET)": "2026-12-17T15:20:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 20.25,
-   "Change %": -14.81,
-   "As of (ET)": "2026-12-17T14:50:31"
+   "Price": 20.16,
+   "Change %": -15.19,
+   "As of (ET)": "2026-12-17T15:06:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 4.97,
-   "Change %": 1.63,
-   "As of (ET)": "2026-12-17T14:50:25"
+   "Change %": 1.55,
+   "As of (ET)": "2026-12-17T14:59:55"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6925,
-   "Change %": 0.26,
-   "As of (ET)": "2026-12-17T15:05:31"
+   "Price": 0.6926,
+   "Change %": 0.28,
+   "As of (ET)": "2026-12-17T15:21:00"
   },
   {
    "Name": "Nikkei 225",
@@ -170,6 +170,27 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-17T15:15:14",
+   "Title": "Stock Market Today: Dow Soars 900 Points; Micron, Moderna Lead Strong Gainers (Live Coverage)",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-soars.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T15:06:35",
+   "Title": "BoE rate pause, ECB hike open door to possible policy divergence from Fed",
+   "Source": "BNN Bloomberg",
+   "URL": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRHpYY05lTDlFYWI4bThiYU9zRmJqdEQwSlBsd2VlbnV6aWxDengxbE5YRXM3cGt5X3VPY2U1RmhGV0ctbDlZVWZZaU5JeGpIMjE1ZWJ6djFJaDQ0WFZ0emxoUk5vNGNhZU5VVXJmcGd4Sm4wLWJmZmlsSjZZd2J4X1puSnE2Q1pjUG44Sl93UWptbUVBS1YtdVAyMUdDTHcyTGFPT0lsVU5BMTBOWk5YU1RBYmxmTmE4X0d4bVVkc1RCSnM0N1IyaGd5NA?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-17T14:58:30",
+   "Title": "The Nasdaq Is Back in the Green for 2026, but Tech Stocks Are Still 22% Off Their High",
+   "Source": "Yahoo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLXRGS2h0a1JQcFp1Qm5EeHpOQ3FmMUNNSW1wUnJyWV9MZDJKNV82b3BGaWRmLTFBWmZDYVVHZWxHRDQ2M3djUmRQQ3RTRE5pd19YX3o0d1cyN0E5TnBPaW51b3ZnZHd3bWRvWHYwVTZVdU9kY0RiMS13b01KSWZ1TS15V3dZOVVudVkyR0hHZkJWXzFaTGFj?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-17T14:58:21",
    "Title": "Stocks surge, Nasdaq jumps nearly 4% as tech rally heats up",
    "Source": "Reuters",
@@ -181,6 +202,13 @@
    "Title": "NASDAQ Index, SP500, Dow Jones Forecasts – NASDAQ Rallies As Nvidia Soars 11%",
    "Source": "FXEmpire",
    "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU2ZNWkFBWDJQMGptV094LVBDMGRQUEtDT204WTNhQ2pIOWttMzd3REhTSEtyVnpUZEZDSnZZUllqbVBKWUlDU1dUZlg0ZzZTYjVxb3JVY2NhVTJucTZDYzJSVGRfWTZOenVXdlhzSGN5dlJLOUtlV2poWnZtR1hMQWw4WGRtRENIWkN3OE5VRDgyaXZOdDBESkstSjF4eGZWQmYxRmNmNkFWU2pyUERwTExWc1Z3YWpkZW1WN2xaVi0?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T14:51:16",
+   "Title": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap",
+   "Source": "Bloomberg.com",
+   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5",
    "Tag": "Markets"
   },
   {
@@ -254,10 +282,24 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-17T14:13:00",
+   "Title": "Howard Lutnick Is Moving More Stocks Than Just Nvidia",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/m/fa390c0d-fef9-3905-825b-4058d0c69557/howard-lutnick-is-moving-more.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-17T14:04:38",
    "Title": "Update: Chipmakers Send US Equity Indexes Higher Amid Thin Trading Volumes, Soaring Treasury Yields",
    "Source": "Yahoo Finance",
    "URL": "https://finance.yahoo.com/markets/stocks/articles/chipmakers-send-us-equity-indexes-190438028.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T14:02:00",
+   "Title": "Stocks Had a So-So Year. 2027 Could Be High-Flying—if History Is Right.",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/m/494b4a47-7175-3a1d-b301-97515f9088ca/stocks-had-a-so-so-year.-2027.html?.tsrc=rss",
    "Tag": "Markets"
   },
   {
@@ -317,10 +359,17 @@
    "Tag": "Markets"
   },
   {
+   "Time": "2026-12-17T13:38:55",
+   "Title": "Stocks Are Soaring, But Wall Street Isn't Wowed",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/m/0ed07faa-c08e-358c-a9c5-e3368b4815c3/stocks-are-soaring%2C-but-wall.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-17T13:38:49",
    "Title": "S&P 500 leaps 3% toward Wall Street’s second-best day of the year as Nvidia, other AI stocks jump",
    "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNa0lDMEdSNl95WjlFdjRyb3JDR0Jha3ZEbUJGb1kzT1hfb08yUUh3UHZ4cElLclc1V2xsMTNJcUs3OWpqSkVGOG5iQU9qZUtvYXpBOEUtZDNfMlpkYkJjU0V0NHpUUUNWMjgySmZBb2NOMFRTSmVfbWRKSFpvR1cwaVNSZFJTRnQ0SjNfQ0NOMURNSHY1SXlNb010ZWczS0pOUlVpb0N6WWFQV2l5a2hUcUJ6S1N5ckMyWWk2ZmZROFBkWUJjb21rc2dVa0tjZGVTcGcxZl9FYU1pOXlncm00dWc3YkxDRVhUOFhoTk5oclNYMXBLMzUxVlhodUtYNGlYc21DcVZZZGM3cDg?oc=5",
+   "URL": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNM3c2d2VkQ21sX2FEX05lTHB1ZVpvTTlNdzhUaWJkVmtYSDF6azk4Y3hIZ09MMDZfYlgydXlpYy04Um9SenhEbmNCM0o1S25KYlhYc0dCYzg1ekVtczk3WVR5MHRGM2VTSlBfdUhjczVvQm0yTEplOW13Qm5SSjgzRENTek0zT1lMTklYWkU5SHl2RThvTkgwLUdIVTBFSDNaMUpsbm9uTW5zeGpVbVdBRnJRcmxCQmwtS01OelpLTE56NzM0OWhOeHlSek5VRG1HdHpnMEpobnk1YWlKWFp1U1h6TUVvV2hTMVF6TFgzZmpUWDlialUzcTJVZFE5djRTRFZVajQzczVxdw?oc=5",
    "Tag": "Markets"
   },
   {
@@ -328,55 +377,6 @@
    "Title": "Cerebras Systems Inc (CBRS: NASDAQ) Stock Price & News",
    "Source": "Google",
    "URL": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yd3N5NlRYX0FWcnBEcHlFaFd1RVZDWU15cnBBck0wZndtNTg2bTIzYWtVSVoyRF81ODRSczlTaUc4UUs4MVFwZW5kNUptRzNtT2EtWWN2N3pnWWpC?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T13:33:38",
-   "Title": "Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.tikr.com/blog/tesla-rises-4-as-ai-rally-lifts-nasdaq-ahead-of-micron-earnings?ref=yahoofinance&tlnk=yf-261217-m3gj9g9c&.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T13:32:12",
-   "Title": "Italy Inflation Rate Falls to 5.4% on Dec. 16, From 5.5%",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONW5SVC1DOEJWM3lFeFFURmsxaTJNZDMzb1gxQnFjYzZUYWhDNFUtcnhIWUtuc2hvN3BHS0pzM2NqVzl1MVV3SVdGRDljdU9IdWNpTE02TE9iWG9OQk9yMGFrNmxvOFJxdXdBNWNENkcwODFiZl9Fd1hxV0xWQ1lvaXFTUXBlazMzTGpZM2I2QWNXeGtodTFmRW1PYjUwWTlXT3Q4VjhsNjVTM0xfNFVaWU1GZ1poT3BqUkxMQXZxSTVQYXlkeW9xRURCSTZqdw?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-17T13:32:10",
-   "Title": "Italy Harmonised Inflation Rate Holds at 5.6%, Unchanged From Previous",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdmhvLUs5YWNUNHJCOXpnQUpON1ZrQ3JyTmQ0YXFwT0NWc2hOTUx4MDlyMTduSTh2SlBPWmM2d0VvOHc1VlV3aVpXZVhXcEp5MW8yMVZvWndFRWZtUDdEWkZwVWQ1bjBPRVdMSXQ3VW5RMTJvSVNtVTd6U2hOeDFTS1ZUUXFkYUcxSWhIMTFlbTNSVlEtVk5lLXMzcldGeW1NczM1RzEyQzlfYlNhRlI0VEYwVUxWZnFoQWpXMGlMdXJBWGxId0NXZWttY2w2czBGNHdLb2EtbWZHdXdnMjNVaDFLbw?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-17T13:27:53",
-   "Title": "Intel Is Up 47% This Year but Has Only 14 Buy Ratings. Here’s Why Wall Street Isn’t Convinced",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQVk1iRzR0S1JPWUtma1lmS3lMV3V4c21UZ29aaFpTeXNrR1Q5X0hKLUYxOVN3eWFRaFVXd1NBN3QwMFhMWEU4cUhSMHVQdTY2eWpGZElZalV5S1c3V2I4dE5wNmFxQVdIMzZ4TW9QMWl5dW8xdXJOU2kxS19KRTBRSnE2SVJxWDBoX3dXbE1JV2FORHMzZk96dUpNLXdueTlieUlHUEItalZubjBOZDZkejJRSmIzd1lQN09tcXlHajAxNnJOeFhzc2lUTGdqamtKeVZremdkUlViTXpra2NpeUZGcFVUWldGanM3UmhQY1lPT3NfNW14RDBpMy10VC1Yc1A0dQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T13:27:06",
-   "Title": "Egypt central bank holds rates steady as inflation accelerates",
-   "Source": "Reuters",
-   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDdFQmF5LUhBNEIwblBIeGV4RFVOdXRjZjBrNzhtRTh3NjdpUkVoaVdzV0FHRFpTOFRnb0Nwa25MaUhnV2Y4QkNSV2R0YWN5aWpjYkZWX1dCRURFSGxFQmNRcU10eWhjYkg5VFRnYXZ4Z2FMc1JpTTZ1SHZlQ0R4aUR0UEdhTFBSakRsVmFvRnRwS2hHdnRkMk9DS3haZG9YZGQ3Qnc5eGRZQ05D?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-17T13:24:00",
-   "Title": "MillerKnoll Stock: 3 Insights Investors Should Know",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTXdkMGZqa2k5WVBJazN3TnVBRkRtMVJjaW53YkJWRHNjcGtsN1QzeVpHTEFDaGUxS3ZYc2d0b3NPNDlyX3EycHNFaTV4Qkk0WGt4MVphQWVDZUQzc29lT1FmQWdIeDJaMGcxLXpaam1pb2JMbWp4VnYtVnhFckY1U3FvTVJGQnZMRnc?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T13:23:34",
-   "Title": "3 Worrying Signs For Stock Market Bulls",
-   "Source": "Seeking Alpha",
-   "URL": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUS05NGZaQzVocEpPUS1rak05UG1TM0NfajhmdzYzMHFfakZRaEZQaVc3d2Zjb0dWTVpTWmF5cU9DcFBoSFRHSnpCTTltbFJJdGpCWnlhX2ZQT0ZncHhBZHFXTzV2Si11eW5CVTNYWS1xdzBKcU5sTm5ORGdhVnM0UGNsYjFJUHM?oc=5",
    "Tag": "Markets"
   }
  ],
