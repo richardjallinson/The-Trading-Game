@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-17T13:42:54",
+ "updated": "2026-12-17T13:50:52",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7252.25,
-   "Change %": 3.12,
-   "As of (ET)": "2026-12-17T13:32:54"
+   "Price": 7246.5,
+   "Change %": 3.04,
+   "As of (ET)": "2026-12-17T13:40:54"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27622.25,
-   "Change %": 4.16,
-   "As of (ET)": "2026-12-17T13:32:54"
+   "Price": 27608.25,
+   "Change %": 4.1,
+   "As of (ET)": "2026-12-17T13:40:54"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49325.0,
-   "Change %": 2.08,
-   "As of (ET)": "2026-12-17T13:32:50"
+   "Price": 49283.0,
+   "Change %": 2.0,
+   "As of (ET)": "2026-12-17T13:40:51"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34558.86,
-   "Change %": 0.93,
-   "As of (ET)": "2026-12-17T13:42:46"
+   "Price": 34566.83,
+   "Change %": 0.95,
+   "As of (ET)": "2026-12-17T13:50:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 20.5,
-   "Change %": -13.76,
-   "As of (ET)": "2026-12-17T13:27:46"
+   "Price": 20.46,
+   "Change %": -13.93,
+   "As of (ET)": "2026-12-17T13:35:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 4.98,
    "Change %": 1.72,
-   "As of (ET)": "2026-12-17T13:27:55"
+   "As of (ET)": "2026-12-17T13:35:45"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.692,
-   "Change %": 0.19,
-   "As of (ET)": "2026-12-17T13:42:54"
+   "Price": 0.6919,
+   "Change %": 0.17,
+   "As of (ET)": "2026-12-17T13:50:54"
   },
   {
    "Name": "Nikkei 225",
@@ -170,10 +170,17 @@
  ],
  "headlines": [
   {
-   "Time": "2026-12-17T13:34:53",
+   "Time": "2026-12-17T13:40:49",
+   "Title": "S&P 500 leaps 3% toward one of Wall Street’s best days of the year as Nvidia and other AI stocks jump again",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOajBxU1VsYjJ4QjlKRlMyb1pWTThiZDlkXzRPcTZTNlhXMEExWFdNeUhYX29hWld5S3AzYmZmWF9McUZ6THlScmNoLWs1MVg1bG1IY1EwTzkzNlRvYlNHdFc0VktQa1hMTVJhbFZMRzJYV0YzRHNSX2ZEMEZtTnl3RWM5bllqN0pCdWVIN0tjSV9aVmFiUjd1SXowR2dVWTVpT3dKZVlnclRIeU12UnROM0xtZjNzMXNvNDJEWlRoU2JDWTFoZGFBbklCOHptWVppeFp5TTlobVJyemtxQ1NpcmFwejdsVWU0czdCYWZPOEJkdUZmdF9odkIyUEIxckVreURaTHhkbE5NS00?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T13:38:49",
    "Title": "S&P 500 leaps 3% toward Wall Street’s second-best day of the year as Nvidia, other AI stocks jump",
    "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQd0NSTklRQUFzZ2JDNFJmbFZrT0hfd1Bnd0NwY0owM1A4US1fLVhoQVhXemEtRm9Ua1pYTWNFck1pU21BZkNEV1lpRTg2UGplTld0Rmw2bnhTRldGTkszUFlrRTRlVHZlOFRlVEZxeWtBZHktSWRkLURzdkhKY1QweFlxWVNGSlU0MW42NkdlUXlSX01rUk92c0VWT3dzR0xudmFRMnA2eFY3dGFoVHE1aDhuaUZ3Vjh5THh0UGdxUmZZOW90LTIxY2FRQW9taS01YVRpTXdjU19QQ3Y2SmtLWGtkVXJxQXJFTWlYVTJMOHdCWGlfZFd0Z1lJOHhQTHRtaGlJaWVJYjluQWM?oc=5",
+   "URL": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNa0lDMEdSNl95WjlFdjRyb3JDR0Jha3ZEbUJGb1kzT1hfb08yUUh3UHZ4cElLclc1V2xsMTNJcUs3OWpqSkVGOG5iQU9qZUtvYXpBOEUtZDNfMlpkYkJjU0V0NHpUUUNWMjgySmZBb2NOMFRTSmVfbWRKSFpvR1cwaVNSZFJTRnQ0SjNfQ0NOMURNSHY1SXlNb010ZWczS0pOUlVpb0N6WWFQV2l5a2hUcUJ6S1N5ckMyWWk2ZmZROFBkWUJjb21rc2dVa0tjZGVTcGcxZl9FYU1pOXlncm00dWc3YkxDRVhUOFhoTk5oclNYMXBLMzUxVlhodUtYNGlYc21DcVZZZGM3cDg?oc=5",
    "Tag": "Markets"
   },
   {
@@ -184,18 +191,18 @@
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-17T13:32:06",
-   "Title": "S&P 500 leaps 3% toward one of Wall Street’s best days of the year as Nvidia and other AI stocks jump again",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQZ2M4VlBJVEtmamphQlVNVTZZRy1NNF93cUE2Y2kzUHRkNHJ2ZDJTRDFqeTVITVpzVHVJWmdldDJCczJ1cUllRkVBaEMzblpxZm4yYnNsY05qd2tRQnNYV0gxUkx6b1czUHdLV1IxZVhkMk9rRml2Z2xEUDVtMUY3SmVVNm1POFNvSXdOaERYS3d3cF9jMHR3TWwwemlaVDdNZ0cySGlscC0zMTljRnpvS3dGQldUNmpXREdvMWxLcnRtbldHY25BVHhmOUFYbzVjNDJTVmdva2tGWGFkUUphUmo0Z2lyalZTNjl3R0Vhd2w5VkxBNG00MmFTbXduSWRKMXQxOVVsWEkyZzVOTUxWNHl1OXdCdnI3Zmc?oc=5",
-   "Tag": "Markets"
-  },
-  {
    "Time": "2026-12-17T13:27:53",
    "Title": "Intel Is Up 47% This Year but Has Only 14 Buy Ratings. Here’s Why Wall Street Isn’t Convinced",
    "Source": "The Globe and Mail",
    "URL": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQVk1iRzR0S1JPWUtma1lmS3lMV3V4c21UZ29aaFpTeXNrR1Q5X0hKLUYxOVN3eWFRaFVXd1NBN3QwMFhMWEU4cUhSMHVQdTY2eWpGZElZalV5S1c3V2I4dE5wNmFxQVdIMzZ4TW9QMWl5dW8xdXJOU2kxS19KRTBRSnE2SVJxWDBoX3dXbE1JV2FORHMzZk96dUpNLXdueTlieUlHUEItalZubjBOZDZkejJRSmIzd1lQN09tcXlHajAxNnJOeFhzc2lUTGdqamtKeVZremdkUlViTXpra2NpeUZGcFVUWldGanM3UmhQY1lPT3NfNW14RDBpMy10VC1Yc1A0dQ?oc=5",
    "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T13:27:06",
+   "Title": "Egypt central bank holds rates steady as inflation accelerates",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDdFQmF5LUhBNEIwblBIeGV4RFVOdXRjZjBrNzhtRTh3NjdpUkVoaVdzV0FHRFpTOFRnb0Nwa25MaUhnV2Y4QkNSV2R0YWN5aWpjYkZWX1dCRURFSGxFQmNRcU10eWhjYkg5VFRnYXZ4Z2FMc1JpTTZ1SHZlQ0R4aUR0UEdhTFBSakRsVmFvRnRwS2hHdnRkMk9DS3haZG9YZGQ3Qnc5eGRZQ05D?oc=5",
+   "Tag": "Economy"
   },
   {
    "Time": "2026-12-17T13:24:00",
@@ -209,13 +216,6 @@
    "Title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
    "Source": "ABC News - Breaking News, Latest News and Videos",
    "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb05VX0trRmdTaXdXdUFZWngwS2N5RXl3YWlDdVY3U1hGT0ctdE1kX19oRXUyNDRfNFhtODk1LXVWSHpiY2VCUUpwTUdlRFpycmRfNmpoak0tTnltRWFadnFBY28tZC05WlBXeko4NlFyWVFnalM0ZmpnNFBDVkRBYjQ5cGNPNG9sUjZzWXJkQk81V0dNbEpaM3Q1R3BRUF9FdldhZE1vY3ZtSmRLdXBROEVn0gG3AUFVX3lxTE9TYWdmeHZIZEtZUDJGeUNkNk5mRU9vNXJuZDFscF9fME1zTkhHcjNuN09NZ0ZZX1kwQUZ5ZjRGdnJTUC1uMlQzOWZuekZUUlZvVGFfSXlDckJCQV9wMThtWmowUk9lY0U4NE0yUUR5NzZUM2pKaDFiWWdqcjhVQzlhNVU2Wm9mWnFsd0tKUFh6ZXhpTUItXzVGRlYySDlaLV9YMW1ITHRVNlJXNjJHemlqX0lqREhuVQ?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-17T13:21:43",
-   "Title": "Egypt central bank holds rates steady as inflation accelerates",
-   "Source": "Reuters",
-   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDdFQmF5LUhBNEIwblBIeGV4RFVOdXRjZjBrNzhtRTh3NjdpUkVoaVdzV0FHRFpTOFRnb0Nwa25MaUhnV2Y4QkNSV2R0YWN5aWpjYkZWX1dCRURFSGxFQmNRcU10eWhjYkg5VFRnYXZ4Z2FMc1JpTTZ1SHZlQ0R4aUR0UEdhTFBSakRsVmFvRnRwS2hHdnRkMk9DS3haZG9YZGQ3Qnc5eGRZQ05D?oc=5",
    "Tag": "Economy"
   },
   {

@@ -1,5 +1,5 @@
 {
- "Updated (ET)": "2026-12-17T13:45:10",
+ "Updated (ET)": "2026-12-17T13:50:58",
  "Sectors": [
   {
    "Sector": "Tech",
@@ -7,17 +7,17 @@
    "Today %": 1.11,
    "Week %": 6.74,
    "Month %": 6.25,
-   "Vs TSX (week)": 7.58,
+   "Vs TSX (week)": 7.54,
    "Quote (ET)": "2026-12-17 13:36"
   },
   {
    "Sector": "Real estate",
    "ETF": "XRE",
-   "Today %": 0.69,
-   "Week %": 1.26,
-   "Month %": 3.01,
-   "Vs TSX (week)": 2.1,
-   "Quote (ET)": "2026-12-17 13:43"
+   "Today %": 0.72,
+   "Week %": 1.29,
+   "Month %": 3.04,
+   "Vs TSX (week)": 2.09,
+   "Quote (ET)": "2026-12-17 13:48"
   },
   {
    "Sector": "Consumer staples",
@@ -25,7 +25,7 @@
    "Today %": -0.06,
    "Week %": -0.81,
    "Month %": 0.12,
-   "Vs TSX (week)": 0.03,
+   "Vs TSX (week)": -0.01,
    "Quote (ET)": "2026-12-17 13:18"
   },
   {
@@ -34,7 +34,7 @@
    "Today %": -0.23,
    "Week %": -1.12,
    "Month %": 6.02,
-   "Vs TSX (week)": -0.28,
+   "Vs TSX (week)": -0.32,
    "Quote (ET)": "2026-12-17 13:41"
   },
   {
@@ -43,17 +43,8 @@
    "Today %": 1.95,
    "Week %": -1.13,
    "Month %": 7.08,
-   "Vs TSX (week)": -0.29,
+   "Vs TSX (week)": -0.33,
    "Quote (ET)": "2026-12-17 13:40"
-  },
-  {
-   "Sector": "Financials",
-   "ETF": "XFN",
-   "Today %": 1.02,
-   "Week %": -1.31,
-   "Month %": -3.31,
-   "Vs TSX (week)": -0.47,
-   "Quote (ET)": "2026-12-17 13:16"
   },
   {
    "Sector": "Health care",
@@ -61,26 +52,35 @@
    "Today %": 0.53,
    "Week %": -1.31,
    "Month %": 0.59,
-   "Vs TSX (week)": -0.47,
+   "Vs TSX (week)": -0.51,
    "Quote (ET)": "2026-12-17 13:40"
+  },
+  {
+   "Sector": "Financials",
+   "ETF": "XFN",
+   "Today %": 0.94,
+   "Week %": -1.39,
+   "Month %": -3.39,
+   "Vs TSX (week)": -0.59,
+   "Quote (ET)": "2026-12-17 13:50"
   },
   {
    "Sector": "Gold miners",
    "ETF": "XGD",
-   "Today %": 1.63,
-   "Week %": -1.7,
-   "Month %": 7.74,
-   "Vs TSX (week)": -0.86,
-   "Quote (ET)": "2026-12-17 13:41"
+   "Today %": 1.75,
+   "Week %": -1.58,
+   "Month %": 7.86,
+   "Vs TSX (week)": -0.78,
+   "Quote (ET)": "2026-12-17 13:50"
   },
   {
    "Sector": "Banks",
    "ETF": "ZEB",
-   "Today %": 0.88,
-   "Week %": -2.2,
-   "Month %": -5.1,
+   "Today %": 0.92,
+   "Week %": -2.16,
+   "Month %": -5.06,
    "Vs TSX (week)": -1.36,
-   "Quote (ET)": "2026-12-17 13:44"
+   "Quote (ET)": "2026-12-17 13:50"
   },
   {
    "Sector": "Industrials",
@@ -88,70 +88,70 @@
    "Today %": -0.71,
    "Week %": -3.35,
    "Month %": 1.43,
-   "Vs TSX (week)": -2.51,
+   "Vs TSX (week)": -2.55,
    "Quote (ET)": "2026-12-16 09:30"
   },
   {
    "Sector": "Energy",
    "ETF": "XEG",
-   "Today %": 1.77,
-   "Week %": -5.38,
-   "Month %": -1.05,
-   "Vs TSX (week)": -4.54,
-   "Quote (ET)": "2026-12-17 13:44"
+   "Today %": 1.73,
+   "Week %": -5.41,
+   "Month %": -1.09,
+   "Vs TSX (week)": -4.61,
+   "Quote (ET)": "2026-12-17 13:49"
   },
   {
    "Sector": "TSX index",
    "ETF": "^GSPTSE",
-   "Today %": 0.91,
-   "Week %": -0.84,
-   "Month %": 1.54,
+   "Today %": 0.95,
+   "Week %": -0.8,
+   "Month %": 1.58,
    "Vs TSX (week)": 0.0,
-   "Quote (ET)": "2026-12-17 13:45"
+   "Quote (ET)": "2026-12-17 13:50"
   }
  ],
  "Live cues": [
   {
    "Cue": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7249.75,
-   "Day %": 3.09,
-   "Time (ET)": "2026-12-17 13:35"
+   "Price": 7245.75,
+   "Day %": 3.03,
+   "Time (ET)": "2026-12-17 13:40"
   },
   {
    "Cue": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27618.5,
-   "Day %": 4.14,
-   "Time (ET)": "2026-12-17 13:35"
+   "Price": 27605.0,
+   "Day %": 4.09,
+   "Time (ET)": "2026-12-17 13:40"
   },
   {
    "Cue": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49305.0,
-   "Day %": 2.04,
-   "Time (ET)": "2026-12-17 13:35"
+   "Price": 49276.0,
+   "Day %": 1.98,
+   "Time (ET)": "2026-12-17 13:40"
   },
   {
    "Cue": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 20.47,
-   "Day %": -13.88,
-   "Time (ET)": "2026-12-17 13:30"
+   "Price": 20.46,
+   "Day %": -13.93,
+   "Time (ET)": "2026-12-17 13:35"
   },
   {
    "Cue": "TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34553.86,
-   "Day %": 0.91,
-   "Time (ET)": "2026-12-17 13:45"
+   "Price": 34566.83,
+   "Day %": 0.95,
+   "Time (ET)": "2026-12-17 13:50"
   },
   {
    "Cue": "WTI oil",
    "Symbol": "CL=F",
-   "Price": 80.67,
-   "Day %": 3.5,
-   "Time (ET)": "2026-12-17 13:35"
+   "Price": 80.7,
+   "Day %": 3.54,
+   "Time (ET)": "2026-12-17 13:40"
   }
  ],
  "Scorecards": {
@@ -177,12 +177,12 @@
     {
      "Ticker": "RY",
      "Kind": "Other",
-     "Gain %": -0.95
+     "Gain %": -0.97
     },
     {
      "Ticker": "SHOP",
      "Kind": "Momentum",
-     "Gain %": 7.8
+     "Gain %": 7.94
     }
    ],
    "Last closed": [
@@ -243,17 +243,17 @@
     {
      "Ticker": "SHOP",
      "Kind": "Dip/turnaround",
-     "Gain %": -0.78
+     "Gain %": -0.64
     },
     {
      "Ticker": "CLS",
      "Kind": "Dip/turnaround",
-     "Gain %": 15.37
+     "Gain %": 15.46
     },
     {
      "Ticker": "WPM",
      "Kind": "Commodity",
-     "Gain %": -0.87
+     "Gain %": -0.73
     },
     {
      "Ticker": "ALDE.V",
@@ -337,12 +337,12 @@
     {
      "Ticker": "SHOP",
      "Kind": "Other",
-     "Gain %": -0.78
+     "Gain %": -0.65
     },
     {
      "Ticker": "CLS",
      "Kind": "Dip/turnaround",
-     "Gain %": 15.35
+     "Gain %": 15.43
     }
    ],
    "Last closed": [
@@ -400,32 +400,32 @@
     {
      "Ticker": "SHOP",
      "Kind": "Momentum",
-     "Gain %": 7.07
+     "Gain %": 7.21
     },
     {
      "Ticker": "AC",
      "Kind": "Dip/turnaround",
-     "Gain %": -8.99
+     "Gain %": -9.12
     },
     {
      "Ticker": "DOL",
      "Kind": "Momentum",
-     "Gain %": -3.57
+     "Gain %": -3.83
     },
     {
      "Ticker": "CLS",
      "Kind": "Other",
-     "Gain %": 6.38
+     "Gain %": 6.45
     },
     {
      "Ticker": "WSP",
      "Kind": "Momentum",
-     "Gain %": -1.94
+     "Gain %": -1.82
     },
     {
      "Ticker": "ZSP",
      "Kind": "Momentum",
-     "Gain %": 0.83
+     "Gain %": 0.87
     }
    ],
    "Last closed": [
@@ -504,7 +504,7 @@
     {
      "Ticker": "RY",
      "Kind": "Other",
-     "Gain %": 0.99
+     "Gain %": 0.96
     },
     {
      "Ticker": "SPXU",
