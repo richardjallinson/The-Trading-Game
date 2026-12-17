@@ -13,7 +13,7 @@
   "SPXD",
   "SPXU"
  ],
- "updated": "2026-12-17T12:47:44",
+ "updated": "2026-12-17T12:50:56",
  "standings": [
   {
    "Player": "Richard",
@@ -21,7 +21,7 @@
    "Return": 0.02303999999999995,
    "Cash": 3.19,
    "Shares value": 10227.21,
-   "Vs TSX": 0.017997546337337633,
+   "Vs TSX": 0.017733546572262338,
    "Note": "Human player, joined Tue Dec 15",
    "Rank": 1,
    "Vs hold": 0.017348943089430913,
@@ -33,7 +33,7 @@
    "Return": 0.01662000000000008,
    "Cash": 7633.4,
    "Shares value": 2532.8,
-   "Vs TSX": 0.011577546337337763,
+   "Vs TSX": 0.011313546572262467,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 2,
    "Report": "Due 4 PM",
@@ -45,7 +45,7 @@
    "Return": -0.003189999999999915,
    "Cash": 7435.3,
    "Shares value": 2532.8,
-   "Vs TSX": -0.008232453662662231,
+   "Vs TSX": -0.008496453427737527,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 3,
    "Report": "Due 4 PM",
@@ -57,7 +57,7 @@
    "Return": -0.007670000000000066,
    "Cash": 4466.0,
    "Shares value": 5457.3,
-   "Vs TSX": -0.012712453662662382,
+   "Vs TSX": -0.012976453427737678,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 4,
    "Report": "Due 4 PM",
@@ -69,7 +69,7 @@
    "Return": -0.012900000000000023,
    "Cash": 9871.0,
    "Shares value": 0.0,
-   "Vs TSX": -0.01794245366266234,
+   "Vs TSX": -0.018206453427737634,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 5,
    "Report": "Due 4 PM",
@@ -80,9 +80,9 @@
   "Index": "S&P/TSX Composite",
   "Start": 34393.97,
   "Start date": "2026-12-14",
-  "Latest": 34567.4,
-  "As of (ET)": "2026-12-17T12:47:31",
-  "Return": 0.005042453662662316,
+  "Latest": 34576.48,
+  "As of (ET)": "2026-12-17T12:50:46",
+  "Return": 0.005306453427737612,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
  "positions": [
@@ -137,7 +137,7 @@
    "Shares": 110.0,
    "Price": 20.83,
    "Value": 2291.3,
-   "Quote time": "2026-12-17T12:47:15",
+   "Quote time": "2026-12-17T12:49:38",
    "Cost": 2288.0,
    "Gain": 3.3
   },
@@ -148,7 +148,7 @@
    "Shares": 187.0,
    "Price": 20.83,
    "Value": 3895.21,
-   "Quote time": "2026-12-17T12:47:15",
+   "Quote time": "2026-12-17T12:49:38",
    "Cost": 3923.26,
    "Gain": -28.05
   }
@@ -298,7 +298,7 @@
    "Date": "2026-12-17",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
-   "Return": 0.005042453662662316,
+   "Return": 0.005306453427737612,
    "Point": "Latest"
   },
   {
@@ -852,7 +852,7 @@
  ],
  "picks": [],
  "radar": {
-  "Updated": "2026-12-17T12:47:44",
+  "Updated": "2026-12-17T12:50:56",
   "Crowd": [
    {
     "Ticker": "HOU",
@@ -1006,7 +1006,7 @@
   ]
  },
  "referee": {
-  "Last run (ET)": "2026-12-17T12:47:44",
+  "Last run (ET)": "2026-12-17T12:50:56",
   "Mode": "scan",
   "Missing quotes": [],
   "Trades added": []
