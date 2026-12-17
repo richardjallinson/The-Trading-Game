@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-16T22:13:51",
+ "updated": "2026-12-17T09:02:39",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7075.25,
-   "Change %": 0.6,
-   "As of (ET)": "2026-12-16T22:03:50"
+   "Price": 7103.75,
+   "Change %": 1.01,
+   "As of (ET)": "2026-12-17T08:52:40"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 26785.25,
-   "Change %": 1.0,
-   "As of (ET)": "2026-12-16T22:03:47"
+   "Price": 26922.5,
+   "Change %": 1.52,
+   "As of (ET)": "2026-12-17T08:52:41"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 48464.0,
-   "Change %": 0.3,
-   "As of (ET)": "2026-12-16T22:03:50"
+   "Price": 48528.0,
+   "Change %": 0.43,
+   "As of (ET)": "2026-12-17T08:52:28"
   },
   {
    "Name": "S&P/TSX Composite",
@@ -32,40 +32,44 @@
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 23.77,
-   "Change %": -3.41,
-   "As of (ET)": "2026-12-16T16:15:01"
+   "Price": 22.22,
+   "Change %": -6.52,
+   "As of (ET)": "2026-12-17T08:47:31"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 4.89,
-   "Change %": 1.16,
-   "As of (ET)": "2026-12-16T14:59:55"
+   "Price": 4.95,
+   "Change %": 1.06,
+   "As of (ET)": "2026-12-17T08:47:35"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6914,
-   "Change %": 0.1,
-   "As of (ET)": "2026-12-16T22:13:53"
+   "Price": 0.6918,
+   "Change %": 0.16,
+   "As of (ET)": "2026-12-17T09:02:41"
   },
   {
    "Name": "Nikkei 225",
    "Symbol": "^N225",
-   "Price": 59525.08,
-   "Change %": 2.57,
-   "As of (ET)": "2026-12-16T21:35:03"
+   "Price": 59765.96,
+   "Change %": 2.99,
+   "As of (ET)": "2026-12-17T01:45:03"
   },
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 5948.72,
-   "Change %": -0.99,
-   "As of (ET)": "2026-12-16T12:00:00"
+   "Price": 6009.25,
+   "Change %": 1.02,
+   "As of (ET)": "2026-12-17T08:47:30"
   }
  ],
- "brief": null,
+ "brief": {
+  "Time": "2026-12-17T09:02:39",
+  "Date": "2026-12-17",
+  "Text": "S&P 500 futures 7,103.75 (+1.01%).\nNasdaq 100 futures 26,922.50 (+1.52%).\nDow futures 48,528.00 (+0.43%).\nS&P/TSX Composite 34,241.10 (-0.44%).\nVIX (fear index) 22.22 (-6.52%).\nU.S. 10-year yield 4.95 (+1.06%).\nCanadian dollar (US$) 0.6918 (+0.16%).\nNikkei 225 59,765.96 (+2.99%).\nEuro Stoxx 50 6,009.25 (+1.02%).\nNext: Canada retail sales (Oct), Fri Dec 18 8:30 AM ET.\n- European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war (KVUE)\n- Lagarde speech: Headline inflation to remain somewhat above target in 2028 (FXStreet)\n- Fed's Goolsbee: Inflation drivers shifting from supply shocks to demand overheating (investingLive)\n- ECB raises key inflation projection (KELO-AM)\n- U.S. futures poised to extend rally after Wall Street posts its best day in weeks (BNN Bloomberg)"
+ },
  "calendar": [
   {
    "Time": "2026-12-18T08:30:00",
@@ -77,7 +81,7 @@
    "Previous": null,
    "Headlines": [],
    "Status": "Upcoming",
-   "Note": "Canada retail sales (Oct), Fri Dec 18 at 8:30 AM ET. Stronger than expected is usually good for Canadian stocks (CNDU); weaker is good for CNDD."
+   "Note": "Heads-up: Canada retail sales (Oct), Fri Dec 18 at 8:30 AM ET. Stronger than expected is usually good for Canadian stocks (CNDU); weaker is good for CNDD."
   },
   {
    "Time": "2026-12-23T08:30:00",
@@ -166,213 +170,213 @@
  ],
  "headlines": [
   {
-   "Time": "2026-12-16T21:51:58",
-   "Title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-16T21:49:04",
-   "Title": "NZ GDP Grows Just 0.3% in Q3 as Recovery Falls Short of RBNZ Expectations",
-   "Source": "Action Forex",
-   "URL": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbkczM0x3cmhaZWpiLS02eUdnWVZGM0czTzZTaVZtZ2pYd1dIdXZBRENTWXhBTFJaUVFkZEowaXpwZ1lTRlNZX3pqQ09fOXdOeDZ1WjBuOFFHUmVUNzJtVUpCQmpUeG9BX19ZZlJRb3N4T2dyTWFOVmlObkxPdjRyOGRQX2R2cmhQTkQwQWs4N21EWk95aEFKZHBaQXJHaE1zUjh2dWJ6a241QkpmRHhZR1lHYm9JS204OV93cmtEOA?oc=5",
+   "Time": "2026-12-17T09:01:20",
+   "Title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
+   "Source": "KVUE",
+   "URL": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPWlNlS2JOTHoxRzZ5VDEtN1NWeGJIdFlyU1JMc18yS3drdGJLakFkZU1CMG5EckdWcVI1SmtEbkM1S2VRVmZMWTNpMnJMc3I2LTdsejFVUG4wb0t4aXZucUtqZXRuZmUzNy1CMHRLbmJBdUxPb0gtWkstdmdmVVVCN29KWTJnQ0d1dW01X2VKVU42OG14emxhTU9famhUTFJhNC05TGM2SDRCLTRrWmFtTVBPcWdXOHhGUU0wUHRpZnViNTE5MEVwTGZCZU5XZnhYVlhJVk54MlQzSWg0alg5WFo3U08tOGNIbTh5NTFQVnlSUkdwQV9LeXhQYzdSeldZT3BvcWthWV9IY0lPQVJqSHlVUVU?oc=5",
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-16T21:45:00",
-   "Title": "Bank of England likely to raise interest rates despite steadier inflation",
-   "Source": "The Independent",
-   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNHNlcWdveFRUVUNXOE9OR212S3pucTNiNU04NE9jRUFPSHQtck5YN01rVVV3WFFSaml1UnVSQ3NUVFVRY1JzLXB4eDVQYllVRGtvWG9oX20wUFJ6bUtZSUlBS2hqWmlYelVIbU1ZdXJFN3BXdHpENmw4QWJQNGhXb25GRzZSNVdGYXpOcF9zRUpRSkhWVG9iNGVocWd6NkJfT20tV29DaDFQWDlacjRaaHN3?oc=5",
+   "Time": "2026-12-17T08:59:42",
+   "Title": "Lagarde speech: Headline inflation to remain somewhat above target in 2028",
+   "Source": "FXStreet",
+   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSWJNaWhaOHFXXzU5Z2hZd0s1YXFTaHRhZnlVOXhJejVlNlF4V0JhdExpblRucEtPTjUwdGZMZGJJNmxhV1JfSDJFQnlsMTk3TzZjM1VvaDYzWjNudG5hVUVFZy1EQk0xRzk1a19ZR19yUGtaZFlNNE5ELUhLTUhBTm5xVTV6bFplRnVLZll5d2pqSHF0LUdEN3EwZW1SU3lRMWZnbEdpVUZ6eXJuZW1jQWh1QTNqV2M?oc=5",
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-16T21:20:00",
-   "Title": "10 Ways to Protect Your Money From Inflation – Start Where It Hits You Hardest",
-   "Source": "Money Crashers",
-   "URL": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oZHFmemRoWENld21LODNJWWZ2b3VQVnhKRV9zdjFLNEhUOWdjalZROTRBMUVjVzFRMnBHTnRGaDdoZXlGb2pBRFRJV0dVOF9rS2Q4YnZLUEk5LXo5ZGtNU19ZQ0NlNmt4aEtB?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-16T21:18:52",
-   "Title": "Korea's IPO fever cools | Gap between GDP growth and consumption widens",
-   "Source": "Korea JoongAng Daily",
-   "URL": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNY0N4WUQyVHp5U0U2SjJmUE0yZHZJTnVDZ1dwMUo4OHJod3FiRmV6OElEeG5WZjd6aFp2XzNLeTBaWkNQODBscmpsOF9takw1R1oxOTBuY2tPalltZk1kT2dvclBXXzN1Rlg4eVdNRkxQU0x1VmpkZnVXNy1jaG5pbmtXRFhKQnBBM0lDTk1nQ09Hek1LbXBoY3RCdzNpbWdnd0VYZVZOWTI2cTVCLXF3cUUyUWFaTFdQTmcxWlVzTUZCQQ?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-16T21:16:57",
-   "Title": "Fed tightening is 'better late than never' with inflation at nearly twice the 2% target, says expert",
-   "Source": "CNBC",
-   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa0NtUV9tUC0yTkdpb0IzekhheEh2dDE2N2FWYm5hQzVtX2JnT01lTWowOGtPekJuQ0NZTnpIeHdsLVF0N2I2QmpQNWVpbXNjTWs4NVVrSVdoc0hLRXB1SUFWMkx0ZGNPeDlRMHY5c21Ud080SVJodzQ0Z1E3RnBVbHQxYlF6eDhSaXAtRnpmMUZpS3RGTWtOZkdlbW9KYVVvT1ZlU0RnYXlKN1JmNE9qMw?oc=5",
+   "Time": "2026-12-17T08:51:29",
+   "Title": "Fed's Goolsbee: Inflation drivers shifting from supply shocks to demand overheating",
+   "Source": "investingLive",
+   "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM05TQXhuQXJ3VnRHVWlHdlRScDMzSnM2WFhoZy1oMl9hNDhCLWlHdHJtQXV0SWVZVlpFWVNfZmxESVVJSG02emljdzlSOENYRDdKemRnVGtXUklaM19GT09pRUZueVh5ZmhpV04xcEJyRG1YcFpJWGpIdmlYNUNJQWFaWmdlaUEtZXU3NmlIVFE1Z012ZVNsSlBrNVBJUlhJdVpXVlF0Q3RfMV9LWTluYzZaSjRTRE9HNFdQQTMzWDQ?oc=5",
    "Tag": "Central banks"
   },
   {
-   "Time": "2026-12-16T21:12:00",
-   "Title": "Canadian Pacific Kansas City (TSX:CP) Has Investors Asking A Fresh Question",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdi10RFUtQ1dJRExRZjlvaFpoNjNlQkl1em0yRGY0aFJzejM3YmtSRFg3MHlrTVJ2TXVwVW9ITlNnaDJVNzhQcWU3X1JaU3RoUFlqaXBrTEljcUpWZlFwWXBGa2Nmc2NucG1aNnlkQUpPQWNnbGpZRUZfaFZNLXREUE9sd1dGNldRRlJLWVVsWUVXVXpoU1BXX3ZjQml1dw?oc=5",
+   "Time": "2026-12-17T08:51:10",
+   "Title": "ECB raises key inflation projection",
+   "Source": "KELO-AM",
+   "URL": "https://news.google.com/rss/articles/CBMickFVX3lxTE93YjBYMnJYSVpHdnYzdGVLYjFVcEJlb1ExSXUyUTlGeXhZTGNnWFcyWHBPTmdiaWQ0dW0yQnVBbThlV1BaelREa0RzUWdtajFLQV9UZ3l6MUxnRGNKVHhkTGpoT1dBM0xHMVlLeVZWUTNuUQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T08:45:43",
+   "Title": "U.S. futures poised to extend rally after Wall Street posts its best day in weeks",
+   "Source": "BNN Bloomberg",
+   "URL": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd25fUUlDdHM0dm56dUpFaWZBWGw4YVdNR2NBcnRObkt2SExoWWl2ZXpaOHUtc29tSUxOMlZMWTEtVWc5czRta003YnJ5NmNCS2NsMlo5UlBkMG5WVXptNmxUazh2NE0yX05Lc2xDUWwycDA1cmVVWnQ1V3I5aE1SamtIUGJVUkhUM2hadFhIOThfaW9IcEJGc20wUDZYY1FsdmZMcWU0dnpweWFYbllPWTE4V25PajJ4aFkzRnh2WndHYkJ2MWc?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T08:41:53",
+   "Title": "ECB Raises Interest Rates for Third Time in 2024 to Curb Inflation",
+   "Source": "Global Banking & Finance Review",
+   "URL": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc0YwdHVsUXE0NnhoSDVyUkNLQ3RRWlV2ZkQ3NzRYRWNxQ2h6N21mM3dJRkNYVC1KUkVJa0wzQ2oyTUhncjl1cUVCWGpJUHhsVkRkaE15cW9ObXZJUkVJSVF4QVI4S2hjQ2RidHB6QmhibW93bGMtNGFsUHpiVk94UFMtMXQwOGpPTmJTc0dCaw?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T08:40:27",
+   "Title": "TSX futures rise on gains across commodities",
+   "Source": "Kitco",
+   "URL": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdENiQ3FXLThsRjh6YnhUbnJNVHZrTkFQWTdiOElPRVRnNHBYamF3WlZ4cHZEVVJlQXZqc1NfejdZTjZ3cU81cGdnNVJsbXNxWUtNZERSOHc3OVliM2pIQzRFMVpnVVZOazN0ZXl5aVdoX2tRSTJiZGtUUkg3TGwyaEFKUnBNY2tjdDU0alM1QTBraERtY0dj?oc=5",
    "Tag": "TSX"
   },
   {
-   "Time": "2026-12-16T20:57:11",
-   "Title": "Stocks rally ahead on cues from Wall Street, central banks loom",
-   "Source": "Reuters",
-   "URL": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
+   "Time": "2026-12-17T08:39:00",
+   "Title": "Huadi International Group Co., Ltd. Has Regained Compliance with Nasdaq Minimum Bid Price Requirement",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUnZVUDNQaFc3R04waUdqSk5qSlpTZlJjUjlpU0IwN2V3ZGZLYjQ3UXlPQ1FZTXN3eDRmaE9HZFBHdjR5SDAtN3E0WV8zVjljNk9waVJiQ0pZSTBDRzd2RlhRU1kzXzNYQ1l5YU9saHFFTVdtR0d6YzEzT2dadThKeFk2RnoxR0hKek9PcGZMc1dSN29lckhqY3RxUnl3VlNyeDAwMEsyU0FPYWVnU1R0VGRQTQ?oc=5",
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-16T20:56:31",
-   "Title": "Australian Dollar gains against Japanese Yen due to lower Unemployment Rate",
-   "Source": "FXStreet",
-   "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZXJ5cHRTY0ZyTTlEc1FIV283a0RsSzlZaEQ5VUkydnFPRngxaFJIbG13UkZRWmtzQWtoalZlMjN4UjJKcm92R2R4aEtJSVRVVi16LUZGRUt5UktFMVBzQW5fb1ljVklIODNMd3o3UlFlc2VLVWJKUm1kUldQYTJXUHc4endmeFFic0ZMUld5eEp0bVd6SGp6NTEtTW5HVS05anctZzAxdmtqNU9fZnpMZW5RNmZjakZZVlE?oc=5",
+   "Time": "2026-12-17T08:36:03",
+   "Title": "European Central Bank raises interest rates, inflation forecasts as expected",
+   "Source": "The Korea Times",
+   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRkd6NmJCa19yUVhWS1ExcjVPNm9JTjBpaG9SYl9KSkZXdjFkZHIwTXVKclZqYk5OMHJNX3o1YVYwX0JObllrVHhrRS11YzEyVnA1YU0xSktvazRLd2ZLRzFZb0Y1ZzVvY05lSE5uYWtGLUM1S0YzTmZ2eGVYaVQ2czdyUko4cHdKZEFSV0NSdXF4V2dWQ3ctMklpRV9wM0hEZFN1SFlGaTFEMGJxdldOWkZSU1ZXMG0zZmRB0gHAAUFVX3lxTFBHLTJVY1k1TWE5Vm5VTnJZS3lndjBncHBYMEJqUk8yRWRZelNqWWFodUptNnBORk8tLVJEbTg3Y3lIWGViYkFYWHdvMlhfZWdpZEUwa3ZWNVlPRldvNFMxaWdfMk02cEFrX1VXOFJ3d09WR3d5LUNpc0w5UlFtRl9JQ080ck9pbzRWYzdUWDdIRGtKVzdGV3BHcFBpckVzSzdoZVJVeGhQdU1sMUNCQ3hFSExEN0VjQzY5dHA3dldlWA?oc=5",
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-16T20:54:00",
-   "Title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
-   "Source": "The Guardian",
-   "URL": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWU5peFlaRk1WY3NsUHl2dG1uZEt4XzVnTU1jeEpvaXQtZ1ZDUy1yb2RHaWNGVnhzMkpGRTYwMXhiN0dlZkVJQjd2VW1YRFdSQWlGbHRUdlBxOVpvTzhjbGxXc2I1Q3FkRHBsaDNadzZNOFotTlJvOG53N3Z5eDBqOXhGaHhfQUtoV3hFclNibEFyTWl2NHpFRlI5VFpZUUxrUXhnLU9EaW5EQklhaDFrMXRnNHZfbTI4VVFEX01YQnVBU1BTMzBaWHdZUTgtQ0M4elE?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-16T20:38:00",
-   "Title": "AU: Unemployment rate declines slightly to 4.8pc in November as part-time jobs increase",
-   "Source": "Forex Factory",
-   "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV1dWZkp2MXFyMDZfY2lDWnozZ1hHblZQTEI2S21GSzZub2dWcW5zaHMyYzdxMjBkZmpiZFFKTno1cjAtdnpJbExKdWNtWmZtbS14Q0dfRzdsTjMzQl8wd1Y1QmEtUzJ5QWRVRjR4NThCaUhIU3FpdHNhdjFEay11UFRVMENncS1YUzhhZEVNX084S19ucUHSAZsBQVVfeXFMUGpmcnpUUHZ5S0xkbUFpT3RkZjAwcjM1WjVvU3ZDR3kyTUJWM1RPUGhlZVFnTThnVG9PZ2ZDb3Zqb3VEamVxR0JqblRBdEd2VVI2ZU5Eck5wWlpreklPOXE0MHdZbFBON0lEdHhkaUp1RjNMQXF0d0RfdUNBMjRLUGtyRURJQkRXQndWVE1YRHJFWlJDenZRT25NM0E?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-16T20:22:08",
-   "Title": "Unemployment rate dips to 4.8% as RBA keeps eye on jobs",
-   "Source": "mpamag.com",
-   "URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQlhacW5HZXpuYjQxQlJoTzRSTHdCVWtobzFZbkZrRm44UW5rVE0xWldkYzJIajJETnZQUUhKYlY0Z2d6WlZDTjEwb0JDNWkxd2llOHcxTmM5V1M2WlF3Vmh6VEhxRW5WNFBsbS1UekhHNXBHb1U2RkpfQ1htaHdJZWNHVGZGOW4xUW1YX0JDQ011dFRKZmFJSHdIeWZzTjJ1?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-16T20:20:28",
-   "Title": "Australian unemployment falls to 4.8%, but 42,000 full-time jobs disappear",
-   "Source": "investingLive",
-   "URL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTlZpSEJiWTgxUEMzMUpwbklzcmg4OXQ0elVhVlJBN1VJYktQQThweXU4MGVoWTFBNGM4NTlfNU5OQkFHTDdObXdRMGxfVEdJQ0tfRWc1d2o4eGxycXU0eDctQ3B3RjdtV1dyZGExVjVRSnU2YW9xTlFBVkh1UTd2cUUxWG9uS3F5cjI2NzFqQjlETkNXTEVieDRCTDVTSFJPaFpJWDBVSQ?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-16T20:20:02",
-   "Title": "Democrats Will Officially Retake the House and Senate in Less Than 3 Weeks. Here's What History Says the Stock Market Will Do in 2027.",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.fool.com/investing/2026/12/16/democrats-will-officially-retake-the-house-and-senate-in-less-than-3-weeks-here-s-what-history-says-the-stock-market-will-do-in-2027/?.tsrc=rss",
+   "Time": "2026-12-17T08:34:34",
+   "Title": "European Central Bank raises interest rates, as widely expected",
+   "Source": "Belga Share",
+   "URL": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbEUxMC16cldRV2VWR1Z3MTQxNXdxMUM5RDhOSmRkb3pTbFZHR3NRdFJndW1BdTNDWG1WN2I2NHBvbDF2NjFsNXVxQ21KSVNjQmo2eWswY2pGTkNEUUVsYWJXNV9rLWx2TEZodjhIbnRlakJHZTFfNmZ4aS0yTVRLcnc3LW5DZHM4YURkYldVYWRRdHJheEV4LUY3b0puZjZVNmt2Rll6Z0U0a0xKRlN3T1pxOXZRTnVLVnFRSDJILWZSRWpEVXdj?oc=5",
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-16T20:19:00",
-   "Title": "New Zealand Economy Weaker Than Expected in Third Quarter",
-   "Source": "WSJ",
-   "URL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTWVNTWNKOHVPZl95SkJzRnZTYkxnNUhuOGVKZ2E0UDgxd0tTbWN0WEZQZkU5bnVmMXJIejUyOVVUckhFdGFycWZFUkdUR2h3QlZpWmhScjhRd2RnUmFFU1lqbkczWVVXSVpNOTRGVGdvdG5NNS1nYUlXUFFGN0FuekJYY0NjcHcweFRiVmViaHB5bkc4NVlScTJ3?oc=5",
+   "Time": "2026-12-17T08:33:24",
+   "Title": "UK Economic Slowdown Spreads Across Wages, Jobs and GDP Data",
+   "Source": "StoneX",
+   "URL": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS1NoVjBEYkNGeXBBalZsMmNZNjlLUk9zZ2JiWlJDNkM1SHNoSEltd1B2YnlGRmxVcWZmaDFVV1JvSEIwdW15OF9neG9HcTNQRkl2Wms4d1JyZHRiczdaZ3I3RVcxWnQtdXJVY0RXNnRoVkVOa25SVVRkWndXQW5TWEdXekNxaG9XazM2U19DV1VPUzEzNVVCaHlpMA?oc=5",
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-16T20:17:53",
-   "Title": "Australia unemployment dips in November, market still seeks rate cuts",
-   "Source": "StreetInsider",
-   "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYVp1Y1VCbDVnX1U3X0hnUGxJYVBIak50QUZMOWhFakVWQzlMSHp0cjdsNWZ0dHRWVnFEelBjRFI3SmpRZEYwOU5LNUExUWVBVVJuSEN3Zi1teE1PTkFxX3lxZjc0VjJRb2pXdXJLd1NZaTlvSlhUdHVBeTBKS2NzZkFBaVM0Uk5hdG5sajJ2Y1NZSDY4VXoweEJFbDM4bVNqbnhzeFZqd1hvR1M2VDNnWFlVVUdxRVJyTElUZDBreGI?oc=5",
+   "Time": "2026-12-17T08:33:21",
+   "Title": "Canadian Dollar Loses Support as Soft CPI Trims Rate Hike Bets",
+   "Source": "StoneX",
+   "URL": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWZWaFBhV0JkekFXTTczZDItaFpiaFJJQ296RmRtM3cwRlpsa09mWVJYTjBsQWFNcTFhbDM5aF9LM0pfR1NEOElfUDlPUkxYcllGWFEtVGR1Y3dmUXExMThiRnJsaERlN3BfR3BmeDIwUGRwWS1STUxkcWdWSFV3aVRKT3F0Y2RkRjVEeE9LOThDbXp2TkU2bHVOeHdhNDA?oc=5",
    "Tag": "Central banks"
   },
   {
-   "Time": "2026-12-16T20:17:00",
-   "Title": "‘The Second Fat Pitch Is Here,’ Morgan Stanley’s Mike Wilson Just Said, and the Stock Market Just Threw Him a Curve. Here’s What Buying the Last 21 Broken Lows Did to a 61-Year-Old’s $600,000",
-   "Source": "Yahoo Finance",
-   "URL": "https://247wallst.com/investing/2026/12/16/the-second-fat-pitch-is-here-morgan-stanleys-mike-wilson-just-said-and-the-stock-market-just-threw-him-a-curve-heres-what-buying-the-last-21-broken-lows-did-to-a-61-year-olds-600000/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-16T20:09:06",
-   "Title": "Unemployment falls to 4.8 per cent, but full-time jobs are vanishing",
-   "Source": "Human Resources Director",
-   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONU1hMzlxOVdQUmtaTVdSM2VHQ001ME5CTlg0dFZOWVRWTzBJWlIwYzAyYkdBUXZmcG1FaUdra2VEVXJlVHlNUUhGZW05OEtmSkFoYnIwNVh4RzByOGh4WlRNZFFRN09aejI1OVp0M3d5bEdvcXZ5Y1VjZzNsWWQ4QlQyazZydHZYdmc1YmpuOW43bFh5NlZxYTNVaEIxdDQ5b2c4MTktcjlua1JZYVVKekZB?oc=5",
+   "Time": "2026-12-17T08:30:49",
+   "Title": "ECB raises interest rates for third time in 2026 as energy shock keeps inflation high",
+   "Source": "Yahoo! Finance Canada",
+   "URL": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT2h4Nk5ueGhrWXNjUDc1Ym1CUEw1UmR3b09nNDdwSWFzSl9fUTFCZnEwS05vM2xHSUJIaC12SXpnSlJFRUtnNlNVNUdyODJ2akdBQXFxbW5LcUpka1ZRRl9GNVFNNFpvQjMzSHd4MUU3QUhDeUVyZ2RKUDVCd185Vy1keXBkd1E?oc=5",
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-16T20:07:00",
-   "Title": "Australian Unemployment Unexpectedly Falls Even After Rate Hikes",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2ozb2Vaa0N5UHNqeHk3bVVtNWNmaHpkV3hXS21tSUFqVEVKNE1OUEliOEtrRUNyMF9BTHNHSXlPT3BCUk9vNmQ0SS1CZzNWVlhkdWE1MTRKaTAyV0ZuRUZ4NGZ6TGs5ZFpoTWU5SjV2N21uLThHa0x3b2x2bGNVaXQwSmtfLU8zUXdKZGFjeWZMemV6UVdjZmUySlhhY3ZwdTA0TDJiamNFTWFpWG4wSkd5U2sxQQ?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-16T20:05:00",
-   "Title": "BTIG's Krinsky Says No S&P 500 Bottom Yet, Eyes 6,600",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRGlBcHJQOU91Tk5QWHNsajFvY3lWR1YxcUlwUVJ5bWw3enhsYzBvWlJsNTlqMjVXX19SdTI0MVpEMHlmejdCelNuMWhONFJka0VUTzJOc01BTkxkTTZkNU1uSTdfX3VvTGJTOUs4ei1Id2huaWRZRkpmbUtPRUM0dlE0dkNGMUhTZlp0Umc3TXhmdw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-16T20:00:34",
-   "Title": "Australia’s Unemployment Rate drops to 4.8% in November, vs. 4.9% expected",
-   "Source": "FXStreet",
-   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUWtmVUJuNjR0MExoY3dLNXNMYnRGc21sT1pXZnRyby1kZUJ2NzNMRm1SMG42Y0syc2UzNmctT2Jrd2pqOXJMQm83Qk5BU1k5WV94Qk83V1YyMW5oRHdxX1JPNkFBNGtFMzFwUE5nTl93dU5jaUhDUGJLRklFMkdJNDFxZU5ZV3NuRHJ2UDFWM2Z3OUVVWVBnT0pUVEk5WTRoWWpVejlyTHJucFRPbnpXRVN3cVc0T3phMTNN?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-16T20:00:00",
-   "Title": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada's GDP by 7.3%",
-   "Source": "Crude Oil Prices Today | OilPrice.com",
-   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdEkzQ1BRZGEyeHlJSXhyT2k5a3IwTGJTRUZZbXI0ekRBODhCM3ZBUkhNSEktd2ppMk1zdjBUNFJBQWU4d3hRbmhnWndPMzJrLXo0UnZjYXBaRWNMeVBrUThsZVItTGd4V2hyYTNtSEpMNFhXaDMwOUxBengtdFVYYzFoczJBUUhKTzN4UTdobWRlemlxT3YtdTg3Zm9TM2ZxOHpOMlpCc0VBQjJKNVlZSVZwWdIBuAFBVV95cUxNZjAtWHNFRm1XN19oYWt5bXpmSmVwUXpiRTJqU1Z0dm1GT1BzZHh0aklZUFBXb1lUS3FxMTFXOFFBMDIzSTdpU2pURnZtQ2RGQm9WaDZONS1lUWx1R2tWOXRBUXJzTUtyUzV5bTFscnhYdWRrb2x0Y0NuNTFKZEs5Nm9haGZRakdwNVA5ZUZOSVNIWEpqY0xJTVhybk0wS0hfQkkwLWM1MlBxX29PRmRhMG5PNGo3Mi1X?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-16T19:58:28",
-   "Title": "Australia jobs rise below forecasts in Nov; unemployment rate falls to 4.8%",
+   "Time": "2026-12-17T08:19:52",
+   "Title": "ICZOOM approves 2-for-1 reverse share split to meet Nasdaq rules",
    "Source": "Investing.com Canada",
-   "URL": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbkR4ak8tRkgwQmpZdjVnODVRb0N0dURPS3NGMGNLTzlWcjNoLWxTN0dNMWVKRFBGQ1ZfVHRqOXctUXRMcjVpdW1oZ1NfNUVqWVE5SzJhaHg5TUd3cXJwUmNrRHpwRWg3R1JhdEo3OXdpX3VHNUpHOW9pUVVhSlE0Uy1ZVzZ1b2FGeDJyQi1tOWRudVVrTW5EYnZRMFItY1dpZVBrS19XeWtqN2JkSGlfaTdFWnRLWlBaZVh6aWhaZndqVEt3dUNNbkh3?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-16T19:58:27",
-   "Title": "Australia jobs data: Unemployment rate 4.8% (expected 4.9%, prior 4.9%)",
-   "Source": "investingLive",
-   "URL": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdUpzQmJia0k3QzI1QUI4Ry16ZHdtZ3JiVVdTRFozdWdBZVJwRFZwS0xiVFdtQXlzZTdYNHVRRDVvT0JnekV0LS11d0tEeVdqaGxQbHpEemZJQjN4RnlLaXlNU0UwN2tUaF9UVmhDeHdOYnRSTU1XWmxkN0hxbURzV1VuYjgtSGFkbk43TUdUOFhnMVQwRVNSdEdGQ0E?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-16T19:57:39",
-   "Title": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures%3A-ai-leads.html?.tsrc=rss",
+   "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcEhCNFBWQzVKbXZVclZXcC10NEpGTXMydy1VOGxjNlQ0eUM4Mmpnd0RPajdwZUozbF9iRTBBRmRSbjZZeUJYcmFQUlZWMEtzQzZBMVJicGIyOWRyNUpzRVRtZElFYUZKcUptbzZtT2RXc1pMNXBrOFM4ZE1TdlM5QmR0WHMyNFNvaWZzbENzRm5fb1lxV1lPaDZidjFLWkRscVk0MkVBQktNT2pkOTBpVVFxcU9Pcm95eDB3TlNBYVI?oc=5",
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-16T19:55:00",
-   "Title": "Australia's Unemployment Rate Falls to 4.8%, Beating Forecasts, but Job Growth Stalls",
-   "Source": "BigGo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52S2RzNWxCWlRFM1Z5SFJvQjdUaVMzNWE4VlY3OERlZ2dMWEdsY2E3ZXBkN2J1SnFVeGNFU1VPbXZNTjZ6UldtcFlIMEd4NENYQUoxdkVPMHFHT1UyVmxjcWJaM0JJcjVuSmFsTEg1ZWhhSUszeHc?oc=5",
+   "Time": "2026-12-17T08:19:52",
+   "Title": "ClearOne merger with Cortigent pending Nasdaq approval By Investing.com",
+   "Source": "Investing.com Canada",
+   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNmw1Sl9telR1QUVkUjd1UWdYOHBMellwVVR2MTQ1LTVzM3FHVi15bkFxTXlodUY5MnJnaVp0Q0x1UG5HUHVlVlRaeDNHZGtXZFBkT1ZMa2V5N3B5VGxwT2N3clNzYnI5NlhsWHM5c1NQdEhBejMwdG4zN3V4Wk1Wdzh3a0prSWJrbGlFanIwVWlMVVdWMVg1ZHF3WTNjdlBQbWRVdmtEbWtLR1AxaUhGY0NPbDIxQQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T08:18:45",
+   "Title": "Bank of England holds interest rates as inflation moderates",
+   "Source": "ICIS",
+   "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV1lPak42RFVDYmQ1QkpVdkRNM0tsQTVST2dBNVlGTnFYTEc0NmRmYmtGU0FXR010T2pMYkxOTGU1UXJWMFNPNURmX0xBOEZGT0hTVTRZRFRRS05Ddy01aXRmcVVlOExfUXAwRHVHM3NEN0tXTDNnNmFlNVpsTWNEU2I4dWFTT3N3aURQWllDMzFNOWdFM184WTRWZmpTSVByYUU1TU11eng2dFZCSVNRY2dwQzQzSEN6OUgyM0JmZVg?oc=5",
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-16T19:50:22",
-   "Title": "The S&P 500 Is Fighting to Stay Positive for 2026 and Joe Terranova Sees One Source of Selling Pressure Fading",
+   "Time": "2026-12-17T08:17:23",
+   "Title": "ECB Hikes for Third Time to Combat Iran-War Boost to Inflation",
+   "Source": "Bloomberg.com",
+   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkhzc3hvWEUtQ3RKNWRCR1ZvTERGQU1ta1NyNm9rcHBDN3lpYnlaQWo4Zk5GajhjTS13TndVcDFSOGFjZ1lYMUpZQkE3ZXJla1V3dGx1RC1aUzVrSjFIczRuazhPZ09HSWdfdTBHcU9IaGE0Q0o1emk3cDFQRE5ORmR5TmpJRzhPZ2tqTVhXSVpQNXVydHozS0MteEg2MTQ1SmkzZjZ4cmMxVmZzMlNjdzlIQQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T08:16:12",
+   "Title": "Lucky 7? Not for the S&P 500",
+   "Source": "TradingView",
+   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTW04NWtCRXo4enNIRzVhcWdEWkdGb0c5N2NJWmJydkMyWXZ3WWpYYVBMSkxVNzFkRzhZaDBsUDVzRDJnUU92S3VDUmxxUk84OW9CZWpsdzhqQUpXVFdzX29RR0d5bjE3eWNCblJJSE9pX1JuRG5UcHZxRG1naHRoN2xfZDdJQkI2RDNOajJCbW4tOHAx?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T08:15:00",
+   "Title": "National Bank of Canada Stock Faces Mild Selling Pressure as Credit Quality and Banking Integration Risks Temper Growth Expectations",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPV2xFSmRKeVlmQW12WVpFSFZSdGFVVS1iWm41VVRObndzX1JPZUJKczNzM29SOVhIVE1uczdaV3ZSTGtRSk0yaVdPZXhaTEJhcjgwdnh1aFZNSm5VVThkNHhnOF9tYThQbDZ1cWRLU09QOUhmWkNWbmF5TjJrMUJzOGhoVS15YTl3aWtwVXRMS2J6cUUwR3RhVncwQU45ZVR1WWhVdGJyVGh3M1J1YUQ1SUJ2WkdpWHdsdVVRZzJuMFJVOVpja0NhWlJkX3JKZlREMUJvYTV2MndkRDBMZHg0YXlaNHRCZHBnRTNQaU5hZk1zaWswZzJjUzFn?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-17T08:15:00",
+   "Title": "Royal Bank of Canada Stock Gains Momentum as Diversified Banking Operations and Wealth Management Opportunities Support Growth Outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQktqTW1VN211ZndqOWd5dzMyTzBrQ3Awdm9QOUo3UU9kZTAzbzFLdmZMSFZVcHNXN0VQMklmSnhIcHRaNTd2RU5ZeEFOWmdyaWhlRDFWYWV0RzVxUGFBbjNwclhZMDJzY1ZvT2ZHX0t1QkpWQTBqQm05a18wV2ZXQ0Y5NVN3cWRlNGwzSXViV2JrN0tmaC1BOVJnUG9QMlBvc213aGlPcnhhN0hwZHR2ZVdnaTFOWHl5T1k2SEJDNzZ6T2VEeVNGMWtEUGE3T1lWYkN1NDZxSXZJNl9GUTFFQnMyc2pZeU1tYWFXVHpxeHUzRjBoY1RKQjdnTVc?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-17T08:12:09",
+   "Title": "Wall Street Analysts Are Bullish on Top Communication Services Picks",
    "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMingJBVV95cUxObmgtelpPZUk3NHFZWDJzVG1UQUlNci1KRG93azZHVjhJOF9uTW5xUUR3RkV1ZXlJc0lwQTJWdFJ3REMxNE1rSjhFQUtkdUxQNzM2MThuN3Mtc1lyYU5UNGJhX0s4cHVfcjJoYWF3b1Rkck4xWkkyWE5FUXlRWGNaaFQ0ZEFERzk2dUN3M245V1kycjdVV2xtSkN4TldOMXgtM3JXVzltaFJDRjlPQVVnZF9CMGFOaFZWdnk2dTdJWHltbXJrVDJvWS1ibWdnX1IteXdoR0w1a1pYN1hIZlI0Z0dyRXltXzl6blQxYXp3MEhnVjhNUzZPNEZyeEU2MGFld3BpQWZGQTlyYkdRT0c5bW82UlZraElsM0JPUzNB?oc=5",
+   "URL": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ2FVUnlMVTBfVHN6NUk3cW5qb0FIOTRQRGZjVzJBTGN5bUMyTDBRX0hjSW1uaFJ1UXZBcXhBSVRKNGNnVkx2Y3Z1TERrWGVnbVNicVNqaGoxTjIzV0pkWGtOcXlwbjhSMmhqYmtGb2M4MU0zbk1PRWJkWG5VUXp2TTM4VlJzdE9DNVNhQWdrdGx5MFBhOVRrb3dVbEZfSlVucXNBZ3hTN2wtaXRLLThkSGNPWXFGelV4YW5IMlJUU1VpUnZBVS1fdDEwdnhlLTRjQm95RXRtZ2hVYTFrOUpKS19GbVp1R0U0OEpn?oc=5",
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-16T19:49:42",
-   "Title": "Unemployment declines slightly to 4.8pc in November as part-time jobs increase",
-   "Source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU1FkMVJwX2c4a1lIcVBucENLblZsaUMxOFh1LXBXdUtta0prbjBYY0VUaUN4VE9zMlUtdDFEZ0IyZG01MGV6c0Iyb3NpdkRTenZlcm9hRndCRnB5d2ZnS1Z4R2VUUHR6QUFETXUxVktSbDVGb0NzZ19VV0JWX2VLb2NEQTNkTHUzRjRDTm5jS2pEU184?oc=5",
+   "Time": "2026-12-17T08:11:48",
+   "Title": "Canadian Stock Market Today: TSX Futures Edge Up On Growth Bets And Higher Yields",
+   "Source": "Simply Wall St",
+   "URL": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNem1TLVdIM0JPQjA4ZGplbE5GelBzMmxDRE5fb3dGREpmdTRZd3E4RVhMNVdXdkZ4SXZmSkRBbW9JcExJUDhINHZCNDZLSUZqd09NNEJlVldaNFVpNEhvdDFDcklSX28zaGlVbHRGTUV6WVU0SzA0XzVOMW5kd2V2Qmk3M2N1VV9FbEt6aXR1OGNVZUR5SS1WQThLRDZYQXdQYTc1emJmaGZSZEx6ejBDSDFxTVJBTHNUVlQ1ajdMSGJHYkpRakxB0gHMAUFVX3lxTE02eWtwaUxJTmR0U01TcHFuRXpuN1RYS0pHeGtpeXotNFRQUmhuWXhwTE4xNkQtbWdZUENtV0hDWHJ1OFpPbU9sWFRmT2tpd1BuSFl1RFRPeEVjT2FlWWRaRlpvTEowTm11Snd2OFlvNndOSEQ5eFQwdWRkbVU4a29QWXpPNGlsNUlWR0NSQXZqNEZ4YUNTb0lBcU90U01tSTFTUGhqLUc1RVBCSkg2a3l1ajdFdHNvZlFpU2xEaGtXeEhxVmVXWVNfdGhfRA?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T08:10:00",
+   "Title": "Global central banks turn hawkish as inflation rises",
+   "Source": "Semafor",
+   "URL": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMkViel9SZGRUVE9oZmtRM2RRMng0eWNaUzF3TGlJT201TXRVNjZBWS1zTkFQWXE5c0N0em9CTFU1ZGNCZEFKaEp2d1NDWGVwMnNNU0hrVXBRWXFCMjZCUmw4OC0wTGRiUGo3ZzZxZXU2QkZWWjlLTjIwV1lPR0k1MnZsNC1PeEMzRm40NlpFSG5meVZfQldVYjNjR3RNZw?oc=5",
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-16T19:45:48",
-   "Title": "U.S. stock futures upbeat after tech rebound boosts Wall St",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-upbeat-tech-004548022.html?.tsrc=rss",
+   "Time": "2026-12-17T08:04:54",
+   "Title": "Brazil Central Bank Halves 2027 Growth Forecast as Rates Bite",
+   "Source": "Bloomberg.com",
+   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMExqdk5DYmNEM3ljd0FIZTlPUkE5UFo5MUJlWmpuSDliVjNHM1N6VU9XeVY3bDhSNlVKVFA2MWhqbmxyZF9VbV9pajFNUXlQUm1zWjVKalJ5WDNIVl92d1lfdjVqWXpONWc3cEdnTVBXT0FhNzRucm85OFF4XzIyaUZodU0wR050Vk9ZdjBGcWNwY0VNTy1tYnBEcmo4MktLSmVuN21QRlFMdkxIY3FRLWZ3?oc=5",
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-16T19:43:34",
-   "Title": "In 6 Days, India Seals 3 Major Trade Pacts Covering 50% Of Global GDP",
-   "Source": "NDTV",
-   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa2s5M1JWMDQ1N2xVc3RvSHBGaVRLUk5faktRSmpUelhqMWJ1NW56eVp2WHNlc0FoRV9vSnBGNzVhSkdGUERGekxEVmlVNHJiX3VTTmpJWWFaNnRYdVBaSkFFN1cxVTYwdk5sLVMzUEVmQ0I5RUFHcm1mTDczMDR1TzJjMTM1YlZfbS1sMkhLUXZJdzNMcnlEZ1RSTjNKNlJPRnd5U3JHRmVUOGNt0gG0AUFVX3lxTFBDMVJ1S084ZGdocVRUREFvekp0TlpBUUhsMFRab2VjREV4THphcVpOaFNxNmdKYkVkUHkwNUtET2dreEJOLVE1R2ZtaE9SbmswSWdHY0g1bTF5cncyTWZpdDZlMVBtQWlPUFp0UWtmLWQ2SW1IYjY0ZTJMS0pkWHFLMEY3eDlIaDg4R2dPd3d6NEYxX1BCT0N2QVJMVnFTUlNSLXpyOXFObzF5QnZKWGZGZ0tNaA?oc=5",
+   "Time": "2026-12-17T08:04:38",
+   "Title": "Czech Central Bank Hits Pause, With Inflation Risks Ahead",
+   "Source": "Finimize",
+   "URL": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRTZTSU1XbXRPOU5FV0t4Nzd5MEViNTd6ZlptZzRrZ0JRckxRdU5VQ3NsN25iY19qUFpHOVBxVXZNUGtORVBhc2VBa2RMN01qOGpBY2FiRFdxVWVvcUh3bkVHM2ZPbGJQUndQd2xBVmdVclJSdE9ySV9ZNXhFWFozQVpDZ1JuN2VSNHFMNDlB?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T08:04:25",
+   "Title": "Royal Bank of Canada is launching a prime brokerage business in the US and Europe - FT",
+   "Source": "TradingView",
+   "URL": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWEJ2cHFuRWhEZTUteGNERktrV3Y0Z2p4cTY3Z2ZaQUhVdmQyOWxqT0hhbXJJTlo5alkxT2M0YUI1NV8xSHlCemhuQUxPeXh6SlNOMGF2MVlCYk9xZkUzOWpWejY1OVlLeDRPU1RzaVBybFRkeWtFVU1MRlhEeW5oTUoyNWxGdDVPMFdDZUlYUHA0ekhzc0hmMFZ5T0V4US1sc05fMGZmeTVVOU02Q0JCSFJzWGdTcUVTS1pxNXBkMGpNS2hHMlB6c2M0S0xXeFliN2NIWWlyOTJQdlFQUm9vRXJ5UDNvZDZ4QlE?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-17T08:01:00",
+   "Title": "Belstat: Belarus’s GDP grows 2.3% so far this year",
+   "Source": "Belsat",
+   "URL": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLXpfLVA2b3gwRWpSdUZ0RDdMX2xBaDUwMjJGS2Y5YnJZcWRxQ1BBdzJ0aVpyMnl4dkZrQmkwNEpDdnB6QlQzTTF1ZGdIUk85Tzlqdk53eDc3N0RoNFJiOGdFbmFqekdEYVpNYmhmZVRWVzJGYjdiemFaRG1BWkt0NzBhNA?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T08:00:00",
+   "Title": "Nasdaq Europe in 2026: A Steady Year Amid Dynamic Markets",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOFIyNzNqS0lxUGthamNyOUVad01XSGFwNDJwWDNTaUc5MVZCVjdTaFprLWJhcXZUdFd5aTAwREt6aGZjRDBiVGJMaHZTRHg3SlhERWRqWk5xRUQ2TUFKSTAxWVhVM204MHBEWmR5QzNJVzN6ZGJobXZTaGZ0V1ltQ3dmcmJrbWRqcFF3?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T07:58:38",
+   "Title": "ECB Lifted Its Inflation Forecasts After Energy Stayed Pricey",
+   "Source": "Finimize",
+   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSWFTSWY5VGU5d3p6U25WZ29KTDhUdEtvUTBINmdOSEdWNDNjX0V5RV83dnJJT0hfbjc0V205dS1Md0xuYWJNOHlyeXlDOG9kUE05eXcxVlJWaUtIN1NURW1pNmJyS0xraUJ1Yjg0bjBxLXU5dlZSLTR1N1FBYWhSb1U4T0dBbVVmb19ZSVd4Vzh6am1M?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T07:55:00",
+   "Title": "Iran’s half-year GDP contracts 10.8 percent amid war with US: Statistics center",
+   "Source": "Al Arabiya English",
+   "URL": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV1JSUklmRk8tR2oyRlhoMkdPQW9SRkpuSnVYRGdHYU84ZmF6aDhBNVBCUVRScy1zcjBPTVd0dU9xVmlFU2wwMl9fQTVlS2U4TkU2UGZMU1hNRUROa09fbFdkZG1XTk1ZS2ptdXJ3UERUeHdoTl9JNXFQeUMtZ0llT0huakZaMWdJZEs2c3RvdEtFTjQybUVxODdRZHZ6aG45OHFtX1FzN3ctVERVMHg2aXFrTUJjalVfRTNsS0hVM0NWQkhXTmg4WUttS2k1WDTSAdQBQVVfeXFMUE1QUkxRM080RzFXTVBNdEYybHd2VWR3d0labkJkdkMxQmRqR3NrcXlTeDNVVkdrS2VVWkxYajdFMThHTFhEYk8wM2dfYW1Gb1dDNGZwaGxYZEpQVTRyTU8yOVNpaldSNENQbHZvZWRTTl9VSC0yZWRENUZrc1ViODJOTTN6Z3VwWHlxU2xkVU9Ubm5xcjI2bEktTjlQYXlVMm15MU5CbzdMSllndGRiMU9ZM0J5VmpQZGpjcXJycTRmTFA4Vmd3OWZfYmF4NDZKZDVBVXE?oc=5",
    "Tag": "Economy"
   }
  ],
