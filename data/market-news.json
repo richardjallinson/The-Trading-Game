@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-17T12:21:32",
+ "updated": "2026-12-17T12:32:47",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7232.25,
-   "Change %": 2.84,
-   "As of (ET)": "2026-12-17T12:11:32"
+   "Price": 7229.75,
+   "Change %": 2.8,
+   "As of (ET)": "2026-12-17T12:22:47"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27527.5,
-   "Change %": 3.8,
-   "As of (ET)": "2026-12-17T12:11:34"
+   "Price": 27522.0,
+   "Change %": 3.78,
+   "As of (ET)": "2026-12-17T12:22:47"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49241.0,
-   "Change %": 1.91,
-   "As of (ET)": "2026-12-17T12:11:32"
+   "Price": 49202.0,
+   "Change %": 1.83,
+   "As of (ET)": "2026-12-17T12:22:45"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34541.24,
-   "Change %": 0.88,
-   "As of (ET)": "2026-12-17T12:21:31"
+   "Price": 34568.3,
+   "Change %": 0.96,
+   "As of (ET)": "2026-12-17T12:32:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 20.82,
-   "Change %": -12.41,
-   "As of (ET)": "2026-12-17T12:06:31"
+   "Price": 20.89,
+   "Change %": -12.12,
+   "As of (ET)": "2026-12-17T12:17:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 4.97,
-   "Change %": 1.63,
-   "As of (ET)": "2026-12-17T12:06:25"
+   "Price": 4.98,
+   "Change %": 1.72,
+   "As of (ET)": "2026-12-17T12:17:45"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
    "Price": 0.692,
    "Change %": 0.19,
-   "As of (ET)": "2026-12-17T12:21:33"
+   "As of (ET)": "2026-12-17T12:32:47"
   },
   {
    "Name": "Nikkei 225",
@@ -170,11 +170,46 @@
  ],
  "headlines": [
   {
-   "Time": "2026-12-17T12:16:08",
-   "Title": "Statistics Canada numbers indicate Sask. economy healthy",
-   "Source": "MooseJawToday.com",
-   "URL": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVExOT05YR0pMVHdtZnV5V2VGakpfZEpWcmlaRXc3TkVDYWE1M04xOHAxdDZlNndTSHVyV2VjTEdmdTVnQUU5OUpoUEl2YmV2ZVBpeTlnRGZPS2ZHUUNTakoyTThqRzFMM1NaUnVsY25BcjNLbzRQS0NWamVaSVNaNFJmX2N3STlLVVl3MkJ0ZFVUQkl4MmdJTFRob1NlVWctRUlseEFjQnRqVnJIYU9r?oc=5",
+   "Time": "2026-12-17T12:29:34",
+   "Title": "Unemployment Among Urban Youth in Iran Rises Above 21%",
+   "Source": "IranWire",
+   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRlkzM3NsZFFhQmVuVktrd2JUdmlvUDdTOU5fV25fbFFoelZrWjh4MExpdFNWZWJodW1fRERwYnFRMVoxMmQxaC1CRktzdzJNLTItV3JUNUg1NGNyODVOZUlZVk5PMElpLTl2VHB5aXlkRkVBbzNTNlhLdlBWTGNKeFZRNWluamZ2SmJZaXF5bGcwcjF1?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T12:27:14",
+   "Title": "Statistics Canada numbers indicate Sask. economy healthy",
+   "Source": "GX94 Radio",
+   "URL": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY0xManpPMlIwc2l1bldpeEFQbW5HYU9GbHdKY3lDaHA2bFdtNmlnNTlpVFFyWTlfaldWZkpreXJTQ1RYWmJHWUtOSEx1UFF0amhJNEFhY3VkUjBXMmZrQ1ZxV21KU0pIbHdoQW9DX3VrMTBjb3NKbFY3WE5SQ0YtTGU1Ujdzd2JuMDhBMjdIVmhkRWU3RVZfNA?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T12:18:22",
+   "Title": "S&P 500 leaps toward one of its best days of the year as Nvidia and other AI stocks rally again",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNSXJubDdoaXg4Qlhra1puOE9wdVNDUmItRUlQYnZWUFRzcU5sWDNVWlFVX1JCZlNBWFVPTHJiTmFkVDZYM2NKU3RvUm9jRkt0LWNpR3hnWDR0dEEzX19XWE1HaUUwd2RRN2tEWWtLREg5OUVBUExRM0ZEVWV5ejVSSUxNZndnX25KZ3pzWWxrb3VrMEI3X2RpM3g2SFdJUXJjU2ViWW9HM0lwUGxULWJnV29vMlBOaFpzYWhsd1o1TGR6WVZwZlZCUTVBRVRETExNdDU3TU83Ny1zX2xZMXVVRVRhVVJPNmtCemVkcFdfZllLbUVLbmYxNXRNa1YyTm5BYjRVRU5jMG1LTWpi?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T12:17:00",
+   "Title": "Here's Why Alphabet Shares Moved Higher Today",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb0hNcGllcFlaS19FMzRzNnNlMnhwdU5nVmEyWGRlYU9RSkdvTmJSbTdNWk1TVm9zLUNhREM4UmhEYTJ5aVdKd0hXcl9WZGpuNnIwREw5SWZSNGVES2tuR2ZnLVpjdnVtRnJ5MUIyYUNHOFh4Y1BxakEyNHhWMTJHVEN3?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T12:15:00",
+   "Title": "Why Oracle Stock Keeps Gaining",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16ZHBoTHduTjVWUkwzMGtvRWdYR05ENmtsZU80cXF4U0lTWUo2djcwU3FHREZxTnlSTVltUmV5YU9xNWh0SUxqYTA2blVKc3pXRG9CUk5yQm9PRHptZFhHc1dvUi1QTTdyVFV2T2FNbw?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T12:12:52",
+   "Title": "Traders brace for more rate hikes as ECB and BoE flag inflation risks",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONlYxLWpEMllWb3diNHVxTFJFdGFMRkNkMEk1NzFBemxUbXNweWpnaDlFUkxqSWJwRTB2Sk93WGtldXlvRDY4VHhndU90Rk1jNzFtV2JBcGFrc1Y5bllycC1ZWGM5MU9BMWNQY09wdk84bzJIQjRMOThlOHVydkhad2I4ZU1DbW80czdQNEh4Tl81amtyeU12dDg4R2t3dUlGVEdUMVdWTTludHc?oc=5",
+   "Tag": "Central banks"
   },
   {
    "Time": "2026-12-17T12:10:17",
@@ -240,13 +275,6 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-17T11:50:05",
-   "Title": "Traders brace for more rate hikes as ECB and BoE flag inflation risks",
-   "Source": "TradingView",
-   "URL": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV29XMXpGcG8xenA1Qlo4cXd5YS1pbUM0Z1dJY3N3cGV3U1laNzJjQWRNLTdwcFk4YlZFQ3puRlF3Z1ItRXhJUUhxb1k1RVU1cVBtYXI3R1k2YnlTNkt0MUtnbzd2S1dlVF8xQnhJcjUtOVF4MU00dHFqOUxSemQxUHF3WUUxUThaemxENXNxUVZRd1RLUVRPdUQ2aW1HaHNKUkRaRnFVbjI1S3ZIQnNYeXU2S0VaX0RqZk9aRWRJbXV4MkJpcU5GdERKTEFpVWtMTlVIYU9B?oc=5",
-   "Tag": "Central banks"
-  },
-  {
    "Time": "2026-12-17T11:47:00",
    "Title": "Stocks Rally on Strength in Chipmakers",
    "Source": "Nasdaq",
@@ -279,6 +307,13 @@
    "Title": "PepsiCo Stock: 3 Things to Know Before You Buy in 2027",
    "Source": "Nasdaq",
    "URL": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41a3NPN21wREZYSXJYSmt5VVYta3hzYkpMbFZYaDJoZldVVFdEMU9Jcm0wUFhYRmlBNTk1U0szZFM5OFJtOWYtY1ROSGcwVUs3YzBvV21lbzk0UlBxTUlSb05sZlppbFlmUDZhQ1JOMVdmTDdEVmdYeDQwRVo?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T11:34:12",
+   "Title": "Cerebras Systems Inc (CBRS: NASDAQ) Stock Price & News",
+   "Source": "Google",
+   "URL": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yd3N5NlRYX0FWcnBEcHlFaFd1RVZDWU15cnBBck0wZndtNTg2bTIzYWtVSVoyRF81ODRSczlTaUc4UUs4MVFwZW5kNUptRzNtT2EtWWN2N3pnWWpC?oc=5",
    "Tag": "Markets"
   },
   {
@@ -342,41 +377,6 @@
    "Title": "Stock Market Today: Dow Jumps 750 Points As Lutnick Testifies; Chips, AI Stocks Lead (Live Coverage)",
    "Source": "Yahoo Finance",
    "URL": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T11:18:00",
-   "Title": "Mobix Labs, Inc. Announces Preliminary Business Combination Discussions and Preferred Stock Redemption",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY2UtdFZUZ01UVEhRTUM5RWFQS0x5Yl9WVWpFNzZBMnBacjhyTk0tWUwwNDZ2MVg5R3dwV3pLb3I4cXpYS2tpWkdSb0I0S05URm55MG5obHVtdENJUjRHQWZXeEw3MXN6dFdHT2tqRTNGbDlrdWNkT2ZhTEhaWWQzTWlMWXZPOUdZellTbWxyc1pqS010b0pNblhtTXA2djNFNDI3UWxGRUJadXdWYTRYLUppZENnSXVub0tudm5B?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T11:14:00",
-   "Title": "Government Bond Yields Rise as Inflation Risks Challenge Duration",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ1NsdG5UZnBUUEltNFNBYjlmdC1YMFkwSHlKVHIyNzJyMGxVTlF3bWFyTS1RYmNEWnlRUi1UcXlramVkaVQzeGpBdV80cU1DdWI1ZS05R3p5Y3FJalVHSjA0QzdjT08tWmZpRWJtWU95N2Zram42RHZKa3RIN3c3SGdaTTQxc294WFZMS3VLRVVWNUdsR2x6UUxqQXhZREZHRG9xMw?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-17T11:14:00",
-   "Title": "Sovereign Debt Risks Return as Fiscal and Inflation Concerns Converge",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ3NnMGhGS1VyOE9aWV9sQ054M0VNbGo2NXpadkhER3FGTzdCME81OS1zQ19jMUJJSlFzOHE3M2NvcTlWOEI4MWxnTGxpbWg0ZnA0cUtLanhpQ09yT3AyNnBvcmpfSGJYWTRlaWloc1N5RXd1MV9FVzVJZ1pnaHhwS19QTEVjdGpIRE5BVEMyZzZiTzg0X0JUQzc5NGpfbHR1bVNqYndpTVA1UQ?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-17T11:11:47",
-   "Title": "Trump is losing Republicans on inflation, but not on immigration",
-   "Source": "YouGov",
-   "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZi1PZmZ5RjJSVDNRbW80S1RtNnFTSzVYUXQ3cXJkb0U5MWZ1RExxZVdnYVRvR3MwV1VoY3M3RVA1TE5tSTFhZE5pYUJ6ekpvb0hMS05SVlVrcWVJdnlHZUZiYWxOVDlpdC0zTGxLN0tOcTRWT1pVYlF0N29XbFNCX2xoMk14U3FqSl8yM2Rud3VhTFdTZEl3czBsMDZtWXVRMlJXTlZ3?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-17T11:07:31",
-   "Title": "What the Market Needs to Fuel New Highs as Stocks Skyrocket",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/m/3c604727-8e7d-32b3-af7c-af06a2d74d81/what-the-market-needs-to-fuel.html?.tsrc=rss",
    "Tag": "Markets"
   }
  ],
