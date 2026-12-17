@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-17T13:35:52",
+ "updated": "2026-12-17T13:42:54",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7251.25,
-   "Change %": 3.11,
-   "As of (ET)": "2026-12-17T13:25:53"
+   "Price": 7252.25,
+   "Change %": 3.12,
+   "As of (ET)": "2026-12-17T13:32:54"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27616.5,
-   "Change %": 4.13,
-   "As of (ET)": "2026-12-17T13:25:53"
+   "Price": 27622.25,
+   "Change %": 4.16,
+   "As of (ET)": "2026-12-17T13:32:54"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49318.0,
-   "Change %": 2.07,
-   "As of (ET)": "2026-12-17T13:25:50"
+   "Price": 49325.0,
+   "Change %": 2.08,
+   "As of (ET)": "2026-12-17T13:32:50"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34576.02,
-   "Change %": 0.98,
-   "As of (ET)": "2026-12-17T13:35:46"
+   "Price": 34558.86,
+   "Change %": 0.93,
+   "As of (ET)": "2026-12-17T13:42:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 20.51,
-   "Change %": -13.71,
-   "As of (ET)": "2026-12-17T13:20:46"
+   "Price": 20.5,
+   "Change %": -13.76,
+   "As of (ET)": "2026-12-17T13:27:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 4.98,
    "Change %": 1.72,
-   "As of (ET)": "2026-12-17T13:20:45"
+   "As of (ET)": "2026-12-17T13:27:55"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
    "Price": 0.692,
    "Change %": 0.19,
-   "As of (ET)": "2026-12-17T13:35:54"
+   "As of (ET)": "2026-12-17T13:42:54"
   },
   {
    "Name": "Nikkei 225",
@@ -170,6 +170,41 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-17T13:34:53",
+   "Title": "S&P 500 leaps 3% toward Wall Street’s second-best day of the year as Nvidia, other AI stocks jump",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQd0NSTklRQUFzZ2JDNFJmbFZrT0hfd1Bnd0NwY0owM1A4US1fLVhoQVhXemEtRm9Ua1pYTWNFck1pU21BZkNEV1lpRTg2UGplTld0Rmw2bnhTRldGTkszUFlrRTRlVHZlOFRlVEZxeWtBZHktSWRkLURzdkhKY1QweFlxWVNGSlU0MW42NkdlUXlSX01rUk92c0VWT3dzR0xudmFRMnA2eFY3dGFoVHE1aDhuaUZ3Vjh5THh0UGdxUmZZOW90LTIxY2FRQW9taS01YVRpTXdjU19QQ3Y2SmtLWGtkVXJxQXJFTWlYVTJMOHdCWGlfZFd0Z1lJOHhQTHRtaGlJaWVJYjluQWM?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T13:32:12",
+   "Title": "Italy Inflation Rate Falls to 5.4% on Dec. 16, From 5.5%",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONW5SVC1DOEJWM3lFeFFURmsxaTJNZDMzb1gxQnFjYzZUYWhDNFUtcnhIWUtuc2hvN3BHS0pzM2NqVzl1MVV3SVdGRDljdU9IdWNpTE02TE9iWG9OQk9yMGFrNmxvOFJxdXdBNWNENkcwODFiZl9Fd1hxV0xWQ1lvaXFTUXBlazMzTGpZM2I2QWNXeGtodTFmRW1PYjUwWTlXT3Q4VjhsNjVTM0xfNFVaWU1GZ1poT3BqUkxMQXZxSTVQYXlkeW9xRURCSTZqdw?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T13:32:06",
+   "Title": "S&P 500 leaps 3% toward one of Wall Street’s best days of the year as Nvidia and other AI stocks jump again",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQZ2M4VlBJVEtmamphQlVNVTZZRy1NNF93cUE2Y2kzUHRkNHJ2ZDJTRDFqeTVITVpzVHVJWmdldDJCczJ1cUllRkVBaEMzblpxZm4yYnNsY05qd2tRQnNYV0gxUkx6b1czUHdLV1IxZVhkMk9rRml2Z2xEUDVtMUY3SmVVNm1POFNvSXdOaERYS3d3cF9jMHR3TWwwemlaVDdNZ0cySGlscC0zMTljRnpvS3dGQldUNmpXREdvMWxLcnRtbldHY25BVHhmOUFYbzVjNDJTVmdva2tGWGFkUUphUmo0Z2lyalZTNjl3R0Vhd2w5VkxBNG00MmFTbXduSWRKMXQxOVVsWEkyZzVOTUxWNHl1OXdCdnI3Zmc?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T13:27:53",
+   "Title": "Intel Is Up 47% This Year but Has Only 14 Buy Ratings. Here’s Why Wall Street Isn’t Convinced",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQVk1iRzR0S1JPWUtma1lmS3lMV3V4c21UZ29aaFpTeXNrR1Q5X0hKLUYxOVN3eWFRaFVXd1NBN3QwMFhMWEU4cUhSMHVQdTY2eWpGZElZalV5S1c3V2I4dE5wNmFxQVdIMzZ4TW9QMWl5dW8xdXJOU2kxS19KRTBRSnE2SVJxWDBoX3dXbE1JV2FORHMzZk96dUpNLXdueTlieUlHUEItalZubjBOZDZkejJRSmIzd1lQN09tcXlHajAxNnJOeFhzc2lUTGdqamtKeVZremdkUlViTXpra2NpeUZGcFVUWldGanM3UmhQY1lPT3NfNW14RDBpMy10VC1Yc1A0dQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-17T13:24:00",
+   "Title": "MillerKnoll Stock: 3 Insights Investors Should Know",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTXdkMGZqa2k5WVBJazN3TnVBRkRtMVJjaW53YkJWRHNjcGtsN1QzeVpHTEFDaGUxS3ZYc2d0b3NPNDlyX3EycHNFaTV4Qkk0WGt4MVphQWVDZUQzc29lT1FmQWdIeDJaMGcxLXpaam1pb2JMbWp4VnYtVnhFckY1U3FvTVJGQnZMRnc?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-17T13:22:30",
    "Title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
    "Source": "ABC News - Breaking News, Latest News and Videos",
@@ -205,11 +240,25 @@
    "Tag": "Markets"
   },
   {
+   "Time": "2026-12-17T13:06:17",
+   "Title": "Retirement and Inflation: Protecting Purchasing Power Over a 25-Year Retirement",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTUJjZEIzdUVrRHdiendtam5FLTBpS2ZielBjcWllVVUzZEFna3NNVE5tTUluOU8wMG8wX0tMTTM2cHNBMDJkSEFQbzRzQWh6dlRaVFYzMDhMeGRDdmpEVkVleE1YcmY5Q2xFX285bmM0eGs2NkNFNThERjlQTGIyZHl4Njd2VkphRXZlS21kdW9RRUNBTnN6Z3lkdjdwM0M0U2xWVmZhSnlEV3FEZ1FNbHdwZHc2RG5jYXp1X1d1QktOMUFQV1E?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-17T13:05:49",
    "Title": "Egypt’s Central Bank Held Rates At 20%-21% After Inflation Picked Up",
    "Source": "Finimize",
    "URL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWJuMzl4NnU4MW9mZFNZZFJTZEY4TEhJQW9waGJDSVJCMzJLQTRrOC13VnlncDdYWnJUX0YtXzJaUmlxZ3NiX3pCTWNRcm5CeVVVaWdjWVdpSWE5Qk9CM29VdWhWcnpsa2RjUTVQZy14NXVhMGJBQWh1SnhSNVM4NWM4azFzUGhySzY5enFJSkNjOGoyc21Rbnh3?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T13:03:53",
+   "Title": "Investors Have Bought $2 Trillion of U.S. Stocks With This Type of Fund in 2026",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWVY5UC0yMTFaS25CaFVIb0hQc3FJUzZLNS1EMEVkTHF1WEdRd2Z3amVvZDBHWUQtbjB1ZGhTWWpyYnpESGRFUTdNMllqYXJPcVh5cmhwamlUTGZzdmZDMGlHalczN3Fac2x3Tk5kSUI4NGdVV2JvZUlTZFZUT3ZrQU8yOXRqbUdKZkpsaTVVNnBUMk1nNjNIaEI2M21pbHRjV0JkNU9DS3EyOG5FOFlNdnZxNDRJT2JzZzUwOGpIaE9YeEJDekE1VFU3cWs1eW1femJ2OTJLVzZINTdnQS0xRF9TaXFJUW43dHJLLVBuRzZwQTdGTVE?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-17T13:01:14",
@@ -224,6 +273,13 @@
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQnJDMHJZV3lwNmhSQmswaXJPVmRzY2VFTEphMGVYUHFzLV9MSXd5bjdDNE1SdGVWbnAtb21GQ0pCRl91N0FjMW1uSGhQSGdEZWxoS01IMXhjRmhKS3lRQVYzWm5Ea2w2ODc2Ql9FYmJSYkJhNFpQQU0zYWRRQzJCQ0JTZ2hfT0RYVEM0RDU0Ujc1WVpzYldkRGY5MVNPV3Q0NENV?oc=5",
    "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-17T12:54:47",
+   "Title": "Meet Wall Street’s Safest Dividend Growers: 4 Companies With Decades of Consecutive Raises",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNeUR2OEhfMmdncWJ4ZkphaTBnNTBQeWUxVGhsa3RWMVNETVJFWUJLdXNHbVlxaHNuSlpfaDZKcFUxYlJPR0hkVHoxMkllQ2VoS3dxOHk0NS0zd1NNLWU5dWpCR0F6SEQ3dU8xR1VvSFRnV3lKcDFFYWZEVXoxS1ExSEFKMDVCdFB2QWRiZHJUdzR0YzJfVGxHenpYY3doX21zMXRsWVItUW9IVldKQjF3M1ZudHB6UVdFbkFsRk8wNkVYM3JmcFhNY28xcXlrdFNlalhyZTM3QjViRzdybGI2NHAyTFRpajZ3QUdfX083a2lWWGxSSkY1bGpfb3FuXzlRTWt3?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-17T12:54:20",
@@ -321,62 +377,6 @@
    "Title": "Fortis Inc. (TSX:FTS) | S&P/TSX Composite and TSX Venture Composite outlook",
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMXF0OFRUaDB3N2d4ZWZBTjA0dm4yeWVLTEtjbTZvM0pqOWtJQW80QzJFdmJfLVpZb3pTeG50QXNzbTVjSHhBLVpnRkJkeTdNdk5yc1RaSm1RM0NuMUs3SGZYMkJaeWY1d2U5blJHLWMydGhyQ0laRThMdlVscExJT1dMQUVDbGsxcjBHX2hsWHBGaGR1MFhqdjZJMmpBNDN1RkZN?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-17T12:45:10",
-   "Title": "Fairfax Financial Holdings Limited (TSX:FFH) | S&P/TSX Composite and TSX Venture Composite outlook",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSmlYNjl4dVpmY09fTy00UDRqOFZxZG12YTR4RHU3UV94d2xUYi1tQ3J6d19QM1d6UHdQVUF4Yk1VSTFnN2xvS3UtcEcwM0pTN0RfZHA5Qk1fWjA2TmpFMXdHUmVZTkRxUklvTlI4TFhjVHRVdHhGSzNRZnY2TV8yU01WbFZtcVoyMmVrenpYM25STy1td214aVBtNzVrYm0yajMwU0tHX2FsdUx0QnRCX0thcUV2MC1obGNxQWNTcjRsUWs?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-17T12:44:55",
-   "Title": "Emera Incorporated (TSX:EMA) | S&P/TSX Composite and TSX Venture Composite outlook",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTk5WdndwamwzNEduSzBtVGxwR3VrcVh3VDhGU1cxTnlwaVdLWW5yVEFmZjN2VURvZzlMRk9XMWJGQWUySVU5UVhSU3pOVVIxMEh3YXlSWWlxSzlwN2F6aHRTTUJvV01kdWMyME4wQXVyUDQwM2RjSHZja25YOG1fTzd2WGJEN3dUc25mZ2JoeGVJakw2TnRsbVozaWw5bHppQnF2cE9xLWRXelp2M1E?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-17T12:44:41",
-   "Title": "Endeavour Silver Corp. (TSX:EDR) | S&P/TSX Composite and TSX Venture Composite outlook",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ21sdHdrOTg5MUFGUXQ2Q1hlcVUzTC1vUlNmd0U0MFRHOGMxdWYzWUUyUTVYNm1PVzlQX2trbmNUdmkwbTJsM1F1ZFhROTNpdF9QVl9tT3Z0ZXVnRTZmYmFXWE5yQ0VTek9idEQtSWp4UTA4VE9zVDhzV3JuMEZ0X3ZPMlYzalU4bE5BRlRScFFNLW1PYlJGS1oyb1g1NTJ0UVBRTnpjbzk5OXlQenc?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-17T12:44:33",
-   "Title": "Dollarama Inc. (TSX:DOL) | S&P/TSX Composite and TSX Venture Composite outlook",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMmxkR0xUNjNHVVpXWnk3UUhTcVFvbmVhM21lZGlNWXYtaDRtcG5NSlUzRG90TzZSalBLMjdDWVg0aWtIZDdtNnAxY1ZFN2NSU1RLR3VqZ3FrSEMtUXFDRFg2YS1ocWVaSlFkQThWRzdTN2xRdVQyUWEzTUN4ZHdQRkJ3Y3FKWmdBMjQyNkM5RUZ2VmpfZ1lPTnZkYU9VR0lVR1Q4?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-17T12:44:12",
-   "Title": "Capital Power Corporation (TSX:CPX) | S&P/TSX Composite and TSX Venture Composite outlook",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUXZRTzlQU2Jid0JmZnE5VndQMnZ2bGZVUlRYTjA3eVptQTVySlRxS21IYkZfel8zV1ZXanUtanBZWkhUSUZMWFRwdUpJbE5JNGRkTllWMFlpZUcxRHhZVkRGWTFvRkFZZTMtTmNtNVB1cHdGeXNuVHZWR3RLTXdYZTZiNFdZOXdmSEZYNkpEdWtwRHBveVh1a2tqV0MwV0pnZ1c5VF9nR0ZGUTNSXzB3b0pSVDB3clU?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-17T12:44:06",
-   "Title": "ECB raises deposit rate to 2.75% as inflation stays high",
-   "Source": "www.dukagjini.com",
-   "URL": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaFlxcFpNOE1jWHpZR3dqaG91b0hsOG1kNE5sMlhiWDNjTjVpSGVkUnV6UWZvQ2lxdjFseGpJQzVUZmpqYWJCdVhzTUVyTWdjVnFuWjgzQzJfRjNwbjB2UTR5RGJpaU1fV2VtNm1iczN2MEtoR1hISENqX1l1QUhqOFplR1QzMlZGaU9UNlFsUHRQWjA?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-17T12:44:05",
-   "Title": "Canadian Pacific Kansas City Limited (TSX:CP) | S&P/TSX Composite and TSX Venture Composite outlook",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVjNOQlRlVzNaWC1Md3V2dkp2NXhHTTdXQ1A5Wlp3Zm9IYy1seHVhcDZkc0dUUDQwdWpBbzk3U005VHducEdtQ1REOUNHVWp0LUpZNEZXVkVJd2dhaDZ2eFZvVzdjd0kzSThNam41YlU4WnVVWjhaY0Z5UVAtZnQ0Qi0xVkVaVUtPZE03QmhfTllFc1JWV1ZtSjlpMlRpaGtEQ0dFT3BQbnJhRXo0S2N6Q3BycXIzcEhKSFBOMndrdHU0YWhSWmdZ?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-17T12:43:57",
-   "Title": "Canadian National Railway Company (TSX:CNR) | S&P/TSX Composite and TSX Venture Composite outlook",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVVJqVEJnWkJDN2ZTMDZNZ0VNbkNJVTA5VGltQ2JLcDBfcXlSZ2t5TUFkNGotaDIwMGpRczFQOFhlQU1EOGVOdjNCeGlUMTBzVUtweWQ5ZjRid0EyVHZZNlBPOU5ISUppSzZpNklCTHZ5Mi1xQzB5d2hIYVBxNUhYMkRaNlRzSk5rRTROSURWaUFzYUR1dG1EWUFLd1I5eDgydE5tMmxQdXJFVFNmdjc4UC1JTktONEdWaTBMYmpEdmVDVVpN?oc=5",
    "Tag": "TSX"
   }
  ],
