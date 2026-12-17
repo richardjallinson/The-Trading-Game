@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-17T15:46:38",
+ "updated": "2026-12-17T15:50:58",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7253.5,
-   "Change %": 3.14,
-   "As of (ET)": "2026-12-17T15:36:40"
+   "Price": 7251.25,
+   "Change %": 3.11,
+   "As of (ET)": "2026-12-17T15:40:59"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27619.0,
-   "Change %": 4.14,
-   "As of (ET)": "2026-12-17T15:36:38"
+   "Price": 27616.25,
+   "Change %": 4.13,
+   "As of (ET)": "2026-12-17T15:40:59"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49325.0,
-   "Change %": 2.08,
-   "As of (ET)": "2026-12-17T15:36:38"
+   "Price": 49310.0,
+   "Change %": 2.05,
+   "As of (ET)": "2026-12-17T15:40:59"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34573.73,
-   "Change %": 0.97,
-   "As of (ET)": "2026-12-17T15:46:31"
+   "Price": 34513.66,
+   "Change %": 0.8,
+   "As of (ET)": "2026-12-17T15:50:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 20.22,
-   "Change %": -14.93,
-   "As of (ET)": "2026-12-17T15:31:31"
+   "Price": 20.24,
+   "Change %": -14.85,
+   "As of (ET)": "2026-12-17T15:35:46"
   },
   {
    "Name": "U.S. 10-year yield",
@@ -46,9 +46,9 @@
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6927,
-   "Change %": 0.29,
-   "As of (ET)": "2026-12-17T15:46:38"
+   "Price": 0.6926,
+   "Change %": 0.28,
+   "As of (ET)": "2026-12-17T15:51:00"
   },
   {
    "Name": "Nikkei 225",
@@ -169,6 +169,13 @@
   }
  ],
  "headlines": [
+  {
+   "Time": "2026-12-17T15:33:31",
+   "Title": "Canadian yields surge as traders dump bonds and flock to stocks",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/canadian-yields-surge-traders-dump-203331172.html?.tsrc=rss",
+   "Tag": "TSX"
+  },
   {
    "Time": "2026-12-17T15:28:56",
    "Title": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt",
@@ -370,13 +377,6 @@
    "Title": "Update: Chipmakers Send US Equity Indexes Higher Amid Thin Trading Volumes, Soaring Treasury Yields",
    "Source": "Yahoo Finance",
    "URL": "https://finance.yahoo.com/markets/stocks/articles/chipmakers-send-us-equity-indexes-190438028.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-17T14:02:00",
-   "Title": "Stocks Had a So-So Year. 2027 Could Be High-Flying—if History Is Right.",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/m/494b4a47-7175-3a1d-b301-97515f9088ca/stocks-had-a-so-so-year.-2027.html?.tsrc=rss",
    "Tag": "Markets"
   }
  ],
