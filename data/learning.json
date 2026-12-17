@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:35:53",
+ "updated": "2026-12-17T15:46:40",
  "date": "2026-12-17",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
@@ -249,6 +249,19 @@
      "Verdict": "Flat so far."
     },
     {
+     "Game": "Regular",
+     "Time (ET)": "2026-12-17T15:35:00",
+     "Action": "Sell",
+     "Ticker": "SPXU",
+     "Shares": 171.0,
+     "Price": 31.83,
+     "Reason": "Richard sold all SPXU at 3:35 PM ET (relayed from chat)",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
+    },
+    {
      "Game": "Leveraged",
      "Time (ET)": "2026-12-15T13:00:00",
      "Action": "Buy",
@@ -429,6 +442,19 @@
      "3 days later %": null,
      "Since %": null,
      "Verdict": "Too early to judge (no close since)."
+    },
+    {
+     "Game": "Leveraged",
+     "Time (ET)": "2026-12-17T15:35:00",
+     "Action": "Sell",
+     "Ticker": "SPXU",
+     "Shares": 200.0,
+     "Price": 31.83,
+     "Reason": "Richard sold all SPXU at 3:35 PM ET (relayed from chat)",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
     }
    ],
    "Mistakes": [
@@ -456,9 +482,9 @@
    ],
    "What has worked": [
     "Regular Commodity: 2 closed, 0% wins, avg -0.93%",
-    "Regular Other: 3 closed, 33% wins, avg +1.44%",
+    "Regular Other: 4 closed, 50% wins, avg +2.54%",
     "Leveraged Commodity: 3 closed, 0% wins, avg -0.98%",
-    "Leveraged Other: 3 closed, 33% wins, avg +1.44%"
+    "Leveraged Other: 4 closed, 50% wins, avg +2.54%"
    ]
   },
   "Grok": {
@@ -6352,7 +6378,7 @@
     "Corr": 0.66
    },
    "Canadian dollar": {
-    "Beta": 0.87,
+    "Beta": 0.88,
     "Corr": 0.19
    }
   },
