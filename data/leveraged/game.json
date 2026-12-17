@@ -13,7 +13,7 @@
   "SPXD",
   "SPXU"
  ],
- "updated": "2026-12-17T13:20:32",
+ "updated": "2026-12-17T13:21:09",
  "standings": [
   {
    "Player": "Richard",
@@ -21,7 +21,7 @@
    "Return": 0.026310000000000056,
    "Cash": 3.19,
    "Shares value": 10259.91,
-   "Vs TSX": 0.02073605782350807,
+   "Vs TSX": 0.020814269207654945,
    "Note": "Human player, joined Tue Dec 15",
    "Rank": 1,
    "Vs hold": 0.017366910569105887,
@@ -33,7 +33,7 @@
    "Return": 0.017179999999999973,
    "Cash": 7633.4,
    "Shares value": 2538.4,
-   "Vs TSX": 0.011606057823507987,
+   "Vs TSX": 0.011684269207654863,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 2,
    "Report": "Due 4 PM",
@@ -45,7 +45,7 @@
    "Return": -0.00262999999999991,
    "Cash": 7435.3,
    "Shares value": 2538.4,
-   "Vs TSX": -0.008203942176491896,
+   "Vs TSX": -0.00812573079234502,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 3,
    "Report": "Due 4 PM",
@@ -57,7 +57,7 @@
    "Return": -0.005870000000000042,
    "Cash": 4466.0,
    "Shares value": 5475.3,
-   "Vs TSX": -0.011443942176492028,
+   "Vs TSX": -0.011365730792345152,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 4,
    "Report": "Due 4 PM",
@@ -69,7 +69,7 @@
    "Return": -0.012900000000000023,
    "Cash": 9871.0,
    "Shares value": 0.0,
-   "Vs TSX": -0.01847394217649201,
+   "Vs TSX": -0.018395730792345133,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 5,
    "Report": "Due 4 PM",
@@ -80,9 +80,9 @@
   "Index": "S&P/TSX Composite",
   "Start": 34393.97,
   "Start date": "2026-12-14",
-  "Latest": 34585.68,
-  "As of (ET)": "2026-12-17T13:20:16",
-  "Return": 0.005573942176491986,
+  "Latest": 34582.99,
+  "As of (ET)": "2026-12-17T13:21:01",
+  "Return": 0.00549573079234511,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
  "positions": [
@@ -298,7 +298,7 @@
    "Date": "2026-12-17",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
-   "Return": 0.005573942176491986,
+   "Return": 0.00549573079234511,
    "Point": "Latest"
   },
   {
@@ -1010,7 +1010,7 @@
   "Mode": "scan",
   "Missing quotes": [],
   "Trades added": [],
-  "Last price refresh (ET)": "2026-12-17T13:20:32"
+  "Last price refresh (ET)": "2026-12-17T13:21:09"
  },
  "benchmark2": {
   "Index": "Hold CNDU (2x TSX 60)",
