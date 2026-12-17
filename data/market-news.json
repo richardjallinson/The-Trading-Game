@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-17T13:05:39",
+ "updated": "2026-12-17T13:12:39",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7241.75,
-   "Change %": 2.97,
-   "As of (ET)": "2026-12-17T12:55:39"
+   "Price": 7245.75,
+   "Change %": 3.03,
+   "As of (ET)": "2026-12-17T13:02:39"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27571.25,
-   "Change %": 3.96,
-   "As of (ET)": "2026-12-17T12:55:39"
+   "Price": 27589.25,
+   "Change %": 4.03,
+   "As of (ET)": "2026-12-17T13:02:38"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49298.0,
-   "Change %": 2.03,
-   "As of (ET)": "2026-12-17T12:55:36"
+   "Price": 49306.0,
+   "Change %": 2.04,
+   "As of (ET)": "2026-12-17T13:02:38"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34582.65,
-   "Change %": 1.0,
-   "As of (ET)": "2026-12-17T13:05:31"
+   "Price": 34577.54,
+   "Change %": 0.98,
+   "As of (ET)": "2026-12-17T13:12:31"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 20.57,
-   "Change %": -13.46,
-   "As of (ET)": "2026-12-17T12:50:31"
+   "Price": 20.64,
+   "Change %": -13.17,
+   "As of (ET)": "2026-12-17T12:57:31"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 4.97,
-   "Change %": 1.63,
-   "As of (ET)": "2026-12-17T12:50:35"
+   "Price": 4.98,
+   "Change %": 1.72,
+   "As of (ET)": "2026-12-17T12:57:35"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6922,
-   "Change %": 0.22,
-   "As of (ET)": "2026-12-17T13:05:41"
+   "Price": 0.6919,
+   "Change %": 0.17,
+   "As of (ET)": "2026-12-17T13:12:39"
   },
   {
    "Name": "Nikkei 225",
@@ -170,11 +170,25 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-17T12:54:20",
+   "Title": "Broadcom Rises 6% as Wells Fargo Names It a Top Chip Stock for 2027. CEO Hock Tan Said Its Next Switch ‘Will Likely Scale Even Faster’",
+   "Source": "Yahoo Finance",
+   "URL": "https://247wallst.com/investing/2026/12/17/broadcom-rises-6-as-wells-fargo-names-it-a-top-chip-stock-for-2027-ceo-hock-tan-said-its-next-switch-will-likely-scale-even-faster/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-17T12:53:16",
    "Title": "ECB raises rates and opens door to further hike as inflation rises By Reuters",
    "Source": "Investing.com",
    "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeUI2MEhGZ3JsaE1kaFJSdGxlTXQ4ZDYxZHVnWkg5LWV0QkI2TEp2WEVsN3Qwb0JhNHc3UG8yckhfbmpZOXI0N3JnNnJGXzBHR1B5ZlZWVjJCekZ3Z3c0VEtFcVhmeWgxUU5PWExTbzBodmE1TG9OaFAxeF83Y19FZ2RPM2NjSnk4aWV2Y3Y0UGJ5QnNBMUN0X08zTF9yZ0VuZTREelR6UDl0ODdybzFCUEdiWjNzcEtnS0E?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-17T12:48:48",
+   "Title": "WSP Global Inc. (TSX:WSP) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM0g4aFEzR0NZaHhYUzlOY3RhaG1LWjRxRFNYbEJld3Q5cGY1bUlONFdDUkZmWEVGY1h2cDllcGlJRS1VWndXLURFMzJGT1FqZzhaZGlYSHhZQ05vWmNJY2FEblBLeXZtbkhkaUhydWhFWGZNVzM3U0xST3dVY1NNQnp3VnFWWFZKYXFjTHdfQlE0TjEzYmYxREtoRzNsbk9BbTRKbFR0QWpQWE0?oc=5",
+   "Tag": "TSX"
   },
   {
    "Time": "2026-12-17T12:48:31",
@@ -254,6 +268,13 @@
    "Tag": "TSX"
   },
   {
+   "Time": "2026-12-17T12:44:55",
+   "Title": "Emera Incorporated (TSX:EMA) | S&P/TSX Composite and TSX Venture Composite outlook",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTk5WdndwamwzNEduSzBtVGxwR3VrcVh3VDhGU1cxTnlwaVdLWW5yVEFmZjN2VURvZzlMRk9XMWJGQWUySVU5UVhSU3pOVVIxMEh3YXlSWWlxSzlwN2F6aHRTTUJvV01kdWMyME4wQXVyUDQwM2RjSHZja25YOG1fTzd2WGJEN3dUc25mZ2JoeGVJakw2TnRsbVozaWw5bHppQnF2cE9xLWRXelp2M1E?oc=5",
+   "Tag": "TSX"
+  },
+  {
    "Time": "2026-12-17T12:44:41",
    "Title": "Endeavour Silver Corp. (TSX:EDR) | S&P/TSX Composite and TSX Venture Composite outlook",
    "Source": "kalkine.ca",
@@ -303,6 +324,13 @@
    "Tag": "Central banks"
   },
   {
+   "Time": "2026-12-17T12:43:51",
+   "Title": "Update: US Equity Indexes Jump as Chipmakers Rebound Second Day Amid Thin Trading Volumes",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-chipmakers-174351759.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-17T12:43:42",
    "Title": "Canadian Imperial Bank of Commerce (TSX:CM) | S&P/TSX Composite and TSX Venture Composite outlook",
    "Source": "kalkine.ca",
@@ -349,34 +377,6 @@
    "Title": "Aritzia Inc. (TSX:ATZ) | S&P/TSX Composite and TSX Venture Composite outlook",
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS3hMZ29qbGk2TDhjd29wWFlkLURpRThjWmZZRm1IRURub1VuZXNiYlJmN2xMOGRYenM5Rnlwc1d5UFJNTDhiSkRCbjQ3LXp4VWd6WWtRaXIwbmFDM0FXVTlmU3MyaHdEOWJtUEpNOGxXUWlCN1BYSFlDWUthQXA2ai1vTThZUXJMRV9jczBoOHZRV3NpSVNhMUVEblJMdkw5?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-17T12:42:28",
-   "Title": "Alimentation Couche-Tard Inc. (TSX:ATD) | S&P/TSX Composite and TSX Venture Composite outlook",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNnFwNkpUS0N1ODd4a2FSTmpnakQzZnRYNVg4NTF0YWVoblM2dnRCTjAtRUVuT0p2OVhhZjY0NG0zRE14WmtpNlI2QW1pYU82b2hyMTM5Z1NxMXRZU21SZ2dDTGJ0dnZ5NzFzQ2VDT1ZVM0xHYWpUX05GT0FyMFpoR01fZ3I1R2U2dEdNZXZuQzNKbHFrc0ZWamNSYmx4bkNUcE01aXBpTW9QTUdDWFcwbnlVNDJUNUE?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-17T12:42:20",
-   "Title": "Altagas Ltd. (TSX:ALA) | S&P/TSX Composite and TSX Venture Composite outlook",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRzVKcTRSa1hNZmYzUkktTlNDSnVvcjVORThLYXowVnFBX2FrOW9NV1FfWVBKMjgzd3ZmMVNRRFB2SXpkbXExdk1IczNGSVRpaXoxYTB1c3hCNTBqcno2ZXVXazhldUx1UV95cEhuZ3FUSlh5UW56RE9lX2tJSU51bDg2OHVfWDcwTi1DdnZjLWoxdTJMdl9iSnFqNDFibmNsSmRsaA?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-17T12:42:13",
-   "Title": "First Majestic Silver Corp. (TSX:AG) | S&P/TSX Composite and TSX Venture Composite outlook",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZlEzeXY3c0NmU1RsR0VGSlE2ZXJ5VXlZMXRYUUF0clEtbDZsODdIcjBpUHdob2x0UkVPeUd3T3E3SnZXdTNFNmZENzc3czRlZmlTRnRxeV9mZF9ycFlIRmpQUTAzbGtNNUw2SEE3dVIwbHNYUV9Ec1o0Q3JBMUlFSU9GMlk2M0JPWnFEcGlHT3lyUzIyQ0Z3WUZLUUU5eVo2dE1wcVEwcFNLWjhxVHlWTVMzRQ?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-17T12:42:06",
-   "Title": "Agnico Eagle Mines Limited (TSX:AEM) | S&P/TSX Composite and TSX Venture Composite outlook",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeDIwWDRsQ0phcFpWTjlNOFBORVpyUWVYSFY5MlFqWVVrM2pRTVNlR2VfTHFBUnNFTzBTU095TFliQmJvbUdxSWdlSjI1OVZhWjMxNXFwMmdIalFJelE3VE5ObUV5Qm4tTkZkZlBaS01HWE1CMHhMUXVGZERidE9idGloTjNjVGVVQ1ZjV0wtbmR3SUpLSFhIZkE0WG9JLXRpODdqMnR3RE9LMWpFczJPX2cxbFI?oc=5",
    "Tag": "TSX"
   }
  ],
