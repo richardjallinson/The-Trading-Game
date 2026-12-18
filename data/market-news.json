@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-18T14:05:57",
+ "updated": "2026-12-18T14:18:08",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7363.0,
-   "Change %": 1.41,
-   "As of (ET)": "2026-12-18T13:55:57"
+   "Price": 7364.0,
+   "Change %": 1.42,
+   "As of (ET)": "2026-12-18T14:08:08"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28058.5,
-   "Change %": 1.41,
-   "As of (ET)": "2026-12-18T13:55:55"
+   "Price": 28063.5,
+   "Change %": 1.43,
+   "As of (ET)": "2026-12-18T14:08:08"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50031.0,
+   "Price": 50033.0,
    "Change %": 1.35,
-   "As of (ET)": "2026-12-18T13:55:55"
+   "As of (ET)": "2026-12-18T14:07:49"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34917.03,
-   "Change %": 1.12,
-   "As of (ET)": "2026-12-18T14:05:46"
+   "Price": 34898.0,
+   "Change %": 1.07,
+   "As of (ET)": "2026-12-18T14:18:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.93,
-   "Change %": -12.02,
-   "As of (ET)": "2026-12-18T13:50:46"
+   "Price": 17.82,
+   "Change %": -12.56,
+   "As of (ET)": "2026-12-18T14:03:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 4.98,
-   "Change %": 0.2,
-   "As of (ET)": "2026-12-18T13:50:54"
+   "Change %": 0.16,
+   "As of (ET)": "2026-12-18T14:03:04"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6938,
-   "Change %": 0.16,
-   "As of (ET)": "2026-12-18T14:05:57"
+   "Price": 0.6936,
+   "Change %": 0.13,
+   "As of (ET)": "2026-12-18T14:18:10"
   },
   {
    "Name": "Nikkei 225",
@@ -170,6 +170,20 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-18T14:04:02",
+   "Title": "Why Nike Stock Is Sinking Today",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.fool.com/investing/2026/12/18/why-nike-stock-is-sinking-today/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-18T14:00:45",
+   "Title": "Argentina's unemployment rate reaches 8.3% in third quarter",
+   "Source": "TradingView",
+   "URL": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ29CZE9aZVhiVXZUM1V0RFZ4dElKQmZxVHpZTGhFR3hieDBMSWttVFVOYVBqQ1RHelBjdVoydmtYUDVVa0UwLUFFUXlTNE4tZGpJcmwwYjJqVFZwTHVjT1BuWXQyUTFLajNyTDdpWGUwOEJJWDFqbGxSZGtETUFSLU9FSzMzUTVELVpfcW8zLXVtR29ZMWhOb0kzZ1JEZ0o3Y1ltVnM0aEFIdmd4R0E5RjFDSEpGaDJ3Q1p5d3llT0NUdndMNXA4?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-18T13:57:00",
    "Title": "NY Fed's Williams: AI Could Boost Inflation, Rates",
    "Source": "Briefs Finance",
@@ -191,11 +205,18 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-18T13:54:13",
+   "Time": "2026-12-18T13:55:32",
    "Title": "Cuban GDP collapses as US piles on pressure",
-   "Source": "Yahoo",
-   "URL": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUHRkYkZldmF4LW9RMjhLeFlWbURKczVJWFN2S1F0ZGgzSm9NeXRwdDNGNFI1ZXdsci11RURmT1RLXzd6cnlRSGRrekpOWEI3VjU2OXZrZlFaVFMtQVU4NWozdDhhWWJpNm1MVlpmbS0zSFRHdzJ6SDdvMGtiOXJjZUxSaTFrTVRSdFE?oc=5",
+   "Source": "France 24",
+   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZnRuV29aOVctc2JLMjAxS0E5SWxjODM3SDlhUlZQeU04QWZRVHVYdnR4QkVncUNySk14X0JXWlUyYUhSLWZlQlVaNU51UFVONUR5bWpHV0FvaG9ncm11dFItcC0wNGE3UDlOaHVxY0p6UmlTeUk4YW1zamFxSWhmZU1yYzlPczRBb0lSbVJfY2NzZDhL?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-18T13:50:55",
+   "Title": "Blackberry, best performing stock on TSX in 2026, beats revenue forecast estimates",
+   "Source": "BNN Bloomberg",
+   "URL": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVmk4ak5ZeWlDRjB3MmF4cDgzbmdvSS02anF2c3JHczYtb2RpY1h4ZjQ1R3E1NzVtSzg3ZV84U2pjeGkzZ2tBeXFxbnB2d0RpclFfY2JaTmljNjBBNmR6QVd0VnhXcGl5SEoxZWgzVUhfai1kODB6bkd3QkFGZVR1dDltRGNjZ0VfM2VhaWxDb1Bub29nR2FWTEl5LWV2WDlvUmluN3pRQzNJOWJIZzFwMFFDN2JpZDZLT1N5RGVYRXAwT2twQnplMnJZS1JzZ0FhSXVhRHVzRVNGUQ?oc=5",
+   "Tag": "TSX"
   },
   {
    "Time": "2026-12-18T13:47:33",
@@ -326,8 +347,8 @@
   {
    "Time": "2026-12-18T12:41:09",
    "Title": "‘The Fed is fighting a boom it mistakes for inflation,’ says Wellington-Altus’s James E. Thorne",
-   "Source": "Seeking Alpha",
-   "URL": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPLXo5WFVzbThkcFNua3d0S1RHRHB6Q1ZYbzdLdTJhRFE4NjM0dDdsay1IMjdzY0ZWanZvZjQzMzhMMnA3WUN1M2hJbW9GcW5Ld0NhNGFGSGVVUE1KTC1xN2tUWEh3alViY0loaENUeFBZdDdwU2hKVGswQXgyZnViZlpMZlB6TkpOMTBMUHZ5Q090dHlXWWhlaDNpSC1veVZiYXlTZmNPUW5weW9yUkhraHVnSnJUa2FvUXp1a1pkMjhma0o2Mk5kTw?oc=5",
+   "Source": "TradingView",
+   "URL": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdjRDejY2UkxEMWJualM4elA3V2ROUzY3Yzhrb3VTcTluQmNDWjh4VWZiWDhhZXNOZl9ZbFNwQWYta3oxNlQya0o0WlBTVXg0SUxJMThCRlRvMklCaml1d0E1R3Z1V3BVUGFoUE9xSFowZDZHSGk3UU9CTEdWOUdUMkE1bWlwZlRPb3ZKUVR6Nk5vZHRhMXl0X200aUF3UHJ4cmxNZXJDdG5RbDBUcnIxYlNmdFVLVlAxZjA5VDVLbjlUMHpzcHpWNWpxZ1FfT1l4WXpWVW1yMm1lOTB6TFJ0SVlCbl9LUlVMeXc?oc=5",
    "Tag": "Central banks"
   },
   {
@@ -357,27 +378,6 @@
    "Source": "WFAA",
    "URL": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQS1N6cks5ZnFGSmd1ZkVIYjhSZGMxMW9qUm85OTdJbjBISUhiTmZsaXlhSk8xVlMwQlpTY21IMlo0RWN6SXd6MVFBM29qcGt2d1JBNkM1V0hJUWp3eGFJUUxxLWNpWjVDOXQxblpkTnEtOEhhYmJOOTNmYWcxMTFRdVcydmNMNE5DdVE3eGdjVEQ0eVMwdWZPcXpLdlVrUEZEOUMwMGlxb1hMNUlnZXNQTXJBZkpTMldWclZDZ0ZJLUtCeU9sNWtnb1ZwRmgtWXJjZmxlanM3anZac3h1SC0wV3JtdGJiM0xWRDZkQUEtalVKMzBKbTI4RnlYYjV2Vi1CcVE?oc=5",
    "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-18T12:36:52",
-   "Title": "Update: US Equity Indexes Rise as Stocks Extend Rally Amid Improving Consumer Sentiment",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-stocks-173652427.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T12:35:00",
-   "Title": "Economy Outran Forecasts in 2026 as Inflation, Rates Defied Expectations",
-   "Source": "BigGo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FMzBpVmdWdUxvOFI5T0tjbTI4eDRtSFRBVlMzT2FVcHFhVmVFT3pfcVd0aG00aUI0a2hRblh4MU5QQ19YaDNuNUZ1dEJLVWJxWGVKZDgwb3Vvb3UzOU5yZVdKVjJsVnJnam04c1hCTTFhV0Fxa3c?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-18T12:33:00",
-   "Title": "What Is Behind the 12% Rise in New Horizon Aircraft (NASDAQ:HOVR) Penny Stock Today? A New Montréal Hub",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVTZQR0RJczFJTHN4NmJjS0wyeV9VWjg1VjJ5WkZkQmNPQ19JT0NsX3BJYTVNQmdyS0xoZTA3TnB5WW91N3RDNE1jcXdCUDU3Zk4tTi1hQWlZZE1lQVdGYnhJWlBSeGI3SVFjWGVaNzF3cFJRckgtZThXamxuZ3VodENhYkZjNUZjRWdmaGdrS2hyS2hJRXhaamF3dmdUUTVDVGlyeEFEejdTVnY1NjZpejJ6enlpWTBHUEh1aEVPemZjM1ZSeUI4UjdSNEdZQk0?oc=5",
-   "Tag": "Markets"
   }
  ],
  "sources": [
