@@ -180,7 +180,8 @@ def yahoo(sym):
     dollar_vol = sum(c * v for c, v in pairs) / len(pairs) if pairs else None
     return {"price": m.get("regularMarketPrice"), "time": datetime.fromtimestamp(m["regularMarketTime"], ET),
             "name": m.get("longName") or m.get("shortName"), "source": "Yahoo Finance",
-            "exchange": "TSX Venture" if is_venture(sym) else "TSX", "dollar_volume": dollar_vol}
+            "exchange": "TSX Venture" if is_venture(sym) else "TSX", "dollar_volume": dollar_vol,
+            "high": m.get("regularMarketDayHigh"), "low": m.get("regularMarketDayLow")}
 
 
 def tmx(sym):
@@ -571,7 +572,7 @@ def keep_bot_rows(game, old):
         if b and b is not p and str(b["Quote time"]) > str(p.get("Quote time") or ""):
             p["Price"] = b["Price"]; p["Value"] = r2(p["Shares"] * b["Price"])
             p["Quote time"] = b["Quote time"]; p["Gain"] = r2(p["Value"] - p["Cost"])
-            for k in ("Quote kind", "Source"):
+            for k in ("Quote kind", "Source", "Day high", "Day low", "Day range date"):
                 if k in b:
                     p[k] = b[k]
     for s in game["standings"]:
@@ -633,6 +634,29 @@ def merge_reports(game):
 
 
 # ---------------------------------------------------------------- step 2-4: prices, totals, race
+def trading_day(d):
+    return d.weekday() < 5 and d.isoformat() not in HOLIDAYS
+
+
+def session_date(game):
+    """The trading day the scores belong to: today on a trading day, else the last day in the race."""
+    n = now_et()
+    if trading_day(n.date()):      # before the open the prices are still yesterday's close, so the change is ~0
+        return n.date().isoformat()
+    return max([r["Date"] for r in game.get("race", [])] or [n.date().isoformat()])
+
+
+def day_change(game):
+    """Each player's change on the day: total now vs their total at the previous close (race "Close" point)."""
+    d = session_date(game)
+    for s in game["standings"]:
+        prev = [r for r in game.get("race", []) if r["Series"] == s["Player"] and r["Date"] < d and r.get("Point") == "Close"]
+        base = START_CASH * (1 + max(prev, key=lambda r: r["Date"])["Return"]) if prev else START_CASH
+        s["Today"] = r2(s["Total value"] - base) + 0.0
+        s["Today %"] = round((s["Total value"] / base - 1) * 100, 2) + 0.0 if base else None
+        s["Today date"] = d
+
+
 def totals(game):
     b = game["benchmark"]
     for s in game["standings"]:
@@ -641,6 +665,7 @@ def totals(game):
         s["Total value"] = r2(s["Cash"] + sv + float(s.get("Dividends") or 0))
         s["Return"] = s["Total value"] / START_CASH - 1
         s["Vs TSX"] = s["Return"] - b["Return"]
+    day_change(game)
     order = sorted(game["standings"], key=lambda s: -s["Total value"])
     for i, s in enumerate(order):
         s["Rank"] = i + 1
@@ -657,6 +682,11 @@ def reprice(game, mode, today):
             missing.append(p["Ticker"]); continue
         p["Price"] = px(q["price"]); p["Value"] = r2(p["Shares"] * q["price"])
         p["Quote time"] = iso(q["time"]); p["Gain"] = r2(p["Value"] - p["Cost"])
+        if q.get("high") and q.get("low") and q["time"].date() == today:   # today's range, shown when a holding is tapped
+            p["Day high"] = px(q["high"]); p["Day low"] = px(q["low"]); p["Day range date"] = today.isoformat()
+        else:
+            for k in ("Day high", "Day low", "Day range date"):
+                p.pop(k, None)
     b = game["benchmark"]
     q = quote("^GSPTSE")
     if q:

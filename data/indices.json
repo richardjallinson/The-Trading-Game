@@ -1,0 +1,84 @@
+{
+ "updated": "2026-12-18T01:00:57",
+ "indices": [
+  {
+   "Name": "S&P/TSX",
+   "Short": "TSX",
+   "Symbol": "^GSPTSE",
+   "Price": 34530.09,
+   "Level": 34530.09,
+   "Chart": "$TSX",
+   "Change": 288.99,
+   "Change %": 0.84,
+   "Previous close": 34241.1,
+   "As of (ET)": "2026-12-17T16:20:01",
+   "Market": "Closed"
+  },
+  {
+   "Name": "TSX 60",
+   "Short": "TSX 60",
+   "Symbol": "TX60.TS",
+   "Price": 2043.66,
+   "Level": 2043.66,
+   "Chart": null,
+   "Change": 14.0,
+   "Change %": 0.69,
+   "Previous close": 2029.66,
+   "As of (ET)": "2026-12-17T16:20:01",
+   "Market": "Closed"
+  },
+  {
+   "Name": "Dow",
+   "Short": "Dow",
+   "Symbol": "^DJI",
+   "Price": 48973.79,
+   "Level": 48973.79,
+   "Chart": "$INDU",
+   "Change": 1057.39,
+   "Change %": 2.21,
+   "Previous close": 47916.4,
+   "As of (ET)": "2026-12-17T17:04:58",
+   "Market": "Closed"
+  },
+  {
+   "Name": "S&P 500",
+   "Short": "S&P 500",
+   "Symbol": "^GSPC",
+   "Price": 7196.6,
+   "Level": 7196.6,
+   "Chart": "$SPX",
+   "Change": 222.52,
+   "Change %": 3.19,
+   "Previous close": 6974.08,
+   "As of (ET)": "2026-12-17T17:04:54",
+   "Market": "Closed"
+  },
+  {
+   "Name": "WTI",
+   "Short": "WTI",
+   "Symbol": "CL=F",
+   "Price": 80.58,
+   "Level": 80.58,
+   "Chart": "$WTIC",
+   "Change": -0.33,
+   "Change %": -0.41,
+   "Previous close": 80.91,
+   "As of (ET)": "2026-12-18T00:50:49",
+   "Market": "Open"
+  },
+  {
+   "Name": "USD/CAD",
+   "Short": "USD/CAD",
+   "Symbol": "CAD=X",
+   "Price": 1.4413,
+   "Level": 1.4413,
+   "Chart": "$USDCAD",
+   "Change": -0.0023,
+   "Change %": -0.16,
+   "Previous close": 1.4436,
+   "As of (ET)": "2026-12-18T01:00:56",
+   "Market": "Open"
+  }
+ ],
+ "source": "Yahoo Finance (TSX about 15 min delayed)"
+}
