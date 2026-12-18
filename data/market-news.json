@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-18T13:50:48",
+ "updated": "2026-12-18T14:05:57",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7358.25,
-   "Change %": 1.34,
-   "As of (ET)": "2026-12-18T13:40:48"
+   "Price": 7363.0,
+   "Change %": 1.41,
+   "As of (ET)": "2026-12-18T13:55:57"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28035.25,
-   "Change %": 1.33,
-   "As of (ET)": "2026-12-18T13:40:48"
+   "Price": 28058.5,
+   "Change %": 1.41,
+   "As of (ET)": "2026-12-18T13:55:55"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49994.0,
-   "Change %": 1.27,
-   "As of (ET)": "2026-12-18T13:40:46"
+   "Price": 50031.0,
+   "Change %": 1.35,
+   "As of (ET)": "2026-12-18T13:55:55"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34899.68,
-   "Change %": 1.07,
-   "As of (ET)": "2026-12-18T13:50:46"
+   "Price": 34917.03,
+   "Change %": 1.12,
+   "As of (ET)": "2026-12-18T14:05:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 18.06,
-   "Change %": -11.38,
-   "As of (ET)": "2026-12-18T13:35:46"
+   "Price": 17.93,
+   "Change %": -12.02,
+   "As of (ET)": "2026-12-18T13:50:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 4.98,
    "Change %": 0.2,
-   "As of (ET)": "2026-12-18T13:35:44"
+   "As of (ET)": "2026-12-18T13:50:54"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6937,
-   "Change %": 0.14,
-   "As of (ET)": "2026-12-18T13:50:47"
+   "Price": 0.6938,
+   "Change %": 0.16,
+   "As of (ET)": "2026-12-18T14:05:57"
   },
   {
    "Name": "Nikkei 225",
@@ -170,6 +170,41 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-18T13:57:00",
+   "Title": "NY Fed's Williams: AI Could Boost Inflation, Rates",
+   "Source": "Briefs Finance",
+   "URL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORFpjV3dtRm9ESG8tY3hTTFZURTlxVkZSQ2preU5VZEdhTWlubXV1akIzZ1VNVHFoUW1DR1ZSQnNKQ0VNLVU2OU80c0F2eUR0NnpLb1VLVXBHYkF4NERRSmw4S29vbWYzcE9XQ2U2eVdJeTgzb3BxbDl5am1WR1hqSE9jUXlJUUdsdUNlZ0l6S3E?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-18T13:56:15",
+   "Title": "Why high GDP doesn’t always equal high consumer sentiment",
+   "Source": "Foreign Policy",
+   "URL": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQblBMSGMyX2lpQURPeXg1cDFCQlVTSGFxcXJXMzQ1d002UFduUGF1ZFNuMmZtYzk5VUlQbGlBLUFFeFlyZ3FncWxvaDNaQ1BVSlN6enNaazFPclVKSHVDMTZtTWdxWWI2V1lxRzlDNXJPT2l6TjhwUWVOdy1wRTR0a2Zad0Zud3p3b1ZwV3BLdUt3SlJkU241M0RRaXNMOGQtSEE?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-18T13:55:50",
+   "Title": "Strategists Say the AI Sell-Off Has Gone Too Far. These Are the Stocks They Favor Now",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.fool.com/investing/2026/12/18/strategists-say-the-ai-sell-off-has-gone-too-far-these-are-the-stocks-they-favor-now/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-18T13:54:13",
+   "Title": "Cuban GDP collapses as US piles on pressure",
+   "Source": "Yahoo",
+   "URL": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUHRkYkZldmF4LW9RMjhLeFlWbURKczVJWFN2S1F0ZGgzSm9NeXRwdDNGNFI1ZXdsci11RURmT1RLXzd6cnlRSGRrekpOWEI3VjU2OXZrZlFaVFMtQVU4NWozdDhhWWJpNm1MVlpmbS0zSFRHdzJ6SDdvMGtiOXJjZUxSaTFrTVRSdFE?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-18T13:47:33",
+   "Title": "Update: US Equity Indexes Rise as Consumer Discretionary, Industrials Extend Stock Rally",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-consumer-184733411.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-18T13:46:09",
    "Title": "IMF forecasts 5.3% GDP growth for Djibouti",
    "Source": "Agência de Notícias Brasil-Árabe - ANBA",
@@ -182,6 +217,27 @@
    "Source": "Bitcoin News",
    "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT3ByMGNkeS1KVWZ3YkdWalBqRGUtR0tyUUlrdXAzYzFuOXdUaFpvaVgyRXAxVkllYktzaElfVEl0T3JXVHFRQ0k5X2xZRjJFZmlVN05PVEo1Y1U0MVVrbzJESTJJQjZzQlFzR2pGV29rS2RSYzZ4eGczX1NhZHN0Mi1BM0VrMk1uU1lacUV6OGlKMEl1b0E?oc=5",
    "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-18T13:38:38",
+   "Title": "Japan: Inflation faces policy-driven swings - Societe Generale",
+   "Source": "FXStreet",
+   "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMjFJdWVuY2kwVVFYVmIyR2pDMjJvTGNwdjlXTmNjWEFVZVNIeVBENU0za0JXM2RCQWNWeVRIdm9lWnl5SnR3UGlKX2gtS2ZUcG1oTmdvenNNYUtSRmJYNXVfSk9NSnREOGQ4aV9Vc2pOOWtBRjdWMWpFR2tFdnlnUV9IQmJITGx1Vmh4Q19tZE85WHhJaEY0bHctTVdFaTdxLTNxbw?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-18T13:36:25",
+   "Title": "Wall Street Advances Intraday Following Strong Consumer Sentiment Report",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/wall-street-advances-intraday-following-183625905.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-18T13:29:28",
+   "Title": "Nvidia, AI and Other Tech Stocks Pop as Dow Soars 1,000 Points",
+   "Source": "Yahoo Finance",
+   "URL": "https://firstformoney.com/nvidia-ai-and-other-tech-stocks-pop-as-dow-soars-1000-points/?.tsrc=rss",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-18T13:21:19",
@@ -322,62 +378,6 @@
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVTZQR0RJczFJTHN4NmJjS0wyeV9VWjg1VjJ5WkZkQmNPQ19JT0NsX3BJYTVNQmdyS0xoZTA3TnB5WW91N3RDNE1jcXdCUDU3Zk4tTi1hQWlZZE1lQVdGYnhJWlBSeGI3SVFjWGVaNzF3cFJRckgtZThXamxuZ3VodENhYkZjNUZjRWdmaGdrS2hyS2hJRXhaamF3dmdUUTVDVGlyeEFEejdTVnY1NjZpejJ6enlpWTBHUEh1aEVPemZjM1ZSeUI4UjdSNEdZQk0?oc=5",
    "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T12:33:00",
-   "Title": "Tesla (NASDAQ:TSLA) Shares Rise 4% as Self-Driving Optimism Builds Alongside Sales Worries",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSWF6aWs4ZGJrUmJST3h6eUxaNUt4M1d6eklKZ3dUVW1DTGktZTFoYUtCdmJnazJTbnVQZVdBVmE0UWRIWDN5WC1kTEU0S1oydEVxTF9qSnFNNmNHSTFhREMtZ2NJckxEMWhTWkRpdGYybmJ0TGxvWWdGaXRQek1iSzJ5cEtuMWZOU18zakx3bkZsSk1KSkdZanh0cW5aVXc4ZFR5WmRjSURCWkZaN3ZYSnY0QVBJcmdfY0FB?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T12:33:00",
-   "Title": "Beyond Meat (NASDAQ:BYND) Shares Slide 10% as Founder Ethan Brown Hands CEO Role to Interim Chief",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOE9KQXR4MDRKOFpVNzdtdVpmaXdyRl9jUkdSX1JmLTVEWFh5ckp4a3Zya2lmLWJyZEVWZnZOdkM2UHlkLWN4TGdCTkxhUTkyUmthOWNncXUtOWlidjc1YXpBMEVWcjdsQVJ6NmU4XzI3OWNZMzdjZ1dDQkxkbHRPT010d1NEXzJLUG1EUEFpenVKWi1JbE5HcThUSXgyc0g1Nl8tRUVfdWZtM2JkRXloZmFwUTFHMkFONVE0R2t6cWk5YW9f?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T12:33:00",
-   "Title": "Sandisk (NASDAQ:SNDK) Shares Fall 9% as Micron's Cautious Outlook Drags on Memory Names",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYVRNSDhLNWlfempaYXI4R1kzcS1Damo2QXBPaWRxUmMtNWNDMG51X0tOamwwUFVUVVNZUFhzYTlfbGR1V0RRVjRqSFROd2h5V1dzUE51NWdQZnpzSmVRQnBoR0NadzZsYlAxRDlKVU94eWF1amlwbUJpd1NCUndrNENvaU52TWVyaThlcWhCTGRNSVhwQlNtQTBrdWVCYy1kOFJDeGV0TWpDYk1mUFRTaWlnWGJwUUFM?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T12:30:00",
-   "Title": "Unemployment Websites Still Down: Cyberattacks Now Hit Nearly 40 States",
-   "Source": "Men's Journal",
-   "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcXR0RnNoQmpSNGd4Y2pqRkZMRXE1d2poZmVYMEtyNjk3dHBQUnlqeVFTTzVVS2g5WGtnNkNTWk5zUkdvcExPajJ5am5HeW1iU2hZRnM2bmtJZnlxaXpDR0ZoUG44elkteW1va01sY1VydzVSaTNrMGwwTTBDMy05Z21JTHFCY2hsdDhMWnRpYXlrQlpoLVJmMUF3aEVCZjNFSFdDYUtn?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-18T12:29:45",
-   "Title": "Forecasting the upcoming week: US PCE inflation before the Christmas break",
-   "Source": "FXStreet",
-   "URL": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdlpJT2lhTHQxdXpwRzA5N1ZfMDVYUFZrNGhVZlpVU3JXVTZ5V3ozQzhXZ0E4dVYtNEx5LXZuSEJwMUdZR0l1S29Gb3dUZlRJMFNlUE12ckxrUzE3OERab1h3Ynd5OFRna09rY1BQM1d3VU9TdzJLQ0JIUC1Qd0hvb0FKakpQSXlaSEU3Sk1nZzdOM1dGOV83UTRiZU4tWWttZnVLWldTVTRWNXAxMDM0dThlbXpQcllzVWZncw?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-18T12:29:00",
-   "Title": "Better Artificial Intelligence Stock for 2027: Cerebras Systems vs. Innodata",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcE1LT1FJMnpncnBRb0EyaXNPQ3JGT3ZMOTJWYnlYVlRDZGpzWUVWSzFmbTFCQzY4eExwdUFIOEM5Q0F1Y2VRNjlIR2toOGxtRThsUE12REo2UlFlaWs5QVhJcVBEeEx6V0xldlJZRHBRdll5ZDBmWDJrWGM0bTRCRlFSUXpjeFdmTDFYM1MwaGNJUGwtVlRFaUV2MEtUX045MFo2YQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T12:25:25",
-   "Title": "Anthropic's Nasdaq-100 Entry Could Trigger $18.7 Billion In Buying. But A Wave Of New Shares Is Coming.",
-   "Source": "Yahoo Finance Singapore",
-   "URL": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc18yU2FHWHZEUURFcm8yNVlpMXpfRjZYVUM0LVZoSloyOGdPOTBORTUza3o5T1FxYmVZZWI4R2VQMGIyTjBzTTM3Zi1zeFcwbEY0UmZRMG01YjFWTUZvS2dncUQ3ZXMyS0o2WWp0QVN4Tm8zZGlGVkpmWDdXR3F5enduUHdGYlVja3c?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T12:22:00",
-   "Title": "Behind closed doors, 70% of top CEOs and leaders are worried about a recession next year. They're looking at the data",
-   "Source": "Fortune",
-   "URL": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV1M3MzBOMjZSRTVyWEhkQXJDcUp1NkxyTzZiamFibThUVDZ1ZE9PUHk4a0JORmdhcGNENnc2UUpOb1dZczVPZFc0ZWtHV1hZSlBmT1pJWEVwM0FqV2hlb1dnY0M0QXdNYmR1UnZlVzkxRDRQM3dia0s0NE1KWG43RFRXOWFiM01jWHpR?oc=5",
-   "Tag": "Economy"
   }
  ],
  "sources": [
