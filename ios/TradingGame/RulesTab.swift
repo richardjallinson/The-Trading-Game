@@ -90,7 +90,7 @@ struct RulesTab: View {
                 Text("Bots vs. Wall Street")
                     .font(Theme.serif(18))
                     .foregroundColor(Theme.gold)
-                Text("A third game on the switch (Wall Street), from Tue Dec 29: every bot and Richard get a separate US$10,000 to trade NYSE and Nasdaq stocks and ETFs. Cash only: no shorts, options, margin or OTC stocks, nothing under US$1 or trading under US$1 million a day, and no 3x funds (2x is fine). Every trade is logged at decision time with a time-stamped quote; scans at :45 each hour from 9:45 AM, last trade 3:55 PM ET. Benchmarks: the S&P 500 and holding QQQ (Nasdaq 100). Amounts in this game are US dollars.")
+                Text("A third game on the switch (Wall Street), from Tue Dec 29: every bot and the human player get a separate US$10,000 to trade NYSE and Nasdaq stocks and ETFs. Cash only: no shorts, options, margin or OTC stocks, nothing under US$1 or trading under US$1 million a day, and no 3x funds (2x is fine). Every trade is logged at decision time with a time-stamped quote; scans at :45 each hour from 9:45 AM, last trade 3:55 PM ET. Benchmarks: the S&P 500 and holding QQQ (Nasdaq 100). Amounts in this game are US dollars.")
                     .font(Theme.book(.subheadline))
                     .foregroundColor(Theme.text)
                     .fixedSize(horizontal: false, vertical: true)
@@ -584,6 +584,8 @@ enum PlayersBeta {
 /// Settings card for a player who has joined: their name and Delete my player.
 struct MyPlayerCard: View {
     @AppStorage(PlayersBeta.nameKey) private var name = ""
+    @State private var renaming = false
+    @State private var newName = ""
     @State private var confirm = false
     @State private var working = false
     @State private var problem: String?
@@ -596,6 +598,13 @@ struct MyPlayerCard: View {
             }
             Text("You play as " + name + ".")
                 .font(Theme.book(.subheadline)).foregroundColor(Theme.text)
+            Button { newName = ""; renaming = true } label: {
+                Text("Change my player name")
+                    .font(Theme.book(.subheadline, .semibold))
+                    .foregroundColor(Theme.gold)
+                    .frame(minHeight: 44)
+            }
+            .disabled(working)
             Button(role: .destructive) { confirm = true } label: {
                 Text(working ? "Deleting…" : "Delete my player")
                     .font(Theme.book(.subheadline, .semibold))
@@ -607,12 +616,29 @@ struct MyPlayerCard: View {
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .card()
+        .alert("New player name", isPresented: $renaming) {
+            TextField("Player name", text: $newName)
+            Button("Save") { Task { await rename() } }
+            Button("Cancel", role: .cancel) {}
+        } message: {
+            Text("2 to 20 characters. It shows on the public leaderboard, so don't use your real name.")
+        }
         .confirmationDialog("Delete your player?", isPresented: $confirm, titleVisibility: .visible) {
             Button("Delete my player and orders", role: .destructive) { Task { await delete() } }
             Button("Keep playing", role: .cancel) {}
         } message: {
             Text("This removes your player name, your orders and your trades from the game for good. You can join again later with a fresh $10,000.")
         }
+    }
+
+    private func rename() async {
+        let clean = newName.trimmingCharacters(in: .whitespacesAndNewlines)
+        if let p = PlayersBeta.problem(with: clean) { problem = p; return }
+        working = true
+        defer { working = false }
+        do { try await PlayersBeta.join(name: clean); problem = "Saved. The leaderboard shows " + clean + " after the referee's next run." }
+        catch PlayersBeta.JoinError.nameTaken { problem = "Someone already has that name. Try another." }
+        catch { problem = "Couldn't change the name just now (\(error.localizedDescription)). Try again." }
     }
 
     private func delete() async {
@@ -635,7 +661,7 @@ struct JoinGameLink: View {
             VStack(alignment: .leading, spacing: 0) {
                 Button { showJoin = true } label: {
                     row(icon: "person.crop.circle.badge.plus",
-                        title: name.isEmpty ? "Play the game" : "My game: " + name,
+                        title: name.isEmpty ? "Play the game" : "My game",
                         sub: name.isEmpty ? "Join free: C$10,000 on Bay Street and US$10,000 on Wall Street, in play money, against the bots." : "Your cash, holdings and orders. Tap to trade.")
                 }
                 .buttonStyle(.plain)
@@ -1335,7 +1361,7 @@ struct LeaderboardSheet: View {
 
     private var footer: some View {
         VStack(alignment: .leading, spacing: 6) {
-            Text("Ranked by return since each player started (the bots and Richard from the round's start, players from the day they joined). Tap a player to add a friend, report a name or hide a player.")
+            Text("Ranked by return since each player started (the bots and the human player from the round's start, players from the day they joined). Tap a player to add a friend, report a name or hide a player.")
                 .font(Theme.book(.footnote)).foregroundColor(Theme.muted)
                 .fixedSize(horizontal: false, vertical: true)
             if !updated.isEmpty {
