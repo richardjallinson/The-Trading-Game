@@ -119,11 +119,13 @@
     const list = (IDX && Array.isArray(IDX.indices)) ? IDX.indices : [];
     const row = el('div', 'tg-ticker-row');
     list.forEach((q) => {
-      const it = el('div', 'tg-tick'); const ch = num(q['Change %']) ? +q['Change %'] : null;
+      // The day's change in points (or dollars for oil), as the person asked; the % stays in the tooltip.
       const nm = String(q.Short || q.Name || '');
-      const lv = num(q.Price) ? (/CAD|USD/i.test(nm) ? fix(q.Price, 4) : /WTI|oil/i.test(nm) ? '$' + fix(q.Price, 2) : fix(q.Price, 2)) : '—';
-      it.append(el('span', 'tg-tick-n', nm), el('b', null, lv), el('span', 'tg-tick-c ' + tone(ch), ch == null ? '' : (ch > 0 ? '▲ ' : ch < 0 ? '▼ ' : '') + Math.abs(ch).toFixed(2) + '%'));
-      if (q['As of (ET)']) it.title = nm + ' as of ' + when(q['As of (ET)']) + ' ET';
+      const ch = num(q.Change) ? +q.Change : num(q['Change %']) && num(q.Price) ? +q.Price - +q.Price / (1 + +q['Change %'] / 100) : null;
+      const fmt = (v) => (/CAD|USD/i.test(nm) ? fix(v, 4) : /WTI|oil/i.test(nm) ? '$' + fix(v, 2) : fix(v, 2));
+      const it = el('div', 'tg-tick'); const lv = num(q.Price) ? fmt(q.Price) : '—';
+      it.append(el('span', 'tg-tick-n', nm), el('b', null, lv), el('span', 'tg-tick-c ' + tone(ch), ch == null ? '' : (ch > 0 ? '▲ ' : ch < 0 ? '▼ ' : '') + fmt(Math.abs(ch))));
+      it.title = nm + (num(q['Change %']) ? ' ' + (+q['Change %'] > 0 ? '+' : '') + (+q['Change %']).toFixed(2) + '%' : '') + (q['As of (ET)'] ? ' as of ' + when(q['As of (ET)']) + ' ET' : '');
       row.append(it);
     });
     const st = marketStatus(); const sl = el('div', 'tg-mkt');
