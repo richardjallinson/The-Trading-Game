@@ -127,6 +127,17 @@ struct RulesTab: View {
                 Text("Version \(appVersion) · \(Site.buildName)")
                     .font(Theme.book(.caption))
                     .foregroundColor(Theme.muted)
+                    // Seven taps here work too (same as the gold line at the top).
+                    .contentShape(Rectangle())
+                    .onTapGesture {
+                        versionTaps += 1
+                        if versionTaps >= 7 { betaUnlocked.toggle(); versionTaps = 0 }
+                    }
+                if betaUnlocked {
+                    Text("Players beta is unlocked: its switch is at the top of Settings.")
+                        .font(Theme.book(.caption))
+                        .foregroundColor(Theme.gold)
+                }
             }
             .card()
         }
