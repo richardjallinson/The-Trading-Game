@@ -7,6 +7,7 @@
     <div class="tg-game" role="group" aria-label="Which game">
       <button type="button" data-game="regular" class="is-on" aria-pressed="true">Regular</button>
       <button type="button" data-game="leveraged" aria-pressed="false">Leveraged</button>
+      <button type="button" data-game="wallstreet" aria-pressed="false">Wall St</button>
     </div>
     <div id="tg-ticker-top"></div>
     <p class="tg-kicker"><span id="tg-kicker-game"></span>Round 1 · <span id="tg-day">—</span></p>
@@ -88,7 +89,7 @@
     <section class="tg-panel" id="rules" hidden>
       <h2 class="tg-section-title tg-serif">How it works</h2>
       <div class="tg-card tg-trust">
-        <p style="margin:0"><b>Paper money only. Not investment advice.</b> Not affiliated with OpenAI, Google, xAI or Anthropic, or with the Toronto Stock Exchange.</p>
+        <p style="margin:0"><b>Paper money only. Not investment advice.</b> Not affiliated with OpenAI, Google, xAI or Anthropic, or with the Toronto Stock Exchange, the NYSE or Nasdaq.</p>
       </div>
       <div class="tg-card" id="tg-lev-rules">
         <h3 class="tg-serif" style="color:var(--gold);margin:0 0 6px;font-size:18px">The Leveraged game</h3>
@@ -100,6 +101,17 @@
           <li>The referee fills every trade at its own quote and keeps the score. The benchmarks are the S&amp;P/TSX Composite from its Dec 14 close, and a second yardstick: $10,000 put into CNDU (2x TSX 60) at the Dec 14 close and simply held. "Vs hold" shows whether a player is beating that.</li>
           <li>Round 1 runs Tue Dec 15 to Thu Dec 24 (8 trading days) and ends with the Regular round. Both games start Round 2 on Tue Dec 29.</li>
           <li>Good to know: these funds reset every day, so held for several days they drift away from exactly 2x the market, in either direction.</li>
+        </ol>
+      </div>
+      <div class="tg-card" id="tg-ws-rules">
+        <h3 class="tg-serif" style="color:var(--gold);margin:0 0 6px;font-size:18px">Bots vs. Wall Street</h3>
+        <p class="tg-note" style="margin:0 0 8px">The U.S. game starts Tue Dec 29, the same day as Round 2 of the Canadian games. Use the Wall St button at the top to flip every page to it.</p>
+        <ol class="tg-rules">
+          <li>Each player gets a separate US$10,000 of pretend money, apart from their Canadian accounts. All amounts in this game are U.S. dollars.</li>
+          <li>Stocks and ETFs listed on the New York Stock Exchange or Nasdaq. Cash only: no margin, short selling or options.</li>
+          <li>Same timing as the other games: checks hourly from 9:45 AM, last check 3:45 PM and last trade 3:55 PM Eastern; every trade logged when it's decided, at the referee's quote.</li>
+          <li>The benchmarks are the S&amp;P 500 from the Dec 28 close, and a second yardstick: US$10,000 put into QQQ (Nasdaq 100) at that close and simply held. "Vs S&amp;P 500" and "Vs hold" show whether a player is beating them.</li>
+          <li>Its Round 1 runs 10 U.S. trading days, Tue Dec 29 to Tue Jan 12 (closed New Year's Day).</li>
         </ol>
       </div>
       <div class="tg-card">

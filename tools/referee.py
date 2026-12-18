@@ -43,11 +43,19 @@ SIDE_GAMES = {
     "leveraged": {"allowed": LEVERAGED, "start": "2026-12-15", "end": "2026-12-24", "hold": "CNDU",
                   "hold_label": "Hold CNDU (2x TSX 60)",
                   "note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only"},
+    # Bots vs. Wall Street (person said build it Dec 18; starts with Round 2 on Tue Dec 29): NYSE/Nasdaq stocks and
+    # ETFs, US$10,000 each, US market hours and holidays, benchmark S&P 500 + "Hold QQQ". Spec: WALLSTREET-SPEC.md.
+    "wallstreet": {"allowed": None, "market": "US", "start": "2026-12-29", "end": "2027-01-12", "hold": "QQQ",
+                   "hold_label": "Hold QQQ (Nasdaq 100)", "round": 1,
+                   "note": "Wall Street game: NYSE and Nasdaq stocks and ETFs, US$"},
     # "oil" (HOU/HOD only) was built Dec 16 and taken out the same evening at the person's ask; it may come back
     # after Dec 24 as {"allowed": OIL, "start": ..., "end": ..., "hold": "HOU", "hold_label": "Hold HOU (2x oil)", ...}.
 }
 UA = {"User-Agent": "Mozilla/5.0"}
 INDEX = "S&P/TSX Composite"
+BENCH_SYM = "^GSPTSE"
+MARKET = "TSX"          # "US" in the Wall Street game (use_game): US quotes, holidays and safeguards
+CURRENCY = "CAD"
 START_CASH = 10000.0
 
 # Each bot's own trade and daily files (Jerry's format, see jerry/README or JERRY-FILES.md).
@@ -72,6 +80,18 @@ def ensure_players(game):
 HOLIDAYS = {"2026-12-25", "2026-12-28", "2027-01-01", "2027-02-15", "2027-03-26", "2027-05-24",
             "2027-07-01", "2027-08-02", "2027-09-06", "2027-10-11", "2027-12-27", "2027-12-28"}
 EARLY_CLOSE = {"2026-12-24": 13, "2027-12-24": 13}
+# NYSE/Nasdaq closed (Wall Street game) and 1 PM ET early closes.
+US_HOLIDAYS = {"2026-12-25", "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18",
+               "2027-07-05", "2027-09-06", "2027-11-25", "2027-12-24"}
+US_EARLY_CLOSE = {"2026-12-24": 13, "2027-11-26": 13}
+# US safeguards (Wall Street game): no penny stocks, enough trading, no 3x funds (2x is allowed, as on the TSX).
+US_MIN_PRICE = 1.0
+US_MIN_DOLLAR_VOLUME = 1_000_000.0
+US_EXCHANGES = ("NYSE", "NASDAQ")        # NYSE, NYSE American, NYSE Arca, Nasdaq GS/GM/CM; not OTC or Cboe
+US_3X = {"TQQQ", "SQQQ", "SPXL", "SPXS", "UPRO", "SPXU", "UDOW", "SDOW", "TNA", "TZA", "SOXL", "SOXS", "TECL", "TECS",
+         "FAS", "FAZ", "LABU", "LABD", "NUGT", "DUST", "JNUG", "JDST", "TMF", "TMV", "YINN", "YANG", "ERX", "ERY", "NAIL",
+         "DRN", "DRV", "CURE", "MIDU", "WEBL", "WEBS", "FNGU", "FNGD", "BULZ", "BERZ", "HIBL", "HIBS", "DFEN", "DPST",
+         "UMDD", "URTY", "SRTY", "TYD", "TYO", "EDC", "EDZ", "BNKU", "BNKD", "GUSH", "DRIP", "UTSL", "RETL", "PILL", "TPOR"}
 
 PRICE_TOLERANCE = 0.03   # a bot's price must be within 3% of the referee's fill price
 
@@ -96,7 +116,9 @@ def fill_price(q, ticker, action):
 
 
 def venture_problem(game, player, ticker, action, shares, price, q):
-    """Reason a Venture buy breaks the safeguards, or None."""
+    """Reason a Venture buy (or a Wall Street buy) breaks the safeguards, or None."""
+    if q.get("market") == "US" and action == "Buy":
+        return us_problem(ticker, q)
     if not is_venture(ticker) or action != "Buy":
         return None
     if float(q["price"]) < VENTURE_MIN_PRICE:
@@ -111,6 +133,19 @@ def venture_problem(game, player, ticker, action, shares, price, q):
     if after > VENTURE_MAX_SHARE * me["Total value"] + 0.01:
         return (f"would make {ticker} {after / me['Total value'] * 100:.0f}% of the account "
                 f"(Venture limit {int(VENTURE_MAX_SHARE * 100)}% per stock)")
+    return None
+
+
+def us_problem(ticker, q):
+    name = (q.get("name") or "").upper()
+    if ticker in US_3X or "3X" in name.replace(" ", "") or "ULTRAPRO" in name.replace(" ", ""):
+        return "3x leveraged funds aren't allowed (2x is the limit)"
+    if float(q["price"]) < US_MIN_PRICE:
+        return f"price US${q['price']} is under the US${US_MIN_PRICE:.2f} minimum (no penny stocks)"
+    dv = q.get("dollar_volume")
+    if dv is None or dv < US_MIN_DOLLAR_VOLUME:
+        return (f"too thinly traded for the game: about US${dv or 0:,.0f} a day changes hands "
+                f"(minimum US${US_MIN_DOLLAR_VOLUME:,.0f})")
     return None
 
 
@@ -152,6 +187,41 @@ def norm_ticker(t):
 
 def is_venture(ticker):
     return ticker.endswith(".V")
+
+
+def ysym_of(sym, market=None):
+    """Yahoo symbol: TSX 'BBD.B' -> 'BBD-B.TO', Venture 'ABC.V' -> 'ABC.V', US 'BRK.B' -> 'BRK-B'."""
+    market = market or MARKET
+    if sym.startswith("^") or "=" in sym:
+        return sym
+    if market == "US":
+        return sym.replace(".", "-")
+    if is_venture(sym):
+        return sym[:-2].replace(".", "-") + ".V"
+    return sym.replace(".", "-") + ".TO"
+
+
+def yahoo_us(sym):
+    ysym = ysym_of(sym, "US")
+    url = "https://query1.finance.yahoo.com/v8/finance/chart/" + urllib.request.quote(ysym) + "?interval=1d&range=1mo"
+    r = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20))["chart"]["result"][0]
+    m = r["meta"]
+    exch = (m.get("fullExchangeName") or m.get("exchangeName") or "").upper()
+    if not sym.startswith("^") and (not any(w in exch for w in US_EXCHANGES) or (m.get("currency") or "USD") != "USD"):
+        raise ValueError(f"{ysym} trades on {exch or 'an unknown exchange'}, not NYSE or Nasdaq")
+    if (now_et() - datetime.fromtimestamp(m["regularMarketTime"], ET)).days > 5:
+        raise ValueError(f"{ysym} quote is stale (delisted?)")
+    qd = (r.get("indicators", {}).get("quote") or [{}])[0]
+    ts = r.get("timestamp") or []
+    today = now_et().date()
+    pairs = [(c, v) for t_, c, v in zip(ts, qd.get("close") or [], qd.get("volume") or [])
+             if c and v is not None and datetime.fromtimestamp(t_, ET).date() < today][-20:]
+    dollar_vol = sum(c * v for c, v in pairs) / len(pairs) if pairs else None
+    ex = "Nasdaq" if "NASDAQ" in exch else ("NYSE Arca" if "ARCA" in exch else ("NYSE American" if "AMERICAN" in exch else "NYSE"))
+    return {"price": m.get("regularMarketPrice"), "time": datetime.fromtimestamp(m["regularMarketTime"], ET),
+            "name": m.get("longName") or m.get("shortName"), "source": "Yahoo Finance", "market": "US",
+            "exchange": ex if not sym.startswith("^") else "Index", "dollar_volume": dollar_vol,
+            "high": m.get("regularMarketDayHigh"), "low": m.get("regularMarketDayLow")}
 
 
 def yahoo(sym):
@@ -206,7 +276,17 @@ def tmx(sym):
 _cache = {}
 
 
-def quote(sym):
+def quote(sym, market=None):
+    """The referee's quote. market "US" (Wall Street game) = NYSE/Nasdaq via Yahoo; default = this run's MARKET."""
+    market = market or MARKET
+    if market == "US":
+        key = ("US", sym)
+        if key not in _cache:
+            try:
+                _cache[key] = yahoo_us(sym)
+            except Exception:
+                _cache[key] = None
+        return _cache[key]
     if sym in _cache:
         return _cache[sym]
     q = None
@@ -305,7 +385,8 @@ def ingest(game, log, today, accepted=None):
                 reject(f"{ticker} isn't allowed in the {GAME_NAME} game (only {', '.join(sorted(ALLOWED))})"); continue
             q = quote(ticker)
             if not q:
-                reject("not a TSX or TSX Venture symbol the referee can quote (CSE and other exchanges aren't allowed)"); continue
+                reject("not a NYSE or Nasdaq symbol the referee can quote (OTC and other exchanges aren't allowed)" if MARKET == "US" else
+                       "not a TSX or TSX Venture symbol the referee can quote (CSE and other exchanges aren't allowed)"); continue
             # Only a same-day trade can be price-checked against the live quote.
             ref = fill_price(q, ticker, action)
             if accepted is None and when.date() == today and abs(price - ref) / ref > PRICE_TOLERANCE:
@@ -469,7 +550,7 @@ def hold_benchmark(game, mode, today):
             return
         # The day before the game started: Yahoo daily closes before the start date.
         try:
-            url = ("https://query1.finance.yahoo.com/v8/finance/chart/" + HOLD_FUND + ".TO?interval=1d&range=1mo")
+            url = ("https://query1.finance.yahoo.com/v8/finance/chart/" + ysym_of(HOLD_FUND) + "?interval=1d&range=1mo")
             r = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20))["chart"]["result"][0]
             closes = [(datetime.fromtimestamp(t, ET).date().isoformat(), c) for t, c in
                       zip(r["timestamp"], r["indicators"]["quote"][0]["close"]) if c]
@@ -527,6 +608,25 @@ def write_quotes(now):
     with open(os.path.join(REPO, "data", "quotes.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, indent=1, ensure_ascii=False); f.write("\n")
     return len(rows)
+
+
+def write_us_quotes(now):
+    """data/wallstreet/quotes.json: the Wall Street game's shared US scan + the referee's fill prices (see usscan.py).
+    Every player reads the same file (Jerry by URL, the API bots in their prompt, Claude via the game thread)."""
+    sys.path.insert(0, os.path.join(HERE, "scan"))
+    import usscan
+    held = set()
+    try:
+        held = {p["Ticker"] for p in json.load(open(GAME, encoding="utf-8"))["positions"]}
+    except (OSError, ValueError, KeyError):
+        pass
+    for pl, (tfile, _) in BOT_FILES.items():
+        held |= {norm_ticker(r.get("ticker")) for r in read_csv(os.path.join(os.path.dirname(tfile), "watchlist.csv")) if r.get("ticker")}
+    out = usscan.build(now, extra=sorted(x for x in held if x))
+    os.makedirs(os.path.join(REPO, "data", "wallstreet"), exist_ok=True)
+    with open(os.path.join(REPO, "data", "wallstreet", "quotes.json"), "w", encoding="utf-8") as f:
+        json.dump(out, f, indent=1, ensure_ascii=False); f.write("\n")
+    return len(out["Quotes"])
 
 
 def write_tools(game, now, sector_rows):
@@ -666,6 +766,8 @@ def totals(game):
         s["Total value"] = r2(s["Cash"] + sv + float(s.get("Dividends") or 0))
         s["Return"] = s["Total value"] / START_CASH - 1
         s["Vs TSX"] = s["Return"] - b["Return"]
+        if GAME_NAME == "wallstreet":
+            s["Vs index"] = s["Vs TSX"]      # vs this game's benchmark (S&P 500); "Vs TSX" kept for the same shape
     day_change(game)
     order = sorted(game["standings"], key=lambda s: -s["Total value"])
     for i, s in enumerate(order):
@@ -689,12 +791,12 @@ def reprice(game, mode, today):
             for k in ("Day high", "Day low", "Day range date"):
                 p.pop(k, None)
     b = game["benchmark"]
-    q = quote("^GSPTSE")
+    q = quote(BENCH_SYM)
     if q:
         b["Latest"] = q["price"]; b["As of (ET)"] = iso(q["time"])
-        b["Return"] = q["price"] / b["Start"] - 1; b["Source"] = f"{q['source']} (^GSPTSE)"
+        b["Return"] = q["price"] / b["Start"] - 1; b["Source"] = f"{q['source']} ({BENCH_SYM})"
     else:
-        missing.append("^GSPTSE")
+        missing.append(BENCH_SYM)
     order = totals(game)
 
     # Race chart: one point per series for today. "Latest" intraday, "Close" after the close.
@@ -848,8 +950,12 @@ def use_game(name):
     BOT_FILES = {pl: (f"{os.path.dirname(t)}/{name}/trades.csv", f"{os.path.dirname(d)}/{name}/daily.csv")
                  for pl, (t, d) in BOT_FILES.items()}
     WATCH_FILES = {}
-    ALLOWED = set(cfg["allowed"])
+    ALLOWED = set(cfg["allowed"]) if cfg.get("allowed") else None
     HOLD_FUND, HOLD_LABEL = cfg["hold"], cfg["hold_label"]
+    if cfg.get("market") == "US":
+        global MARKET, CURRENCY, HOLIDAYS, EARLY_CLOSE, INDEX, BENCH_SYM
+        MARKET, CURRENCY, INDEX, BENCH_SYM = "US", "USD", "S&P 500", "^GSPC"
+        HOLIDAYS, EARLY_CLOSE = US_HOLIDAYS, US_EARLY_CLOSE
 
 
 def use_leveraged():
@@ -858,7 +964,7 @@ def use_leveraged():
 
 def close_before(ticker, date_iso):
     """Yahoo daily close of a ticker on the last trading day before date_iso, with that day's date."""
-    sym = ticker if ticker.startswith("^") else ticker + ".TO"
+    sym = ysym_of(ticker)
     url = "https://query1.finance.yahoo.com/v8/finance/chart/" + sym + "?interval=1d&range=1mo"
     r = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20))["chart"]["result"][0]
     closes = [(datetime.fromtimestamp(t, ET).date().isoformat(), c) for t, c in
@@ -873,15 +979,28 @@ def new_side_game(name):
     if name == "leveraged":
         q = quote("^GSPTSE"); start, sdate, asof = q["price"], q["time"].date().isoformat(), iso(q["time"])
     else:
-        sdate, start = close_before("^GSPTSE", cfg["start"]); asof = sdate + "T16:00:00"
-    return {"game": name, "round": {"Number": 1, "Start": cfg["start"], "End": cfg["end"]},
-            "allowed": sorted(cfg["allowed"]), "updated": iso(now_et()),
+        sdate, start = close_before(BENCH_SYM, cfg["start"]); asof = sdate + "T16:00:00"
+    extra = {"currency": CURRENCY, "market": "NYSE and Nasdaq"} if cfg.get("market") == "US" else {}
+    return {"game": name, **extra, "round": {"Number": cfg.get("round", 1), "Start": cfg["start"], "End": cfg["end"]},
+            "allowed": sorted(cfg["allowed"]) if cfg.get("allowed") else "NYSE and Nasdaq stocks and ETFs (no 3x funds)",
+            "updated": iso(now_et()),
             "standings": [{"Player": s["Player"], "Total value": START_CASH, "Return": 0.0, "Cash": START_CASH,
                            "Shares value": 0.0, "Vs TSX": 0.0, "Note": cfg["note"], "Rank": i + 1,
                            **({"Color": s["Color"]} if "Color" in s else {})} for i, s in enumerate(reg["standings"])],
             "benchmark": {"Index": INDEX, "Start": start, "Start date": sdate, "Latest": start,
-                          "As of (ET)": asof, "Return": 0.0, "Source": "Yahoo Finance (^GSPTSE)"},
+                          "As of (ET)": asof, "Return": 0.0, "Source": f"Yahoo Finance ({BENCH_SYM})"},
             "positions": [], "race": [], "trades": [], "quotes": [], "lessons": [], "picks": []}
+
+
+def side_game_can_start(name):
+    """A side game's file is created after the close of the last trading day before its start (or on/after the start)."""
+    n = now_et(); start = date.fromisoformat(SIDE_GAMES[name]["start"])
+    if n.date() >= start:
+        return True
+    d = start - timedelta(days=1)
+    while not trading_day(d):
+        d -= timedelta(days=1)
+    return n.date() > d or (n.date() == d and n.hour >= close_hour(d))
 
 
 def new_leveraged_game():
@@ -894,13 +1013,18 @@ def main():
         print(f"There is no {side} game."); return 0
     if side != "regular":
         use_game(side)
-        early = now_et().date().isoformat() < SIDE_GAMES[side]["start"] and now_et().hour < close_hour(now_et().date())
+        early = not side_game_can_start(side)
         if not os.path.exists(GAME) and not early:     # before the start, create it only after today's close
             os.makedirs(os.path.dirname(GAME), exist_ok=True)
             with open(GAME, "w", encoding="utf-8") as f:
                 json.dump(new_side_game(side), f, indent=1, ensure_ascii=False); f.write("\n")
             print(f"Started data/{side}/game.json")
         if now_et().date().isoformat() < SIDE_GAMES[side]["start"] and "--force" not in sys.argv:
+            if side == "wallstreet" and os.path.exists(GAME) and "--dry" not in sys.argv:
+                try:     # so the shared US scan is ready for the first scan of Day 1
+                    print(f"data/wallstreet/quotes.json: {write_us_quotes(now_et())} quotes")
+                except Exception as e:
+                    print(f"US quotes file failed: {e}")
             print(f"The {side} game starts {SIDE_GAMES[side]['start']}; nothing to score yet."); return 0
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     dry = "--dry" in sys.argv
@@ -945,6 +1069,11 @@ def main():
         game["updated"] = iso(now)
         game.setdefault("referee", {})["Last price refresh (ET)"] = iso(now)
         print(f"Prices refreshed {iso(now)} ET ({GAME_NAME}). Missing quotes: {missing or 'none'}.")
+        if not dry and GAME_NAME == "wallstreet":
+            try:
+                print(f"data/wallstreet/quotes.json: {write_us_quotes(now)} quotes")
+            except Exception as e:
+                print(f"US quotes file failed: {e}")
         if not dry and GAME_NAME == "regular":
             try:
                 print(f"data/quotes.json: {write_quotes(now)} quotes")
@@ -982,12 +1111,15 @@ def main():
     if not dry:
         try:
             import sectors
-            srows = sectors.table()
+            srows = [] if GAME_NAME == "wallstreet" else sectors.table()   # TSX sectors; the US scan has sector ETFs
         except Exception as e:
             print(f"Sector table failed: {e}"); srows = []
         write_tools(game, now, srows)
         try:
-            print(f"data/quotes.json: {write_quotes(now)} quotes")
+            if GAME_NAME == "wallstreet":
+                print(f"data/wallstreet/quotes.json: {write_us_quotes(now)} quotes")
+            else:
+                print(f"data/quotes.json: {write_quotes(now)} quotes")
         except Exception as e:
             print(f"Quotes file failed: {e}")
 
