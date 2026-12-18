@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-18T10:05:54",
+ "updated": "2026-12-18T10:09:59",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7277.25,
-   "Change %": 0.23,
-   "As of (ET)": "2026-12-18T09:55:56"
+   "Price": 7278.25,
+   "Change %": 0.24,
+   "As of (ET)": "2026-12-18T09:59:59"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27646.75,
-   "Change %": -0.08,
-   "As of (ET)": "2026-12-18T09:55:54"
+   "Price": 27643.5,
+   "Change %": -0.09,
+   "As of (ET)": "2026-12-18T09:59:59"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49635.0,
-   "Change %": 0.54,
-   "As of (ET)": "2026-12-18T09:55:50"
+   "Price": 49595.0,
+   "Change %": 0.46,
+   "As of (ET)": "2026-12-18T09:59:59"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34688.68,
-   "Change %": 0.46,
-   "As of (ET)": "2026-12-18T10:05:46"
+   "Price": 34720.14,
+   "Change %": 0.55,
+   "As of (ET)": "2026-12-18T10:09:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 19.64,
-   "Change %": -3.63,
-   "As of (ET)": "2026-12-18T09:50:46"
+   "Price": 19.59,
+   "Change %": -3.88,
+   "As of (ET)": "2026-12-18T09:54:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 4.99,
-   "Change %": 0.36,
-   "As of (ET)": "2026-12-18T09:50:54"
+   "Price": 4.98,
+   "Change %": 0.24,
+   "As of (ET)": "2026-12-18T09:54:54"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6924,
-   "Change %": -0.04,
-   "As of (ET)": "2026-12-18T10:05:55"
+   "Price": 0.6927,
+   "Change %": 0.0,
+   "As of (ET)": "2026-12-18T10:10:01"
   },
   {
    "Name": "Nikkei 225",
@@ -60,9 +60,9 @@
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 6111.37,
-   "Change %": 0.99,
-   "As of (ET)": "2026-12-18T09:50:30"
+   "Price": 6105.44,
+   "Change %": 0.9,
+   "As of (ET)": "2026-12-18T09:55:00"
   }
  ],
  "brief": {
@@ -177,11 +177,39 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-18T09:59:14",
+   "Title": "Market rundown: Coke pays Berkshire, Anthropic stock leaps, and Micron disappoints",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/video/market-rundown-coke-pays-berkshire-anthropic-stock-leaps-and-micron-disappoints-145914327.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-18T09:56:54",
    "Title": "Federal Reserve Bank of Atlanta at risk of losing vote on interest rates",
    "Source": "95.5 WSB",
    "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUm53c0Q4VHBtQWMtbmQ0OTUybk80U1Y3dGZXLWFIVnRpajZFa0d6WnVQWHlyQ3A0dUxtSFBKVG1BLVFVUDNJVG1uWF9na1Rtb1B4Q1h3QWY5aXBDbWJBd0tsbl9zUURuQkxEa1VqMko1UWhzTXpOVWJHbTg4bV93SWRIUHhfTWdZcXRVeks5bGFDcjgzUXNpeEpEUnpDREJlLVhRNUJPaDZxcklKLTFPZHRSVlN5NndZWmNYVjRjZVHSAdQBQVVfeXFMUFZpZUcwOVpjbmNZMFZibkdYc0RTdmZjNmZCNHd2UnE1cEFNcHNQVmR3eGlvUGlKVXRkMHNHZEx0Z1FXaklIOWhqaEk2Q3JfaVFOUEdiY2ZxTzRyQXc5OXVneUxUS0NOYkFZQ1BPN3hJRl9CUmlRdmVmQU4zNVZaVm9pVW5oNUtDX3lkVVF6Rkh5LW9fZWROUGoyaWdOYWQ3OER1Y0I2Ry10Q0hHbU9LdGZGLXIycmJLdV9jcVhoMHZ1a0VpUXVmamZtTHFOMjROcmVxaGg?oc=5",
    "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-18T09:54:59",
+   "Title": "Silver: What two to three more Fed hikes in 2027 mean for the white metal",
+   "Source": "FXStreet",
+   "URL": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM09KNlc4ZTZEYVRkSHZmYlUwMW1fSFdaZWZOSDJoaUFTRi1iUFVwRVZSTExXXzduVFZ6MHBRTkVDUEFBbmxRV0o1bmdmUEpSMXlVN1NFNmlOQkFDcDlUWW5IQUs1ZUNIaHRVUGI0SkUtZnh1bjlXdVlTSWFVWW96NTBiMmdmckE2RDlhSmgwTVVwNHloN0RsT1lnWUlCaGw1S2kyVDl6eTFzeF9xbEkxYS1sb0phdkQ0OWVXTlQxYURtTXV0aEE?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-18T09:50:43",
+   "Title": "Stock Market Predictions Are Pointless. Here’s What I’m Focused on Instead Heading Into 2027",
+   "Source": "Substack",
+   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQXNiS1ZQUnJ5bzh3RDhrWWJkZ094a2NmU2stTy1OZnhiZDRVcjJPTDNSWERRYWdaLWtpdDFzNVFfQmx5ZlhDNUNQV29EV1NlWlc0YXVSenQwWU96Ynp0Z1ZaT3MyS0tnbVVGQ3NrTXY5V092aW0zZnRRS29hVTk0eE5oU3ViWGNOeVZXbXczRXFnUmxy?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-18T09:50:31",
+   "Title": "S&P 500, Nasdaq open subdued as Micron results halt AI rally",
+   "Source": "Kitco",
+   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaVhWUVZ1dmQ0RmwzeWNNR1RQRzV3b0RHNDFsalk5dmZkS1JJdlJoV2VEdm9FVGpGRE9lMGpMOUdLS3VOTlUxOW81WUw4ci1tYVJNcDFmQmx3VFR0Z2hyWnFQVDJwSjZfNEZpYjBJczNQMmRJbGVaTjUydHFyc1NKSjFiZkhuZy0tTWZzRC1neWZtQ0Z6VzFqUEZzOWgzWlVXbVl0d2lCTVZJUQ?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-18T09:48:18",
@@ -261,6 +289,20 @@
    "Tag": "Markets"
   },
   {
+   "Time": "2026-12-18T09:28:59",
+   "Title": "Record $7.6 Trillion Options Expiry Hides a Big S&P 500 Test Right After Christmas",
+   "Source": "Yahoo Finance",
+   "URL": "https://beincrypto.com/record-options-expiration-december-31-risk/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-18T09:28:00",
+   "Title": "With the S&P/TSX Composite Rising, StorageVault’s C$58 Million Asset Deal Tests Acquisition Discipline (TSX:SVI)",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR2NSekpsZG9JZFhfS2hGaXduU2ZHbTY0WWpseXI5Z3IyS0JadENhYXJhaVdXT2xJd3N1MmphQzYwZ1hRcjdfdjliME5EV1plQllfUThscWhNeXZsRlBPNFBjWU00SzJWdmhOUzc3TjBmVlRuVmlaWVNtLUZ5dUhXT3R0TTQxM0VaZjNuaVFSNGdubFhod1JJSnoxY1pVc0hkMkNRbWZ6dG92czJINEw2dmJFMmZvQjluVUhyNmstWHJIckFMQjlWMno3aE94OFZIeTFaZDM0Yw?oc=5",
+   "Tag": "TSX"
+  },
+  {
    "Time": "2026-12-18T09:28:00",
    "Title": "With the S&P/TSX Composite Rising, ATS Signals Share Repurchases as Capital Returns Take Focus (TSX:ATS)",
    "Source": "kalkine.ca",
@@ -304,6 +346,13 @@
   },
   {
    "Time": "2026-12-18T09:28:00",
+   "Title": "With the S&P/TSX Venture Composite Rising, CanPR Technology Faces an Auditor Transition (TSXV:WPR)",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZC03S2FLVFN2bTFsSGJIRlZDN20yZEpWZmdpc2V5RVBsMmNVOHgwOFFRSEVSRGNodF8xakd1SFpiSE51bmExSkhSNHBsTG9GWHNpMzZ1R3c5aC1XLWRmOTRSdjhfcGlXT283UG5fZDZjUWtFQkYwS1h2aGZjR29HelRubGhZb2RwUDZ1WThtSVBhd2s3YndXNHAwTEx6bG05NGM5eDV0SU9Gb291STl6OUZYQzkzTmJNd3NzTEhEWlZmcDJDaXc?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-18T09:28:00",
    "Title": "With the S&P/TSX Composite Rising, COSCIENS Renews a Key Supply and Distribution Relationship (TSX:CSCI)",
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeHl6WWswQVBXX0dXd0dmOGV2cjNHVTNnSWtmOUN1SGNTNW5Od2tVTU52c3N6cnN0QlVRWldrcUV3M1AtQ2NHVE5mYTdCaWc0ZGRSMlNXR3dsQV9FQnh6VzNja2JDNXhBOWM2OGYtdVlTd2pZcU9QYmk4UEJBZk1HeGpUaTVXNk5qV0Rnb0IzNGFYSXJGWXBpME5PN0NQV2taN3Y1bWFYNm00RTRJdTI3ckdiczI5OGZrUWYyZ2tZUUpmbXh3eFVYZVA4ZkI4QQ?oc=5",
@@ -329,55 +378,6 @@
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONklXNlhpVTFJdUpnVF9Jc09ZZUp5UHU1Y0djaHFhZTUtd2ZUMmE2NGpSY0ZQVzZ5bXhLMklqWWlNbDZYak5fU1dFb3BMOHk1NGJVOWFZOFJ4eHh4aHNnVk9Xd0U3NW4wUmdFdWtXSlFCVTZsWVFEUk5Fa284WmJSZmlNQW0yTHR5Zjd5VXNvMkRCQUh4ZWs2d3dVcFFveFdYb0tPYy1GY3VockV5WGpmdHdWcnBkeXlvbGloQm1mRXk2MmZOaFU4Nw?oc=5",
    "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-18T09:28:00",
-   "Title": "With the S&P/TSX Venture Composite Rising, Vertex Closes Subordinated Loan to Support Capital Needs (TSXV:VTX)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZVRhUTNPbVF0TksxTnhiMUloMlhuV1l1Vmt1MWNpeEZla1BGVzhzajQ5akJ1dzloMkpOVFEwZ0JLdTdpYk9aX2p3eUxfXzZkU1lsQjJDakhIZ0p2blNROFBpRDlhNHIyMlNrc210bE9ha3hMcnZwNWtXMG52aHVNNUpzYTFPODhjMXVFZERBcWktUVEyTmZlcDBtb1k0M3NQQS1SR2daWHhiSGhqX2lxYTN4R0NPX3N2X00tdHVHNHhhaGtXSEttUmQwSjBsOFJEOFlURWNmZw?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-18T09:28:00",
-   "Title": "With the S&P/TSX Composite Rising, MDA Space Wins a Multi-Year Data Contract (TSX:MDA)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLVBBS2JQbWxKdUlDZkJvZmpMeFlWY2QwQU1zV0hELXl4QTFoaUp3NDYySENxM2dJYkRvOHRNSWZpak1NWUlNSkNfa2NwQWxKMGI0bWtWME1LWF9sMUd3OVNsbmtIQ1U2TDRfdkY1Y0t3YnVPZXBQOVczRWtlWnk5UTJWUE00U25LVHFab2hheUpVTUlZcF9mS052aUNzcDRtT045MERDTVNOalRGQV9mTmR3aHdtQQ?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-18T09:28:00",
-   "Title": "With the S&P/TSX Composite Rising, BlackBerry’s Q3 Results Put QNX Growth at Centre Stage (TSX:BB)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN1lNVG54djZIMVdVcGktYXVrdWZfNHZWcjlmcWhnS2dPbE4yS25waV9sWUs2Ti1KdEIxNEp6RDBlVkpyME1UZDVOWFIyb0VwU05jdkFUMEFXalpQa0RkUFE5SlRXd1NuTnpzQmFWbjBfOUNWelEwSF8zeGpyX1ItbWtKRjA5MEY4RTlnWW5LZUYzSXdvQkxfZFlTdVE3U0NnRnNXVHJkaVMydHRhYVBOc3RaenMwTEc4YTktNFVwZ0NJdlZp?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-18T09:28:00",
-   "Title": "With the S&P/TSX Composite Rising, Baylin Settles Deferred Kaelus Purchase Obligations (TSX:BYL)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQU3FldzhESDJqdjM1SnZuSzU1Z2NUV2FWNVd2UngwR3F5TzExNnRFYUlhOWFhVWd0aHlZUTB6ZTJuWmpGdTJtSVpoU1ptTDlhY3k5V2N2RS1GZG1pRlhQZEZmVzYxWFJ6eFltQUg0RU1vY181d3ZQYUJqc1VJbm83ODRIWXI4X0dMWjhMYkl3Q2E1OVpEV3RNTGdwNW9TSWdQZjN3LXBGWTZYaDVIcGtoM1hzRl94OWFwdFBsWXNndXMwbzg?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-18T09:26:49",
-   "Title": "Bank of Canada Issues Urgent Post-Quantum Cryptography Migration Warning for Payment Providers",
-   "Source": "FF News",
-   "URL": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS0JCSmdtWG5sVUtpWVFlODRCMjZTUUtEU3RnbXBSNEgwakdtalF2WXlrS3M2dlRhczVWbGJSTG5vSGl1WVJJYmh5VTJfVTc5a2FfTzZERDFWOTNBVzNKQ2FfZF9uVkZycnlFMFY4TVRzUER2aE1iR0NPdGE2Rm5HUU8tSnBhMXZPS3lPMjdjbmNHX2tfS2paOUZwLWR5Tl9qdE5uUlEzMVdBWUNSVEpj?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-18T09:25:13",
-   "Title": "The Fed’s Warnings About AI Inflation Are Getting Louder",
-   "Source": "www.thewealthadvisor.com",
-   "URL": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWDhkZEhKVjlHenFHTmphTGI5Z3gwakJNSTFvSTVLelJPaGxoSXB3UDhyY0dDSXZ3ODhXZmFHbWFtMWlwNmoxd1RLY0dtT2ozSnpvaUt3NE9xMWwxdUFXcWxHdUxucTJsMlV0SHVEVk1EWGo4TXQ2MWFfYVBNbFowamt4SUdabGtURUNZNjFaNGJtV1ZmazVn?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-18T09:13:11",
-   "Title": "Legacy Education to move listing from NYSE American to Nasdaq By Investing.com",
-   "Source": "Investing.com Canada",
-   "URL": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObW5FbTlLVW1mUm1vanBySGd5VC10dHpoUHlVZnNkX2VCamU5cUw1UUlYWXI1dlI0ZjhlTXdHaWZhVTAtUUVLRkMxVUVrX3Vvc0VwbTdPQTJmdTM4ZWxyaUxKclJBS0UtR3BleDNpaVc3QXQ3UzNYLUMyWW9zVFBCbWJCOVdmSXloMVBnZXJnWDdMQTRyQkZSUHozWnNIdnUzSEQzOWk2WUJGdkc1MTFfb3cyQlVGcnNic24wdGRFSQ?oc=5",
-   "Tag": "Markets"
   }
  ],
  "sources": [
