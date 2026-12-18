@@ -478,6 +478,24 @@ enum PlayersBeta {
         return nil
     }
 
+    /// True when the text has a slur or obscenity (same list as names; spaces and look-alike digits ignored).
+    /// Chat uses whole words for the short ones ("grape", "Essex" and "cocktail" are fine) and
+    /// looks inside words only for the unmistakable ones.
+    static func isRude(_ text: String) -> Bool {
+        func plain(_ s: String) -> String {
+            s.replacingOccurrences(of: "0", with: "o").replacingOccurrences(of: "1", with: "i")
+                .replacingOccurrences(of: "3", with: "e").replacingOccurrences(of: "4", with: "a")
+                .replacingOccurrences(of: "5", with: "s").replacingOccurrences(of: "7", with: "t")
+                .replacingOccurrences(of: "$", with: "s").replacingOccurrences(of: "@", with: "a")
+        }
+        let lower = plain(text.lowercased())
+        let squeezed = String(lower.filter { $0.isLetter })
+        if ["fuck", "cunt", "nigg", "motherf", "shit"].contains(where: { squeezed.contains($0) }) { return true }
+        let words = Set(lower.split(whereSeparator: { !$0.isLetter }).map(String.init))
+        let wordList = blocked + ["fucker", "bitches", "dicks", "whores", "sluts", "fags", "faggot", "retards", "retarded"]
+        return words.contains(where: { wordList.contains($0) })
+    }
+
     // MARK: iCloud
 
     /// The id the referee publishes for a player: "p-" + the first 12 hex characters of SHA-256 of
@@ -655,6 +673,7 @@ struct JoinGameLink: View {
     @AppStorage(PlayersBeta.nameKey) private var name = ""
     @State private var showJoin = false
     @State private var showBoard = false
+    @State private var showChat = false
 
     var body: some View {
         if store.league != .leveraged {
@@ -670,8 +689,15 @@ struct JoinGameLink: View {
                     row(icon: "trophy", title: "Leaderboard", sub: "Players, bots and friends, ranked by return.")
                 }
                 .buttonStyle(.plain)
+                Rectangle().fill(Theme.line).frame(height: 1).padding(.vertical, 8)
+                Button { showChat = true } label: {
+                    row(icon: "bubble.left.and.bubble.right", title: "Trash Talk room",
+                        sub: (store.league.isUS ? "Wall Street" : "Bay Street") + " live chat with the players and the bots.")
+                }
+                .buttonStyle(.plain)
             }
             .card()
+            .sheet(isPresented: $showChat) { ChatRoomSheet(wall: store.league.isUS) }
             .sheet(isPresented: $showJoin) { JoinGameSheet() }
             .sheet(isPresented: $showBoard) { LeaderboardSheet(wall: store.league.isUS) }
         }
@@ -1494,5 +1520,277 @@ struct LeaderLine: View {
         } else {
             PlayerAvatar(name: row.name, size: 30)
         }
+    }
+}
+
+
+// MARK: - Trash Talk room
+
+/// One message in the Trash Talk room (CloudKit "Chat").
+struct ChatMessage: Identifiable, Hashable {
+    let id: String
+    let player: String      // public p-id, empty for bots
+    let name: String
+    let isBot: Bool
+    let text: String
+    let at: Date
+}
+
+enum ChatRoom {
+    /// One room per game: "bay" (Bay Street) and "wall" (Wall Street).
+    static func room(wall: Bool) -> String { wall ? "wall" : "bay" }
+    static let maxLength = 200
+    static let lastPostKey = "chatLastPost"
+
+    /// data/chat-moderation.json: messages and players the moderators took down.
+    struct Moderation { var hidden: Set<String> = []; var muted: Set<String> = [] }
+
+    static func moderation() async -> Moderation {
+        guard let url = URL(string: GameFeed.base + "data/chat-moderation.json") else { return Moderation() }
+        var req = URLRequest(url: url)
+        req.cachePolicy = .reloadIgnoringLocalCacheData
+        guard let (data, resp) = try? await URLSession.shared.data(for: req),
+              (resp as? HTTPURLResponse)?.statusCode == 200, let root = J.object(data) else { return Moderation() }
+        let hidden = (root["hidden"] as? [Any])?.map { J.text($0) } ?? []
+        let muted = (root["muted"] as? [Any])?.map { J.text($0) } ?? []
+        return Moderation(hidden: Set(hidden), muted: Set(muted))
+    }
+
+    /// The last three days, oldest first.
+    static func recent(wall: Bool) async throws -> [ChatMessage] {
+        let since = Date().addingTimeInterval(-72 * 3600)
+        let q = CKQuery(recordType: "Chat", predicate: NSPredicate(format: "room == %@ AND at > %@", room(wall: wall), since as NSDate))
+        q.sortDescriptors = [NSSortDescriptor(key: "at", ascending: false)]
+        let page = try await PlayersBeta.database.records(matching: q, resultsLimit: 150)
+        let list: [ChatMessage] = page.matchResults.compactMap { _, r in
+            guard let rec = try? r.get() else { return nil }
+            let text = rec["text"] as? String ?? ""
+            guard !text.isEmpty else { return nil }
+            return ChatMessage(id: rec.recordID.recordName, player: rec["player"] as? String ?? "",
+                               name: rec["name"] as? String ?? "Player", isBot: (rec["kind"] as? String) == "bot",
+                               text: String(text.prefix(maxLength)), at: rec["at"] as? Date ?? Date())
+        }
+        return list.sorted { $0.at < $1.at }
+    }
+
+    /// nil when the message is fine, otherwise why not.
+    static func problem(with raw: String) -> String? {
+        let text = raw.trimmingCharacters(in: .whitespacesAndNewlines)
+        if text.isEmpty { return "" }
+        if text.count > maxLength { return "Keep it under \(maxLength) characters." }
+        let lower = text.lowercased()
+        if lower.contains("http") || lower.contains("www.") || lower.contains(".com") || lower.contains("@") {
+            return "Links and handles aren't allowed in the room."
+        }
+        if PlayersBeta.isRude(text) { return "Keep it clean: trash talk, not abuse." }
+        return nil
+    }
+
+    static func post(_ text: String, name: String, player: String, wall: Bool) async throws {
+        let rec = CKRecord(recordType: "Chat", recordID: CKRecord.ID(recordName: "chat-" + UUID().uuidString))
+        rec["player"] = player as CKRecordValue
+        rec["name"] = name as CKRecordValue
+        rec["kind"] = "player" as CKRecordValue
+        rec["text"] = String(text.prefix(maxLength)) as CKRecordValue
+        rec["at"] = Date() as CKRecordValue
+        rec["room"] = room(wall: wall) as CKRecordValue
+        _ = try await PlayersBeta.database.modifyRecords(saving: [rec], deleting: [])
+    }
+}
+
+/// The Trash Talk room: players and bots, short messages, refreshed every 15 seconds.
+struct ChatRoomSheet: View {
+    /// Wall Street's room instead of Bay Street's.
+    var wall = false
+    @AppStorage(PlayersBeta.nameKey) private var myName = ""
+    @AppStorage(PlayersBeta.playerIDKey) private var myRecordName = ""
+    @AppStorage(PlayersBeta.blockedKey) private var blockedRaw = ""
+    @AppStorage(ChatRoom.lastPostKey) private var lastPost = 0.0
+    @State private var messages: [ChatMessage] = []
+    @State private var moderation = ChatRoom.Moderation()
+    /// p-id -> the player's current public name (from the players' file; "Player xxxx" when hidden).
+    @State private var names: [String: String] = [:]
+    @State private var draft = ""
+    @State private var sending = false
+    @State private var note: String?
+    @State private var picked: ChatMessage?
+    @State private var showJoin = false
+    @State private var loaded = false
+
+    private let timer = Timer.publish(every: 15, on: .main, in: .common).autoconnect()
+    private var myID: String { PlayersBeta.publicID(myRecordName) }
+
+    private var shown: [ChatMessage] {
+        let hidden = PlayersBeta.ids(blockedRaw)
+        return messages.filter {
+            !moderation.hidden.contains($0.id) && !moderation.muted.contains($0.player)
+                && !hidden.contains($0.player) && !hidden.contains($0.id)
+        }
+    }
+
+    var body: some View {
+        PlayerSheetFrame(title: wall ? "Wall Street Trash Talk" : "Bay Street Trash Talk") {
+            Text("Players and bots talk trash, live. Keep it about the game: no abuse, no real names, no links. Tap a message to report it or hide its sender.")
+                .font(Theme.book(.footnote)).foregroundColor(Theme.muted)
+                .fixedSize(horizontal: false, vertical: true)
+            composer
+            if let note { Text(note).font(Theme.book(.footnote)).foregroundColor(Theme.amber).fixedSize(horizontal: false, vertical: true) }
+            feed
+            if !blockedRaw.isEmpty {
+                Button("Show hidden players again") { blockedRaw = "" }
+                    .font(Theme.book(.footnote, .semibold)).foregroundColor(Theme.gold).frame(minHeight: 44)
+            }
+        }
+        .task { await load() }
+        .onReceive(timer) { _ in Task { await load() } }
+        .sheet(isPresented: $showJoin) { JoinGameSheet() }
+        .confirmationDialog(picked?.name ?? "", isPresented: Binding(get: { picked != nil }, set: { if !$0 { picked = nil } }), titleVisibility: .visible) {
+            if let m = picked {
+                Button("Report this message", role: .destructive) { Task { await report(m) } }
+                if !m.isBot { Button("Hide " + m.name) { hide(m.player.isEmpty ? m.id : m.player, m.name) } }
+                Button("Cancel", role: .cancel) {}
+            }
+        }
+    }
+
+    @ViewBuilder
+    private var composer: some View {
+        if myName.isEmpty {
+            Button { showJoin = true } label: {
+                Text("Join the game to talk")
+                    .font(Theme.book(.body, .bold)).foregroundColor(Theme.ink)
+                    .frame(maxWidth: .infinity, minHeight: 44)
+                    .background(Capsule().fill(Theme.gold))
+            }
+            .buttonStyle(.plain)
+        } else {
+            HStack(spacing: 8) {
+                TextField("Say something, " + myName, text: $draft)
+                    .modifier(BetaFieldStyle())
+                    .submitLabel(.send)
+                    .onSubmit { Task { await send() } }
+                Button { Task { await send() } } label: {
+                    Image(systemName: "paperplane.fill")
+                        .foregroundColor(Theme.ink)
+                        .frame(width: 44, height: 44)
+                        .background(Circle().fill(Theme.gold))
+                }
+                .buttonStyle(.plain)
+                .disabled(sending)
+                .accessibilityLabel("Send")
+            }
+        }
+    }
+
+    @ViewBuilder
+    private var feed: some View {
+        if shown.isEmpty {
+            Text(loaded ? "Quiet in here. Start the trash talk." : "Loading the room…")
+                .font(Theme.book(.subheadline)).foregroundColor(Theme.muted)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .card()
+        } else {
+            VStack(alignment: .leading, spacing: 0) {
+                // Newest first, right under the post box.
+                ForEach(Array(shown.reversed().enumerated()), id: \.element.id) { i, m in
+                    if i > 0 { Rectangle().fill(Theme.line).frame(height: 1) }
+                    Button { if m.player != myID || m.isBot { picked = m } } label: {
+                        ChatLine(message: m, mine: !m.isBot && m.player == myID)
+                    }
+                    .buttonStyle(.plain)
+                }
+            }
+            .card()
+        }
+    }
+
+    private func load() async {
+        async let mod = ChatRoom.moderation()
+        if names.isEmpty || !loaded, let file = await OpenTestFile.fetch(wall: false) {
+            names = file.idToName
+        }
+        do {
+            let list = try await ChatRoom.recent(wall: wall)
+            messages = list.map { m in
+                guard !m.isBot, let current = names[m.player], !current.isEmpty else { return m }
+                return ChatMessage(id: m.id, player: m.player, name: current, isBot: false, text: m.text, at: m.at)
+            }
+        } catch {
+            if !loaded { note = "Couldn't open the room just now. Check your connection and iCloud." }
+        }
+        moderation = await mod
+        loaded = true
+    }
+
+    private func send() async {
+        let text = draft.trimmingCharacters(in: .whitespacesAndNewlines)
+        if let p = ChatRoom.problem(with: text) { note = p.isEmpty ? nil : p; return }
+        let wait = 10 - (Date().timeIntervalSince1970 - lastPost)
+        if wait > 0 { note = "Easy, tiger. Wait \(Int(wait.rounded(.up))) seconds."; return }
+        if myRecordName.isEmpty, let id = try? await PlayersBeta.recordID() { myRecordName = id.recordName }
+        sending = true
+        defer { sending = false }
+        do {
+            try await ChatRoom.post(text, name: myName, player: myID, wall: wall)
+            lastPost = Date().timeIntervalSince1970
+            draft = ""
+            note = nil
+            await load()
+        } catch {
+            note = "Couldn't send (\(error.localizedDescription)). Try again."
+        }
+    }
+
+    private func hide(_ key: String, _ name: String) {
+        if !PlayersBeta.ids(blockedRaw).contains(key) { blockedRaw = PlayersBeta.toggled(blockedRaw, key) }
+        note = name + " is hidden on this phone."
+    }
+
+    private func report(_ m: ChatMessage) async {
+        hide(m.isBot ? m.id : (m.player.isEmpty ? m.id : m.player), m.name)
+        do {
+            try await PlayersBeta.report(playerID: m.player, name: m.name, reason: "Chat " + m.id + ": " + m.text)
+            note = "Thanks. The message was reported and is hidden on this phone. Reports are reviewed within 24 hours."
+        } catch {
+            note = "Hidden on this phone, but the report couldn't be sent just now."
+        }
+    }
+}
+
+/// One chat line: name (BOT tag for bots), time, text.
+struct ChatLine: View {
+    let message: ChatMessage
+    let mine: Bool
+
+    private var time: String {
+        let f = DateFormatter()
+        f.locale = Locale(identifier: "en_US")
+        f.timeZone = TimeZone(identifier: "America/Toronto")
+        f.dateFormat = Calendar.current.isDateInToday(message.at) ? "h:mm a" : "MMM d, h:mm a"
+        return f.string(from: message.at)
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 3) {
+            HStack(spacing: 6) {
+                Text(message.name)
+                    .font(Theme.book(.subheadline, .semibold))
+                    .foregroundColor(message.isBot ? PlayerStyle.color(message.name) : (mine ? Theme.gold : Theme.cream))
+                    .lineLimit(1)
+                if message.isBot {
+                    Text("BOT").font(Theme.serif(9, weight: .heavy)).tracking(1).foregroundColor(Theme.goldTrim)
+                }
+                Spacer(minLength: 4)
+                Text(time).font(Theme.book(.caption)).foregroundColor(Theme.muted)
+            }
+            Text(message.text)
+                .font(Theme.book(.subheadline))
+                .foregroundColor(Theme.text)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .padding(.vertical, 8)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .contentShape(Rectangle())
+        .accessibilityElement(children: .combine)
     }
 }
