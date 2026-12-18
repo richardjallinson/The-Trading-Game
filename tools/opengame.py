@@ -82,6 +82,7 @@ def main():
         print("Open game: no CloudKit key here; nothing to do."); return 0
     orders = query_all("Order", [eq("game", GAME)])
     game = json.load(open(OUT, encoding="utf-8")) if os.path.exists(OUT) else new_game(now)
+    old = {k: v for k, v in game.items() if k not in ("updated", "referee")} if os.path.exists(OUT) else None
     game.setdefault("rejected", [])
     if game["benchmark"].get("Start") is None:
         game["benchmark"] = new_game(now)["benchmark"]
@@ -193,6 +194,9 @@ def main():
         print(f"  {s.get('Rank')}. {s['Player']}: C${s['Total value']:,.2f} ({s['Return']*100:+.2f}%)")
     if dry:
         print("(dry run, nothing written)"); return 0
+    if old is not None and json.dumps(old, sort_keys=True) == json.dumps(
+            {k: v for k, v in game.items() if k not in ("updated", "referee")}, sort_keys=True):
+        print("No change; file left as it is."); return 0
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(game, f, indent=1, ensure_ascii=False); f.write("\n")
@@ -200,4 +204,13 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except Exception as e:     # CloudKit or quotes down: never break the referee run that calls this
+        detail = ""
+        try:
+            detail = e.read().decode()[:300]
+        except Exception:
+            pass
+        print(f"Open game failed: {e} {detail}")
+        sys.exit(0)
