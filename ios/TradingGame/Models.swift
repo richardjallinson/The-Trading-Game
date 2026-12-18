@@ -227,13 +227,16 @@ struct IndexQuote: Identifiable, Hashable {
     let changePct: Double?
     let asOf: String
     let chart: String
+    /// Short label for the ticker strip ("TSX", "Dow"), else the name.
+    var short: String = ""
+    var label: String { short.isEmpty ? name : short }
 
     static func parse(_ data: Data) -> [IndexQuote]? {
         guard let root = J.object(data) else { return nil }
         return J.dicts(root["indices"]).map { d in
             IndexQuote(name: J.text(d["Name"]), symbol: J.text(d["Symbol"]), price: J.double(d["Price"]),
                        change: J.double(d["Change"]), changePct: J.double(d["Change %"]),
-                       asOf: J.text(d["As of (ET)"]), chart: J.text(d["Chart"]))
+                       asOf: J.text(d["As of (ET)"]), chart: J.text(d["Chart"]), short: J.text(d["Short"]))
         }.filter { !$0.name.isEmpty }
     }
 

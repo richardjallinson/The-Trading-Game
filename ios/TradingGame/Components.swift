@@ -198,14 +198,16 @@ struct IndexTicker: View {
                                 cell(q)
                             }
                         }
-                        .padding(.vertical, 7)
-                        .padding(.horizontal, 4)
+                        .padding(.vertical, 6)
+                        .padding(.horizontal, 2)
                     }
                     .background(RoundedRectangle(cornerRadius: 12).fill(Theme.inset))
                     .overlay(RoundedRectangle(cornerRadius: 12).stroke(Theme.goldTrim, lineWidth: 1))
                     if let t = feed.indices.first?.asOf, !t.isEmpty {
-                        Text("As of " + Fmt.when(t) + " ET, delayed. Slide for more, tap for a chart.")
-                            .font(Theme.book(.caption2))
+                        Text("Delayed · " + Fmt.when(t) + " ET · slide for more")
+                            .font(Theme.serif(11, weight: .regular))
+                            .lineLimit(1)
+                            .minimumScaleFactor(0.7)
                             .foregroundColor(Theme.muted)
                             .frame(maxWidth: .infinity, alignment: .trailing)
                     }
@@ -246,19 +248,20 @@ struct IndexTicker: View {
         let c = q.change ?? 0
         let tone: Color = q.change == nil ? Theme.muted : (c > 0 ? Theme.green : c < 0 ? Theme.red : Theme.muted)
         let inner = HStack(alignment: .firstTextBaseline, spacing: 5) {
-            Text(q.name)
-                .font(Theme.book(.caption, .semibold))
+            // Fixed sizes so about three fit across an iPhone even with large text.
+            Text(q.label)
+                .font(Theme.serif(11, weight: .semibold))
                 .foregroundColor(Theme.gold)
             Text(level(q.price))
-                .font(Theme.serif(15))
+                .font(Theme.serif(13))
                 .foregroundColor(Theme.cream)
             Text(points(q))
-                .font(Theme.book(.caption, .semibold))
+                .font(Theme.serif(11, weight: .semibold))
                 .foregroundColor(tone)
         }
         .lineLimit(1)
         .fixedSize()
-        .padding(.horizontal, 10)
+        .padding(.horizontal, 7)
         if let url = q.chartURL {
             Link(destination: url) { inner }
                 .accessibilityLabel(q.name + " " + level(q.price) + ", " + (q.change.map { String(format: "%+.2f points", $0) } ?? ""))
