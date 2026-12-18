@@ -133,9 +133,14 @@
     return {open: false, text: 'Closed · opens ' + label + ' 9:30 AM ET', scan: 'Next scan ' + (d === day ? 'today' : label) + ' 9:45 AM ET'};
   };
   const IDX = await (async () => { try { const res = await fetch('data/indices.json?t=' + Date.now(), {cache: 'no-store'}); if (res.ok) return await res.json(); } catch (e) { /* not there */ } return null; })();
+  if (US && IDX && IDX.us_market) {
+    (IDX.us_market.Holidays || []).forEach((h) => { if (h && h.Date && !HOLIDAYS.includes(h.Date)) HOLIDAYS.push(h.Date); });
+    (IDX.us_market['Early closes'] || []).forEach((h) => { if (h && h.Date && !EARLY.includes(h.Date)) EARLY.push(h.Date); });
+  }
   const tickerStrip = () => {
     const wrap = el('div', 'tg-ticker');
-    let list = (IDX && Array.isArray(IDX.indices)) ? IDX.indices.slice() : [];
+    // Wall Street uses the feed's U.S. list ("us": S&P 500, Dow, Nasdaq, Russell 2000, VIX, 10-yr, WTI, Gold) when it's there.
+    let list = (IDX && US && Array.isArray(IDX.us) && IDX.us.length) ? IDX.us.slice() : (IDX && Array.isArray(IDX.indices)) ? IDX.indices.slice() : [];
     // On Wall Street the U.S. indexes lead: S&P 500, Dow, Nasdaq, then the rest.
     if (US) { const rank = (q) => { const n = String(q.Short || q.Name || ''); const i = [/S&P 500/i, /Dow/i, /Nasdaq/i].findIndex((re) => re.test(n)); return i < 0 ? 9 : i; }; list = list.map((q, i) => [q, i]).sort((a, c) => rank(a[0]) - rank(c[0]) || a[1] - c[1]).map((x) => x[0]); }
     const row = el('div', 'tg-ticker-row');
@@ -143,7 +148,7 @@
       // The day's change in points (or dollars for oil), as the person asked; the % stays in the tooltip.
       const nm = String(q.Short || q.Name || '');
       const ch = num(q.Change) ? +q.Change : num(q['Change %']) && num(q.Price) ? +q.Price - +q.Price / (1 + +q['Change %'] / 100) : null;
-      const fmt = (v) => (/CAD|USD/i.test(nm) ? fix(v, 4) : /WTI|oil|gold|silver/i.test(nm) ? '$' + fix(v, 2) : fix(v, 2));
+      const fmt = (v) => (/CAD|USD/i.test(nm) ? fix(v, 4) : /WTI|oil|gold|silver/i.test(nm) ? '$' + fix(v, 2) : /10-?yr|yield|TNX/i.test(nm + (q.Symbol || '')) ? fix(v, 2) + '%' : fix(v, 2));
       const it = el('div', 'tg-tick'); const lv = num(q.Price) ? fmt(q.Price) : '—';
       it.append(el('span', 'tg-tick-n', nm), el('b', null, lv), el('span', 'tg-tick-c ' + tone(ch), ch == null ? '' : (ch > 0 ? '▲ ' : ch < 0 ? '▼ ' : '') + fmt(Math.abs(ch))));
       it.title = nm + (num(q['Change %']) ? ' ' + (+q['Change %'] > 0 ? '+' : '') + (+q['Change %']).toFixed(2) + '%' : '') + (q['As of (ET)'] ? ' as of ' + when(q['As of (ET)']) + ' ET' : '');
