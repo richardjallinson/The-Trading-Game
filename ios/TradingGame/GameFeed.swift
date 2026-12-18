@@ -3,12 +3,13 @@ import Foundation
 /// Which game the app shows: the regular $10,000 game, or the Leveraged one
 /// (2x leveraged/inverse TSX ETFs only). Chosen with the switch at the top of every page.
 enum League: String, CaseIterable {
-    case regular, leveraged
+    case regular, leveraged, wall
     static let key = "league"
     var title: String {
         switch self {
         case .regular: return "Regular"
         case .leveraged: return "Leveraged"
+        case .wall: return "Wall St"
         }
     }
     /// Shown while this game's file isn't published yet.
@@ -16,8 +17,15 @@ enum League: String, CaseIterable {
         switch self {
         case .regular: return ""
         case .leveraged: return "The Leveraged game starts Tue Dec 15. Each bot has a separate $10,000 for 2x leveraged and inverse TSX ETFs only. Scores appear after the first trades."
+        case .wall: return "Bots vs. Wall Street starts Tue Dec 29. Every bot and Richard get US$10,000 to trade NYSE and Nasdaq stocks, by the same rules, against the S&P 500. Scores appear after the first trades."
         }
     }
+    /// Bots vs. Wall Street (US stocks, US$, S&P 500 benchmark).
+    var isUS: Bool { self == .wall }
+    /// The benchmark index's short name in labels ("vs TSX", "The TSX is …").
+    var indexShort: String { isUS ? "S&P 500" : "TSX" }
+    /// The game's title in the header.
+    var appTitle: String { isUS ? "Bots vs. Wall Street" : "Bots vs. Bay Street" }
     static var current: League {
         League(rawValue: UserDefaults.standard.string(forKey: key) ?? "") ?? .regular
     }
@@ -31,6 +39,8 @@ enum GameFeed {
     static let roundsURL = base + "data/rounds.json"
     /// The second game (Leveraged): same shape as game.json.
     static let leveragedPath = "data/leveraged/game.json"
+    /// Bots vs. Wall Street: same shape as game.json, amounts in US$.
+    static let wallPath = "data/wallstreet/game.json"
     /// Oil news for everyone (headlines, inventory calendar, 9 AM oil brief).
     static let oilNewsURL = base + "data/oil-news.json"
     /// Market news for everyone (economic calendar, 9 AM market brief, headlines).
@@ -40,6 +50,7 @@ enum GameFeed {
         switch league {
         case .regular: return url
         case .leveraged: return base + leveragedPath
+        case .wall: return base + wallPath
         }
     }
 

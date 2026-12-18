@@ -235,7 +235,7 @@ enum PlayerStyle {
 
     /// Short legend name for a benchmark line: "TSX", or "Hold CNDU" for the second one.
     static func benchLabel(_ name: String) -> String {
-        guard name.hasPrefix("Hold") else { return "TSX" }
+        guard name.hasPrefix("Hold") else { return League.current.indexShort }
         return name.components(separatedBy: " (").first ?? name
     }
 

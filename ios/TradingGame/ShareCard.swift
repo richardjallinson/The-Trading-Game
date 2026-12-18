@@ -52,8 +52,8 @@ struct ShareCardView: View {
                 }
                 if let b = game.benchmark {
                     HStack {
-                        PlayerDot(name: "TSX", isBenchmark: true, size: 10)
-                        Text("TSX index").foregroundColor(Theme.muted)
+                        PlayerDot(name: League.current.indexShort, isBenchmark: true, size: 10)
+                        Text(League.current.indexShort + " index").foregroundColor(Theme.muted)
                         Spacer()
                         Text(Fmt.pct(b.returnPct)).bold().foregroundColor(PlayerStyle.tone(b.returnPct))
                     }
@@ -63,7 +63,7 @@ struct ShareCardView: View {
             }
 
             Spacer(minLength: 0)
-            Text((game.updated.isEmpty ? "" : "As of " + Fmt.when(game.updated) + " ET · ") + "$10,000 of pretend money each")
+            Text((game.updated.isEmpty ? "" : "As of " + Fmt.when(game.updated) + " ET · ") + (League.current.isUS ? "US$10,000" : "$10,000") + " of pretend money each")
                 .font(Theme.serif(12, weight: .regular))
                 .foregroundColor(Theme.muted)
         }

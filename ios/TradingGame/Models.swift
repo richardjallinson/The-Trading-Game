@@ -51,7 +51,7 @@ struct Standing: Identifiable, Hashable {
         returnPct = J.double(d["Return"])
         cash = J.double(d["Cash"])
         sharesValue = J.double(d["Shares value"])
-        vsTSX = J.double(d["Vs TSX"])
+        vsTSX = J.double(d["Vs index"]) ?? J.double(d["Vs TSX"])
         vsHold = J.double(d["Vs hold"])
         note = J.text(d["Note"])
         color = J.text(d["Color"])

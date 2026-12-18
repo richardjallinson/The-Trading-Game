@@ -110,7 +110,7 @@ struct LedeView: View {
     private func fullText(_ top: Standing) -> Text {
         guard let b = game.benchmark else { return leadText(top) }
         return leadText(top)
-            + Text(" The TSX is ")
+            + Text(" The " + League.current.indexShort + " is ")
             + Text(Fmt.pct(b.returnPct)).bold().foregroundColor(PlayerStyle.tone(b.returnPct))
             + Text(" since the " + Fmt.when(game.round.baseDate, dateOnly: true) + " close.")
     }
@@ -222,7 +222,7 @@ struct PlayerCard: View {
 
     private var vsLine: Text {
         Text(Fmt.points(standing.vsTSX)).bold().foregroundColor(PlayerStyle.tone(standing.vsTSX))
-            + Text(" vs TSX").foregroundColor(Theme.muted)
+            + Text(" vs " + League.current.indexShort).foregroundColor(Theme.muted)
     }
 
     private func pair(_ label: String, _ value: String) -> Text {
@@ -237,8 +237,8 @@ struct BenchmarkCard: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 6) {
             HStack {
-                PlayerDot(name: "TSX", isBenchmark: true)
-                Text("TSX index (benchmark)")
+                PlayerDot(name: League.current.indexShort, isBenchmark: true)
+                Text(League.current.indexShort + " index (benchmark)")
                     .font(Theme.book(.subheadline, .semibold))
                     .foregroundColor(Theme.cream)
             }
@@ -1258,7 +1258,7 @@ struct HeadToHead: View {
         return VStack(alignment: .leading, spacing: 10) {
             line("Value", Fmt.money(a?.totalValue), Fmt.money(b?.totalValue), a?.totalValue, b?.totalValue)
             line("Return", Fmt.pct(a?.returnPct), Fmt.pct(b?.returnPct), a?.returnPct, b?.returnPct)
-            line("vs TSX", Fmt.points(a?.vsTSX), Fmt.points(b?.vsTSX), a?.vsTSX, b?.vsTSX)
+            line("vs " + League.current.indexShort, Fmt.points(a?.vsTSX), Fmt.points(b?.vsTSX), a?.vsTSX, b?.vsTSX)
             line("Rank", a.map { "#\($0.rank)" } ?? "—", b.map { "#\($0.rank)" } ?? "—",
                  a.map { -Double($0.rank) }, b.map { -Double($0.rank) })
             line("Win rate", ra.winRate.map { String(format: "%.0f%%", $0 * 100) } ?? "—",
