@@ -144,7 +144,8 @@ def run_one(dry):
         reports = []
     hidden, banned = moderation()
     reports = [(field(r, "player") or "", (r.get("created") or {}).get("userRecordName", ""),
-                ((r.get("created") or {}).get("timestamp") or 0) / 1000) for r in reports]
+                ((r.get("created") or {}).get("timestamp") or 0) / 1000) for r in reports
+               if not (field(r, "reason") or "").startswith("Chat ")]   # chat reports hide a message, not the name
     game = json.load(open(OUT, encoding="utf-8")) if os.path.exists(OUT) else new_game(now)
     old = {k: v for k, v in game.items() if k not in ("updated", "referee")} if os.path.exists(OUT) else None
     for k in ("rejected", "leaderboard"):
