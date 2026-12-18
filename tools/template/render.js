@@ -11,7 +11,7 @@
     // Bots vs. Wall Street: NYSE + Nasdaq stocks in US$, judged against the S&P 500 (and Hold QQQ). Its Round 1 = the Canadian Round 2.
     wallstreet: {file: 'data/wallstreet/game.json', start: '2026-12-29', end: '2027-01-12', round: 1, base: '2026-12-28', bench: 'S&P 500', cur: 'US$',
       days: ['2026-12-29', '2026-12-30', '2026-12-31', '2027-01-04', '2027-01-05', '2027-01-06', '2027-01-07', '2027-01-08', '2027-01-11', '2027-01-12'],
-      kicker: 'Wall Street game · ', title: 'Bots vs. Wall Street', sub: 'NYSE and Nasdaq stocks', money: 'US$10,000'},
+      kicker: 'Wall Street game · ', title: 'Bots vs. Wall Street', banner: 'banner-wallstreet.jpg', poster: 'poster-wallstreet.jpg', bannerAlt: 'Bots vs. Wall Street poster: Jerry, Gemini, Grok and Claude in suits in a Wall Street trading office, with the New York skyline at sunset behind them.', sub: 'NYSE and Nasdaq stocks', money: 'US$10,000'},
   };
   const GAME = SIDE[asked || saved] ? (asked || saved) : 'regular';
   const LEV = GAME !== 'regular';  // true in a side game (Leveraged)
