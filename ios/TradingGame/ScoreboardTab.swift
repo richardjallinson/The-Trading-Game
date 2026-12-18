@@ -21,6 +21,7 @@ struct ScoreboardTab: View {
         GamePage {
             IndexTicker()
             HeaderView()
+            JoinGameLink()
             LedeView(game: store.game)
             if store.game.standings.isEmpty {
                 Text(store.hasLoadedOnce ? "No scores yet." : "Loading the scores…")

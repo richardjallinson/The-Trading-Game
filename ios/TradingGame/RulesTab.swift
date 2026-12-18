@@ -1,8 +1,12 @@
 import SwiftUI
+import AuthenticationServices
+import CloudKit
 
 /// The contest rules, the players, and where the numbers come from.
 struct RulesTab: View {
     @EnvironmentObject var store: DataStore
+    @AppStorage(PlayersBeta.unlockedKey) private var betaUnlocked = false
+    @State private var versionTaps = 0
 
     private var round: RoundInfo { store.game.round }
 
@@ -51,6 +55,13 @@ struct RulesTab: View {
             Text("Version \(appVersion) · \(Site.buildName)")
                 .font(Theme.book(.footnote, .semibold))
                 .foregroundColor(Theme.goldTrim)
+                // Seven taps reveal the hidden "Players beta" switch (owner testing only).
+                .contentShape(Rectangle())
+                .onTapGesture {
+                    versionTaps += 1
+                    if versionTaps >= 7 { betaUnlocked.toggle(); versionTaps = 0 }
+                }
+            if betaUnlocked { PlayersBetaCard() }
             AppearanceCard()
             TextSizeCard()
             AlertsCard()
@@ -402,5 +413,281 @@ struct AppearancePreview: View {
                 .stroke(selected ? Color(hex: look.gold) : Color(hex: look.line), lineWidth: selected ? 2 : 1)
         )
         .accessibilityLabel(look.name + (selected ? ", selected" : ""))
+    }
+}
+
+
+// MARK: - Players beta (hidden; owner testing only)
+
+/// Stage 1 of "anyone can play": Sign in with Apple, pick a player name, get C$10,000 play money.
+/// Hidden until the version line in Settings is tapped seven times, and off by default.
+/// With the switch off, nothing in the app changes. Test players are CloudKit "Player" records
+/// with env "test", kept apart from the Regular and Leveraged games (Alert and Vote are never touched).
+enum PlayersBeta {
+    static let unlockedKey = "playersBetaUnlocked"
+    static let onKey = "playersBeta"
+    static let appleUserKey = "playersBetaAppleUser"
+    static let nameKey = "playersBetaName"
+    static let joinedKey = "playersBetaJoined"
+    static let env = "test"
+    static let startingCash = 10_000.0
+    static var database: CKDatabase { CKContainer(identifier: InstantAlerts.containerID).publicCloudDatabase }
+
+    static var isOn: Bool { UserDefaults.standard.bool(forKey: onKey) }
+
+    /// Names players can't take: the bots and the original human player.
+    static let reserved = ["claude", "claude (ai)", "jerry", "jerry (chatgpt)", "chatgpt", "gemini", "grok",
+                           "richard", "human", "referee", "admin", "tsx", "s&p/tsx composite"]
+
+    /// nil when the name is fine, otherwise what's wrong with it.
+    static func problem(with raw: String) -> String? {
+        let name = raw.trimmingCharacters(in: .whitespacesAndNewlines)
+        if name.count < 2 || name.count > 20 { return "Use 2 to 20 characters." }
+        let allowed = CharacterSet.alphanumerics.union(CharacterSet(charactersIn: " .-_'"))
+        if name.unicodeScalars.contains(where: { !allowed.contains($0) }) { return "Use letters, numbers, spaces, dots, dashes or apostrophes." }
+        if reserved.contains(name.lowercased()) { return "That name belongs to a player already in the game." }
+        return nil
+    }
+
+    static func recordID() async throws -> CKRecord.ID {
+        let me = try await CKContainer(identifier: InstantAlerts.containerID).userRecordID()
+        return CKRecord.ID(recordName: "player-" + me.recordName)
+    }
+
+    /// True when another test player already has this name (case-insensitive).
+    static func nameTaken(_ name: String, except mine: CKRecord.ID) async throws -> Bool {
+        let query = CKQuery(recordType: "Player", predicate: NSPredicate(format: "nameKey == %@", name.lowercased()))
+        let page = try await database.records(matching: query, resultsLimit: 5)
+        return page.matchResults.contains { $0.0 != mine }
+    }
+
+    /// Creates or updates this person's Player record.
+    static func join(name: String, appleUser: String) async throws {
+        let id = try await recordID()
+        if try await nameTaken(name, except: id) { throw JoinError.nameTaken }
+        let record = (try? await database.record(for: id)) ?? CKRecord(recordType: "Player", recordID: id)
+        record["name"] = name as CKRecordValue
+        record["nameKey"] = name.lowercased() as CKRecordValue
+        if record["joined"] == nil { record["joined"] = Date() as CKRecordValue }
+        record["env"] = env as CKRecordValue
+        if record["status"] == nil { record["status"] = "active" as CKRecordValue }
+        record["appleUser"] = appleUser as CKRecordValue
+        let result = try await database.modifyRecords(saving: [record], deleting: [], savePolicy: .allKeys)
+        if let r = result.saveResults[id], case .failure(let e) = r { throw e }
+        let d = UserDefaults.standard
+        d.set(name, forKey: nameKey)
+        d.set(appleUser, forKey: appleUserKey)
+        d.set((record["joined"] as? Date) ?? Date(), forKey: joinedKey)
+    }
+
+    enum JoinError: Error { case nameTaken }
+
+    static func signOut() {
+        let d = UserDefaults.standard
+        d.removeObject(forKey: nameKey)
+        d.removeObject(forKey: appleUserKey)
+        d.removeObject(forKey: joinedKey)
+    }
+}
+
+/// Settings card (only after seven taps on the version): the Players beta switch.
+struct PlayersBetaCard: View {
+    @AppStorage(PlayersBeta.onKey) private var on = false
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            HStack {
+                Image(systemName: "person.3.fill").foregroundColor(Theme.gold)
+                Text("Players beta").font(Theme.serif(18)).foregroundColor(Theme.gold)
+            }
+            Toggle(isOn: $on) {
+                Text("Let people join the game (testing)")
+                    .font(Theme.book(.subheadline, .semibold))
+                    .foregroundColor(Theme.cream)
+            }
+            .tint(Theme.gold)
+            Text("Only for testing. When it's on, a \u{201C}Join the game\u{201D} card appears on the Scoreboard. Turn it off and the app is exactly as before. Tap the version seven times to hide this card again.")
+                .font(Theme.book(.footnote))
+                .foregroundColor(Theme.muted)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .card()
+    }
+}
+
+/// Scoreboard card, shown only while the Players beta switch is on.
+struct JoinGameLink: View {
+    @AppStorage(PlayersBeta.onKey) private var on = false
+    @AppStorage(PlayersBeta.nameKey) private var name = ""
+    @State private var showJoin = false
+
+    var body: some View {
+        if on {
+            Button { showJoin = true } label: {
+                HStack(spacing: 12) {
+                    Image(systemName: "person.crop.circle.badge.plus")
+                        .font(.title3)
+                        .foregroundColor(Theme.gold)
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(name.isEmpty ? "Join the game (beta)" : "You're in: " + name)
+                            .font(Theme.serif(18))
+                            .foregroundColor(Theme.gold)
+                        Text(name.isEmpty ? "Sign in with Apple, pick a name, get C$10,000 play money." : "C$10,000 play money. Trading opens in the next beta step.")
+                            .font(Theme.book(.footnote))
+                            .foregroundColor(Theme.muted)
+                            .multilineTextAlignment(.leading)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    Spacer(minLength: 4)
+                    Image(systemName: "chevron.right").foregroundColor(Theme.gold)
+                }
+                .card()
+            }
+            .buttonStyle(.plain)
+            .sheet(isPresented: $showJoin) { JoinGameSheet() }
+        }
+    }
+}
+
+/// The join screen: Sign in with Apple, then a player name.
+struct JoinGameSheet: View {
+    @Environment(\.dismiss) private var dismiss
+    @AppStorage(PlayersBeta.nameKey) private var savedName = ""
+    @AppStorage(PlayersBeta.appleUserKey) private var appleUser = ""
+    @State private var name = ""
+    @State private var working = false
+    @State private var problem: String?
+
+    var body: some View {
+        VStack(spacing: 0) {
+            HStack {
+                Text("Join the game").font(Theme.serif(22)).foregroundColor(Theme.gold)
+                Spacer()
+                Button { dismiss() } label: {
+                    Image(systemName: "xmark.circle.fill").font(Theme.book(.title)).foregroundColor(Theme.gold)
+                }
+                .frame(minWidth: 44, minHeight: 44)
+                .accessibilityLabel("Close")
+            }
+            .padding(.horizontal, 18)
+            .padding(.top, 8)
+            .background(Theme.bgTop)
+            ZStack {
+                ScreenBackground()
+                ScrollView {
+                    VStack(alignment: .leading, spacing: 14) {
+                        content
+                        Text("Play money only. Nothing here is investment advice. Beta: test players may be reset.")
+                            .font(Theme.book(.footnote))
+                            .foregroundColor(Theme.muted)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    .padding(.horizontal, 18)
+                    .padding(.vertical, 14)
+                    .readable()
+                }
+            }
+        }
+        .modifier(AppTextSize())
+        .preferredColorScheme(Theme.colorScheme)
+        .task { await checkAppleID() }
+    }
+
+    @ViewBuilder
+    private var content: some View {
+        if !savedName.isEmpty {
+            VStack(alignment: .leading, spacing: 8) {
+                Text("You're in as " + savedName).font(Theme.serif(20)).foregroundColor(Theme.cream)
+                Text("Starting cash C$10,000.00 in play money.").font(Theme.book(.subheadline)).foregroundColor(Theme.text)
+                Text("Trading and the leaderboard come in the next beta steps.").font(Theme.book(.footnote)).foregroundColor(Theme.muted)
+                    .fixedSize(horizontal: false, vertical: true)
+                Button("Leave the beta on this phone") { PlayersBeta.signOut() }
+                    .font(Theme.book(.subheadline, .semibold))
+                    .foregroundColor(Theme.gold)
+                    .frame(minHeight: 44, alignment: .leading)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .card()
+        } else if appleUser.isEmpty {
+            VStack(alignment: .leading, spacing: 10) {
+                Text("Play against the bots").font(Theme.serif(20)).foregroundColor(Theme.cream)
+                Text("Get C$10,000 in play money and trade TSX stocks by the same rules as the bots. Sign in with Apple to keep your account safe.")
+                    .font(Theme.book(.subheadline)).foregroundColor(Theme.text)
+                    .fixedSize(horizontal: false, vertical: true)
+                SignInWithAppleButton(.signIn) { request in
+                    request.requestedScopes = [.fullName]
+                } onCompletion: { result in
+                    switch result {
+                    case .success(let auth):
+                        if let cred = auth.credential as? ASAuthorizationAppleIDCredential {
+                            appleUser = cred.user
+                            if name.isEmpty, let given = cred.fullName?.givenName { name = given }
+                            problem = nil
+                        }
+                    case .failure(let e):
+                        if (e as? ASAuthorizationError)?.code != .canceled {
+                            problem = "Sign in with Apple didn't finish. Try again."
+                        }
+                    }
+                }
+                .signInWithAppleButtonStyle(Theme.colorScheme == .light ? .black : .white)
+                .frame(height: 46)
+                if let problem { Text(problem).font(Theme.book(.footnote)).foregroundColor(Theme.amber) }
+            }
+            .card()
+        } else {
+            VStack(alignment: .leading, spacing: 10) {
+                Text("Pick your player name").font(Theme.serif(20)).foregroundColor(Theme.cream)
+                Text("This is how you'll show on the leaderboard. 2 to 20 characters.")
+                    .font(Theme.book(.footnote)).foregroundColor(Theme.muted)
+                TextField("Player name", text: $name)
+                    .textInputAutocapitalization(.words)
+                    .autocorrectionDisabled()
+                    .font(Theme.book(.body))
+                    .padding(10)
+                    .background(RoundedRectangle(cornerRadius: 10).fill(Theme.inset))
+                    .overlay(RoundedRectangle(cornerRadius: 10).stroke(Theme.goldTrim, lineWidth: 1))
+                Button {
+                    Task { await join() }
+                } label: {
+                    Text(working ? "Joining…" : "Join with C$10,000")
+                        .font(Theme.book(.body, .bold))
+                        .foregroundColor(Theme.ink)
+                        .frame(maxWidth: .infinity, minHeight: 46)
+                        .background(Capsule().fill(Theme.gold))
+                }
+                .buttonStyle(.plain)
+                .disabled(working)
+                if let problem { Text(problem).font(Theme.book(.footnote)).foregroundColor(Theme.amber).fixedSize(horizontal: false, vertical: true) }
+            }
+            .card()
+        }
+    }
+
+    private func join() async {
+        let clean = name.trimmingCharacters(in: .whitespacesAndNewlines)
+        if let p = PlayersBeta.problem(with: clean) { problem = p; return }
+        working = true
+        defer { working = false }
+        do {
+            try await PlayersBeta.join(name: clean, appleUser: appleUser)
+            problem = nil
+        } catch PlayersBeta.JoinError.nameTaken {
+            problem = "Someone already has that name. Try another."
+        } catch let e as CKError where e.code == .notAuthenticated {
+            problem = "Sign in to iCloud in the iPhone's Settings first. The game keeps your player in iCloud."
+        } catch {
+            problem = "Couldn't join just now (\(error.localizedDescription)). Check your connection and try again."
+        }
+    }
+
+    /// If the Apple ID sign-in was revoked, start over.
+    private func checkAppleID() async {
+        guard !appleUser.isEmpty else { return }
+        let state = try? await ASAuthorizationAppleIDProvider().credentialState(forUserID: appleUser)
+        if state == .revoked || state == .notFound {
+            PlayersBeta.signOut()
+            appleUser = ""
+        }
     }
 }
