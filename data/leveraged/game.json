@@ -13,7 +13,7 @@
   "SPXD",
   "SPXU"
  ],
- "updated": "2026-12-18T16:05:56",
+ "updated": "2026-12-18T16:07:10",
  "standings": [
   {
    "Player": "Richard",
@@ -96,7 +96,7 @@
   "Start": 34393.97,
   "Start date": "2026-12-14",
   "Latest": 34779.31,
-  "As of (ET)": "2026-12-18T16:05:46",
+  "As of (ET)": "2026-12-18T16:07:01",
   "Return": 0.011203708091854336,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
@@ -304,49 +304,49 @@
    "Series": "Richard",
    "Kind": "Player",
    "Return": 0.042940999999999896,
-   "Point": "Latest"
+   "Point": "Close"
   },
   {
    "Date": "2026-12-18",
    "Series": "Jerry (ChatGPT)",
    "Kind": "Player",
    "Return": 0.025579999999999936,
-   "Point": "Latest"
+   "Point": "Close"
   },
   {
    "Date": "2026-12-18",
    "Series": "Gemini",
    "Kind": "Player",
    "Return": 0.004850000000000021,
-   "Point": "Latest"
+   "Point": "Close"
   },
   {
    "Date": "2026-12-18",
    "Series": "Claude (AI)",
    "Kind": "Player",
    "Return": 0.0027700000000001612,
-   "Point": "Latest"
+   "Point": "Close"
   },
   {
    "Date": "2026-12-18",
    "Series": "Grok",
    "Kind": "Player",
    "Return": -0.012900000000000023,
-   "Point": "Latest"
+   "Point": "Close"
   },
   {
    "Date": "2026-12-18",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
    "Return": 0.011203708091854336,
-   "Point": "Latest"
+   "Point": "Close"
   },
   {
    "Date": "2026-12-18",
    "Series": "Hold CNDU (2x TSX 60)",
    "Kind": "Benchmark2",
    "Return": 0.02073170731707319,
-   "Point": "Latest"
+   "Point": "Close"
   }
  ],
  "trades": [
@@ -1042,7 +1042,7 @@
  ],
  "picks": [],
  "radar": {
-  "Updated": "2026-12-18T16:04:20",
+  "Updated": "2026-12-18T16:07:10",
   "Crowd": [
    {
     "Ticker": "SPXU",
@@ -1184,11 +1184,10 @@
   ]
  },
  "referee": {
-  "Last run (ET)": "2026-12-18T16:04:20",
+  "Last run (ET)": "2026-12-18T16:07:10",
   "Mode": "close",
   "Missing quotes": [],
-  "Trades added": [],
-  "Last price refresh (ET)": "2026-12-18T16:05:56"
+  "Trades added": []
  },
  "benchmark2": {
   "Index": "Hold CNDU (2x TSX 60)",
