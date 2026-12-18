@@ -603,6 +603,7 @@ def keep_joiner_race(game, old):
             game["race"].append({"Date": last, "Series": name, "Kind": "Player", "Return": s["Return"], "Point": point})
     game["race"] = [r for r in game["race"] if not (r["Series"] in JOINERS and r["Date"] < last and r.get("Point") == "Latest")]
     game["race"].sort(key=lambda r: r["Date"])
+    day_change(game)   # Today's change needs the joiners' race points restored above (was +whole gain after a rebuild)
 
 
 def merge_reports(game):
