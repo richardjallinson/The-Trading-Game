@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:50:50",
+ "updated": "2026-12-18T11:50:50",
  "date": "2026-12-18",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
@@ -771,6 +771,19 @@
      "Shares": 10,
      "Price": 95.32,
      "Reason": "Bought a first position in Power Corp: it sits near its yearly high, is beating the TSX again today on heavy early volume, and financials ar",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
+    },
+    {
+     "Game": "Regular",
+     "Time (ET)": "2026-12-18T11:48:00",
+     "Action": "Buy",
+     "Ticker": "TRP",
+     "Shares": 10,
+     "Price": 95.47,
+     "Reason": "Bought TC Energy: up 2.6% today and beating the TSX, near its yearly high with its 50-day average just crossing above the 200-day, and pipel",
      "Next close %": null,
      "3 days later %": null,
      "Since %": null,
@@ -6366,7 +6379,7 @@
     "Corr": 0.07
    },
    "Canadian dollar": {
-    "Beta": 1.07,
+    "Beta": 1.1,
     "Corr": 0.17
    }
   },
@@ -6386,7 +6399,7 @@
     "Corr": 0.68
    },
    "Canadian dollar": {
-    "Beta": 1.76,
+    "Beta": 1.74,
     "Corr": 0.39
    }
   },
@@ -6406,7 +6419,7 @@
     "Corr": 0.73
    },
    "Canadian dollar": {
-    "Beta": 1.82,
+    "Beta": 1.8,
     "Corr": 0.42
    }
   },
@@ -6446,7 +6459,7 @@
     "Corr": 0.61
    },
    "Canadian dollar": {
-    "Beta": 2.09,
+    "Beta": 2.1,
     "Corr": 0.21
    }
   },
@@ -6466,8 +6479,8 @@
     "Corr": 0.75
    },
    "Canadian dollar": {
-    "Beta": 0.81,
-    "Corr": 0.13
+    "Beta": 0.82,
+    "Corr": 0.14
    }
   },
   {
@@ -6486,7 +6499,7 @@
     "Corr": 0.64
    },
    "Canadian dollar": {
-    "Beta": 0.88,
+    "Beta": 0.87,
     "Corr": 0.2
    }
   },
@@ -6526,7 +6539,7 @@
     "Corr": 0.02
    },
    "Canadian dollar": {
-    "Beta": 1.12,
+    "Beta": 1.1,
     "Corr": 0.37
    }
   },
@@ -6546,8 +6559,8 @@
     "Corr": -0.07
    },
    "Canadian dollar": {
-    "Beta": 1.09,
-    "Corr": 0.31
+    "Beta": 1.06,
+    "Corr": 0.3
    }
   },
   {
@@ -6566,7 +6579,7 @@
     "Corr": 0.79
    },
    "Canadian dollar": {
-    "Beta": 1.47,
+    "Beta": 1.46,
     "Corr": 0.39
    }
   }

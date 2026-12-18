@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-18T11:36:19",
+ "updated": "2026-12-18T11:50:47",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7357.25,
-   "Change %": 1.33,
-   "As of (ET)": "2026-12-18T11:26:20"
+   "Price": 7369.0,
+   "Change %": 1.49,
+   "As of (ET)": "2026-12-18T11:40:47"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27950.0,
-   "Change %": 1.02,
-   "As of (ET)": "2026-12-18T11:26:20"
+   "Price": 28002.0,
+   "Change %": 1.21,
+   "As of (ET)": "2026-12-18T11:40:47"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50124.0,
-   "Change %": 1.54,
-   "As of (ET)": "2026-12-18T11:26:16"
+   "Price": 50200.0,
+   "Change %": 1.69,
+   "As of (ET)": "2026-12-18T11:40:47"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34867.18,
-   "Change %": 0.98,
-   "As of (ET)": "2026-12-18T11:36:16"
+   "Price": 34888.68,
+   "Change %": 1.04,
+   "As of (ET)": "2026-12-18T11:50:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 18.23,
-   "Change %": -10.55,
-   "As of (ET)": "2026-12-18T11:21:16"
+   "Price": 18.01,
+   "Change %": -11.63,
+   "As of (ET)": "2026-12-18T11:35:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 4.98,
-   "Change %": 0.12,
-   "As of (ET)": "2026-12-18T11:21:14"
+   "Change %": 0.16,
+   "As of (ET)": "2026-12-18T11:35:44"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6933,
-   "Change %": 0.09,
-   "As of (ET)": "2026-12-18T11:36:20"
+   "Price": 0.6936,
+   "Change %": 0.13,
+   "As of (ET)": "2026-12-18T11:50:48"
   },
   {
    "Name": "Nikkei 225",
@@ -60,9 +60,9 @@
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 6121.63,
-   "Change %": 1.16,
-   "As of (ET)": "2026-12-18T11:21:15"
+   "Price": 6120.59,
+   "Change %": 1.15,
+   "As of (ET)": "2026-12-18T11:30:00"
   }
  ],
  "brief": {
@@ -170,6 +170,76 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-18T11:46:00",
+   "Title": "Stocks Mixed on Disappointing Micron Earnings",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sRGRkZ1lRYmN3VzMxX05LWnJ2LV9Fb2ZMNS00T0RMRkRXbXpMOE4yTEZtVXJPTjQ1ZGlHMTlleV84eXJlZzlGcFZFTUxjUmVRd2hrTDlfR2FHV0JKTTVvRk1HMTJmWVNRc3BQWXRSSzBPTjYwMWJxcHJxdHRyWTQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-18T11:45:58",
+   "Title": "U.S. Inflation Expectations Eased. What Gold Investors Should Watch",
+   "Source": "GoldSilver",
+   "URL": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMUsxWS1MbTRsOVRQNGxBNWVEWC1lbTdsdFROYWtGV255SHNsY0pPM3RRU2FYbERUT1FtXzNxREhCRWZaVmdTN05lM3hmY2hEUjJDY2dib1RnZDY3V0V3alowTTBzTmY5cjktS1VOYnF4WEVwVGFBYU1kY0dkM3h3MURGVmJ1bDQ2QV9DMw?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-18T11:45:39",
+   "Title": "Stock Market Today: Dow Jumps 800 Points As IBM Nears Entry; Palantir Follows Through (Live Coverage)",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-18T11:44:41",
+   "Title": "Anthropic to join Nasdaq 100: Here's what you need to know",
+   "Source": "CNBC",
+   "URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORHAxTEhEaHBRNmUzUEIxZEdhbEh3ZEpPcTdpZDVNa0JXV1pvUzFPejk0ckFpQjNycXZfOWlQal8wLV9RZlpSYVNuRFRNdnEyT0JnUXF0bjV2cTIxaUkzOXg1aTEwZUpDZFR1RGktbTQxYlh6dzU5LXFEOHpvdzV0Z3A3TzBTR3kyNzdsZGVlMUNNQXhFQUZRU2U0c3JORUFX?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-18T11:42:48",
+   "Title": "German economy in upswing, but inflation and deficits to rise, Bundesbank states",
+   "Source": "Anadolu Ajansı",
+   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdElUZWtKQlRzT2taRUJHaDVndGRMdzVzYnBZQ3l6dzREZTQ1clNFRDlodmlidlVBampuS3dkbzlwRDBGWDNiMzAtNUl4SGd3TVZwcURicHE5R3JVNFg2aldXalFkV3lKWTNlMGVQZklsTFdsU0dOblR6SUluN3F3MzRUN05GbmpnRFJpRm1rMWdRTUgyZHBXR08yaElXMVhRODF1NWlESE1pcGE4ajhjQUhqVjA?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-18T11:35:01",
+   "Title": "The Fed Just Defied President Trump With Its 2nd Rate Hike of 2026. History Says This Is What Comes Next for Stocks.",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.fool.com/investing/2026/12/18/the-fed-just-defied-president-trump-with-its-2nd-rate-hike-of-2026-history-says-this-is-what-comes-next-for-stocks/?.tsrc=rss",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-18T11:34:20",
+   "Title": "S&P/TSX composite up more than 300 points, U.S. stock markets also rally",
+   "Source": "Yahoo! Finance Canada",
+   "URL": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51bURJcENFMWh2VUVaQnhtMnpXb3pBb202MzlySW9QSEdBTkMtLU4tZWdPNS1OM3Fxc3JaUDdjek1tb2Z1U1dUdXhJS3RYZFN0Z0hSSXpvZXBfMHRScE1icE5JdGdaVm9Cb3VHazdMSTF2VVRLMHhmNGlYMjE3QQ?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-18T11:32:53",
+   "Title": "These 3 Stocks Have Some of Wall Street’s Most Bullish Targets",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOS3hmTmJNTVlhV2RVdFRqdEZLT1J3WVFHR0t5MU9qTXN6T1dXaVc0VHdENmMwbUZlVFNPTTFkdzg1bXNWdXFTbGx1M0IwNzlMTmpUQ0F6Umc4NTVfN2JkWk9GVjBTbGpuZGJSRmU3VXpQTWlPV0dKV1JaUGg5QkhUVEswR2NTNXpveHlrRUk0WDcxYldUVEdnQll4R1R1czZab2VRc3VjNDZSaVlxMnVST0tPczFTdTBDcG1lWmYydVh6eWR0TWdWb3l4a014ckVqZG1RRE1nV3g2RnY0?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-18T11:32:52",
+   "Title": "US Stock Futures Slip as Micron’s Outlook Cools AI Fervor",
+   "Source": "Bloomberg.com",
+   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjNILVVMTGVRQkRYaV9pcHRlMndjMlEtUEduRlpNMUJwdDd3TlUwQVBkZGhsSEdCcGxhMjZLZjJLUVZEdXItRlRiNHJEY2dZV05hRkhpZ1l2bnZMb0x4a1JVZzBsUnQ0YmxOME5BSHdrRlE2N2R2bmRKQVl6RDQtaTVsZVlrb19RRHc0eU9URGpSOVBGNVRZd3NVUWN1bGxJN05WS3J4ek5Cc3BfSXBkdS13?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-18T11:30:00",
+   "Title": "TSX Today: BlackBerry Stock Soars 13% as Canadian Stocks Shake Off Gold Sell-off",
+   "Source": "The Motley Fool Canada",
+   "URL": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeHhqRWtpTXE5VUd3WUd3bHlSWmhoM2RxTWpaXzNJVmZERzM3dEdoT0ctYVVZc0hWSjBUbEp1dTZET0NmN0s0ZzluX3R3U1dKbDFHNld1cHQzRHlTVnNhTU9qYzVnWmdEeG4xM3JiVEYyX2dOVXdWejQ3cjc4ZnVSRmVVVWFGWDl0WnVYVkJyQnVwSTY1LWIycGNjdTdQbERFbGpiQUdLM1NYbDg0aXV3?oc=5",
+   "Tag": "TSX"
+  },
+  {
    "Time": "2026-12-18T11:27:13",
    "Title": "US consumer sentiment improves in December, but inflation concerns remain",
    "Source": "Kitco",
@@ -177,10 +247,17 @@
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-18T11:24:27",
+   "Time": "2026-12-18T11:26:45",
+   "Title": "Bank of Canada Issues Urgent Post-Quantum Cryptography Migration Warning for Payment Providers",
+   "Source": "FF News",
+   "URL": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS0JCSmdtWG5sVUtpWVFlODRCMjZTUUtEU3RnbXBSNEgwakdtalF2WXlrS3M2dlRhczVWbGJSTG5vSGl1WVJJYmh5VTJfVTc5a2FfTzZERDFWOTNBVzNKQ2FfZF9uVkZycnlFMFY4TVRzUER2aE1iR0NPdGE2Rm5HUU8tSnBhMXZPS3lPMjdjbmNHX2tfS2paOUZwLWR5Tl9qdE5uUlEzMVdBWUNSVEpj?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-18T11:25:26",
    "Title": "Bill Ackman Says Stocks Are “Stupid Cheap.” Wall Street’s AI Panic Has Created the Best Buying Opportunity in 6 Years.",
    "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOcW1CSTAzaUlyLVNrdUg0bU1HSjVaUU44OXk1enlnbG9hOTR1dGJFRk5CVjFZZXh3RHhPY2t3YldMUjNKcmtnTGoyNlhId2FFTjNOVkFfUVJwY0dmdk5rNFc4cWJTdnhsY3R3aUNtVTZkeEd6UzNyZzFvSXRqQ3lWR1pIclpPNHJJZDVsbXZSWDNZQWh3c1doeHotN21Wb0JScFVLN3pkY2ozZVlDUXF2WDh5eENjemtWR05oVTFBX3NyVTNnSy1ILW1ZeHFOZVpXYWNYaTZDQnRremlXVERzME9mdUF6Tk1vUXpEUXZUMEkzV0VsMGo3UVhjZFZvTEFJaW0wTG9sVWJTdEpfOHJqWTJac0txTlRIWU1mTldpTjFUSkJY?oc=5",
+   "URL": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQNDRHZ1pJUmZpbXpIZEFEa0dQN2N2TVlpelFLd1czeFQ0RUphVVNoU1ZWdzlwNzR2a0hsdWM4THF1a2VRZ2lMWU84RXhTRTRzb2NBZ0d1TFR0ZzllNUZRdFFMNkwxU0pDNkZHand0dkdTY3FHU0hXdHdDWmI2RWFhM3hhdVU1ZzJCTlo0OVhCRDAxN09oNEp0T0hQdHVkN09xR1EtMFBUdjc5dTZ1Z2tXWU9RcEczcEpSYl9QMTFabEtYMHA0YjNJUUNWN3d1a252U0tjX3FzcnBta1hNTGI4Ymw5Xy1BYVE5bHJ2WGswbTJyVzhfbGJrSnQ2V0FKTDFPYUV0aDhoN0tROHR5SnVLX1lkd0xKTXgzOVp1YVZvT0FZVkl2?oc=5",
    "Tag": "Markets"
   },
   {
@@ -202,6 +279,20 @@
    "Title": "US stocks are drifting higher a day after Wall Street's euphoric rally",
    "Source": "The Globe and Mail",
    "URL": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObF9oal9YRjZjYlhDSERyNXhJczk2UkRzX2tfbHIyRHBjM3dsM29RSHpzZllyQVNDSUF1Uk1mcWc0SE1PLXh0S3J3LUhwVS1uYzlJRDFmZmttWTRzTzBGYndxbFpNeDI1eENhdmV5T3Y5ZXhLTTU2MTNJZFZFNUdRSlBqVkdlT0ZibEhDU3lOcTBmVkw3SXN3U29iNVV4LUc0eUY3ZWtOZlktbmkwbjczU19UVy01dmVvVUM3Ym0wQUlZclpKb0xFdVFzWWFHbUFwcTdrLWVQbmFUd2x6SEN2cWpDRHVwdWJzeVA4REtEeE8?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-18T11:16:12",
+   "Title": "What Will Decide PepsiCo Stock Before Spring",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.trefis.com/stock/pep/articles/636777/what-will-decide-pepsico-stock-before-spring/2026-12-18?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-18T11:15:32",
+   "Title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap",
+   "Source": "Bloomberg.com",
+   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5",
    "Tag": "Markets"
   },
   {
@@ -237,6 +328,13 @@
    "Title": "SanDisk slides as Micron flags weakness in NAND flash market",
    "Source": "Proactive financial news",
    "URL": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNM2p6cnRZbWdkSERoZXVrY2NCaVhQNWtfNEd0WFVLS1ZMSTRPenlKa1pmLVZrOTVuQ2IxNzVMaWdfOHNhbF9sdTlnOEtLc3VuT0RhVm03aHdXVFZKdjVKbnQ0RkxIUXJOVmZmSVdLUjNIYnBsNnB6bE90U2txMnc3WXZRNnJtMnpIVGRaZ0kwOXpRRGtmTXhxeGRGLXdzbFo5eWFmY2RCSDQ0cjk4QUR0dS03ZEVkSDlyeUZiRHVKUDViQkpSYUhBSnhUMA?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-18T11:00:02",
+   "Title": "Cerebras Systems Inc (CBRS: NASDAQ) Stock Price & News",
+   "Source": "Google",
+   "URL": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yd3N5NlRYX0FWcnBEcHlFaFd1RVZDWU15cnBBck0wZndtNTg2bTIzYWtVSVoyRF81ODRSczlTaUc4UUs4MVFwZW5kNUptRzNtT2EtWWN2N3pnWWpC?oc=5",
    "Tag": "Markets"
   },
   {
@@ -279,104 +377,6 @@
    "Title": "Stock Market Stages Powerful Rebound; Oracle, Micron, Tesla In Focus: Weekly Review",
    "Source": "Investor's Business Daily",
    "URL": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WRzhHUWs5QV9oZUxjQUc5RHVXQmQ3RDVhVTZsbTNLR0c2VlJVN2NQb3c0eFlwdzdxaXBXY25OcG0tXzVHM0JfOHBNWmdPOTJQWmZpVWRWZjEtbU9vZFhaZHRQc1RKWjVQRUxtdVV4R0p2Y0g1eHRxWE1yQXc?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T10:47:25",
-   "Title": "Fed's Williams says demand-driven inflation calls for tighter monetary policy - CNBC",
-   "Source": "Kitco",
-   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNW1aMVVFaU5xTVZ2b19xaWFLVWtPNVVBVXBrMTdIck9wUGNwR1NmbkJWazhEMjE2UFktWnZaRndBSWQ0ZTlmbXdmbVVlelhuQ2c5T3hLYzA3YmM1ZTNNSWhsdGxSWjJsWVRGSHZVTGllTmVRVEMxOVE2OVVTbVlHU2tpM1hSS0hqa2tEeXV5OWFzcDg3M0dfSGw3TEdmWWwxdGFvQUM2UDFwY1Jzei1ScDBKb3EwZG8?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-18T10:46:09",
-   "Title": "Stock Market Today: Dow Jumps 500 Points, Led By Cisco; Fortinet Scores Breakout (Live Coverage)",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T10:41:23",
-   "Title": "S&P/TSX Composite Index Jumps in Mid-Morning Trade, Led by Information Technology And Energy Shares",
-   "Source": "www.marketscreener.com",
-   "URL": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZ2pBY0thZWhiNUFWejh2ZHVIXzJpQUhnV0dDTzZPNVBlTk9kT0FoTkl3UXRZeXJqcm9lVEktTFhCWmxJR1ZNeXVrZ08zTEFHVjdQSzUxaDk3T2E0eHBlMmJ3eC0xV2tvRHJlSmRYajRsTEFuc0tOR3ZtekM1WXVUVEQ4QjJOT0VHd1c2ZVdYRzVIUEprSnFCcUEybGRYWkZyOFdyb1E3MjllTVdWZTNZU3A2TUx4bGl2V2hjU0NDMURNdnJlejRRdXI3aFNURmJocHJBaGY4cFJoeWg3YTV3UmExdjhfUQ?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-18T10:38:00",
-   "Title": "BlackBerry Stock Is Rallying and It’s All Thanks to Cars",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/m/36a0e4f5-0005-3ff9-88ed-2faa4b207b79/blackberry-stock-is-rallying.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T10:37:52",
-   "Title": "Most of the Market Is Climbing. Chip Stocks Aren't.",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/m/1597d950-5096-36a1-96fb-98f763fa5bf4/most-of-the-market-is.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T10:35:12",
-   "Title": "ECB policymakers clash over higher inflation forecasts, sources say",
-   "Source": "Reuters",
-   "URL": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tYWU4SzNZN0ZKc1E4MTBzcTdGNFRJV1BoSWJ1LUFKRUhfVUZVYjltMl92RDU4dS1tN0E3QkgwQUxURjQ4OURCS3BUa1dUR05LLXRGbDJjSmdrZjFGMUZsMUY2NG1Lc1E?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-18T10:35:00",
-   "Title": "Progress Software shares tumble as cautious customers delay deals",
-   "Source": "Proactive financial news",
-   "URL": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOElCejNLbXpCWGdDc3owM0IzeFlPczRJbEJyUUswaE5ndWUxcEpTMWV3QjdFWkgteG0yNmRGOF93TmlOYzhTNXB4OUttREsxVDlDeU5fOUZpU19vRmh3eGdCUWJTYzUzOWJTM0Q1MmJqRkwtbGV4cDhLYlhhU281RTVyZlZLalFialZaYy1PcjNzamxuR3dmMjBkLTQzNTFfT2JjU25XSGJtNDdTeTdpMzVjdmMwWW9jSGoxVXFWbGlxcXRjanZpOHU3dTBTMFls?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T10:34:35",
-   "Title": "ECB policymakers sparred over higher inflation projections, sources say",
-   "Source": "Reuters",
-   "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUNKSjhwMnJFaHltcTNuc2NERmE4YXR0RDkwN0ZZZTlSeDFQcXZSR1RVeGpyOE1wa2pmUjk2ZENfMzZ3anlPYzdHWnZQRm5qRGtwUHBueXc3aTg3TlI0QkQ2SVlUeFNQeUFENzltbmJZcjNxaEVzUGFzWWZpRUVYbjRiamhicVJWa1JBZEhaODhvc3BTV1RraHJLYTQ1NmN5SEc1SXc0RThnZmxvSjNaVzdIanZwOE1SVlBRVVdoaTk?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-18T10:32:29",
-   "Title": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaU5CWWgyUTQ3OXNSWDRmSVRGR0VUcGZZY284Vmp5aUNiSWZJcVlIc01kVXhSLTNyeWtuY3phRVhOMk1zR1VhSWxfWjdhdTRWUU82bnFOeDFoZHprZHlVbnJCY0VhUU9RNkhmdkFpUVBlcjFJcDZSbmtDS3dWS3JRSjRVQ3ZNcWpwbkdMVk9Tc2RCeW1IcDlsLVdwVnVQYWZlS3FCRDU4VEVGUmIwT0tYcm95NDlFUQ?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-18T10:31:19",
-   "Title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTWdLSFR2ZUl4TWdaVUYxTThudEltZjI0ejdFNk9lU3BFbkNYYnpwbmNOdWxyTTBnQnhvclhXcFlxT0NQdlIyamVjb3A0aHluM3dDa2NSMmlYR19GZlpTdF92a2djRURFcU45dFBZVEVWWDlQa1RIVTNkV1F3UmFkNjJYZFJCVG5TVUxMS1VXZXUwM1V4LTJhSGY5c2JMRlB4VUxiUzVIOG5qRGt3dmhYZ19LRFpIbWRWakozVTlTZURwRWo3LWNsamN1WjEyZllNTnUydmoxTkZRVXRQQ0gwcGdaZ1NiZW8?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T10:30:48",
-   "Title": "Novanta Stock Fell 20% Or More Six Times",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.trefis.com/stock/novt/articles/636732/would-you-have-held-novanta-stock-all-the-way-up/2026-12-18?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T10:25:08",
-   "Title": "US Stock Futures Slip as Micron’s Outlook Cools AI Fervor",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjNILVVMTGVRQkRYaV9pcHRlMndjMlEtUEduRlpNMUJwdDd3TlUwQVBkZGhsSEdCcGxhMjZLZjJLUVZEdXItRlRiNHJEY2dZV05hRkhpZ1l2bnZMb0x4a1JVZzBsUnQ0YmxOME5BSHdrRlE2N2R2bmRKQVl6RDQtaTVsZVlrb19RRHc0eU9URGpSOVBGNVRZd3NVUWN1bGxJN05WS3J4ek5Cc3BfSXBkdS13?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T10:20:51",
-   "Title": "VIX Today: What Wall Street’s Fear Gauge Is Telling Investors at the Opening Bell",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaFFLdjYtTC1VVUJTMEVIaFlraEoxMEpjUmc0UEZkNF84Y0ZLcU1MSmhSQm1vOElkM0pJMEF2M2k4YVRKdUV4SExhZEFwUHJsSUxmRUxRUi1DWHYxQ2hOUXd3NUYzYURRckJsM0VObTV4a0FkMzlNRFluakVhSExHY0NmTGFJaDJyZ29PcjJRZzYzWXpweEJhdy1uN25TN2psQl9GeGpSdTAwNUpiOFNMZElCOE5QeDRjbmVrNVluRjJybmhXd3dwZERjTl9oWUtabFVCdGV2SUdFRDlKd0NkZVhuMXcxUm5LUXAzYzcwMUhHdXh0?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T10:20:50",
-   "Title": "S&P 500 Today: What Investors Need to Know at the Stock Market’s Open",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcmo4emxsMmY0Tm9vT1RNQUV0b0tCanFJcDQ5SnBEcW11OUhQRW1XZ3VRNURvc3czSW1kbGJnTUp5NVNJemJMQUlNX005U1kwNVdQWlBTSVhDTXFCZ3hmNERuYlRtclRHR0dfU1ZrTjJudE1tLUN3ZWVxSTVwOEw4SEYzWDFOZXFBWFdPcjdja0Z2aVI2ZzVtc1pRb0I5N2RGdFRobUI2NHRLMnVKdHVwTFM4RmdHRzNBNEptRWdMWERPRzFaMm9JZTdfVGJ0N3UwV3lUclpCRzdYTTk3alY2R0pBdw?oc=5",
    "Tag": "Markets"
   }
  ],
