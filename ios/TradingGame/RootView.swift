@@ -225,14 +225,7 @@ struct GamePage<Content: View>: View {
             ScrollViewReader { reader in
                 ScrollView {
                     VStack(alignment: .leading, spacing: 14) {
-                        if showsLeague { LeagueSwitch() }
-                        if showsLeague && store.leagueNotStarted {
-                            Text(store.league.notStartedText)
-                                .font(Theme.book(.subheadline))
-                                .foregroundColor(Theme.text)
-                                .fixedSize(horizontal: false, vertical: true)
-                                .card()
-                        }
+                        if showsLeague { LeagueBlock() }
                         content
                         if let err = store.lastError {
                             Text(err)
@@ -313,5 +306,23 @@ struct LeagueSwitch: View {
         .padding(3)
         .background(Capsule().fill(Theme.inset))
         .overlay(Capsule().stroke(Theme.goldTrim, lineWidth: 1))
+    }
+}
+
+
+/// The Regular | Leveraged switch, plus the "not started yet" note when that game's file isn't out.
+/// At the top of every page; the Scoreboard places it under the title, like the website.
+struct LeagueBlock: View {
+    @EnvironmentObject var store: DataStore
+
+    var body: some View {
+        LeagueSwitch()
+        if store.leagueNotStarted {
+            Text(store.league.notStartedText)
+                .font(Theme.book(.subheadline))
+                .foregroundColor(Theme.text)
+                .fixedSize(horizontal: false, vertical: true)
+                .card()
+        }
     }
 }

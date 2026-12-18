@@ -5,6 +5,10 @@ struct HeaderView: View {
     @EnvironmentObject var store: DataStore
     @EnvironmentObject var alerts: AlertSettings
     @State private var showPoster = false
+    /// The Scoreboard shows the banner and title first, then the game switch and ticker,
+    /// then the rest (round line, Updated row, schedule), in the website's order.
+    enum Part { case all, top, bottom }
+    var part: Part = .all
 
     /// Small note under the Updated line so people know when numbers change.
     private var scheduleLine: String {
@@ -14,6 +18,17 @@ struct HeaderView: View {
 
     var body: some View {
         VStack(spacing: 3) {
+            if part != .bottom { top }
+            if part != .top { bottom }
+        }
+        .frame(maxWidth: .infinity)
+        .sheet(isPresented: $showPoster) {
+            PosterSheet()
+        }
+    }
+
+    @ViewBuilder
+    private var top: some View {
             Button {
                 showPoster = true
             } label: {
@@ -38,6 +53,10 @@ struct HeaderView: View {
             Text("The Trading Game")
                 .font(Theme.serifItalic(18))
                 .foregroundColor(Theme.cream)
+    }
+
+    @ViewBuilder
+    private var bottom: some View {
             Text(store.game.round.name.uppercased() + " · " + store.game.round.dayLine.uppercased())
                 .font(Theme.serif(12, weight: .heavy))
                 .tracking(2)
@@ -102,11 +121,6 @@ struct HeaderView: View {
                 .multilineTextAlignment(.center)
                 .fixedSize(horizontal: false, vertical: true)
                 .frame(maxWidth: .infinity)
-        }
-        .frame(maxWidth: .infinity)
-        .sheet(isPresented: $showPoster) {
-            PosterSheet()
-        }
     }
 }
 
