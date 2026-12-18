@@ -1,0 +1,26 @@
+TRASH TALK ROOMS - ONE CLOUDKIT STEP (v3X, build 78)
+====================================================
+Two chat rooms: Bay Street and Wall Street (each follows the game switch).
+Leveraged has no room (no join card there). Only joined players can post;
+everyone can read. Word filter, report, hide, and a moderation list the
+referee keeps (data/chat-moderation.json). You can delete any message in the
+CloudKit console (Records > Chat > delete).
+
+STEP 1 - CloudKit (5 minutes)
+1. https://icloud.developer.apple.com > iCloud.com.richardallinson.botsvsbaystreet
+   > Development > Schema > Record Types > "+"  Name: Chat
+2. Fields:
+     player  String
+     name    String
+     kind    String
+     text    String
+     at      Date/Time
+     room    String
+3. Save. Indexes > Chat: add
+     recordName  QUERYABLE
+     at          QUERYABLE
+     at          SORTABLE
+     room        QUERYABLE
+4. Deploy Schema Changes... > Deploy (to Production).
+
+STEP 2 - Upload build 78, then Scoreboard > "Trash Talk room".
