@@ -188,26 +188,23 @@ struct IndexTicker: View {
                     TimelineView(.periodic(from: .now, by: 30)) { ctx in
                         MarketStatusLine(now: ctx.date)
                     }
-                    VStack(spacing: 0) {
-                        let rows = stride(from: 0, to: feed.indices.count, by: 3).map { Array(feed.indices[$0..<min($0 + 3, feed.indices.count)]) }
-                        ForEach(Array(rows.enumerated()), id: \.offset) { r, row in
-                            if r > 0 { Rectangle().fill(Theme.line).frame(height: 1).padding(.horizontal, 8) }
-                            HStack(spacing: 0) {
-                                ForEach(Array(row.enumerated()), id: \.element.id) { i, q in
-                                    if i > 0 {
-                                        Rectangle().fill(Theme.line).frame(width: 1).padding(.vertical, 4)
-                                    }
-                                    cell(q)
+                    // One slim row that slides sideways (person's ask, Dec 18).
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack(spacing: 0) {
+                            ForEach(Array(feed.indices.enumerated()), id: \.element.id) { i, q in
+                                if i > 0 {
+                                    Rectangle().fill(Theme.line).frame(width: 1, height: 22)
                                 }
+                                cell(q)
                             }
-                            .padding(.vertical, 6)
                         }
+                        .padding(.vertical, 7)
+                        .padding(.horizontal, 4)
                     }
-                    .padding(.horizontal, 4)
                     .background(RoundedRectangle(cornerRadius: 12).fill(Theme.inset))
                     .overlay(RoundedRectangle(cornerRadius: 12).stroke(Theme.goldTrim, lineWidth: 1))
                     if let t = feed.indices.first?.asOf, !t.isEmpty {
-                        Text("As of " + Fmt.when(t) + " ET, delayed. Tap one for its chart.")
+                        Text("As of " + Fmt.when(t) + " ET, delayed. Slide for more, tap for a chart.")
                             .font(Theme.book(.caption2))
                             .foregroundColor(Theme.muted)
                             .frame(maxWidth: .infinity, alignment: .trailing)
@@ -229,38 +226,48 @@ struct IndexTicker: View {
         return f.string(from: NSNumber(value: v)) ?? String(v)
     }
 
+    /// Today's change in points, e.g. "▲ 288.99", with as many decimals as the level shows.
+    private func points(_ q: IndexQuote) -> String {
+        guard let c = q.change else { return "—" }
+        let lvl = q.price ?? 0
+        let digits = lvl >= 10000 ? 0 : (lvl < 5 ? 4 : 2)
+        let f = NumberFormatter()
+        f.numberStyle = .decimal
+        f.locale = Locale(identifier: "en_US")
+        f.maximumFractionDigits = digits
+        f.minimumFractionDigits = digits
+        let body = f.string(from: NSNumber(value: abs(c))) ?? String(abs(c))
+        let zero = abs(c) < (digits == 4 ? 0.00005 : 0.005)
+        return (zero ? "" : (c > 0 ? "▲ " : "▼ ")) + body
+    }
+
     @ViewBuilder
     private func cell(_ q: IndexQuote) -> some View {
-        let pct = q.changePct
-        let tone: Color = (pct ?? 0) > 0.004 ? Theme.green : (pct ?? 0) < -0.004 ? Theme.red : Theme.muted
-        let inner = VStack(spacing: 1) {
+        let c = q.change ?? 0
+        let tone: Color = q.change == nil ? Theme.muted : (c > 0 ? Theme.green : c < 0 ? Theme.red : Theme.muted)
+        let inner = HStack(alignment: .firstTextBaseline, spacing: 5) {
             Text(q.name)
                 .font(Theme.book(.caption, .semibold))
                 .foregroundColor(Theme.gold)
-                .lineLimit(1)
-                .minimumScaleFactor(0.7)
             Text(level(q.price))
                 .font(Theme.serif(15))
                 .foregroundColor(Theme.cream)
-                .lineLimit(1)
-                .minimumScaleFactor(0.6)
-            Text(pct.map { ($0 > 0.004 ? "▲ " : $0 < -0.004 ? "▼ " : "") + String(format: "%.2f%%", abs($0)) } ?? "—")
-                .font(Theme.book(.caption2, .semibold))
+            Text(points(q))
+                .font(Theme.book(.caption, .semibold))
                 .foregroundColor(tone)
-                .lineLimit(1)
-                .minimumScaleFactor(0.7)
         }
-        .frame(maxWidth: .infinity)
+        .lineLimit(1)
+        .fixedSize()
+        .padding(.horizontal, 10)
         if let url = q.chartURL {
             Link(destination: url) { inner }
-                .accessibilityLabel(q.name + " " + level(q.price) + ", " + (pct.map { String(format: "%+.2f percent", $0) } ?? ""))
+                .accessibilityLabel(q.name + " " + level(q.price) + ", " + (q.change.map { String(format: "%+.2f points", $0) } ?? ""))
                 .accessibilityHint("Opens the chart")
         } else {
             inner
         }
     }
 }
-
 
 /// "● Open · closes in 2h 14m" or "● Closed · opens Mon 9:30 AM", with the next bot scan on the right.
 /// Worked out on the phone from TSX hours (9:30 AM-4 PM ET, 1 PM on early-close days) and the holiday list.
