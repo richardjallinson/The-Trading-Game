@@ -128,6 +128,14 @@ struct RulesTab: View {
                     Link("Privacy policy", destination: privacy)
                         .font(Theme.book(.subheadline, .semibold))
                 }
+                if let support = URL(string: Site.support) {
+                    Link("Help and support", destination: support)
+                        .font(Theme.book(.subheadline, .semibold))
+                }
+                if let mail = URL(string: "mailto:" + Site.supportEmail + "?subject=Bots%20vs.%20Bay%20Street%20support") {
+                    Link("Contact support: " + Site.supportEmail, destination: mail)
+                        .font(Theme.book(.subheadline, .semibold))
+                }
                 Text("Version \(appVersion) · \(Site.buildName)")
                     .font(Theme.book(.caption))
                     .foregroundColor(Theme.muted)
