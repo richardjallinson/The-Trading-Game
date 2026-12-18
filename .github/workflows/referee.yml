@@ -16,7 +16,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "scan, close, brief, prices, radar or probe"
+        description: "scan, close, brief, prices, radar, probe or open (open game test)"
         default: scan
       dry:
         description: "Dry run (print only, change nothing)"
@@ -63,6 +63,16 @@ jobs:
           DRY=""
           if [ "${{ github.event.inputs.dry }}" = "true" ]; then DRY="--dry"; fi
           if [ "$MODE" = "probe" ]; then python3 -I tools/votes.py --probe; exit 0; fi
+          if [ "$MODE" = "open" ]; then   # Open game (test only): fills app players' CloudKit orders into data/open-test/
+            python3 -I tools/opengame.py $DRY
+            if [ -z "$DRY" ] && [ -n "$(git status --porcelain data/open-test)" ]; then
+              git config user.name "Bots vs. Bay Street referee"
+              git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+              git add data/open-test && git commit -q -m "Open game (test): fill orders"
+              for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+            fi
+            exit 0
+          fi
           if [ "${{ github.event.inputs.practice }}" = "true" ]; then
             for BOT in gemini grok; do python3 -I tools/bot_turn.py "$BOT" "$MODE" --dry --force || true; done
             exit 0
