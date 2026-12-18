@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-18T16:10:41",
+ "updated": "2026-12-18T16:19:34",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
    "Price": 7377.0,
    "Change %": 1.6,
-   "As of (ET)": "2026-12-18T16:00:42"
+   "As of (ET)": "2026-12-18T16:09:31"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28127.0,
-   "Change %": 1.66,
-   "As of (ET)": "2026-12-18T16:00:42"
+   "Price": 28120.75,
+   "Change %": 1.64,
+   "As of (ET)": "2026-12-18T16:09:32"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50043.0,
+   "Price": 50044.0,
    "Change %": 1.37,
-   "As of (ET)": "2026-12-18T16:00:40"
+   "As of (ET)": "2026-12-18T16:09:30"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
    "Price": 34779.31,
    "Change %": 0.72,
-   "As of (ET)": "2026-12-18T16:10:31"
+   "As of (ET)": "2026-12-18T16:19:31"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.42,
-   "Change %": -14.52,
-   "As of (ET)": "2026-12-18T15:55:31"
+   "Price": 17.21,
+   "Change %": -15.55,
+   "As of (ET)": "2026-12-18T16:04:31"
   },
   {
    "Name": "U.S. 10-year yield",
@@ -46,9 +46,9 @@
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6934,
-   "Change %": 0.1,
-   "As of (ET)": "2026-12-18T16:10:41"
+   "Price": 0.6936,
+   "Change %": 0.13,
+   "As of (ET)": "2026-12-18T16:19:31"
   },
   {
    "Name": "Nikkei 225",
@@ -179,7 +179,7 @@
   {
    "Time": "2026-12-18T16:05:59",
    "Title": "AI is fuelling unemployment in Switzerland, study shows",
-   "Source": "lenews.ch",
+   "Source": "Le News",
    "URL": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNDd1aFI0TXJZMm1ORXhGMVJQaFpseExXOFcxRzZ3MmdnVUd2aF9hcFFLbG5SYnlPcWVrQkhucnI4cEhjZnRMVy1DREFoc1FpVF9Jb2FDbkJ2SVVFRHBUZF90N3ROT21UOGFTRHNnOTIyemdkVDhxUmtYQml6M1QzQ2RLN3JDenRMWlFlTw?oc=5",
    "Tag": "Economy"
   },
@@ -198,10 +198,31 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-18T15:56:09",
+   "Title": "Update: US Equity Indexes Rise as Software Heavyweights Boost Big Tech",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-software-205609138.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-18T15:53:01",
    "Title": "Rigetti Computing Stock Is Skyrocketing Today",
    "Source": "Yahoo Finance",
    "URL": "https://www.fool.com/investing/2026/12/18/rigetti-computing-stock-is-skyrocketing-today/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-18T15:49:45",
+   "Title": "Vermont’s unemployment rate holds at 2.6 percent in November",
+   "Source": "Vermont Business Magazine",
+   "URL": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN1g4NGlLakRralp4QTNlV1F0SjB2eUdGd0FZSW94OVUzU2JRNWFyTEhIWmY1NkFzMXpoZDBlR0xYZ0NzVFZwdmQ3c3BPTnRUOFBGbUpLZm9EaDZUVXN0emh4VFZBcDFlY0hseTdBbl9DX0ptZHoxUFZuaTVyM1lzMzJWS2pPSzNBSHMxWmVSLWJ1dWh1Y0NFR3BkNFZ3UQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-18T15:48:26",
+   "Title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "Source": "TechCrunch",
+   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzNOdlVBZE54NmpIU29JVU9vV3llTUxwcWxHV05QTlNxZEhrU3RzS1hlNFZIVVRqZk1OZjlDY0pqQnZnT1BLRzRNR01vSVRUVm5GWGxmbU9nSjc0WnFuOFAxXzlBLVlERFhrQkRscXR0ZFViZ25MbTMtYUhNTHpVTlJETGhyOU93UGtYVnRxTE4weEhUSHBCd0JHdkhpQUlGLTFsaFZMUl9ZeFRIU0xvalBB?oc=5",
    "Tag": "Markets"
   },
   {
@@ -258,6 +279,13 @@
    "Title": "The Dates That Matter Most For GE Aerospace Stock",
    "Source": "Yahoo Finance",
    "URL": "https://www.trefis.com/stock/ge/articles/636865/the-dates-that-matter-most-for-ge-aerospace-stock/2026-12-18?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-18T15:24:42",
+   "Title": "U.S. stocks rally toward the finish of their best 3-day stretch since two Aprils ago",
+   "Source": "BNN Bloomberg",
+   "URL": "https://news.google.com/rss/articles/CBMingFBVV95cUxPekVzZEVybHZtcmZJOUE1Z21sRmZPNVFpTWhWRW1rNl9vZnVRdmE1MlkxeF85T3NJc05mSzVwX2p3aDFTdXk3dkJGWUN6bWlWUEJheC14MWNLdnk2NkhYdWlTbEpwOXRqMll5TUFZUWs1VVhYVWN0dUFmVDJpb2lha0s0bEpOc0gtSzF0dmhlZzdERU5fNGpyUzV3T190Zw?oc=5",
    "Tag": "Markets"
   },
   {
@@ -350,34 +378,6 @@
    "Source": "Yahoo Finance",
    "URL": "https://www.fool.com/investing/2026/12/18/why-anthropic-stock-is-up-again/?.tsrc=rss",
    "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T14:35:57",
-   "Title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
-   "Source": "Reuters",
-   "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-18T14:30:01",
-   "Title": "NBU explains reasons for decline in GDP in Q3",
-   "Source": "Ukranews",
-   "URL": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlhrNkpRUWxfM3FZd2VmQ3pUemZ5c3E1WE1KWkgxNnBFTUFKcTFmUlp3SHhtV1BWUUJOeU1saUsxSS1iVUlRQkt0QkVhNl9NQ2Q0Qld5OUZoWlNwSi1yMlVRQ3Q1UjFJdVVrcGpsNkVPQ2pXVGZTb2lPTl9NcWlKeVV4TlZqTWljZnlXYjMzOU1ra2pGSTdXWUFtbEVkV205VUttOG14bU9qMlFhVGJR0gG0AUFVX3lxTE5FdmlWZjFLaVlBZmZPajM0UjF0ZUxNX0I4V2NTNzVZOTZJVWt5ZnJFZkVONHdfTjFpTV9jeU5wRllhZUx2U3VmVDFRWm5QSUUza2U2N3lXRzNUckdMQTRYbm5PdHFlQm94b1lLZkVyNXhPaGRmSHhIUmtzdjZoNVU2ZDVheWI1aXBwN1VhT05IVFE2aEFxZmpEUWY0ZkMzb3dPUzVVUHVnZjFYU2NWQ28wYkZMZw?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-18T14:25:36",
-   "Title": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPdUtYYzhSNkdVZVh1OUtwTmpvdGpySWlQYi0wSC1oUG43NWF1MnlRSVdEamV6T0lkaXpfLUdyMlZxNXowazZOMXF4LV94eVFSYkFEOExfcmhaN1FZbEloYS1XLTdVSkxSc1VMN0VKWm1XbHJBVmluTmdGdG5ULWFCenZUX3lqNmt4YVpCTzlYbDVhckV2TU9JVGctYzBJN0FCaUtBc3ZHdXZOb0lXTU5aTlBMM1Z6dHNibGRPcUl6ZjdUcWVDZ1ltdGl6aGxiUVhvbXJyYXMtaVNkZW9rUU80TkZpN2JJRy1qeGhwdS1HakJ6RWNsb1BWamowWE5ycV9YMzhxZzhR?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T14:25:00",
-   "Title": "Will the Fed Have to Keep Raising Rates Next Year? Hammack Sees \"Several More Hikes,\" Goolsbee Worries AI Boom Is Fueling Inflation",
-   "Source": "BigGo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51dTQxOHozYTlPcER6Tlc1dmFrZlVMYl8wNExyWUhyUWFLQUhYU0NqdDMxQklhM3VSb0Z3NW53aC12MnNCSVZ2b25SS2NYcWFmbXVSaEVNVENKX1R5UkZ5by1iNldEWVd2QjFYTUNIcDE1N3hSY3c?oc=5",
-   "Tag": "Central banks"
   }
  ],
  "sources": [
