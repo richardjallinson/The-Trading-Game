@@ -37,12 +37,32 @@ concurrency:
 
 jobs:
   referee:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
+    runs-on: ubuntu-slim   # 1 vCPU, a third of the price of ubuntu-latest (this repo is private)
+    timeout-minutes: 15   # ubuntu-slim maximum; 1 vCPU is slower on the busy 9:50 and 3:45 runs
+    env:
+      # The public repo holds the website and every data file; this (private) repo holds the code.
+      # Until the PUBLIC_REPO_TOKEN secret is added, everything stays in this repo, as before.
+      SITE_REPO: ${{ secrets.PUBLIC_REPO_TOKEN != '' && 'richardjallinson/The-Trading-Game' || github.repository }}
+      SITE_TOKEN: ${{ secrets.PUBLIC_REPO_TOKEN || github.token }}
     steps:
       - uses: actions/checkout@v4
         with:
+          repository: ${{ env.SITE_REPO }}
+          token: ${{ env.SITE_TOKEN }}
           fetch-depth: 0
+
+      - name: Bring in the code (private repo)
+        uses: actions/checkout@v4
+        with:
+          path: code
+          sparse-checkout: tools
+
+      - name: Use this repo's tools on the public data
+        run: |
+          echo "code/" >> .git/info/exclude
+          if [ "$SITE_REPO" != "${{ github.repository }}" ]; then
+            rm -rf tools && cp -r code/tools tools && echo "tools/" >> .git/info/exclude
+          fi
 
       - run: pip install --quiet cryptography
 
@@ -56,7 +76,7 @@ jobs:
           CLOUDKIT_PRIVATE_KEY: ${{ secrets.CLOUDKIT_PRIVATE_KEY }}
           CLOUDKIT_ENV: ${{ vars.CLOUDKIT_ENV }}
           GROK_MODEL: ${{ vars.GROK_MODEL }}
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ env.SITE_TOKEN }}
         run: |
           MODE="${{ github.event.inputs.mode || 'scan' }}"
           case "${{ github.event.schedule }}" in "10 "*) MODE=close ;; "0 "*) MODE=brief ;; "5,20,35 "*) MODE=prices ;; esac
@@ -132,7 +152,7 @@ jobs:
             if git push -q origin HEAD:main; then
               # Price refreshes send no alerts, unless a stop-loss / take-profit order fired.
               if [ "$MODE" != prices ] || [ -f /tmp/orders-fired ]; then echo "pushed=yes" >> "$GITHUB_OUTPUT"; fi
-              [ "$MODE" = prices ] && gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null 2>&1 || true
+              [ "$MODE" = prices ] && gh api -X POST "repos/$SITE_REPO/pages/builds" >/dev/null 2>&1 || true
               exit 0
             fi
             sleep $((i * 10))
@@ -156,5 +176,5 @@ jobs:
         if: steps.save.outputs.pushed == 'yes'
         continue-on-error: true
         env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+          GH_TOKEN: ${{ env.SITE_TOKEN }}
+        run: gh api -X POST "repos/$SITE_REPO/pages/builds" || true
