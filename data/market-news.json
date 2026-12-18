@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-18T10:35:49",
+ "updated": "2026-12-18T10:50:47",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7311.5,
-   "Change %": 0.7,
-   "As of (ET)": "2026-12-18T10:25:50"
+   "Price": 7317.25,
+   "Change %": 0.78,
+   "As of (ET)": "2026-12-18T10:40:47"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27783.25,
-   "Change %": 0.42,
-   "As of (ET)": "2026-12-18T10:25:50"
+   "Price": 27781.25,
+   "Change %": 0.41,
+   "As of (ET)": "2026-12-18T10:40:41"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49834.0,
-   "Change %": 0.95,
-   "As of (ET)": "2026-12-18T10:25:50"
+   "Price": 49865.0,
+   "Change %": 1.01,
+   "As of (ET)": "2026-12-18T10:40:47"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34761.54,
-   "Change %": 0.67,
-   "As of (ET)": "2026-12-18T10:35:46"
+   "Price": 34788.62,
+   "Change %": 0.75,
+   "As of (ET)": "2026-12-18T10:50:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 19.06,
-   "Change %": -6.48,
-   "As of (ET)": "2026-12-18T10:20:46"
+   "Price": 18.99,
+   "Change %": -6.82,
+   "As of (ET)": "2026-12-18T10:35:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 4.98,
-   "Change %": 0.24,
-   "As of (ET)": "2026-12-18T10:20:44"
+   "Price": 4.99,
+   "Change %": 0.32,
+   "As of (ET)": "2026-12-18T10:35:44"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6927,
-   "Change %": 0.0,
-   "As of (ET)": "2026-12-18T10:35:49"
+   "Price": 0.6929,
+   "Change %": 0.03,
+   "As of (ET)": "2026-12-18T10:50:48"
   },
   {
    "Name": "Nikkei 225",
@@ -60,9 +60,9 @@
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 6102.91,
-   "Change %": 0.85,
-   "As of (ET)": "2026-12-18T10:20:45"
+   "Price": 6107.55,
+   "Change %": 0.93,
+   "As of (ET)": "2026-12-18T10:35:45"
   }
  ],
  "brief": {
@@ -170,10 +170,66 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-18T10:41:23",
+   "Title": "S&P/TSX Composite Index Jumps in Mid-Morning Trade, Led by Information Technology And Energy Shares",
+   "Source": "www.marketscreener.com",
+   "URL": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZ2pBY0thZWhiNUFWejh2ZHVIXzJpQUhnV0dDTzZPNVBlTk9kT0FoTkl3UXRZeXJqcm9lVEktTFhCWmxJR1ZNeXVrZ08zTEFHVjdQSzUxaDk3T2E0eHBlMmJ3eC0xV2tvRHJlSmRYajRsTEFuc0tOR3ZtekM1WXVUVEQ4QjJOT0VHd1c2ZVdYRzVIUEprSnFCcUEybGRYWkZyOFdyb1E3MjllTVdWZTNZU3A2TUx4bGl2V2hjU0NDMURNdnJlejRRdXI3aFNURmJocHJBaGY4cFJoeWg3YTV3UmExdjhfUQ?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-18T10:35:12",
+   "Title": "ECB policymakers clash over higher inflation forecasts, sources say",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tYWU4SzNZN0ZKc1E4MTBzcTdGNFRJV1BoSWJ1LUFKRUhfVUZVYjltMl92RDU4dS1tN0E3QkgwQUxURjQ4OURCS3BUa1dUR05LLXRGbDJjSmdrZjFGMUZsMUY2NG1Lc1E?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-18T10:34:35",
+   "Title": "ECB policymakers sparred over higher inflation projections, sources say",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUNKSjhwMnJFaHltcTNuc2NERmE4YXR0RDkwN0ZZZTlSeDFQcXZSR1RVeGpyOE1wa2pmUjk2ZENfMzZ3anlPYzdHWnZQRm5qRGtwUHBueXc3aTg3TlI0QkQ2SVlUeFNQeUFENzltbmJZcjNxaEVzUGFzWWZpRUVYbjRiamhicVJWa1JBZEhaODhvc3BTV1RraHJLYTQ1NmN5SEc1SXc0RThnZmxvSjNaVzdIanZwOE1SVlBRVVdoaTk?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-18T10:32:29",
+   "Title": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
+   "Source": "Bloomberg.com",
+   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaU5CWWgyUTQ3OXNSWDRmSVRGR0VUcGZZY284Vmp5aUNiSWZJcVlIc01kVXhSLTNyeWtuY3phRVhOMk1zR1VhSWxfWjdhdTRWUU82bnFOeDFoZHprZHlVbnJCY0VhUU9RNkhmdkFpUVBlcjFJcDZSbmtDS3dWS3JRSjRVQ3ZNcWpwbkdMVk9Tc2RCeW1IcDlsLVdwVnVQYWZlS3FCRDU4VEVGUmIwT0tYcm95NDlFUQ?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-18T10:31:19",
+   "Title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTWdLSFR2ZUl4TWdaVUYxTThudEltZjI0ejdFNk9lU3BFbkNYYnpwbmNOdWxyTTBnQnhvclhXcFlxT0NQdlIyamVjb3A0aHluM3dDa2NSMmlYR19GZlpTdF92a2djRURFcU45dFBZVEVWWDlQa1RIVTNkV1F3UmFkNjJYZFJCVG5TVUxMS1VXZXUwM1V4LTJhSGY5c2JMRlB4VUxiUzVIOG5qRGt3dmhYZ19LRFpIbWRWakozVTlTZURwRWo3LWNsamN1WjEyZllNTnUydmoxTkZRVXRQQ0gwcGdaZ1NiZW8?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-18T10:30:48",
+   "Title": "Novanta Stock Fell 20% Or More Six Times",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.trefis.com/stock/novt/articles/636732/would-you-have-held-novanta-stock-all-the-way-up/2026-12-18?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-18T10:20:51",
+   "Title": "VIX Today: What Wall Street’s Fear Gauge Is Telling Investors at the Opening Bell",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaFFLdjYtTC1VVUJTMEVIaFlraEoxMEpjUmc0UEZkNF84Y0ZLcU1MSmhSQm1vOElkM0pJMEF2M2k4YVRKdUV4SExhZEFwUHJsSUxmRUxRUi1DWHYxQ2hOUXd3NUYzYURRckJsM0VObTV4a0FkMzlNRFluakVhSExHY0NmTGFJaDJyZ29PcjJRZzYzWXpweEJhdy1uN25TN2psQl9GeGpSdTAwNUpiOFNMZElCOE5QeDRjbmVrNVluRjJybmhXd3dwZERjTl9oWUtabFVCdGV2SUdFRDlKd0NkZVhuMXcxUm5LUXAzYzcwMUhHdXh0?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-18T10:20:50",
+   "Title": "S&P 500 Today: What Investors Need to Know at the Stock Market’s Open",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcmo4emxsMmY0Tm9vT1RNQUV0b0tCanFJcDQ5SnBEcW11OUhQRW1XZ3VRNURvc3czSW1kbGJnTUp5NVNJemJMQUlNX005U1kwNVdQWlBTSVhDTXFCZ3hmNERuYlRtclRHR0dfU1ZrTjJudE1tLUN3ZWVxSTVwOEw4SEYzWDFOZXFBWFdPcjdja0Z2aVI2ZzVtc1pRb0I5N2RGdFRobUI2NHRLMnVKdHVwTFM4RmdHRzNBNEptRWdMWERPRzFaMm9JZTdfVGJ0N3UwV3lUclpCRzdYTTk3alY2R0pBdw?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-18T10:20:00",
    "Title": "When The Stock Market Bottoms, Focus On The Group Leaders. Use Stock Checkup To Find Them.",
    "Source": "Investor's Business Daily",
-   "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUnRxbVVGdmxsT2E1bl8zaHlwVUVWVDBsZGF5LWpOTTVnTXFTWEhqZDJmYllUekxWUUlpU2FJdEpQa1J3VVJ1aTB1Qk5ub1V6VlJlSkZnaU1MazYwcFA5YzBMaHh6dXlHaEFaVnVvUTZzTDdjVTlXOGhNMDBFTXV2VTIyNVBIU0ozR08xUlNKRWtrMW1nMDV4eHJsc3h6ZzZZdjZEelJSZkliUTl5emFQVW11a1dJSktHU3Rsdkp3?oc=5",
+   "URL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONjYwUFl3WmFfNDhiSzNVTVN0cV9jbUZId3FHXzNjVWZkMG55SlBTN1MyVkZjeEZEbWd0aHNuSHlQeElVNnhNQmVxSG91RGJNVjg0ajJ2cmZTejJMbTVtb2tQRHdEajdaMFFINFJNdFJGSkpFeExPeFdzT21yNmtCU0w3MWxWUFhCYWcwQlBmX1hYWnRrbEduM21mVlNpSHUtTXNmaTNjZm4ta0dseGYxU0IwOER2dDRaOXM4VXQ4YUhxdmc?oc=5",
    "Tag": "Markets"
   },
   {
@@ -182,13 +238,6 @@
    "Source": "Reuters",
    "URL": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMUVwSFRCbFF1T3dtZlliZG5IbFVQODl5YkIyOHQzV3pmbVFDb0IyUVBzTVlCeVRPZks4VXh1QmpLeV9TOW5MV1ZXZ2ZPOGhPbnVOaXZWQ09SWTZQaVpjQk12b0pCd3h4NzU3bmNnaGVSTllNQ3dqQmxXRGVtWVNzbEc4dEN0TEZHd1VaMXhLWHpYLTBiZzRJejdac1pYd2EtaDlXNmpKb19aTWd3Q2l5d3lTd0I2bl9USmprSXVQMzR1cFNHcnNPTi1R?oc=5",
    "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-18T10:08:07",
-   "Title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONUxUTVRwRGxIZ3ExcEJMS0psNWc2YW45TTN6TE5iVDdZOGhDd2xkcnhjOFpkbXVEb3JSMFNpM3RkZEs0aVFRcmE0MG9PNC1lbTM3enZlNXFFTTJyQnFFQmltX3VKZmV6bXAwYjhUa1QyRDA5UWtXcVdVUEZjUlptTmFFd05QWU1pU1lQOUE1OS1hVHc?oc=5",
-   "Tag": "Markets"
   },
   {
    "Time": "2026-12-18T10:02:00",
@@ -248,9 +297,23 @@
   },
   {
    "Time": "2026-12-18T10:00:00",
+   "Title": "San Lorenzo Gold Corp. (TSXV:SLG) in Focus: What the S&P/TSX and TSXV Market Turnaround Means for Investors",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbkIweFF2amU0Z0RXZGdzdFVYT2k4ZlZQSTZPdnU4WENNZU1LWjBqamlkT3YwTjhxQU41RDdXZUN3UU85RTBkYlBNMkMwSFJOc21pOEdEdGp6SjJhQTJ2bGR4OEFiOTdCNzIzSkRjUE16U3FySHN2OGZyZk45SDBWdzZsdHZaSG95Nm1LNUl0QWZDdHpzU0Z6MXJ6NWg0NlNySFVvMnB0eTEyVFlMNHJRc2ZwR0piZ0RSanNFOEpZS2dJVXhMdllrT1N5MA?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-18T10:00:00",
    "Title": "STRYK Brands Corp. (TSXV:STRK) in Focus: What the S&P/TSX and TSXV Market Turnaround Means for Investors",
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORW1la05XYThNZXZsOXo3VnJZYzlYaTlEYmR4Wnp6cUFXdXNqbTdQRGh3bWxMNTJ6RUVnQTF5Q3dGaEFxQ3E1dWtLRUhvMU5YazB1QW5WSjJVTUtjTG9PalFpc09iNFZ4aFlyZnd4ZktsN0ZxMHlYclpoa2xnU2NIbl9Zdm12NFBKdXl0U1Q4by1NZ3VMdGlpNzBHOHZLakotTThuRjhlYkRKb2ZUQmtacllvZWFVdXRPUUhxZUFPVXQtVWJCWkZuc0J3?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-18T10:00:00",
+   "Title": "Trek Metals Limited (TSXV:TKO) in Focus: What the S&P/TSX and TSXV Market Turnaround Means for Investors",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSElITGNrYXZpeE1QRno0YXI1dklSb21jTnZXNEQ3ZlNZb291cG8yZzA4VmhhLW05RlJ2TFl3ZnF3QjdmOGJoUUZTNVBuRUNWS3JKWlQxSVRnald2aGNuV0RCbVN2cFZwMWEtbWx0QUQxY01SbGFiUHBMT0Z3dWgwcFpGSy1iLUZFZ2hrSVprdU90eW0zc3pFMVUyY0lfckRncnZnZ3kybVlkVjdlYkJXU3czV1ZuMGVXRGZsSnZsYTljX25Jal9lYQ?oc=5",
    "Tag": "TSX"
   },
   {
@@ -315,69 +378,6 @@
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOGsyYU1tWkZhSC1keUpTN2p5b0lGd3NLR0Jpb3l4aHg2ck5tb01mNjlXZkNpNGZXMlE5N2g0STVEcl81RU1DTllZMzlCUk9TaGFtWktFT1JQbWJyb1UyNGxCYVhtNmJqT09CQnBCZkhqcGZXTEQtdWlCVE1FVWxzZ1FqLUl5VXFmbFNtUVJyQU9KUHRPTWs0TFpGSW42bHFLMmJsSkZkMWNWMzVZUmkzeWdXTURmc2Q0QldCbHQwTWlyTlFz?oc=5",
    "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-18T09:59:00",
-   "Title": "Liberty Gold Corp. (TSX:LGD) in Focus: What the S&P/TSX and TSXV Market Turnaround Means for Investors",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVDZtSk1Zb3NXSndpS19kZnBGTk5hN2cwTVF1NzVJMnFfTmJlY2U1OFRjc1BIMVh6OEc1ajJhZG5PWnJGYXJ5d3VWdUxpODFab1RmTmFZQVpBV21jVG1hZ2VTclFoTU41YUxMd3RrVjNBN1BCUTlETTlPNVA4SE9jdFVwckdFbjVoVmpReElLazlmd2lHOHlWeDV0eXpKbW12TXE0Zlk5ZFhPdjY2eldGYURCOVItX3ppZnZydUdESWZuVlRo?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-18T09:59:00",
-   "Title": "ME Therapeutics Holdings, Inc. (CSE:METX) in Focus: What the S&P/TSX and TSXV Market Turnaround Means for Investors",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeGlYWDgzNzRCRkN2elJUVW05T0NVb3F6dmRFZnJuLXAtQlZpcElPclQ0VklNM0o0V2luSFdEaGM0UXpJLXE0OVFWS1VVb0NrakpfS083Qm82YXpXZjlQWnFVTk0zNW9IOHpPQnNiVE4wblBibGxfcmpILWpsUFZ1aG9QdUxfMDF4LS1KeDJzRjE4SlQ5cGx4WjVYd2VJLWxYYmFjNlBOYTh5TUNYV3VZOWdMNlZrb0V2NTUyQVdxUWFLYVRVRDNJMUc2d1VpMFhKekd1S2NXUVNfQQ?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-18T09:59:00",
-   "Title": "International Tower Hill Mines Ltd. (TSX:ITH) in Focus: What the S&P/TSX and TSXV Market Turnaround Means for Investors",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWjhXZVhzQjFsRHA5bXZCUFctd3EwX1g3VUFYSXpmQjVIMTRCUHl5N3J5bHNMYi12UF82SFh5bjBVTE5KekhkNUNJZXVKXzR0a0lvcHROd0RGMHNmMXF6N1VPbEVya2NOdzhDcXB0X1l6alc1Z3dsdTR2Q2xQdlREWFdwbHVmdUNXaUhITnU2MWxmVVFWRmRqQTRjSXlCamlUR1VBV3VUOVVNUVpST0p0R09uU2R0d1loSVhjeHdRSnk3aG9kWVRKeE5VMkhYVkR1ZzFicVFOY1VVdkU?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-18T09:59:00",
-   "Title": "Itafos Inc. (TSX:IFOS) in Focus: What the S&P/TSX and TSXV Market Turnaround Means for Investors",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWkpYbm5tYVRJeUx5VHBFMWVKa3c3SXJxelJoX3FZUFU3aE1kZUJXUUNoR2tZek5hRUp0b0JuZ1VxVXd4ZEQ1cWJJUnhvSHdwdUktZHRiLWJWdUFUZGJha3VkLWdnYWpZTmhGMVFseGRKb204dVgtbmdkMmZLSVVyUno3SnZnR3hrTEpxQTlzdFh1UGlDWjUzdDAwZTM0c1NUWWhITllCQzQtSHQtMVhJa3R2eGFSTjVCT19iTQ?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-18T09:59:00",
-   "Title": "Ivanhoe Mines Ltd. Class A (TSX:IVN) in Focus: What the S&P/TSX and TSXV Market Turnaround Means for Investors",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORUc3eV8yOVRzSTVnakloQldKRTJycTdjVVBDcVFpYkxqU1dQX0p6X20yYTk5MWcySnhNN0NBQ1J1bFRaRklKQmxOSzFmQXhJRVhFLVF6alVmdjl5cExjZ0RBRlFxME1GUVRpaHJlUTVfOTBNRC0xR0FkUnd0OTAwR3lla0ZPT0tyNXVVZ2NOR3lHQUZIUHpOMlNrRjhpWHhIcnJJMi1GMTFUVm93UHlsamJOTEJyUFp2NzFja2VKZW8zLU55RnBob0ZwUGw2eWs?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-18T09:58:00",
-   "Title": "Federal Reserve Tightening Signals Put Global Borrowing Costs Back in Focus",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNnBRRGNSd01BQmg3ZFpaZnJyTDZVUzBJckxnQl9TUlp6MXlzLWd5b3BLbnY2ZmFjeXNMTVNOdlRPV21mZ0NLdV9ybm9nSmNyTG4tb21lWTZTbmdHdklJRGhabjNpSEduN1NfSW45ckc2dF9jeGdrbGw0YmRLcHdQcjdMSVZnQUpMbFJLb3NMU2owMm91YUtNS0I1bjA3VGZNeVBiVWtYeWQ2bC1qTVQ3N0Y1MA?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-18T09:58:00",
-   "Title": "Global Central Banks Enter a New Rate-Hiking Phase as Inflation Risks Return",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWW9VVnI0bWtsa0pVRFV0clZqR05NdWZEZXIzUjZTb1ZodW4tcEdVYUZ6Q2pvcnlhR1JJbVlxRmd6LTN1cnI3NHdqVlFLVG91ZEpYZ3J2dmZJTWV1dFQtU3ktWlQ2cFJXU0pfNUswYzRNSTZvR3FhZ00tcjdpRlhleGVGVF9vd200MDA0TlB6TU9Wa3R4QTFpNHlWMFI0LWprVmFfSGJyaWVWVGFSQ1hWa00wdm0?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-18T09:58:00",
-   "Title": "ECB Rate Increase Raises the Stakes for Europe’s Inflation and Growth Outlook",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRmFCbzVRd01Jb2swbTh0NHhOYUFhamw1S1Q2V0lvV1FEd2xzMWpSajF4LWJXelZKcE8ybXQ2ck02VmQzVWZfdURIeV95OEE5dXRRX1pCbnZTX1I5N2lvYlhxQjhkOV9ReU1KdWVQbklJbjBqNjNiWEI3OHg3SGxjS0VxUXJMdG9QVURhN3VLSXA5dWZFTVFGY241UDljQmZ2V0JCSFRpV3N6UDVBbExrQzdCRlM?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-18T09:56:54",
-   "Title": "Federal Reserve Bank of Atlanta at risk of losing vote on interest rates",
-   "Source": "95.5 WSB",
-   "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUm53c0Q4VHBtQWMtbmQ0OTUybk80U1Y3dGZXLWFIVnRpajZFa0d6WnVQWHlyQ3A0dUxtSFBKVG1BLVFVUDNJVG1uWF9na1Rtb1B4Q1h3QWY5aXBDbWJBd0tsbl9zUURuQkxEa1VqMko1UWhzTXpOVWJHbTg4bV93SWRIUHhfTWdZcXRVeks5bGFDcjgzUXNpeEpEUnpDREJlLVhRNUJPaDZxcklKLTFPZHRSVlN5NndZWmNYVjRjZVHSAdQBQVVfeXFMUFZpZUcwOVpjbmNZMFZibkdYc0RTdmZjNmZCNHd2UnE1cEFNcHNQVmR3eGlvUGlKVXRkMHNHZEx0Z1FXaklIOWhqaEk2Q3JfaVFOUEdiY2ZxTzRyQXc5OXVneUxUS0NOYkFZQ1BPN3hJRl9CUmlRdmVmQU4zNVZaVm9pVW5oNUtDX3lkVVF6Rkh5LW9fZWROUGoyaWdOYWQ3OER1Y0I2Ry10Q0hHbU9LdGZGLXIycmJLdV9jcVhoMHZ1a0VpUXVmamZtTHFOMjROcmVxaGg?oc=5",
-   "Tag": "Central banks"
   }
  ],
  "sources": [
