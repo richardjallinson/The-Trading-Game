@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-18T10:17:24",
+ "updated": "2026-12-18T10:20:44",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7276.0,
-   "Change %": 0.21,
-   "As of (ET)": "2026-12-18T10:07:23"
+   "Price": 7286.25,
+   "Change %": 0.35,
+   "As of (ET)": "2026-12-18T10:10:45"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27605.0,
-   "Change %": -0.23,
-   "As of (ET)": "2026-12-18T10:07:25"
+   "Price": 27617.25,
+   "Change %": -0.18,
+   "As of (ET)": "2026-12-18T10:10:43"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49634.0,
-   "Change %": 0.54,
-   "As of (ET)": "2026-12-18T10:07:25"
+   "Price": 49728.0,
+   "Change %": 0.73,
+   "As of (ET)": "2026-12-18T10:10:45"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34692.39,
-   "Change %": 0.47,
-   "As of (ET)": "2026-12-18T10:17:16"
+   "Price": 34719.5,
+   "Change %": 0.55,
+   "As of (ET)": "2026-12-18T10:20:31"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 19.52,
-   "Change %": -4.22,
-   "As of (ET)": "2026-12-18T10:02:16"
+   "Price": 19.45,
+   "Change %": -4.56,
+   "As of (ET)": "2026-12-18T10:05:31"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 4.98,
-   "Change %": 0.24,
-   "As of (ET)": "2026-12-18T10:02:14"
+   "Change %": 0.2,
+   "As of (ET)": "2026-12-18T10:05:44"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6932,
-   "Change %": 0.07,
-   "As of (ET)": "2026-12-18T10:17:24"
+   "Price": 0.6933,
+   "Change %": 0.09,
+   "As of (ET)": "2026-12-18T10:20:45"
   },
   {
    "Name": "Nikkei 225",
@@ -60,9 +60,9 @@
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 6100.89,
-   "Change %": 0.82,
-   "As of (ET)": "2026-12-18T10:02:15"
+   "Price": 6098.4,
+   "Change %": 0.78,
+   "As of (ET)": "2026-12-18T10:05:45"
   }
  ],
  "brief": {
@@ -360,6 +360,13 @@
   },
   {
    "Time": "2026-12-18T09:28:00",
+   "Title": "With the S&P/TSX Composite Rising, Boston Pizza Fund Confirms Its December Cash Distribution (TSX:BPF.UN)",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDFmV2JScnhGX3ByY2M5ZXBrX3g1LXhMOVRSM3pqT0ZiNTdCUkZLOWFKSVN0a2xuR3BwZ1JUVEtiaHlOdnItR2ZBSkQtdHBPcllqVkplSndTZ2IwaTZOTHpGdjJHVW56STltQTRjUWpRTE95NjVxOXdmcWR6VHB5aXJSUVp4SmR6cU9HVmx0Q0RRTlM2dXBUc2NzTTJaQ3ViaS1JMmFtMldKaEtkejRyRlV5clpoRmJSMnMwOVBWWW1kbGg1N3FoUGRZdw?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-18T09:28:00",
    "Title": "With the S&P/TSX Composite Rising, DIRTT Renews Its Share-Buyback Program (TSX:DRT)",
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT09EOWQyeG9UTktiNHRZRk5oTUtneEpPaGw1SkVGOEhYWFRpaU11ZlBLeFpfR0I1eWpLUGlxYjFTSWJfNlhSN096WU5JWThSWlRDRE1vcEY2WnZPTjExcDI0SDBwbjYzcy1MWmR4Y3dzZnpoeC1sb05Db2w3VEtQVWtNQkJRZHBfbFpWUWU4cjV6SWV3V1dfNUNZdExjNmFtaVVpV2dTSlY3bGozOHVzeF95TQ?oc=5",
@@ -370,13 +377,6 @@
    "Title": "With the S&P/TSX Composite Rising, High Liner Foods Clears a Major Transaction Approval Step (TSX:HLF)",
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdk5CYUxXWFlXUloxb3E3cFhGZHVlVU9Mb2lVQU1ONjd6MXZuLTZlYUJWeS1OcUNYNjJCUDNheVl0ODkwT01KbXVmcEd2NHVNZXlIVmxxQlkza09aeklqbEU3U3ZtNERBY3F1LU5ic3hING16Y1c0SmVKNl9wT3RiMTNCWlJEWDJrdWZPTllfYUVjd2NST3JmSGpyZ1FSVXg1RF9TUjFia185ejBkWFo5ZmRzV2FkTmtUMWZGMVdZSkYyWU1EY2Jzdw?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-18T09:28:00",
-   "Title": "With the S&P/TSX Composite Rising, Leon's Furniture Discloses a Cybersecurity Incident (TSX:LNF)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaGYxU1VpTlBpaTJJUVVfSkxZSlRNU1V2UUZubGU0T180czB6NEJab0RjU2g1ZmVKbUNVZ3U5WjFYdGVDZHMwdE5EUHZnV3ZWS0tET0piRGNVZGpvU01fN2NObXZCVE5GX3BsbjBleWcwMGVMRDVUOEprUWtMUzZrSVNiRTdzejVHTFIwcW5yVWN5T01IeEJvQ0hrNDE1RXhiaWk5UG5UREEwVjFUdGZIb0t3MHlWYnhOa21BSw?oc=5",
    "Tag": "TSX"
   }
  ],
