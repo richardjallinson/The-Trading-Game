@@ -19,6 +19,7 @@ struct ScoreboardTab: View {
 
     var body: some View {
         GamePage {
+            IndexTicker()
             HeaderView()
             LedeView(game: store.game)
             if store.game.standings.isEmpty {
@@ -178,6 +179,11 @@ struct PlayerCard: View {
                 vsLine
             }
             .font(Theme.book(.subheadline))
+            if let t = standing.today {
+                (Text((t > 0.004 ? "+" : "") + Fmt.money(t)).bold().foregroundColor(PlayerStyle.tone(t))
+                    + Text(" today").foregroundColor(Theme.muted))
+                    .font(Theme.book(.subheadline))
+            }
             if let h = standing.vsHold {
                 (Text(Fmt.points(h)).bold().foregroundColor(PlayerStyle.tone(h))
                     + Text(" vs holding " + PlayerStyle.holdTicker).foregroundColor(Theme.muted))

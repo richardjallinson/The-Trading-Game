@@ -40,8 +40,11 @@ struct Standing: Identifiable, Hashable {
     let note: String
     /// Optional colour for a new player, e.g. "#1DA1F2".
     let color: String
+    /// C$ change in total value since the previous trading day's close ("Today"; else worked out from the race).
+    var today: Double?
 
     init(_ d: JSONDict) {
+        today = J.double(d["Today"])
         rank = Int(J.double(d["Rank"]) ?? 0)
         player = J.text(d["Player"])
         totalValue = J.double(d["Total value"])
@@ -89,6 +92,9 @@ struct Position: Identifiable, Hashable {
     let price: Double?
     let value: Double?
     let quoteTime: String
+    /// Today's high and low (C$), when the feed has them.
+    let dayHigh: Double?
+    let dayLow: Double?
     /// Profit or loss against what the player paid (average cost).
     let gain: Double?
     /// What the player paid in total for these shares ("Cost").
@@ -101,6 +107,8 @@ struct Position: Identifiable, Hashable {
 
     init(_ d: JSONDict) {
         player = J.text(d["Player"])
+        dayHigh = J.double(d["Day high"])
+        dayLow = J.double(d["Day low"])
         cost = J.double(d["Cost"])
         ticker = J.text(d["Ticker"])
         name = J.text(d["Name"])
@@ -209,6 +217,36 @@ struct VoteTally: Hashable {
     }
 }
 
+/// One market index on the ticker strip (data/indices.json "indices").
+struct IndexQuote: Identifiable, Hashable {
+    var id: String { name }
+    let name: String
+    let symbol: String
+    let price: Double?
+    let change: Double?
+    let changePct: Double?
+    let asOf: String
+    let chart: String
+
+    static func parse(_ data: Data) -> [IndexQuote]? {
+        guard let root = J.object(data) else { return nil }
+        return J.dicts(root["indices"]).map { d in
+            IndexQuote(name: J.text(d["Name"]), symbol: J.text(d["Symbol"]), price: J.double(d["Price"]),
+                       change: J.double(d["Change"]), changePct: J.double(d["Change %"]),
+                       asOf: J.text(d["As of (ET)"]), chart: J.text(d["Chart"]))
+        }.filter { !$0.name.isEmpty }
+    }
+
+    /// StockCharts when the feed names a chart symbol, otherwise Yahoo Finance's page for the symbol.
+    var chartURL: URL? {
+        if !chart.isEmpty, let q = chart.addingPercentEncoding(withAllowedCharacters: .alphanumerics) {
+            return URL(string: "https://stockcharts.com/sc3/ui/?s=" + q + "&p=D&yr=0&mn=3&dy=0")
+        }
+        guard !symbol.isEmpty, let q = symbol.addingPercentEncoding(withAllowedCharacters: .alphanumerics) else { return nil }
+        return URL(string: "https://finance.yahoo.com/quote/" + q)
+    }
+}
+
 /// data/oil-news.json: oil headlines, the inventory calendar and the 9 AM oil brief.
 /// The same feed every bot reads, so the game stays fair.
 struct OilNews {
@@ -300,6 +338,19 @@ struct GameData {
         }
         positions = J.dicts(root["positions"]).map(Position.init)
         race = J.dicts(root["race"]).compactMap(RacePoint.init)
+        // Today's change: from the data, or the total now minus the value at the previous close in the race.
+        let todayDay = String(updated.prefix(10))
+        if !todayDay.isEmpty {
+            for i in standings.indices where standings[i].today == nil {
+                let s = standings[i]
+                guard let total = s.totalValue, let r = s.returnPct else { continue }
+                let start = total / (1 + r)
+                if let prev = race.filter({ $0.series == s.player && !$0.isBenchmark && $0.date < todayDay })
+                    .max(by: { $0.date < $1.date }) {
+                    standings[i].today = ((total - start * (1 + prev.returnPct)) * 100).rounded() / 100
+                }
+            }
+        }
         trades = J.dicts(root["trades"]).enumerated().map { Trade($0.element, index: $0.offset) }
             .filter { !$0.player.isEmpty && !$0.action.isEmpty }
         quotes = J.dicts(root["quotes"]).enumerated().map { i, d in

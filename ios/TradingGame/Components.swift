@@ -158,3 +158,184 @@ struct QuoteLink: View {
         }
     }
 }
+
+
+// MARK: - Index ticker
+
+/// Keeps the latest index levels for the ticker strip (refreshed with the scores).
+@MainActor
+final class IndexFeed: ObservableObject {
+    static let shared = IndexFeed()
+    @Published var indices: [IndexQuote] = []
+    private var loading = false
+
+    func load() async {
+        guard !loading else { return }
+        loading = true
+        defer { loading = false }
+        if let list = await GameFeed.fetchIndices() { indices = list }
+    }
+}
+
+/// The ticker: S&P/TSX, TSX 60, Dow and S&P 500 with level and today's change. Tap one for its chart.
+struct IndexTicker: View {
+    @ObservedObject private var feed = IndexFeed.shared
+
+    var body: some View {
+        Group {
+            if !feed.indices.isEmpty {
+                VStack(alignment: .leading, spacing: 4) {
+                    TimelineView(.periodic(from: .now, by: 30)) { ctx in
+                        MarketStatusLine(now: ctx.date)
+                    }
+                    VStack(spacing: 0) {
+                        let rows = stride(from: 0, to: feed.indices.count, by: 3).map { Array(feed.indices[$0..<min($0 + 3, feed.indices.count)]) }
+                        ForEach(Array(rows.enumerated()), id: \.offset) { r, row in
+                            if r > 0 { Rectangle().fill(Theme.line).frame(height: 1).padding(.horizontal, 8) }
+                            HStack(spacing: 0) {
+                                ForEach(Array(row.enumerated()), id: \.element.id) { i, q in
+                                    if i > 0 {
+                                        Rectangle().fill(Theme.line).frame(width: 1).padding(.vertical, 4)
+                                    }
+                                    cell(q)
+                                }
+                            }
+                            .padding(.vertical, 6)
+                        }
+                    }
+                    .padding(.horizontal, 4)
+                    .background(RoundedRectangle(cornerRadius: 12).fill(Theme.inset))
+                    .overlay(RoundedRectangle(cornerRadius: 12).stroke(Theme.goldTrim, lineWidth: 1))
+                    if let t = feed.indices.first?.asOf, !t.isEmpty {
+                        Text("As of " + Fmt.when(t) + " ET, delayed. Tap one for its chart.")
+                            .font(Theme.book(.caption2))
+                            .foregroundColor(Theme.muted)
+                            .frame(maxWidth: .infinity, alignment: .trailing)
+                    }
+                }
+            }
+        }
+        .task { if feed.indices.isEmpty { await feed.load() } }
+    }
+
+    private func level(_ v: Double?) -> String {
+        guard let v else { return "—" }
+        let f = NumberFormatter()
+        f.numberStyle = .decimal
+        f.locale = Locale(identifier: "en_US")
+        let digits = v >= 10000 ? 0 : (v < 5 ? 4 : 2)
+        f.maximumFractionDigits = digits
+        f.minimumFractionDigits = digits
+        return f.string(from: NSNumber(value: v)) ?? String(v)
+    }
+
+    @ViewBuilder
+    private func cell(_ q: IndexQuote) -> some View {
+        let pct = q.changePct
+        let tone: Color = (pct ?? 0) > 0.004 ? Theme.green : (pct ?? 0) < -0.004 ? Theme.red : Theme.muted
+        let inner = VStack(spacing: 1) {
+            Text(q.name)
+                .font(Theme.book(.caption, .semibold))
+                .foregroundColor(Theme.gold)
+                .lineLimit(1)
+                .minimumScaleFactor(0.7)
+            Text(level(q.price))
+                .font(Theme.serif(15))
+                .foregroundColor(Theme.cream)
+                .lineLimit(1)
+                .minimumScaleFactor(0.6)
+            Text(pct.map { ($0 > 0.004 ? "▲ " : $0 < -0.004 ? "▼ " : "") + String(format: "%.2f%%", abs($0)) } ?? "—")
+                .font(Theme.book(.caption2, .semibold))
+                .foregroundColor(tone)
+                .lineLimit(1)
+                .minimumScaleFactor(0.7)
+        }
+        .frame(maxWidth: .infinity)
+        if let url = q.chartURL {
+            Link(destination: url) { inner }
+                .accessibilityLabel(q.name + " " + level(q.price) + ", " + (pct.map { String(format: "%+.2f percent", $0) } ?? ""))
+                .accessibilityHint("Opens the chart")
+        } else {
+            inner
+        }
+    }
+}
+
+
+/// "● Open · closes in 2h 14m" or "● Closed · opens Mon 9:30 AM", with the next bot scan on the right.
+/// Worked out on the phone from TSX hours (9:30 AM-4 PM ET, 1 PM on early-close days) and the holiday list.
+struct MarketStatusLine: View {
+    let now: Date
+
+    private static let cal: Calendar = {
+        var c = Calendar(identifier: .gregorian)
+        c.timeZone = TimeZone(identifier: "America/Toronto")!
+        return c
+    }()
+
+    private struct Status { let open: Bool; let text: String; let scan: String }
+
+    private static func clock(_ minutes: Int) -> String {
+        let h = minutes / 60, m = minutes % 60
+        return "\(h % 12 == 0 ? 12 : h % 12):" + String(format: "%02d", m) + (h >= 12 ? " PM" : " AM")
+    }
+
+    private static func dayLabel(_ day: String, today: String) -> String {
+        if day == today { return "" }
+        if day == TSXCalendar.nextTradingDay(after: today), let d = Fmt.day(day),
+           cal.dateComponents([.day], from: Fmt.day(today) ?? d, to: d).day == 1 { return "tomorrow " }
+        guard let d = Fmt.day(day) else { return "" }
+        let names = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+        return names[cal.component(.weekday, from: d) - 1] + " "
+    }
+
+    private var status: Status {
+        let today = Fmt.dayString(now)
+        let c = Self.cal.dateComponents([.hour, .minute], from: now)
+        let mins = (c.hour ?? 0) * 60 + (c.minute ?? 0)
+        let openAt = 9 * 60 + 30
+        let trading = TSXCalendar.isTradingDay(today)
+        let early = TSXCalendar.earlyCloses.contains(today)
+        let closeAt = early ? 13 * 60 : 16 * 60
+        let lastScan = early ? 12 * 60 + 45 : 15 * 60 + 45
+        // Next scan at :45, 9:45 AM to the last scan of the day.
+        func firstScan(onOrAfter m: Int) -> Int? {
+            var s = max(9 * 60 + 45, m)
+            if s % 60 > 45 { s = (s / 60 + 1) * 60 + 45 } else { s = (s / 60) * 60 + 45 }
+            return s <= lastScan ? s : nil
+        }
+        let nextDay = TSXCalendar.nextTradingDay(after: today)
+        if trading && mins >= openAt && mins < closeAt {
+            let left = closeAt - mins
+            let scan = firstScan(onOrAfter: mins).map { "Next scan " + Self.clock($0) }
+                ?? "Next scan " + Self.dayLabel(nextDay, today: today) + "9:45 AM"
+            return Status(open: true, text: "Open · closes in " + (left >= 60 ? "\(left / 60)h \(left % 60)m" : "\(left)m"), scan: scan)
+        }
+        let openDay = (trading && mins < openAt) ? today : nextDay
+        let label = Self.dayLabel(openDay, today: today)
+        let scanDay = (trading && mins < lastScan) ? today : nextDay
+        let scanToday = trading && mins < lastScan
+        let scanAt = scanToday ? (firstScan(onOrAfter: mins) ?? 9 * 60 + 45) : 9 * 60 + 45
+        return Status(open: false, text: "Closed · opens " + label + "9:30 AM",
+                      scan: "Next scan " + Self.dayLabel(scanDay, today: today) + Self.clock(scanAt))
+    }
+
+    var body: some View {
+        let s = status
+        HStack(spacing: 6) {
+            Circle().fill(s.open ? Theme.green : Theme.muted).frame(width: 7, height: 7)
+            Text("TSX " + s.text)
+                .font(Theme.book(.caption, .semibold))
+                .foregroundColor(s.open ? Theme.cream : Theme.muted)
+                .lineLimit(1)
+                .minimumScaleFactor(0.8)
+            Spacer(minLength: 6)
+            Text(s.scan)
+                .font(Theme.book(.caption))
+                .foregroundColor(Theme.muted)
+                .lineLimit(1)
+                .minimumScaleFactor(0.8)
+        }
+        .accessibilityElement(children: .combine)
+    }
+}

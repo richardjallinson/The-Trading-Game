@@ -91,6 +91,18 @@ enum GameFeed {
     }
 
     /// The shared oil news feed (nil when it isn't published or can't be reached).
+    /// The index ticker (S&P/TSX, TSX 60, Dow, S&P 500): data/indices.json.
+    static let indicesURL = base + "data/indices.json"
+    static func fetchIndices() async -> [IndexQuote]? {
+        let cache = FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask).first?.appendingPathComponent("indices.json")
+        if case .success(let data) = await download(indicesURL), let list = IndexQuote.parse(data), !list.isEmpty {
+            if let cache { try? data.write(to: cache, options: .atomic) }
+            return list
+        }
+        if let cache, let data = try? Data(contentsOf: cache) { return IndexQuote.parse(data) }
+        return nil
+    }
+
     static func fetchOilNews() async -> OilNews? { await fetchNews(oilNewsURL, cacheName: "oil-news.json", oil: true) }
     /// The shared market news feed (nil when it isn't published or can't be reached).
     static func fetchMarketNews() async -> OilNews? { await fetchNews(marketNewsURL, cacheName: "market-news.json", oil: false) }
