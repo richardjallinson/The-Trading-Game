@@ -27,16 +27,15 @@ body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 
 .tg-nlink { color: var(--cream); font-weight: 600; text-decoration: none; display: block; line-height: 1.35; }
 .tg-nlink[href]:hover { text-decoration: underline; }
 .tg-ntag { display: inline-block; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--gold-trim); margin-bottom: 2px; }
-.tg-ticker { margin: 0 auto 12px; max-width: 560px; border: 1.5px solid var(--gold-dark); border-radius: 14px; background: linear-gradient(180deg, var(--panel-top), var(--panel-bot)); padding: 8px 10px 6px; }
-.tg-mkt { display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: var(--muted); flex-wrap: wrap; justify-content: center; }
+.tg-ticker { margin: 0 auto 10px; max-width: 560px; border: 1.5px solid var(--gold-dark); border-radius: 12px; background: linear-gradient(180deg, var(--panel-top), var(--panel-bot)); padding: 5px 0; }
+.tg-ticker-row { display: flex; align-items: center; gap: 14px; overflow-x: auto; white-space: nowrap; padding: 0 10px; scrollbar-width: none; -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity; -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent); }
+.tg-ticker-row::-webkit-scrollbar { display: none; }
+.tg-mkt { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; color: var(--muted); flex: 0 0 auto; }
 .tg-mkt-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--muted); display: inline-block; }
 .tg-mkt-dot.is-open { background: var(--up); box-shadow: 0 0 0 3px rgba(95,208,138,.2); }
-.tg-mkt-scan::before { content: "·"; margin-right: 6px; }
-.tg-ticker-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px 6px; margin-top: 6px; }
-@media (min-width: 560px) { .tg-ticker-row { grid-template-columns: repeat(6, 1fr); } }
-.tg-tick { display: flex; flex-direction: column; align-items: center; line-height: 1.2; padding: 2px 0; }
+.tg-tick { display: inline-flex; align-items: baseline; gap: 5px; flex: 0 0 auto; line-height: 1.3; scroll-snap-align: start; }
 .tg-tick-n { font-size: 10.5px; color: var(--gold-trim); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; }
-.tg-tick b { font-size: 14px; color: var(--cream); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tg-tick b { font-size: 13px; color: var(--cream); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .tg-tick-c { font-size: 11px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .tg-todaychg { font-size: 13px; font-weight: 600; margin: -2px 0 2px; font-variant-numeric: tabular-nums; }
 .tg-table tr.is-tap { cursor: pointer; }
