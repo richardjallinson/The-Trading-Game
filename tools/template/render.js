@@ -11,12 +11,17 @@
     // Bots vs. Wall Street: NYSE + Nasdaq stocks in US$, judged against the S&P 500 (and Hold QQQ). Its Round 1 = the Canadian Round 2.
     wallstreet: {file: 'data/wallstreet/game.json', start: '2026-12-29', end: '2027-01-12', round: 1, base: '2026-12-28', bench: 'S&P 500', cur: 'US$',
       days: ['2026-12-29', '2026-12-30', '2026-12-31', '2027-01-04', '2027-01-05', '2027-01-06', '2027-01-07', '2027-01-08', '2027-01-11', '2027-01-12'],
-      kicker: 'Bots vs. Wall Street · ', sub: 'NYSE and Nasdaq stocks', money: 'US$10,000'},
+      kicker: 'Wall Street game · ', title: 'Bots vs. Wall Street', sub: 'NYSE and Nasdaq stocks', money: 'US$10,000'},
   };
   const GAME = SIDE[asked || saved] ? (asked || saved) : 'regular';
   const LEV = GAME !== 'regular';  // true in a side game (Leveraged)
   const G = SIDE[GAME] || null;
-  const BM = (G && G.bench) || 'TSX';  // the benchmark's short name in this game
+  const BM = (G && G.bench) || 'TSX';
+  // The main title follows the switch: Bots vs. Wall Street on the U.S. game, Bots vs. Bay Street otherwise.
+  if (G && G.title) {
+    const h = document.querySelector('.tg-title'); if (h) h.textContent = G.title;
+    document.title = G.title + ' - The Trading Game';
+  }  // the benchmark's short name in this game
   let regular = null, lev = null;
   try {
     const res = await fetch('data/game.json?t=' + Date.now(), {cache: 'no-store'});
