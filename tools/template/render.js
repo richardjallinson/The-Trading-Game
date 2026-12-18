@@ -128,9 +128,11 @@
       it.title = nm + (num(q['Change %']) ? ' ' + (+q['Change %'] > 0 ? '+' : '') + (+q['Change %']).toFixed(2) + '%' : '') + (q['As of (ET)'] ? ' as of ' + when(q['As of (ET)']) + ' ET' : '');
       row.append(it);
     });
+    // One slim row that scrolls sideways (person's choice, Dec 18): market status first, then the tiles.
     const st = marketStatus(); const sl = el('div', 'tg-mkt');
-    sl.append(el('span', 'tg-mkt-dot' + (st.open ? ' is-open' : '')), el('span', null, st.text), el('span', 'tg-mkt-scan', st.scan));
-    wrap.append(sl); if (list.length) wrap.append(row);
+    sl.append(el('span', 'tg-mkt-dot' + (st.open ? ' is-open' : '')), el('span', null, st.text));
+    sl.title = st.scan || '';
+    row.prepend(sl); wrap.append(row);
     return wrap;
   };
   { const host = $('tg-ticker-top'); if (host) host.replaceWith(tickerStrip()); }
