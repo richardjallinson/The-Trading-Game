@@ -3,13 +3,14 @@ import Foundation
 /// Which game the app shows: the regular $10,000 game, or the Leveraged one
 /// (2x leveraged/inverse TSX ETFs only). Chosen with the switch at the top of every page.
 enum League: String, CaseIterable {
-    case regular, leveraged, wall
+    // Switch order (person's choice, Dec 18): Wall Street | Bay Street | Leveraged. Raw values stay as saved.
+    case wall, regular, leveraged
     static let key = "league"
     var title: String {
         switch self {
-        case .regular: return "Regular"
+        case .regular: return "Bay Street"
         case .leveraged: return "Leveraged"
-        case .wall: return "Wall St"
+        case .wall: return "Wall Street"
         }
     }
     /// Shown while this game's file isn't published yet.

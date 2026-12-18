@@ -282,7 +282,7 @@ struct LogTab: View {
 }
 
 
-/// "Regular | Leveraged | Wall St" at the top of every page: flips every tab to that game.
+/// "Wall Street | Bay Street | Leveraged" at the top of every page: flips every tab to that game.
 struct LeagueSwitch: View {
     @EnvironmentObject var store: DataStore
 
@@ -293,6 +293,8 @@ struct LeagueSwitch: View {
                 Button { store.setLeague(l) } label: {
                     Text(l.title)
                         .font(Theme.book(.subheadline, on ? .bold : .regular))
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.7)
                         .foregroundColor(on ? Theme.ink : Theme.cream)
                         .frame(maxWidth: .infinity)
                         .padding(.vertical, 7)
@@ -310,7 +312,7 @@ struct LeagueSwitch: View {
 }
 
 
-/// The Regular | Leveraged switch, plus the "not started yet" note when that game's file isn't out.
+/// The game switch, plus the "not started yet" note when that game's file isn't out.
 /// At the top of every page; the Scoreboard places it under the title, like the website.
 struct LeagueBlock: View {
     @EnvironmentObject var store: DataStore
