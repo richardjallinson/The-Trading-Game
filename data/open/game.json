@@ -2,16 +2,16 @@
  "game": "open",
  "test": false,
  "currency": "CAD",
- "updated": "2026-12-18T15:35:56",
+ "updated": "2026-12-18T15:48:11",
  "standings": [
   {
    "Player": "Richard test",
    "Player id": "p-c9801afe1428",
    "Total value": 10000.0,
    "Return": 0.0,
-   "Cash": 9370.0,
-   "Shares value": 630.0,
-   "Vs TSX": -0.0013536523535293554,
+   "Cash": 5170.0,
+   "Shares value": 4830.0,
+   "Vs TSX": -0.00019374740440114557,
    "Note": "Joined Fri Dec 18",
    "Joined": "2026-12-18T10:44:37",
    "Name key": "0992418990c2",
@@ -29,11 +29,11 @@
    "Player": "Richard test",
    "Ticker": "HOU",
    "Name": "BetaPro Crude Oil Daily Bull ETF",
-   "Shares": 30,
+   "Shares": 230,
    "Price": 21.0,
-   "Value": 630.0,
-   "Quote time": "2026-12-18T15:35:09",
-   "Cost": 630.0,
+   "Value": 4830.0,
+   "Quote time": "2026-12-18T15:47:34",
+   "Cost": 4830.0,
    "Gain": 0.0,
    "Bought (ET)": "2026-12-18T15:35:56",
    "Day high": 21.28,
@@ -71,6 +71,21 @@
    "Quote time and source": "2026-12-18T15:35:09, Yahoo Finance (referee fill)",
    "Notes": "Testing",
    "Order id": "order-8161427F-81CC-4BB5-A2E1-514C3A3CDB9C"
+  },
+  {
+   "Player": "Richard test",
+   "Decision time (ET)": "2026-12-18T15:36:43",
+   "Filled (ET)": "2026-12-18T15:48:11",
+   "Company or ETF": "BetaPro Crude Oil Daily Bull ETF",
+   "Ticker": "HOU",
+   "Action": "Buy",
+   "Shares": 200,
+   "Price (C$)": 21.0,
+   "Total (C$)": 4200.0,
+   "Cash left (C$)": 5170.0,
+   "Quote time and source": "2026-12-18T15:47:34, Yahoo Finance (referee fill)",
+   "Notes": "Testing",
+   "Order id": "order-38900856-3AAB-4676-BA41-F9C4E0592E52"
   }
  ],
  "rejected": [
@@ -98,7 +113,7 @@
    "Date": "2026-12-18",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
-   "Return": 0.0013536523535293554,
+   "Return": 0.00019374740440114557,
    "Point": "Latest"
   }
  ],
@@ -107,9 +122,9 @@
    "Name": "Richard",
    "Player id": null,
    "Kind": "Human",
-   "Return": 0.047284000000000104,
-   "Total value": 10472.84,
-   "Today %": 1.24,
+   "Return": 0.04684699999999986,
+   "Total value": 10468.47,
+   "Today %": 1.2,
    "Joined": null,
    "Rank": 1
   },
@@ -117,9 +132,9 @@
    "Name": "Jerry (ChatGPT)",
    "Player id": null,
    "Kind": "Bot",
-   "Return": 0.03994999999999993,
-   "Total value": 10399.5,
-   "Today %": 0.48,
+   "Return": 0.0386200000000001,
+   "Total value": 10386.2,
+   "Today %": 0.35,
    "Joined": null,
    "Rank": 2
   },
@@ -127,9 +142,9 @@
    "Name": "Claude (AI)",
    "Player id": null,
    "Kind": "Bot",
-   "Return": 0.013635999999999981,
-   "Total value": 10136.36,
-   "Today %": 0.94,
+   "Return": 0.013050000000000006,
+   "Total value": 10130.5,
+   "Today %": 0.88,
    "Joined": null,
    "Rank": 3
   },
@@ -137,9 +152,9 @@
    "Name": "Grok",
    "Player id": null,
    "Kind": "Bot",
-   "Return": 0.009380999999999862,
-   "Total value": 10093.81,
-   "Today %": 0.42,
+   "Return": 0.008874999999999966,
+   "Total value": 10088.75,
+   "Today %": 0.37,
    "Joined": null,
    "Rank": 4
   },
@@ -157,9 +172,9 @@
    "Name": "Gemini",
    "Player id": null,
    "Kind": "Bot",
-   "Return": -0.01546000000000003,
-   "Total value": 9845.4,
-   "Today %": -0.19,
+   "Return": -0.01516200000000012,
+   "Total value": 9848.38,
+   "Today %": -0.16,
    "Joined": null,
    "Rank": 6
   }
@@ -168,21 +183,20 @@
   "Index": "S&P/TSX Composite",
   "Start": 34890.79,
   "Start date": "2026-12-18",
-  "Latest": 34938.02,
-  "As of (ET)": "2026-12-18T15:35:46",
-  "Return": 0.0013536523535293554,
+  "Latest": 34897.55,
+  "As of (ET)": "2026-12-18T15:48:01",
+  "Return": 0.00019374740440114557,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
  "quotes": [],
  "lessons": [],
  "picks": [],
  "referee": {
-  "Last run (ET)": "2026-12-18T15:35:56",
+  "Last run (ET)": "2026-12-18T15:48:11",
   "Filled": [
-   "Richard test: Buy 10 HOU @ 21.0",
-   "Richard test: Buy 20 HOU @ 21.0"
+   "Richard test: Buy 200 HOU @ 21.0"
   ],
-  "Refused": 1,
+  "Refused": 0,
   "Waiting": 0,
   "Missing quotes": []
  }
