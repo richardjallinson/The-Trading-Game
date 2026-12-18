@@ -38,7 +38,7 @@ concurrency:
 jobs:
   referee:
     runs-on: ubuntu-slim   # 1 vCPU, a third of the price of ubuntu-latest (this repo is private)
-    timeout-minutes: 10
+    timeout-minutes: 15   # ubuntu-slim maximum; 1 vCPU is slower on the busy 9:50 and 3:45 runs
     env:
       # The public repo holds the website and every data file; this (private) repo holds the code.
       # Until the PUBLIC_REPO_TOKEN secret is added, everything stays in this repo, as before.
