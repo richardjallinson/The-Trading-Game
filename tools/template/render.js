@@ -8,10 +8,15 @@
   // The side games: each has its own data file, first trading day, allowed funds and labels.
   const SIDE = {
     leveraged: {file: 'data/leveraged/game.json', start: '2026-12-15', kicker: 'Leveraged game · ', sub: 'Oil, TSX 60 and S&P 500 2x funds only'},
+    // Bots vs. Wall Street: NYSE + Nasdaq stocks in US$, judged against the S&P 500 (and Hold QQQ). Its Round 1 = the Canadian Round 2.
+    wallstreet: {file: 'data/wallstreet/game.json', start: '2026-12-29', end: '2027-01-12', round: 1, base: '2026-12-28', bench: 'S&P 500', cur: 'US$',
+      days: ['2026-12-29', '2026-12-30', '2026-12-31', '2027-01-04', '2027-01-05', '2027-01-06', '2027-01-07', '2027-01-08', '2027-01-11', '2027-01-12'],
+      kicker: 'Bots vs. Wall Street · ', sub: 'NYSE and Nasdaq stocks', money: 'US$10,000'},
   };
   const GAME = SIDE[asked || saved] ? (asked || saved) : 'regular';
   const LEV = GAME !== 'regular';  // true in a side game (Leveraged)
   const G = SIDE[GAME] || null;
+  const BM = (G && G.bench) || 'TSX';  // the benchmark's short name in this game
   let regular = null, lev = null;
   try {
     const res = await fetch('data/game.json?t=' + Date.now(), {cache: 'no-store'});
@@ -38,7 +43,7 @@
     const sm = G.start.match(/^(\d{4})-(\d{2})-(\d{2})$/);
     const startTxt = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][new Date(Date.UTC(+sm[1], +sm[2] - 1, +sm[3])).getUTCDay()] + ' ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][+sm[2] - 1] + ' ' + (+sm[3]);
     D = lev || {standings: (base.standings || []).map((r) => ({Player: r.Player, Rank: 1, 'Total value': 10000, Return: 0, 'Vs TSX': 0, Cash: 10000, 'Shares value': 0, Report: r.Report, Note: G.kicker.replace(' · ', '') + ' starts ' + startTxt + ' at the 9:45 AM check'})),
-      benchmark: null, positions: [], race: [], trades: [], picks: [], radar: {}, round: {Number: 1, Start: G.start, End: '2026-12-24'}};
+      benchmark: null, positions: [], race: [], trades: [], picks: [], radar: {}, round: {Number: G.round || 1, Start: G.start, End: G.end || '2026-12-24'}};
     // Each game has its own trash talk and lessons (data/leveraged/game.json "quotes" and "lessons").
     D.quotes = Array.isArray(D.quotes) ? D.quotes : []; D.lessons = Array.isArray(D.lessons) ? D.lessons : [];
     D.votes = null;
@@ -85,7 +90,7 @@
   const AVATARS = { gemini: 'avatar-gemini.jpg', jerry: 'avatar-jerry.jpg', claude: 'avatar-claude.jpg', grok: 'avatar-grok.jpg' };
   const avatarFor = (name) => { const k = String(name || '').split(' ')[0].toLowerCase(); if (!AVATARS[k]) return null; const i = el('img', 'tg-avatar'); i.src = AVATARS[k]; i.alt = name + ' picture'; i.style.borderColor = color(name); return i; };
   const dotFor = (name, kind) => { const d = el('span', 'tg-dot'); d.style.background = color(name, kind); return d; };
-  const days = ['2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18', '2026-12-21', '2026-12-22', '2026-12-23', '2026-12-24'];
+  const days = (G && G.days) || ['2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18', '2026-12-21', '2026-12-22', '2026-12-23', '2026-12-24'];
 
   // Poster toggle
   document.querySelectorAll('.tg-banner').forEach((btn) => btn.addEventListener('click', () => {
@@ -146,12 +151,13 @@
   const rEnd = (D.round && D.round.End) || days[days.length - 1];
   const rDays = days.filter((d) => d >= rStart && d <= rEnd);
   // The race starts from the close of the trading day before the game's first day.
-  const startDate = LEV ? (days[days.indexOf(rStart) - 1] || '2026-12-14') : '2026-12-10';
+  const startDate = LEV ? (G.base || days[days.indexOf(rStart) - 1] || '2026-12-14') : '2026-12-10';
   const n = rDays.filter((d) => d <= t).length;
   $('tg-day').textContent = n === 0 ? 'Starts ' + when(rDays[0], true) : t > rDays[rDays.length - 1] ? 'Round finished' : rDays.includes(t) ? 'Trading day ' + n + ' of ' + rDays.length : 'After day ' + n + ' of ' + rDays.length;
   if (LEV) {
     $('tg-kicker-game').textContent = G.kicker;
-    $('tg-sub-game').textContent = G.sub + ' · $10,000 of pretend money each';
+    $('tg-sub-game').textContent = G.sub + ' · ' + (G.money || '$10,000') + ' of pretend money each';
+    if (G.bench) { const tl = $('tg-tsxline'); if (tl && tl.firstChild && tl.firstChild.nodeType === 3) tl.firstChild.nodeValue = ' The ' + BM + ' is '; }
     $('tg-since').textContent = 'the ' + when(startDate, true) + ' close';
     const pk = $('picks'); if (pk) pk.hidden = true;
   }
@@ -173,7 +179,7 @@
   }
   if (b) { $('tg-tsx').textContent = pct(b.Return); $('tg-tsx').className = tone(b.Return); }
   if (b && LEV && D.benchmark2 && num(D.benchmark2.Return)) $('tg-tsxline').append(document.createTextNode(' Just holding ' + (D.benchmark2.Ticker || 'CNDU') + ' is '), el('b', tone(D.benchmark2.Return), pct(D.benchmark2.Return)), document.createTextNode('.'));
-  else if (LEV && !b) $('tg-tsxline').textContent = ' The TSX benchmark counts from the ' + when(startDate, true) + ' close.';
+  else if (LEV && !b) $('tg-tsxline').textContent = ' The ' + BM + ' benchmark counts from the ' + when(startDate, true) + ' close.';
 
   // Latest trash-talk line per player (Quotes tab)
   const quotes = D.quotes || [];
@@ -206,7 +212,7 @@
     if (gain != null) bigRow.append(el('div', 'tg-gain tg-serif ' + tone(gain), (gain > 0 ? '+' : '') + money(gain)));
     c.append(bigRow);
     { const tl = todayLine(r); if (tl) c.append(tl); }
-    const r1 = el('div', 'tg-row'); const vs = el('span'); vs.append(el('b', tone(r['Vs TSX']), pts(r['Vs TSX'])), document.createTextNode(' vs TSX'));
+    const r1 = el('div', 'tg-row'); const vs = el('span'); vs.append(el('b', tone(r['Vs TSX']), pts(r['Vs TSX'])), document.createTextNode(' vs ' + BM));
     r1.append(el('b', tone(r.Return), pct(r.Return)), vs);
     if (num(r['Vs hold'])) { const vh = el('span'); vh.append(el('b', tone(r['Vs hold']), pts(r['Vs hold'])), document.createTextNode(' vs hold')); r1.append(vh); }
     c.append(r1);
@@ -225,7 +231,7 @@
   });
   if (b) {
     const c = el('article', 'tg-player is-bench');
-    const nm = el('div', 'tg-name'); nm.append(dotFor('TSX', 'Benchmark'), el('span', null, 'TSX index (benchmark)')); c.append(nm);
+    const nm = el('div', 'tg-name'); nm.append(dotFor('TSX', 'Benchmark'), el('span', null, BM + ' index (benchmark)')); c.append(nm);
     c.append(el('div', 'tg-big tg-serif', level(b.Latest)));
     const r1 = el('div', 'tg-row'); r1.append(el('b', tone(b.Return), pct(b.Return)), el('span', null, 'from ' + level(b.Start))); c.append(r1);
     const r2 = el('div', 'tg-row'); r2.style.marginTop = '6px'; r2.append(document.createTextNode('As of ' + when(b['As of (ET)']) + ' ET')); c.append(r2);
@@ -244,7 +250,7 @@
     cards.append(c);
   }
   const isBench = (k) => k === 'Benchmark' || k === 'Benchmark2';
-  const benchLabel = (s) => s.kind === 'Benchmark' ? 'TSX' : 'Hold ' + ((b2 && b2.Ticker) || 'CNDU');
+  const benchLabel = (s) => s.kind === 'Benchmark' ? BM : 'Hold ' + ((b2 && b2.Ticker) || 'CNDU');
 
   // Legend + chart
   const race = D.race || [];
@@ -274,7 +280,7 @@
     const raw = (hi - lo) / 5, mag = Math.pow(10, Math.floor(Math.log10(raw))), step = [1, 2, 2.5, 5, 10].map((k) => k * mag).find((k) => k >= raw);
     lo = Math.floor(lo / step) * step; hi = Math.ceil(hi / step) * step;
     const y = (v) => m.t + (hi - v) / (hi - lo) * (H - m.t - m.b);
-    const svg = sv('svg', {viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: 'img', 'aria-label': "Line chart of each player's return since " + when(startDate, true) + ", compared with the TSX"});
+    const svg = sv('svg', {viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: 'img', 'aria-label': "Line chart of each player's return since " + when(startDate, true) + ", compared with the " + BM});
     for (let v = lo; v <= hi + step / 2; v += step) {
       const vv = Math.abs(v) < step / 1000 ? 0 : v;
       sv('line', {x1: m.l, x2: W - m.r, y1: y(vv), y2: y(vv), stroke: vv === 0 ? '#8A6F33' : '#2B3D5E', 'stroke-width': vv === 0 ? 1.5 : 1}, svg);
@@ -595,7 +601,7 @@
     ser.forEach((x) => { const c = color(x.n, x.kind);
       sv('path', {d: x.p.map((d, i) => (i ? 'L' : 'M') + xx(d.Date) + ',' + yy(d.Return)).join(''), fill: 'none', stroke: c, 'stroke-width': isBench(x.kind) ? 2 : 3, 'stroke-dasharray': x.kind === 'Benchmark' ? '5 4' : x.kind === 'Benchmark2' ? '2 4' : 'none', 'stroke-linecap': 'round'}, svg);
       x.p.forEach((d, i) => sv('circle', {cx: xx(d.Date), cy: yy(d.Return), r: i === x.p.length - 1 ? 4.5 : 2.5, fill: i === x.p.length - 1 && d.Point === 'Latest' ? '#07101F' : c, stroke: c, 'stroke-width': 2}, svg)); });
-    const lg = el('div', 'tg-legend'); ser.forEach((x) => { const sp = el('span'); const sw = el('i', 'tg-swatch' + (isBench(x.kind) ? ' is-dash' : '')); sw.style.borderTopColor = color(x.n, x.kind); sp.append(sw, el('span', null, x.n === 'TSX' ? 'TSX' : x.n === 'HOLD' ? benchLabel({kind: 'Benchmark2'}) : x.n.split(' ')[0])); lg.append(sp); });
+    const lg = el('div', 'tg-legend'); ser.forEach((x) => { const sp = el('span'); const sw = el('i', 'tg-swatch' + (isBench(x.kind) ? ' is-dash' : '')); sw.style.borderTopColor = color(x.n, x.kind); sp.append(sw, el('span', null, x.n === 'TSX' ? BM : x.n === 'HOLD' ? benchLabel({kind: 'Benchmark2'}) : x.n.split(' ')[0])); lg.append(sp); });
     box.append(lg, svg); return box;
   };
   const statRow = (label, value, cls) => { const r = el('div', 'tg-stat'); r.append(el('span', null, label), el('b', cls || null, value)); return r; };
@@ -615,7 +621,7 @@
     if (gain != null) big.append(el('div', 'tg-gain tg-serif ' + tone(gain), (gain > 0 ? '+' : '') + money(gain)));
     head.append(big);
     { const tl = todayLine(p); if (tl) head.append(tl); }
-    const r1 = el('div', 'tg-row'); const vs = el('span'); vs.append(el('b', tone(p['Vs TSX']), pts(p['Vs TSX'])), document.createTextNode(' vs TSX'));
+    const r1 = el('div', 'tg-row'); const vs = el('span'); vs.append(el('b', tone(p['Vs TSX']), pts(p['Vs TSX'])), document.createTextNode(' vs ' + BM));
     r1.append(el('b', tone(p.Return), pct(p.Return)), vs);
     if (num(p['Vs hold'])) { const vh = el('span'); vh.append(el('b', tone(p['Vs hold']), pts(p['Vs hold'])), document.createTextNode(' vs hold')); r1.append(vh); }
     r1.append(el('span', null, 'Rank ' + p.Rank + ' of ' + rows.length)); head.append(r1);
@@ -638,7 +644,7 @@
       bt.addEventListener('click', () => { playerTab = id; renderPlayer(); }); chips.append(bt); });
     const tail = el('div');
     box.append(chips, body, tail);
-    const vc = el('div', 'tg-card'); vc.append(el('h3', 'tg-radar-h tg-serif', 'The race: ' + p.Player.split(' ')[0] + ' vs the TSX'), miniChart(b2 ? [p.Player, 'TSX', 'HOLD'] : [p.Player, 'TSX']));
+    const vc = el('div', 'tg-card'); vc.append(el('h3', 'tg-radar-h tg-serif', 'The race: ' + p.Player.split(' ')[0] + ' vs the ' + BM), miniChart(b2 ? [p.Player, 'TSX', 'HOLD'] : [p.Player, 'TSX']));
     const cmpBtn = el('button', 'tg-pick-btn tg-cmp-btn', showCompare ? 'Hide head-to-head' : 'Compare head-to-head ›'); cmpBtn.type = 'button';
     cmpBtn.addEventListener('click', () => { showCompare = !showCompare; renderPlayer(); if (showCompare) requestAnimationFrame(() => { const h = document.getElementById('tg-h2h'); if (h) h.scrollIntoView({block: 'start', behavior: 'smooth'}); }); });
     vc.append(cmpBtn); tail.append(vc);
@@ -680,7 +686,7 @@
       const cmpN = (u, v) => (num(u) && num(v) && +u !== +v ? (+u > +v ? 1 : 2) : 0);
       line('Value', money(p['Total value']), money(q['Total value']), null, null, cmpN(p['Total value'], q['Total value']));
       line('Return', pct(p.Return), pct(q.Return), tone(p.Return), tone(q.Return), cmpN(p.Return, q.Return));
-      line('vs TSX', pts(p['Vs TSX']), pts(q['Vs TSX']), tone(p['Vs TSX']), tone(q['Vs TSX']), cmpN(p['Vs TSX'], q['Vs TSX']));
+      line('vs ' + BM, pts(p['Vs TSX']), pts(q['Vs TSX']), tone(p['Vs TSX']), tone(q['Vs TSX']), cmpN(p['Vs TSX'], q['Vs TSX']));
       if (num(p['Vs hold']) && num(q['Vs hold'])) line('vs hold', pts(p['Vs hold']), pts(q['Vs hold']), tone(p['Vs hold']), tone(q['Vs hold']), cmpN(p['Vs hold'], q['Vs hold']));
       line('Rank', '#' + p.Rank, '#' + q.Rank, null, null, cmpN(-p.Rank, -q.Rank));
       line('Trades', String(a.trades), String(c.trades));
