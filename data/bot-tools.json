@@ -1,5 +1,5 @@
 {
- "Updated (ET)": "2026-12-18T10:16:57",
+ "Updated (ET)": "2026-12-18T10:17:28",
  "Sectors": [
   {
    "Sector": "Tech",
@@ -22,20 +22,11 @@
   {
    "Sector": "Real estate",
    "ETF": "XRE",
-   "Today %": 0.31,
-   "Week %": 1.32,
-   "Month %": 2.94,
-   "Vs TSX (week)": 1.38,
-   "Quote (ET)": "2026-12-18 10:16"
-  },
-  {
-   "Sector": "Financials",
-   "ETF": "XFN",
-   "Today %": 0.74,
-   "Week %": 0.01,
-   "Month %": -0.43,
-   "Vs TSX (week)": 0.07,
-   "Quote (ET)": "2026-12-18 10:09"
+   "Today %": 0.34,
+   "Week %": 1.35,
+   "Month %": 2.98,
+   "Vs TSX (week)": 1.41,
+   "Quote (ET)": "2026-12-18 10:17"
   },
   {
    "Sector": "Utilities",
@@ -47,13 +38,22 @@
    "Quote (ET)": "2026-12-18 10:01"
   },
   {
+   "Sector": "Financials",
+   "ETF": "XFN",
+   "Today %": 0.63,
+   "Week %": -0.1,
+   "Month %": -0.54,
+   "Vs TSX (week)": -0.04,
+   "Quote (ET)": "2026-12-18 10:17"
+  },
+  {
    "Sector": "Banks",
    "ETF": "ZEB",
-   "Today %": 0.47,
-   "Week %": -0.8,
-   "Month %": -2.31,
-   "Vs TSX (week)": -0.74,
-   "Quote (ET)": "2026-12-18 10:16"
+   "Today %": 0.49,
+   "Week %": -0.79,
+   "Month %": -2.29,
+   "Vs TSX (week)": -0.73,
+   "Quote (ET)": "2026-12-18 10:17"
   },
   {
    "Sector": "Health care",
@@ -103,55 +103,55 @@
   {
    "Sector": "TSX index",
    "ETF": "^GSPTSE",
-   "Today %": 0.46,
+   "Today %": 0.47,
    "Week %": -0.06,
-   "Month %": 4.52,
+   "Month %": 4.53,
    "Vs TSX (week)": 0.0,
-   "Quote (ET)": "2026-12-18 10:16"
+   "Quote (ET)": "2026-12-18 10:17"
   }
  ],
  "Live cues": [
   {
    "Cue": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7270.75,
-   "Day %": 0.14,
-   "Time (ET)": "2026-12-18 10:06"
+   "Price": 7276.25,
+   "Day %": 0.21,
+   "Time (ET)": "2026-12-18 10:07"
   },
   {
    "Cue": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27582.75,
-   "Day %": -0.31,
-   "Time (ET)": "2026-12-18 10:06"
+   "Price": 27604.0,
+   "Day %": -0.23,
+   "Time (ET)": "2026-12-18 10:07"
   },
   {
    "Cue": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49603.0,
-   "Day %": 0.48,
-   "Time (ET)": "2026-12-18 10:06"
+   "Price": 49629.0,
+   "Day %": 0.53,
+   "Time (ET)": "2026-12-18 10:07"
   },
   {
    "Cue": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 19.56,
-   "Day %": -4.02,
-   "Time (ET)": "2026-12-18 10:01"
+   "Price": 19.52,
+   "Day %": -4.22,
+   "Time (ET)": "2026-12-18 10:02"
   },
   {
    "Cue": "TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34689.66,
-   "Day %": 0.46,
-   "Time (ET)": "2026-12-18 10:16"
+   "Price": 34692.39,
+   "Day %": 0.47,
+   "Time (ET)": "2026-12-18 10:17"
   },
   {
    "Cue": "WTI oil",
    "Symbol": "CL=F",
-   "Price": 81.11,
-   "Day %": 0.25,
-   "Time (ET)": "2026-12-18 10:06"
+   "Price": 81.13,
+   "Day %": 0.27,
+   "Time (ET)": "2026-12-18 10:07"
   }
  ],
  "Scorecards": {
@@ -177,12 +177,12 @@
     {
      "Ticker": "RY",
      "Kind": "Other",
-     "Gain %": -1.3
+     "Gain %": -1.22
     },
     {
      "Ticker": "SHOP",
      "Kind": "Momentum",
-     "Gain %": 9.74
+     "Gain %": 9.94
     }
    ],
    "Last closed": [
@@ -243,7 +243,7 @@
     {
      "Ticker": "SHOP",
      "Kind": "Dip/turnaround",
-     "Gain %": 1.01
+     "Gain %": 1.19
     },
     {
      "Ticker": "CLS",
@@ -337,7 +337,7 @@
     {
      "Ticker": "SHOP",
      "Kind": "Other",
-     "Gain %": 1.0
+     "Gain %": 1.19
     },
     {
      "Ticker": "CLS",
@@ -400,12 +400,12 @@
     {
      "Ticker": "SHOP",
      "Kind": "Momentum",
-     "Gain %": 8.99
+     "Gain %": 9.19
     },
     {
      "Ticker": "AC",
      "Kind": "Dip/turnaround",
-     "Gain %": -8.78
+     "Gain %": -8.86
     },
     {
      "Ticker": "CLS",
@@ -425,7 +425,7 @@
     {
      "Ticker": "POW",
      "Kind": "Dip/turnaround",
-     "Gain %": -0.35
+     "Gain %": -0.31
     }
    ],
    "Last closed": [
@@ -504,7 +504,7 @@
     {
      "Ticker": "RY",
      "Kind": "Other",
-     "Gain %": 0.63
+     "Gain %": 0.71
     },
     {
      "Ticker": "SPXU",
