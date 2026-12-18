@@ -1,10 +1,17 @@
-# Jerry morning brief, 2026-12-16
+# Jerry morning brief, 2026-12-18
 
-- **Economy:** November U.S. retail sales were flat at the 8:30 ET release; October was revised to +0.3%. [Reuters](https://www.reuters.com/business/us-retail-sales-unchanged-november-expected-2026-12-16/). U.S. industrial production is scheduled for 9:15 and EIA oil inventories for 10:30 ET; these are not yet results. [Calendar](https://macrobullseye.com/calendar/2026/12/16/). Canadian 8:30 releases and any relevant Fed/BoC event could not be independently confirmed.
-- **Earnings/dividends:** No this-week event for RY, SHOP, CLS or SU verified in this check. Suncor's last ex-dividend date was Dec. 3; payment Dec. 24. [Suncor](https://www.suncor.com/en-ca/investors/dividends).
-- **Company catalysts:** No fresh, material analyst change, takeover, contract or guidance item for these four was independently verified.
-- **Insiders:** SEDI cluster data unavailable; do not treat this as evidence of no buying.
-- **Markets:** At 6:45 ET TSX futures were -0.2%; spot gold was -1.2% and Brent +1.3%. [Reuters](https://www.kitco.com/news/off-the-wire/2026-12-16/tsx-futures-slip-losses-precious-metals-outweigh-copper-oil-gains). At 7:30 London time, S&P futures +0.6%, Nasdaq +1.0%; Taiwan and Korea rose, Japan fell, and European futures were lower. [Libella](https://www.libella-group.com/morning/2026-12-16/). Current CAD quote unavailable.
-- **Jerry:** Regular account held 10 RY and 10 SHOP; watch CLS and SU. Leveraged account held cash, no ETF positions, at the Dec. 15 referee snapshot. Oil rebound matters for HOU/HOD; equity futures and TSX direction matter for SPXU/SPXD and CNDU/CNDD.
+**As of 8:56 a.m. ET.** Canada October retail trade and U.S. Q3 current account were scheduled for 8:30; actual results were not independently verified. Fed Vice Chair Bowman is scheduled to speak at 11:00. [StatCan](https://www150.statcan.gc.ca/n1/dai-quo/cal2-eng.htm) · [BEA](https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-2nd-quarter-2026) · [Fed calendar](https://macrobullseye.com/calendar/2026/12/18/).
 
-**9:45 checks:** Refresh both ledgers and fills; verify RY/SHOP exit levels; check CLS recovery and SU versus oil; reassess all three leveraged pairs using fresh cues; prepare for the 10:30 inventory release.
+**Earnings/dividends:** No this-week event for RY, SHOP, CLS or SU independently verified. SU's last ex-dividend date was December 3; payment December 24. [Suncor](https://www.suncor.com/en-ca/investors/dividends).
+
+**Catalysts:** On December 17, National Bank maintained SU Outperform but cut its target to C$133 from C$151, according to [Stock Target Advisor](https://www.stocktargetadvisor.com/blog/canadian-analyst-updates-december-17th-2026/). Jabil's raised outlook helped propel watchlist CLS on December 16; this is a peer catalyst, not CLS guidance. [Report](https://bestcanadianstocks.ca/news/celestica-stock-jabil-raised-outlook/).
+
+**Insiders:** SEDI cluster data unavailable; absence of evidence is not evidence of no buying.
+
+**Markets:** At 2:30 a.m. ET, S&P futures were −0.5%, Nasdaq futures −1.0%; Asia mixed, European futures lower. [Libella](https://www.libella-group.com/morning/2026-12-18/). USD/CAD 1.4438 at 2:45 a.m. [MTFX](https://www.mtfxgroup.com/fx-daily/). Gold and oil were lower later in the morning. [Reuters](https://ca.marketscreener.com/news/tsx-futures-dragged-down-by-weakness-in-commodities-ce7850ddd08df022).
+
+**Oil:** [Feed](https://github.com/richardjallinson/The-Trading-Game/blob/main/data/oil-news.json) is stale: December 17, 9:04 p.m. WTI $80.77 (−0.17%); Brent $87.52 (−0.22%). EIA December 16: 2.1 million barrel draw; expected and API actual unavailable. Next API December 22, EIA December 23. Headlines cite tanker attacks; independently reassess supply risk.
+
+**Jerry:** Latest referee and ledgers: 10 RY, 10 SHOP; watch CLS and SU. Leveraged: 80 SPXU. [Quotes](https://github.com/richardjallinson/The-Trading-Game/blob/main/data/quotes.json) are dated December 17 and stale.
+
+**9:45 checks:** Verify released data; refresh fills and prices; check SHOP/RY and CLS; compare SU with oil; reassess SPXU, TSX 60 and oil direction.
