@@ -1,12 +1,11 @@
 import SwiftUI
-import AuthenticationServices
 import CloudKit
+import CryptoKit
 
 /// The contest rules, the players, and where the numbers come from.
 struct RulesTab: View {
     @EnvironmentObject var store: DataStore
-    @AppStorage(PlayersBeta.unlockedKey) private var betaUnlocked = false
-    @State private var versionTaps = 0
+    @AppStorage(PlayersBeta.nameKey) private var myName = ""
 
     private var round: RoundInfo { store.game.round }
 
@@ -55,13 +54,7 @@ struct RulesTab: View {
             Text("Version \(appVersion) · \(Site.buildName)")
                 .font(Theme.book(.footnote, .semibold))
                 .foregroundColor(Theme.goldTrim)
-                // Seven taps reveal the hidden "Players beta" switch (owner testing only).
-                .contentShape(Rectangle())
-                .onTapGesture {
-                    versionTaps += 1
-                    if versionTaps >= 7 { betaUnlocked.toggle(); versionTaps = 0 }
-                }
-            if betaUnlocked { PlayersBetaCard() }
+            if !myName.isEmpty { MyPlayerCard() }
             AppearanceCard()
             TextSizeCard()
             AlertsCard()
@@ -123,7 +116,7 @@ struct RulesTab: View {
                     .font(Theme.book(.subheadline))
                     .foregroundColor(Theme.text)
                     .fixedSize(horizontal: false, vertical: true)
-                Text(Trust.line + " No real money is traded. The app has no accounts, collects no personal data and has no ads.")
+                Text(Trust.line + " No real money is traded. You can follow the game without an account. If you join as a player, the app keeps your player name, your play-money orders and your trades in the app's iCloud database, tied to an anonymous iCloud ID (no email, no Apple ID). Player names and scores are public on the leaderboard. You can delete your player at any time in Settings. No ads, no tracking.")
                     .font(Theme.book(.subheadline))
                     .foregroundColor(Theme.text)
                     .fixedSize(horizontal: false, vertical: true)
@@ -138,17 +131,6 @@ struct RulesTab: View {
                 Text("Version \(appVersion) · \(Site.buildName)")
                     .font(Theme.book(.caption))
                     .foregroundColor(Theme.muted)
-                    // Seven taps here work too (same as the gold line at the top).
-                    .contentShape(Rectangle())
-                    .onTapGesture {
-                        versionTaps += 1
-                        if versionTaps >= 7 { betaUnlocked.toggle(); versionTaps = 0 }
-                    }
-                if betaUnlocked {
-                    Text("Players beta is unlocked: its switch is at the top of Settings.")
-                        .font(Theme.book(.caption))
-                        .foregroundColor(Theme.gold)
-                }
             }
             .card()
         }
@@ -439,28 +421,33 @@ struct AppearancePreview: View {
 }
 
 
-// MARK: - Players beta (hidden; owner testing only)
+// MARK: - Players: anyone can join (stage 1 + going public in v3U)
 
-/// Stage 1 of "anyone can play": Sign in with Apple, pick a player name, get C$10,000 play money.
-/// Hidden until the version line in Settings is tapped seven times, and off by default.
-/// With the switch off, nothing in the app changes. Test players are CloudKit "Player" records
-/// with env "test", kept apart from the Regular and Leveraged games (Alert and Vote are never touched).
+/// "Anyone can play": pick a player name, get C$10,000 (Bay Street) and US$10,000 (Wall Street, from Dec 29)
+/// in play money. The player is a CloudKit "Player" record named after the app's anonymous iCloud ID
+/// (no Sign in with Apple, no email). Kept apart from the bots' games: results come from data/open/.
 enum PlayersBeta {
-    static let unlockedKey = "playersBetaUnlocked"
-    static let onKey = "playersBeta"
-    static let appleUserKey = "playersBetaAppleUser"
     static let nameKey = "playersBetaName"
     static let joinedKey = "playersBetaJoined"
     static let playerIDKey = "playersBetaPlayerID"
-    static let env = "test"
+    static let friendsKey = "playersFriends"
+    static let blockedKey = "playersBlocked"
+    static let env = "live"
     static let startingCash = 10_000.0
     static var database: CKDatabase { CKContainer(identifier: InstantAlerts.containerID).publicCloudDatabase }
 
-    static var isOn: Bool { UserDefaults.standard.bool(forKey: onKey) }
+    // MARK: Names
 
-    /// Names players can't take: the bots and the original human player.
-    static let reserved = ["claude", "claude (ai)", "jerry", "jerry (chatgpt)", "chatgpt", "gemini", "grok",
-                           "richard", "human", "referee", "admin", "tsx", "s&p/tsx composite"]
+    /// Words players can't use: the bots, the original human player, and game words.
+    static let reserved: Set<String> = ["claude", "jerry", "chatgpt", "openai", "gemini", "google", "grok", "xai",
+                                        "anthropic", "richard", "human", "referee", "admin", "moderator", "official",
+                                        "apple", "tsx", "bot"]
+
+    /// A short list of slurs and obscenities (checked inside words, ignoring spaces and look-alike digits).
+    private static let blocked = ["fuck", "shit", "cunt", "bitch", "nigg", "fag", "retard", "whore", "slut",
+                                  "rape", "nazi", "hitler", "kike", "spic", "chink", "dick", "cock", "pussy",
+                                  "penis", "vagina", "porn", "sex", "asshole", "bastard", "twat", "wank", "jizz",
+                                  "dildo", "kkk", "isis", "pedo"]
 
     /// nil when the name is fine, otherwise what's wrong with it.
     static func problem(with raw: String) -> String? {
@@ -468,16 +455,40 @@ enum PlayersBeta {
         if name.count < 2 || name.count > 20 { return "Use 2 to 20 characters." }
         let allowed = CharacterSet.alphanumerics.union(CharacterSet(charactersIn: " .-_'"))
         if name.unicodeScalars.contains(where: { !allowed.contains($0) }) { return "Use letters, numbers, spaces, dots, dashes or apostrophes." }
-        if reserved.contains(name.lowercased()) { return "That name belongs to a player already in the game." }
+        if name.rangeOfCharacter(from: .letters) == nil { return "Use at least one letter." }
+        let lower = name.lowercased()
+        if lower.contains("http") || lower.contains("www") || lower.contains(".com") || lower.contains(".ca") {
+            return "Links aren't allowed in names."
+        }
+        let words = lower.split(whereSeparator: { " .-_'".contains($0) }).map(String.init)
+        if words.contains(where: { reserved.contains($0) }) { return "That name belongs to the game or one of its players. Pick another." }
+        let squeezed = String(lower.filter { $0.isLetter || $0.isNumber })
+            .replacingOccurrences(of: "0", with: "o").replacingOccurrences(of: "1", with: "i")
+            .replacingOccurrences(of: "3", with: "e").replacingOccurrences(of: "4", with: "a")
+            .replacingOccurrences(of: "5", with: "s").replacingOccurrences(of: "7", with: "t")
+        if blocked.contains(where: { squeezed.contains($0) }) { return "Please pick a different name." }
         return nil
     }
+
+    // MARK: iCloud
+
+    /// The id the referee publishes for a player: "p-" + the first 12 hex characters of SHA-256 of
+    /// the Player recordName, so iCloud ids never appear in the public files.
+    static func publicID(_ recordName: String) -> String {
+        guard !recordName.isEmpty else { return "" }
+        let digest = SHA256.hash(data: Data(recordName.utf8))
+        return "p-" + String(digest.map { String(format: "%02x", $0) }.joined().prefix(12))
+    }
+
+    /// This phone's player, as it appears in the public files.
+    static var myPublicID: String { publicID(UserDefaults.standard.string(forKey: playerIDKey) ?? "") }
 
     static func recordID() async throws -> CKRecord.ID {
         let me = try await CKContainer(identifier: InstantAlerts.containerID).userRecordID()
         return CKRecord.ID(recordName: "player-" + me.recordName)
     }
 
-    /// True when another test player already has this name (case-insensitive).
+    /// True when another player already has this name (case-insensitive).
     static func nameTaken(_ name: String, except mine: CKRecord.ID) async throws -> Bool {
         let query = CKQuery(recordType: "Player", predicate: NSPredicate(format: "nameKey == %@", name.lowercased()))
         let page = try await database.records(matching: query, resultsLimit: 5)
@@ -485,108 +496,186 @@ enum PlayersBeta {
     }
 
     /// Creates or updates this person's Player record.
-    static func join(name: String, appleUser: String) async throws {
+    static func join(name: String) async throws {
         let id = try await recordID()
         if try await nameTaken(name, except: id) { throw JoinError.nameTaken }
         let record = (try? await database.record(for: id)) ?? CKRecord(recordType: "Player", recordID: id)
+        if (record["status"] as? String) == "banned" { throw JoinError.banned }
         record["name"] = name as CKRecordValue
         record["nameKey"] = name.lowercased() as CKRecordValue
         if record["joined"] == nil { record["joined"] = Date() as CKRecordValue }
-        record["env"] = env as CKRecordValue
+        if record["env"] == nil { record["env"] = env as CKRecordValue }
         if record["status"] == nil { record["status"] = "active" as CKRecordValue }
-        record["appleUser"] = appleUser as CKRecordValue
         let result = try await database.modifyRecords(saving: [record], deleting: [], savePolicy: .allKeys)
         if let r = result.saveResults[id], case .failure(let e) = r { throw e }
         let d = UserDefaults.standard
         d.set(name, forKey: nameKey)
-        d.set(appleUser, forKey: appleUserKey)
         d.set((record["joined"] as? Date) ?? Date(), forKey: joinedKey)
         d.set(id.recordName, forKey: playerIDKey)
     }
 
-    enum JoinError: Error { case nameTaken }
+    enum JoinError: Error { case nameTaken, banned }
+
+    /// Deletes this person's player: every Order they placed and their Player record, then forgets them here.
+    /// Their trades leave the leaderboard at the referee's next run.
+    static func deleteAccount() async throws {
+        let id = try await recordID()
+        var doomed: [CKRecord.ID] = []
+        let q = CKQuery(recordType: "Order", predicate: NSPredicate(format: "player == %@", id.recordName))
+        var page = try await database.records(matching: q, resultsLimit: 200)
+        doomed += page.matchResults.map(\.0)
+        while let cursor = page.queryCursor {
+            page = try await database.records(continuingMatchFrom: cursor, resultsLimit: 200)
+            doomed += page.matchResults.map(\.0)
+        }
+        doomed.append(id)
+        var i = 0
+        while i < doomed.count {
+            let chunk = Array(doomed[i..<min(i + 300, doomed.count)])
+            let result = try await database.modifyRecords(saving: [], deleting: chunk)
+            for (rid, r) in result.deleteResults {
+                if case .failure(let e) = r, (e as? CKError)?.code != .unknownItem, rid == id { throw e }
+            }
+            i += 300
+        }
+        signOut()
+        let d = UserDefaults.standard
+        d.removeObject(forKey: friendsKey)
+        d.removeObject(forKey: blockedKey)
+    }
+
+    /// Sends a report about a player's name to the game's moderator (a CloudKit "Report" record).
+    static func report(playerID: String, name: String, reason: String) async throws {
+        let rec = CKRecord(recordType: "Report", recordID: CKRecord.ID(recordName: "report-" + UUID().uuidString))
+        rec["player"] = playerID as CKRecordValue
+        rec["name"] = name as CKRecordValue
+        rec["reason"] = reason as CKRecordValue
+        rec["reporter"] = myPublicID as CKRecordValue
+        rec["at"] = Date() as CKRecordValue
+        _ = try await database.modifyRecords(saving: [rec], deleting: [])
+    }
 
     static func signOut() {
         let d = UserDefaults.standard
         d.removeObject(forKey: nameKey)
-        d.removeObject(forKey: appleUserKey)
         d.removeObject(forKey: joinedKey)
         d.removeObject(forKey: playerIDKey)
+        d.removeObject(forKey: "playersBetaAppleUser")
+    }
+
+    // MARK: Friends and hidden players (kept on this phone)
+
+    static func ids(_ raw: String) -> Set<String> { Set(raw.split(separator: ",").map(String.init)) }
+    static func toggled(_ raw: String, _ id: String) -> String {
+        var set = ids(raw)
+        if set.contains(id) { set.remove(id) } else { set.insert(id) }
+        return set.sorted().joined(separator: ",")
     }
 }
 
-/// Settings card (only after seven taps on the version): the Players beta switch.
-struct PlayersBetaCard: View {
-    @AppStorage(PlayersBeta.onKey) private var on = false
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: 8) {
-            HStack {
-                Image(systemName: "person.3.fill").foregroundColor(Theme.gold)
-                Text("Players beta").font(Theme.serif(18)).foregroundColor(Theme.gold)
-            }
-            Toggle(isOn: $on) {
-                Text("Let people join the game (testing)")
-                    .font(Theme.book(.subheadline, .semibold))
-                    .foregroundColor(Theme.cream)
-            }
-            .tint(Theme.gold)
-            Text("Only for testing. When it's on, a \u{201C}Join the game\u{201D} card appears on the Scoreboard. Turn it off and the app is exactly as before. Tap the version seven times to hide this card again.")
-                .font(Theme.book(.footnote))
-                .foregroundColor(Theme.muted)
-                .fixedSize(horizontal: false, vertical: true)
-        }
-        .card()
-    }
-}
-
-/// Scoreboard card, shown only while the Players beta switch is on.
-struct JoinGameLink: View {
-    @AppStorage(PlayersBeta.onKey) private var on = false
+/// Settings card for a player who has joined: their name and Delete my player.
+struct MyPlayerCard: View {
     @AppStorage(PlayersBeta.nameKey) private var name = ""
-    @State private var showJoin = false
-
-    var body: some View {
-        if on {
-            Button { showJoin = true } label: {
-                HStack(spacing: 12) {
-                    Image(systemName: "person.crop.circle.badge.plus")
-                        .font(.title3)
-                        .foregroundColor(Theme.gold)
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text(name.isEmpty ? "Join the game (beta)" : "My game: " + name)
-                            .font(Theme.serif(18))
-                            .foregroundColor(Theme.gold)
-                        Text(name.isEmpty ? "Sign in with Apple, pick a name, get C$10,000 play money." : "Your cash, holdings and orders. Tap to trade.")
-                            .font(Theme.book(.footnote))
-                            .foregroundColor(Theme.muted)
-                            .multilineTextAlignment(.leading)
-                            .fixedSize(horizontal: false, vertical: true)
-                    }
-                    Spacer(minLength: 4)
-                    Image(systemName: "chevron.right").foregroundColor(Theme.gold)
-                }
-                .card()
-            }
-            .buttonStyle(.plain)
-            .sheet(isPresented: $showJoin) { JoinGameSheet() }
-        }
-    }
-}
-
-/// The join screen: Sign in with Apple, then a player name.
-struct JoinGameSheet: View {
-    @Environment(\.dismiss) private var dismiss
-    @AppStorage(PlayersBeta.nameKey) private var savedName = ""
-    @AppStorage(PlayersBeta.appleUserKey) private var appleUser = ""
-    @State private var name = ""
+    @State private var confirm = false
     @State private var working = false
     @State private var problem: String?
 
     var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            HStack {
+                Image(systemName: "person.crop.circle").foregroundColor(Theme.gold)
+                Text("My player").font(Theme.serif(18)).foregroundColor(Theme.gold)
+            }
+            Text("You play as " + name + ".")
+                .font(Theme.book(.subheadline)).foregroundColor(Theme.text)
+            Button(role: .destructive) { confirm = true } label: {
+                Text(working ? "Deleting…" : "Delete my player")
+                    .font(Theme.book(.subheadline, .semibold))
+                    .foregroundColor(Theme.red)
+                    .frame(minHeight: 44)
+            }
+            .disabled(working)
+            if let problem { Text(problem).font(Theme.book(.footnote)).foregroundColor(Theme.amber).fixedSize(horizontal: false, vertical: true) }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .card()
+        .confirmationDialog("Delete your player?", isPresented: $confirm, titleVisibility: .visible) {
+            Button("Delete my player and orders", role: .destructive) { Task { await delete() } }
+            Button("Keep playing", role: .cancel) {}
+        } message: {
+            Text("This removes your player name, your orders and your trades from the game for good. You can join again later with a fresh $10,000.")
+        }
+    }
+
+    private func delete() async {
+        working = true
+        defer { working = false }
+        do { try await PlayersBeta.deleteAccount(); problem = nil }
+        catch { problem = "Couldn't delete just now (\(error.localizedDescription)). Check your connection and iCloud, then try again." }
+    }
+}
+
+/// Scoreboard card on Bay Street and Wall Street: join or open my game, and the players' leaderboard.
+struct JoinGameLink: View {
+    @EnvironmentObject var store: DataStore
+    @AppStorage(PlayersBeta.nameKey) private var name = ""
+    @State private var showJoin = false
+    @State private var showBoard = false
+
+    var body: some View {
+        if store.league != .leveraged {
+            VStack(alignment: .leading, spacing: 0) {
+                Button { showJoin = true } label: {
+                    row(icon: "person.crop.circle.badge.plus",
+                        title: name.isEmpty ? "Play the game" : "My game: " + name,
+                        sub: name.isEmpty ? "Join free: C$10,000 on Bay Street and US$10,000 on Wall Street, in play money, against the bots." : "Your cash, holdings and orders. Tap to trade.")
+                }
+                .buttonStyle(.plain)
+                Rectangle().fill(Theme.line).frame(height: 1).padding(.vertical, 8)
+                Button { showBoard = true } label: {
+                    row(icon: "trophy", title: "Leaderboard", sub: "Players, bots and friends, ranked by return.")
+                }
+                .buttonStyle(.plain)
+            }
+            .card()
+            .sheet(isPresented: $showJoin) { JoinGameSheet() }
+            .sheet(isPresented: $showBoard) { LeaderboardSheet(wall: store.league.isUS) }
+        }
+    }
+
+    private func row(icon: String, title: String, sub: String) -> some View {
+        HStack(spacing: 12) {
+            Image(systemName: icon)
+                .font(.title3)
+                .foregroundColor(Theme.gold)
+                .frame(width: 28)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(title)
+                    .font(Theme.serif(18))
+                    .foregroundColor(Theme.gold)
+                Text(sub)
+                    .font(Theme.book(.footnote))
+                    .foregroundColor(Theme.muted)
+                    .multilineTextAlignment(.leading)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            Spacer(minLength: 4)
+            Image(systemName: "chevron.right").foregroundColor(Theme.gold)
+        }
+        .contentShape(Rectangle())
+    }
+}
+
+/// A sheet with the app's header row (title + close button) over the usual background.
+struct PlayerSheetFrame<Content: View>: View {
+    let title: String
+    @ViewBuilder let content: Content
+    @Environment(\.dismiss) private var dismiss
+
+    var body: some View {
         VStack(spacing: 0) {
             HStack {
-                Text(savedName.isEmpty ? "Join the game" : "My game").font(Theme.serif(22)).foregroundColor(Theme.gold)
+                Text(title).font(Theme.serif(22)).foregroundColor(Theme.gold)
                 Spacer()
                 Button { dismiss() } label: {
                     Image(systemName: "xmark.circle.fill").font(Theme.book(.title)).foregroundColor(Theme.gold)
@@ -602,10 +691,6 @@ struct JoinGameSheet: View {
                 ScrollView {
                     VStack(alignment: .leading, spacing: 14) {
                         content
-                        Text("Play money only. Nothing here is investment advice. Beta: test players may be reset.")
-                            .font(Theme.book(.footnote))
-                            .foregroundColor(Theme.muted)
-                            .fixedSize(horizontal: false, vertical: true)
                     }
                     .padding(.horizontal, 18)
                     .padding(.vertical, 14)
@@ -615,67 +700,75 @@ struct JoinGameSheet: View {
         }
         .modifier(AppTextSize())
         .preferredColorScheme(Theme.colorScheme)
-        .task { await checkAppleID() }
+    }
+}
+
+/// The join screen (a player name and the house rules), then the player's own game.
+struct JoinGameSheet: View {
+    @AppStorage(PlayersBeta.nameKey) private var savedName = ""
+    @State private var name = ""
+    @State private var agreed = false
+    @State private var working = false
+    @State private var problem: String?
+    @State private var wall = League.current.isUS
+
+    var body: some View {
+        PlayerSheetFrame(title: savedName.isEmpty ? "Play the game" : "My game") {
+            content
+            Text("Play money only. Nothing here is investment advice, and no real money is traded.")
+                .font(Theme.book(.footnote))
+                .foregroundColor(Theme.muted)
+                .fixedSize(horizontal: false, vertical: true)
+        }
     }
 
     @ViewBuilder
     private var content: some View {
         if !savedName.isEmpty {
-            BetaTradePage(name: savedName)
-        } else if appleUser.isEmpty {
-            VStack(alignment: .leading, spacing: 10) {
-                Text("Play against the bots").font(Theme.serif(20)).foregroundColor(Theme.cream)
-                Text("Get C$10,000 in play money and trade TSX stocks by the same rules as the bots. Sign in with Apple to keep your account safe.")
-                    .font(Theme.book(.subheadline)).foregroundColor(Theme.text)
-                    .fixedSize(horizontal: false, vertical: true)
-                SignInWithAppleButton(.signIn) { request in
-                    request.requestedScopes = [.fullName]
-                } onCompletion: { result in
-                    switch result {
-                    case .success(let auth):
-                        if let cred = auth.credential as? ASAuthorizationAppleIDCredential {
-                            appleUser = cred.user
-                            if name.isEmpty, let given = cred.fullName?.givenName { name = given }
-                            problem = nil
-                        }
-                    case .failure(let e):
-                        if (e as? ASAuthorizationError)?.code != .canceled {
-                            problem = "Sign in with Apple didn't finish. Try again."
-                        }
-                    }
-                }
-                .signInWithAppleButtonStyle(Theme.colorScheme == .light ? .black : .white)
-                .frame(height: 46)
-                if let problem { Text(problem).font(Theme.book(.footnote)).foregroundColor(Theme.amber) }
+            Picker("Game", selection: $wall) {
+                Text("Bay Street (C$)").tag(false)
+                Text("Wall Street (US$)").tag(true)
             }
-            .card()
+            .pickerStyle(.segmented)
+            BetaTradePage(name: savedName, wall: wall).id(wall)
         } else {
-            VStack(alignment: .leading, spacing: 10) {
-                Text("Pick your player name").font(Theme.serif(20)).foregroundColor(Theme.cream)
-                Text("This is how you'll show on the leaderboard. 2 to 20 characters.")
-                    .font(Theme.book(.footnote)).foregroundColor(Theme.muted)
-                TextField("Player name", text: $name)
-                    .textInputAutocapitalization(.words)
-                    .autocorrectionDisabled()
-                    .font(Theme.book(.body))
-                    .padding(10)
-                    .background(RoundedRectangle(cornerRadius: 10).fill(Theme.inset))
-                    .overlay(RoundedRectangle(cornerRadius: 10).stroke(Theme.goldTrim, lineWidth: 1))
-                Button {
-                    Task { await join() }
-                } label: {
-                    Text(working ? "Joining…" : "Join with C$10,000")
-                        .font(Theme.book(.body, .bold))
-                        .foregroundColor(Theme.ink)
-                        .frame(maxWidth: .infinity, minHeight: 46)
-                        .background(Capsule().fill(Theme.gold))
-                }
-                .buttonStyle(.plain)
-                .disabled(working)
-                if let problem { Text(problem).font(Theme.book(.footnote)).foregroundColor(Theme.amber).fixedSize(horizontal: false, vertical: true) }
-            }
-            .card()
+            joinForm
         }
+    }
+
+    private var joinForm: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Text("Play against the bots").font(Theme.serif(20)).foregroundColor(Theme.cream)
+            Text("Get C$10,000 in play money for Bay Street (TSX stocks, now) and US$10,000 for Wall Street (NYSE and Nasdaq, from Tue Dec 29). Trade by the same rules as the bots and see where you rank. Free, no ads, no email needed: your player is kept in iCloud.")
+                .font(Theme.book(.subheadline)).foregroundColor(Theme.text)
+                .fixedSize(horizontal: false, vertical: true)
+            Text("Pick your player name").font(Theme.serif(18)).foregroundColor(Theme.gold).padding(.top, 4)
+            Text("It shows on the public leaderboard. 2 to 20 characters. Don't use your full name.")
+                .font(Theme.book(.footnote)).foregroundColor(Theme.muted)
+                .fixedSize(horizontal: false, vertical: true)
+            TextField("Player name", text: $name)
+                .textInputAutocapitalization(.words)
+                .autocorrectionDisabled()
+                .modifier(BetaFieldStyle())
+            Toggle(isOn: $agreed) {
+                Text("I'll keep my name clean. Offensive names are removed, and players can report or hide names.")
+                    .font(Theme.book(.footnote))
+                    .foregroundColor(Theme.text)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .tint(Theme.gold)
+            Button { Task { await join() } } label: {
+                Text(working ? "Joining…" : "Join the game")
+                    .font(Theme.book(.body, .bold))
+                    .foregroundColor(Theme.ink)
+                    .frame(maxWidth: .infinity, minHeight: 46)
+                    .background(Capsule().fill(agreed ? Theme.gold : Theme.goldTrim))
+            }
+            .buttonStyle(.plain)
+            .disabled(working || !agreed)
+            if let problem { Text(problem).font(Theme.book(.footnote)).foregroundColor(Theme.amber).fixedSize(horizontal: false, vertical: true) }
+        }
+        .card()
     }
 
     private func join() async {
@@ -684,24 +777,16 @@ struct JoinGameSheet: View {
         working = true
         defer { working = false }
         do {
-            try await PlayersBeta.join(name: clean, appleUser: appleUser)
+            try await PlayersBeta.join(name: clean)
             problem = nil
         } catch PlayersBeta.JoinError.nameTaken {
             problem = "Someone already has that name. Try another."
+        } catch PlayersBeta.JoinError.banned {
+            problem = "This iCloud account can't join the game."
         } catch let e as CKError where e.code == .notAuthenticated {
             problem = "Sign in to iCloud in the iPhone's Settings first. The game keeps your player in iCloud."
         } catch {
             problem = "Couldn't join just now (\(error.localizedDescription)). Check your connection and try again."
-        }
-    }
-
-    /// If the Apple ID sign-in was revoked, start over.
-    private func checkAppleID() async {
-        guard !appleUser.isEmpty else { return }
-        let state = try? await ASAuthorizationAppleIDProvider().credentialState(forUserID: appleUser)
-        if state == .revoked || state == .notFound {
-            PlayersBeta.signOut()
-            appleUser = ""
         }
     }
 }
@@ -718,8 +803,13 @@ struct OpenTestFile {
     var filled: Set<String> = []
     struct Refused: Identifiable { let id: String; let player, action, ticker, reason, at: String; let shares: Double? }
     var rejected: [Refused] = []
+    /// The referee's "leaderboard": players, bots and Richard together, best return first.
+    var leaderboard: [LeaderRow] = []
 
-    static let url = GameFeed.base + "data/open-test/game.json"
+    static let url = GameFeed.base + "data/open/game.json"
+    static let wallURL = GameFeed.base + "data/open/wallstreet/game.json"
+    /// Stage 2 test file, read until data/open/game.json exists.
+    static let testURL = GameFeed.base + "data/open-test/game.json"
 
     init() {}
     init?(data: Data) {
@@ -729,6 +819,19 @@ struct OpenTestFile {
             let id = J.text(s["Player id"]); if !id.isEmpty { idToName[id] = J.text(s["Player"]) }
         }
         filled = Set(J.dicts(root["trades"]).map { J.text($0["Order id"]) }.filter { !$0.isEmpty })
+        leaderboard = J.dicts(root["leaderboard"]).compactMap { d in
+            let name = J.text(d["Name"])
+            guard !name.isEmpty else { return nil }
+            let pid = J.text(d["Player id"])
+            let kind: LeaderRow.Kind
+            switch J.text(d["Kind"]).lowercased() {
+            case "player": kind = .player
+            case "human": kind = .human
+            default: kind = .bot
+            }
+            return LeaderRow(id: pid.isEmpty ? name : pid, name: name, kind: kind, value: J.double(d["Total value"]),
+                             ret: J.double(d["Return"]), today: J.double(d["Today %"]), since: J.text(d["Joined"]))
+        }
         rejected = J.dicts(root["rejected"]).map {
             Refused(id: J.text($0["Order id"]), player: J.text($0["Player"]), action: J.text($0["Action"]),
                     ticker: J.text($0["Ticker"]), reason: J.text($0["Reason"]), at: J.text($0["At (ET)"]),
@@ -736,8 +839,16 @@ struct OpenTestFile {
         }
     }
 
-    static func fetch() async -> OpenTestFile? {
-        var req = URLRequest(url: URL(string: url)!)
+    /// The players' Bay Street file, or their Wall Street file.
+    static func fetch(wall: Bool = false) async -> OpenTestFile? {
+        if wall { return await get(wallURL) }
+        if let f = await get(url) { return f }
+        return await get(testURL)
+    }
+
+    private static func get(_ address: String) async -> OpenTestFile? {
+        guard let u = URL(string: address) else { return nil }
+        var req = URLRequest(url: u)
         req.cachePolicy = .reloadIgnoringLocalCacheData
         guard let (data, resp) = try? await URLSession.shared.data(for: req),
               (resp as? HTTPURLResponse)?.statusCode == 200 else { return nil }
@@ -761,23 +872,26 @@ struct QuoteRow: Identifiable, Hashable {
 }
 
 enum BetaOrders {
-    static func mine(playerID: String) async throws -> [BetaOrder] {
+    static func mine(playerID: String, wall: Bool = false) async throws -> [BetaOrder] {
         let q = CKQuery(recordType: "Order", predicate: NSPredicate(format: "player == %@", playerID))
         q.sortDescriptors = [NSSortDescriptor(key: "placed", ascending: false)]
         let page = try await PlayersBeta.database.records(matching: q, resultsLimit: 100)
         return page.matchResults.compactMap { _, r in
             guard let rec = try? r.get() else { return nil }
+            // Orders without a game are Bay Street ("open").
+            let game = rec["game"] as? String ?? "open"
+            guard (game == "open-wall") == wall else { return nil }
             return BetaOrder(id: rec.recordID.recordName, action: rec["action"] as? String ?? "",
                              ticker: rec["ticker"] as? String ?? "", note: rec["note"] as? String ?? "",
                              shares: Int((rec["shares"] as? Int64) ?? 0), placed: rec["placed"] as? Date ?? Date())
         }
     }
 
-    static func place(playerID: String, action: String, ticker: String, shares: Int, note: String) async throws {
+    static func place(playerID: String, wall: Bool, action: String, ticker: String, shares: Int, note: String) async throws {
         let id = CKRecord.ID(recordName: "order-" + UUID().uuidString)
         let rec = CKRecord(recordType: "Order", recordID: id)
         rec["player"] = playerID as CKRecordValue
-        rec["game"] = "open" as CKRecordValue
+        rec["game"] = (wall ? "open-wall" : "open") as CKRecordValue
         rec["action"] = action as CKRecordValue
         rec["ticker"] = ticker as CKRecordValue
         rec["shares"] = Int64(shares) as CKRecordValue
@@ -791,13 +905,16 @@ enum BetaOrders {
         _ = try await PlayersBeta.database.modifyRecords(saving: [], deleting: [CKRecord.ID(recordName: orderID)])
     }
 
-    static func quotes() async -> [QuoteRow] {
-        guard let url = URL(string: GameFeed.base + "data/quotes.json"),
+    /// Same price list the bots use: data/quotes.json (TSX) or data/wallstreet/quotes.json (US).
+    static func quotes(wall: Bool = false) async -> [QuoteRow] {
+        guard let url = URL(string: GameFeed.base + (wall ? "data/wallstreet/quotes.json" : "data/quotes.json")),
               let (data, _) = try? await URLSession.shared.data(from: url),
               let root = J.object(data) else { return [] }
         return J.dicts(root["Quotes"]).map {
             QuoteRow(ticker: J.text($0["Ticker"]), name: J.text($0["Name"]), time: J.text($0["Quote time (ET)"]),
-                     last: J.double($0["Last (C$)"]), buy: J.double($0["Buy fill (C$)"]), sell: J.double($0["Sell fill (C$)"]))
+                     last: J.double($0["Last (C$)"]) ?? J.double($0["Last (US$)"]) ?? J.double($0["Last"]),
+                     buy: J.double($0["Buy fill (C$)"]) ?? J.double($0["Buy fill (US$)"]) ?? J.double($0["Buy fill"]),
+                     sell: J.double($0["Sell fill (C$)"]) ?? J.double($0["Sell fill (US$)"]) ?? J.double($0["Sell fill"]))
         }.filter { !$0.ticker.isEmpty }
     }
 }
@@ -805,6 +922,8 @@ enum BetaOrders {
 /// The beta player's own page: cash, holdings, orders, and the order form.
 struct BetaTradePage: View {
     let name: String
+    /// Wall Street account (US$, NYSE/Nasdaq) instead of Bay Street.
+    var wall = false
     @AppStorage(PlayersBeta.playerIDKey) private var playerID = ""
     @State private var file: OpenTestFile?
     @State private var orders: [BetaOrder] = []
@@ -820,7 +939,7 @@ struct BetaTradePage: View {
     @State private var placing = false
     @State private var placed: String?
 
-    private var displayName: String { file?.idToName[playerID] ?? name }
+    private var displayName: String { file?.idToName[PlayersBeta.publicID(playerID)] ?? file?.idToName[playerID] ?? name }
     private var standing: Standing? { file?.game.standings.first { $0.player == displayName } }
     private var positions: [Position] { file?.game.positions.filter { $0.player == displayName } ?? [] }
     private var cash: Double { standing?.cash ?? PlayersBeta.startingCash }
@@ -846,17 +965,14 @@ struct BetaTradePage: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
             summary
-            orderForm
+            if wall && Fmt.todayET() < RoundInfo.wallStreetStart { wallSoonCard } else { orderForm }
             if !pending.isEmpty { pendingCard }
             if !myRefused.isEmpty { refusedCard }
             if !positions.isEmpty {
                 HoldingsCard(player: displayName, positions: positions, cash: cash,
                              trades: file?.game.trades.filter { $0.player == displayName } ?? [])
             }
-            Button("Leave the beta on this phone") { PlayersBeta.signOut() }
-                .font(Theme.book(.footnote, .semibold))
-                .foregroundColor(Theme.muted)
-                .frame(minHeight: 44, alignment: .leading)
+            MyPlayerCard()
         }
         .task { await load() }
     }
@@ -865,12 +981,12 @@ struct BetaTradePage: View {
         loading = true
         defer { loading = false }
         if playerID.isEmpty, let id = try? await PlayersBeta.recordID() { playerID = id.recordName }
-        async let f = OpenTestFile.fetch()
-        async let q = BetaOrders.quotes()
+        async let f = OpenTestFile.fetch(wall: wall)
+        async let q = BetaOrders.quotes(wall: wall)
         file = await f
         quotes = await q
         if !playerID.isEmpty {
-            do { orders = try await BetaOrders.mine(playerID: playerID); problem = nil }
+            do { orders = try await BetaOrders.mine(playerID: playerID, wall: wall); problem = nil }
             catch { problem = "Couldn't read your orders from iCloud just now." }
         }
     }
@@ -922,7 +1038,9 @@ struct BetaTradePage: View {
             noteField
             placeButton
             if let placed { smallLine(placed, Theme.cream) }
-            smallLine("Orders fill at the referee's next 15-minute price (same rules as the bots: cash only, TSX shares and ETFs, 9:30 AM to 3:55 PM ET). Orders placed after hours wait for the next trading day.", Theme.muted)
+            smallLine(wall
+                ? "Orders fill at the referee's next 15-minute price, in US dollars (same rules as the bots: cash only, NYSE and Nasdaq stocks and ETFs over US$1, no 3x funds, 9:30 AM to 3:55 PM ET). Orders placed after hours wait for the next trading day."
+                : "Orders fill at the referee's next 15-minute price (same rules as the bots: cash only, TSX shares and ETFs, 9:30 AM to 3:55 PM ET). Orders placed after hours wait for the next trading day.", Theme.muted)
         }
         .card()
     }
@@ -1010,10 +1128,10 @@ struct BetaTradePage: View {
         placing = true
         defer { placing = false }
         do {
-            try await BetaOrders.place(playerID: playerID, action: action, ticker: t, shares: n, note: note)
+            try await BetaOrders.place(playerID: playerID, wall: wall, action: action, ticker: t, shares: n, note: note)
             placed = action + " " + String(n) + " " + t + " sent. It fills at the next price run."
             sharesText = ""; note = ""
-            orders = (try? await BetaOrders.mine(playerID: playerID)) ?? orders
+            orders = (try? await BetaOrders.mine(playerID: playerID, wall: wall)) ?? orders
         } catch {
             placed = "Couldn't send the order (\(error.localizedDescription)). Try again."
         }
@@ -1041,6 +1159,15 @@ struct BetaTradePage: View {
                     .frame(minHeight: 44)
                 }
             }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .card()
+    }
+
+    private var wallSoonCard: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Text("Wall Street opens Tue Dec 29").font(Theme.serif(18)).foregroundColor(Theme.gold)
+            smallLine("Your US$10,000 Wall Street account is ready. Trading NYSE and Nasdaq stocks starts at 9:30 AM ET on Tue Dec 29, the same day the bots start.", Theme.text)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .card()
@@ -1094,5 +1221,238 @@ struct SuggestionRow: View {
             Text(Fmt.money(quote.last)).font(Theme.book(.footnote)).foregroundColor(Theme.text)
         }
         .frame(minHeight: 36)
+    }
+}
+
+
+// MARK: - Players stage 3: the leaderboard
+
+/// One line on the leaderboard: a bot, Richard, or a player.
+struct LeaderRow: Identifiable, Hashable {
+    enum Kind { case bot, human, player }
+    let id: String          // player id for players, the name for the bots and Richard
+    let name: String
+    let kind: Kind
+    let value: Double?
+    let ret: Double?
+    let today: Double?
+    let since: String       // "Since Dec 11", "Joined Dec 18"
+}
+
+/// Everyone in one table, ranked by return since each one started: the bots and Richard
+/// (from the game's own file) and the players (data/open/). Tabs: Everyone, Bots, Friends.
+struct LeaderboardSheet: View {
+    @State var wall: Bool
+    @AppStorage(PlayersBeta.playerIDKey) private var myRecordName = ""
+    @AppStorage(PlayersBeta.friendsKey) private var friendsRaw = ""
+    @AppStorage(PlayersBeta.blockedKey) private var blockedRaw = ""
+    @State private var tab = "Everyone"
+    @State private var rows: [LeaderRow] = []
+    @State private var updated = ""
+    @State private var loading = true
+    @State private var picked: LeaderRow?
+    @State private var note: String?
+
+    private static let tabs = ["Everyone", "Bots", "Friends"]
+    private var myID: String { PlayersBeta.publicID(myRecordName) }
+
+    var body: some View {
+        PlayerSheetFrame(title: "Leaderboard") {
+            Picker("Game", selection: $wall) {
+                Text("Bay Street").tag(false)
+                Text("Wall Street").tag(true)
+            }
+            .pickerStyle(.segmented)
+            Picker("Show", selection: $tab) {
+                ForEach(Self.tabs, id: \.self) { Text($0).tag($0) }
+            }
+            .pickerStyle(.segmented)
+            board
+            if let note { Text(note).font(Theme.book(.footnote)).foregroundColor(Theme.cream).fixedSize(horizontal: false, vertical: true) }
+            footer
+        }
+        .task(id: wall) { await load() }
+        .confirmationDialog(picked?.name ?? "", isPresented: Binding(get: { picked != nil }, set: { if !$0 { picked = nil } }), titleVisibility: .visible) {
+            if let p = picked {
+                Button(isFriend(p) ? "Remove from friends" : "Add to friends") { friendsRaw = PlayersBeta.toggled(friendsRaw, p.id) }
+                Button("Report this name", role: .destructive) { Task { await report(p) } }
+                Button("Hide this player") { hide(p) }
+                Button("Cancel", role: .cancel) {}
+            }
+        }
+    }
+
+    private var shown: [LeaderRow] {
+        let hidden = PlayersBeta.ids(blockedRaw)
+        let friends = PlayersBeta.ids(friendsRaw)
+        let visible = rows.filter { !hidden.contains($0.id) }
+        switch tab {
+        case "Bots": return visible.filter { $0.kind != .player }
+        case "Friends": return visible.filter { $0.id == myID || friends.contains($0.id) }
+        default: return visible
+        }
+    }
+
+    @ViewBuilder
+    private var board: some View {
+        if loading && rows.isEmpty {
+            Text("Loading the leaderboard…").font(Theme.book(.subheadline)).foregroundColor(Theme.muted).card()
+        } else if shown.isEmpty {
+            Text(emptyText).font(Theme.book(.subheadline)).foregroundColor(Theme.muted)
+                .fixedSize(horizontal: false, vertical: true)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .card()
+        } else {
+            VStack(spacing: 0) {
+                ForEach(Array(shown.enumerated()), id: \.element.id) { i, r in
+                    if i > 0 { Rectangle().fill(Theme.line).frame(height: 1) }
+                    Button { if r.kind == .player && r.id != myID { picked = r } } label: {
+                        LeaderLine(rank: i + 1, row: r, mine: r.id == myID, friend: isFriend(r))
+                    }
+                    .buttonStyle(.plain)
+                }
+            }
+            .card()
+        }
+    }
+
+    private var emptyText: String {
+        if tab == "Friends" { return "Tap a player on Everyone to add them to your friends. Your friends and you show here." }
+        if wall && Fmt.todayET() < RoundInfo.wallStreetStart { return "Wall Street starts Tue Dec 29. The leaderboard fills in after the first trades." }
+        return "No one to show yet."
+    }
+
+    private var footer: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Text("Ranked by return since each player started (the bots and Richard from the round's start, players from the day they joined). Tap a player to add a friend, report a name or hide a player.")
+                .font(Theme.book(.footnote)).foregroundColor(Theme.muted)
+                .fixedSize(horizontal: false, vertical: true)
+            if !updated.isEmpty {
+                Text("Players' numbers as of " + Fmt.when(updated) + " ET.").font(Theme.book(.caption)).foregroundColor(Theme.muted)
+            }
+            if !blockedRaw.isEmpty {
+                Button("Show hidden players again") { blockedRaw = "" }
+                    .font(Theme.book(.footnote, .semibold))
+                    .foregroundColor(Theme.gold)
+                    .frame(minHeight: 44)
+            }
+        }
+    }
+
+    private func isFriend(_ r: LeaderRow) -> Bool { PlayersBeta.ids(friendsRaw).contains(r.id) }
+
+    private func hide(_ r: LeaderRow) {
+        if !PlayersBeta.ids(blockedRaw).contains(r.id) { blockedRaw = PlayersBeta.toggled(blockedRaw, r.id) }
+        note = r.name + " is hidden on this phone."
+    }
+
+    private func report(_ r: LeaderRow) async {
+        hide(r)
+        do {
+            try await PlayersBeta.report(playerID: r.id, name: r.name, reason: "Offensive name")
+            note = "Thanks. " + r.name + " was reported and is hidden on this phone. Offensive names are removed within 24 hours."
+        } catch {
+            note = r.name + " is hidden on this phone, but the report couldn't be sent just now. Try again later."
+        }
+    }
+
+    private func load() async {
+        loading = true
+        defer { loading = false }
+        async let g = GameFeed.fetch(wall ? .wall : .regular)
+        async let o = OpenTestFile.fetch(wall: wall)
+        var out: [LeaderRow] = []
+        if case .success(let game) = await g, game.isWallStreet == wall {
+            let since = "Since " + Fmt.weekdayDate(game.round.start)
+            out += game.standings.map {
+                LeaderRow(id: $0.player, name: $0.player, kind: PlayerStyle.isHuman($0.player) ? .human : .bot,
+                          value: $0.totalValue, ret: $0.returnPct, today: $0.today, since: since)
+            }
+        }
+        let file = await o
+        if let file, !file.leaderboard.isEmpty {
+            // The referee's ready-made table (same one the website shows).
+            updated = file.game.updated
+            rows = file.leaderboard
+            return
+        }
+        if let file {
+            updated = file.game.updated
+            let byName = Dictionary(file.idToName.map { ($0.value, $0.key) }, uniquingKeysWith: { a, _ in a })
+            out += file.game.standings.map {
+                LeaderRow(id: byName[$0.player] ?? $0.player, name: $0.player, kind: .player,
+                          value: $0.totalValue, ret: $0.returnPct, today: $0.today, since: "Player")
+            }
+        } else {
+            updated = ""
+        }
+        rows = out.sorted { ($0.ret ?? -.infinity) > ($1.ret ?? -.infinity) }
+    }
+}
+
+/// One row: rank, badge, name, value and return.
+struct LeaderLine: View {
+    let rank: Int
+    let row: LeaderRow
+    let mine: Bool
+    let friend: Bool
+
+    private var tag: String {
+        if mine { return "YOU" }
+        switch row.kind {
+        case .bot: return "BOT"
+        case .human: return "HUMAN"
+        case .player: return friend ? "FRIEND" : ""
+        }
+    }
+
+    var body: some View {
+        HStack(spacing: 10) {
+            Text("\(rank)")
+                .font(Theme.serif(15, weight: .semibold))
+                .foregroundColor(rank <= 3 ? Theme.gold : Theme.muted)
+                .frame(width: 26, alignment: .trailing)
+            badge
+            VStack(alignment: .leading, spacing: 1) {
+                HStack(spacing: 6) {
+                    Text(row.name)
+                        .font(Theme.book(.subheadline, .semibold))
+                        .foregroundColor(mine ? Theme.gold : Theme.cream)
+                        .lineLimit(1)
+                    if !tag.isEmpty {
+                        Text(tag)
+                            .font(Theme.serif(9, weight: .heavy))
+                            .tracking(1)
+                            .foregroundColor(Theme.goldTrim)
+                    }
+                }
+                Text(Fmt.money(row.value))
+                    .font(Theme.book(.caption))
+                    .foregroundColor(Theme.muted)
+            }
+            Spacer(minLength: 6)
+            Text(Fmt.pct(row.ret))
+                .font(Theme.book(.subheadline, .semibold))
+                .foregroundColor(PlayerStyle.tone(row.ret))
+        }
+        .padding(.vertical, 8)
+        .contentShape(Rectangle())
+        .accessibilityElement(children: .combine)
+    }
+
+    @ViewBuilder
+    private var badge: some View {
+        if row.kind == .player {
+            ZStack {
+                Circle().fill(Theme.inset)
+                Circle().stroke(mine ? Theme.gold : Theme.goldTrim, lineWidth: 1.5)
+                Text(String(row.name.prefix(1)).uppercased())
+                    .font(Theme.serif(14, weight: .semibold))
+                    .foregroundColor(Theme.cream)
+            }
+            .frame(width: 30, height: 30)
+        } else {
+            PlayerAvatar(name: row.name, size: 30)
+        }
     }
 }
