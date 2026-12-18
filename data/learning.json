@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T21:14:27",
- "date": "2026-12-17",
+ "updated": "2026-12-18T09:03:06",
+ "date": "2026-12-18",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
   "Jerry (ChatGPT)": {
@@ -4199,7 +4199,7 @@
    "Ticker": "XIT",
    "Days": 252,
    "As of": "2026-12-17",
-   "Year %": 3.29,
+   "Year %": 3.3,
    "Daily swing %": 2.13,
    "Any 5 days %": 0.09,
    "Any 5 days up": 0.5,
@@ -4347,12 +4347,12 @@
   },
   "XUT": {
    "Ticker": "XUT",
-   "Days": 243,
+   "Days": 252,
    "As of": "2026-12-17",
-   "Year %": 23.78,
-   "Daily swing %": 0.69,
-   "Any 5 days %": 0.49,
-   "Any 5 days up": 0.68,
+   "Year %": 25.11,
+   "Daily swing %": 0.68,
+   "Any 5 days %": 0.48,
+   "Any 5 days up": 0.67,
    "Today": [
     "3 down days in a row"
    ],
@@ -4366,10 +4366,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 58,
-     "Avg next day %": 0.18,
-     "Avg 5 days %": 0.57,
-     "Up after 5 days": 0.67
+     "Times": 62,
+     "Avg next day %": 0.17,
+     "Avg 5 days %": 0.56,
+     "Up after 5 days": 0.69
     },
     {
      "Setup": "3 down days in a row",
@@ -4415,10 +4415,10 @@
   },
   "ZIN": {
    "Ticker": "ZIN",
-   "Days": 251,
-   "As of": "2026-12-16",
-   "Year %": 23.28,
-   "Daily swing %": 1.15,
+   "Days": 252,
+   "As of": "2026-12-17",
+   "Year %": 23.91,
+   "Daily swing %": 1.14,
    "Any 5 days %": 0.43,
    "Any 5 days up": 0.61,
    "Today": [],
@@ -4953,7 +4953,7 @@
    "Ticker": "ZAG",
    "Days": 252,
    "As of": "2026-12-17",
-   "Year %": -1.63,
+   "Year %": -1.6,
    "Daily swing %": 0.31,
    "Any 5 days %": -0.02,
    "Any 5 days up": 0.52,
@@ -6302,8 +6302,8 @@
    "Sector": "Energy",
    "Symbol": "XEG",
    "Oil": {
-    "Beta": 0.48,
-    "Corr": 0.69
+    "Beta": 0.47,
+    "Corr": 0.7
    },
    "US 10-yr yield": {
     "Beta": 1.08,
@@ -6314,16 +6314,16 @@
     "Corr": 0.07
    },
    "Canadian dollar": {
-    "Beta": 1.1,
-    "Corr": 0.17
+    "Beta": 1.06,
+    "Corr": 0.16
    }
   },
   {
    "Sector": "Banks",
    "Symbol": "ZEB",
    "Oil": {
-    "Beta": -0.15,
-    "Corr": -0.32
+    "Beta": -0.13,
+    "Corr": -0.29
    },
    "US 10-yr yield": {
     "Beta": 0.27,
@@ -6334,7 +6334,7 @@
     "Corr": 0.68
    },
    "Canadian dollar": {
-    "Beta": 1.74,
+    "Beta": 1.76,
     "Corr": 0.39
    }
   },
@@ -6342,8 +6342,8 @@
    "Sector": "Financials",
    "Symbol": "XFN",
    "Oil": {
-    "Beta": -0.16,
-    "Corr": -0.36
+    "Beta": -0.14,
+    "Corr": -0.33
    },
    "US 10-yr yield": {
     "Beta": 0.21,
@@ -6354,7 +6354,7 @@
     "Corr": 0.73
    },
    "Canadian dollar": {
-    "Beta": 1.8,
+    "Beta": 1.82,
     "Corr": 0.42
    }
   },
@@ -6362,8 +6362,8 @@
    "Sector": "Gold miners",
    "Symbol": "XGD",
    "Oil": {
-    "Beta": -0.4,
-    "Corr": -0.35
+    "Beta": -0.36,
+    "Corr": -0.32
    },
    "US 10-yr yield": {
     "Beta": 0.27,
@@ -6374,7 +6374,7 @@
     "Corr": 0.55
    },
    "Canadian dollar": {
-    "Beta": 2.31,
+    "Beta": 2.3,
     "Corr": 0.21
    }
   },
@@ -6382,8 +6382,8 @@
    "Sector": "Materials",
    "Symbol": "XMA",
    "Oil": {
-    "Beta": -0.36,
-    "Corr": -0.35
+    "Beta": -0.32,
+    "Corr": -0.32
    },
    "US 10-yr yield": {
     "Beta": 0.61,
@@ -6394,7 +6394,7 @@
     "Corr": 0.61
    },
    "Canadian dollar": {
-    "Beta": 2.1,
+    "Beta": 2.07,
     "Corr": 0.21
    }
   },
@@ -6402,8 +6402,8 @@
    "Sector": "Tech",
    "Symbol": "XIT",
    "Oil": {
-    "Beta": -0.15,
-    "Corr": -0.2
+    "Beta": -0.11,
+    "Corr": -0.16
    },
    "US 10-yr yield": {
     "Beta": 1.24,
@@ -6414,36 +6414,36 @@
     "Corr": 0.75
    },
    "Canadian dollar": {
-    "Beta": 0.82,
-    "Corr": 0.14
+    "Beta": 0.8,
+    "Corr": 0.13
    }
   },
   {
    "Sector": "Industrials",
    "Symbol": "ZIN",
    "Oil": {
-    "Beta": -0.14,
-    "Corr": -0.28
+    "Beta": -0.13,
+    "Corr": -0.27
    },
    "US 10-yr yield": {
     "Beta": 0.58,
-    "Corr": 0.24
+    "Corr": 0.25
    },
    "S&P 500": {
-    "Beta": 0.67,
-    "Corr": 0.66
+    "Beta": 0.62,
+    "Corr": 0.64
    },
    "Canadian dollar": {
-    "Beta": 0.87,
-    "Corr": 0.19
+    "Beta": 0.88,
+    "Corr": 0.2
    }
   },
   {
    "Sector": "Utilities",
    "Symbol": "XUT",
    "Oil": {
-    "Beta": -0.08,
-    "Corr": -0.33
+    "Beta": -0.09,
+    "Corr": -0.37
    },
    "US 10-yr yield": {
     "Beta": -0.35,
@@ -6454,7 +6454,7 @@
     "Corr": -0.07
    },
    "Canadian dollar": {
-    "Beta": -0.26,
+    "Beta": -0.25,
     "Corr": -0.11
    }
   },
@@ -6474,7 +6474,7 @@
     "Corr": 0.02
    },
    "Canadian dollar": {
-    "Beta": 1.1,
+    "Beta": 1.12,
     "Corr": 0.37
    }
   },
@@ -6483,7 +6483,7 @@
    "Symbol": "XST",
    "Oil": {
     "Beta": -0.05,
-    "Corr": -0.12
+    "Corr": -0.14
    },
    "US 10-yr yield": {
     "Beta": -0.8,
@@ -6494,16 +6494,16 @@
     "Corr": -0.07
    },
    "Canadian dollar": {
-    "Beta": 1.05,
-    "Corr": 0.3
+    "Beta": 1.11,
+    "Corr": 0.31
    }
   },
   {
    "Sector": "TSX index",
    "Symbol": "^GSPTSE",
    "Oil": {
-    "Beta": -0.11,
-    "Corr": -0.29
+    "Beta": -0.1,
+    "Corr": -0.25
    },
    "US 10-yr yield": {
     "Beta": 0.3,
@@ -6514,7 +6514,7 @@
     "Corr": 0.79
    },
    "Canadian dollar": {
-    "Beta": 1.46,
+    "Beta": 1.47,
     "Corr": 0.39
    }
   }

@@ -1,14 +1,14 @@
-# Gemini morning brief, 2026-12-17 9:02 AM ET
+# Gemini morning brief, 2026-12-18 9:03 AM ET
 
-- Econ & Central Banks: US 8:30 AM releases cover jobless claims (est. 195K), Philly Fed (est. 12.0), housing starts, and import prices, alongside Canada foreign securities purchases; the ECB hiked 25 bps on war inflation, Fed's Goolsbee flagged demand overheating, and Canada retail sales print Friday.
-- Earnings & Ex-Divs: Watch-list stock IFC goes ex-dividend today ($1.47) and CSU tomorrow ($1.00); no holdings report, though TSX tech peer BB and chip bellwether Micron report after today's close.
-- Catalysts: Baytex (BTE) lifted Q4 production guidance to 73k boe/d, OceanaGold (OGC) upsized its credit facility to US$300M, RBC closed its Yarra Capital deal, and Hormuz tanker attacks boosted crude.
-- Insider Buying (SEDI): No notable TSX insider-buying clusters surfaced overnight.
-- Overnight Cues: Nasdaq (+2.6%) and S&P (+1.9%) futures surge (VIX -6.5% to 22.22) despite 4.95% US 10y yields; Nikkei jumped +3.0% and Europe's STOXX 600 gained +0.7% (Hang Seng -0.4%); CAD sits at 0.6918 USD as copper (+4.1%), silver (+5.3%), WTI (+2.6% to $80.41), and gold (+1.5%) rally.
-- Holdings & Watch List: SHOP rolled out international Shopify Plus tools and CLS rides global AI-chip strength; FM and ALDE.V catch a +4.1% copper tailwind, IFC adjusts ex-dividend, and WSP is quiet.
-- 9:45 Plan: Gauge SHOP and CLS gap strength on the Nasdaq rally and set protective stops.
-- 9:45 Plan: Watch FM above $27.19 and ALDE.V above $3.09 (factoring in the 1% Venture spread) on +4.1% copper.
-- 9:45 Plan: Monitor WSP for a volume breakout over $210.47; skip ex-div IFC unless it clears $282.73.
-- 9:45 Plan: Check BTE and liquid TSX copper/energy leaders for reversal entries if opening volume confirms.
+- Macro: Canada Oct retail sales fell 1.0% (beating -1.5% consensus, though volumes dropped 1.3% and Nov flash slipped 0.2%); US releases Q3 Current Account (8:30 AM) and Michigan Sentiment (10:00 AM). No BoC/Fed events beyond sticky-inflation Fed remarks; BoJ hiked to 1.50%.
+- Earnings & Ex-Dividends: None through Dec 24 for holdings or watch list (packet lists CSU today, QSR Dec 22; IFC went ex-div Dec 17).
+- Catalysts: Quarterly Triple/Quad Witching expiry today brings heavy volume and pinning volatility, while Micron's post-earnings drop tests AI/chip sentiment.
+- Insiders (SEDI): No notable TSX insider buying clusters reported.
+- Overnight Cues: S&P (+0.6%) and Nasdaq (+0.4%) futures lead; Asia closed mostly higher (Nikkei +1.1%) while Europe is mixed post-ECB hike and BoE hold. CAD is flat at 0.6925 USD; WTI oil eased 0.9% to $80.81, gold fell 2.0% to $3,659, silver lost 1.6%, and copper rose 0.8% to $5.46.
+- Holdings & Watch List: WPM signed a US$50M Moss Gold royalty deal against gold's 2% drop; CLS rides AI momentum into Micron headwinds; SHOP holds recent JPMorgan/Morningstar praise; ALDE.V and FM get copper support; WSP, IFC, HSTR, and POW have no fresh overnight news.
+- 9:45 Plan: Check WPM and HSTR resilience against gold's 2% slide and tighten WPM risk controls if miners break down.
+- 9:45 Plan: Monitor CLS and SHOP during post-Micron and Triple Witching tech swings to protect CLS gains.
+- 9:45 Plan: Watch copper follow-through in ALDE.V and check for strong volume expansion on FM above C$27.71.
+- 9:45 Plan: Scan WSP (C$210.47), IFC (C$282.73), and POW (C$97.70) for volume-backed breakouts to deploy cash.
 
-Top item: A broad risk-on surge in Nasdaq futures (+2.6%) and copper (+4.1%) provides an immediate tailwind for our SHOP and CLS holdings while setting up potential breakout triggers in copper names like FM and ALDE.V.
+Top item: Triple Witching volatility colliding with a 2% drop in gold and post-Micron chip jitters will test our WPM, CLS, and SHOP positions right from the open.
