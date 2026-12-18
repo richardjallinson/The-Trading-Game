@@ -440,6 +440,7 @@ enum PlayersBeta {
     static let appleUserKey = "playersBetaAppleUser"
     static let nameKey = "playersBetaName"
     static let joinedKey = "playersBetaJoined"
+    static let playerIDKey = "playersBetaPlayerID"
     static let env = "test"
     static let startingCash = 10_000.0
     static var database: CKDatabase { CKContainer(identifier: InstantAlerts.containerID).publicCloudDatabase }
@@ -489,6 +490,7 @@ enum PlayersBeta {
         d.set(name, forKey: nameKey)
         d.set(appleUser, forKey: appleUserKey)
         d.set((record["joined"] as? Date) ?? Date(), forKey: joinedKey)
+        d.set(id.recordName, forKey: playerIDKey)
     }
 
     enum JoinError: Error { case nameTaken }
@@ -498,6 +500,7 @@ enum PlayersBeta {
         d.removeObject(forKey: nameKey)
         d.removeObject(forKey: appleUserKey)
         d.removeObject(forKey: joinedKey)
+        d.removeObject(forKey: playerIDKey)
     }
 }
 
@@ -540,10 +543,10 @@ struct JoinGameLink: View {
                         .font(.title3)
                         .foregroundColor(Theme.gold)
                     VStack(alignment: .leading, spacing: 2) {
-                        Text(name.isEmpty ? "Join the game (beta)" : "You're in: " + name)
+                        Text(name.isEmpty ? "Join the game (beta)" : "My game: " + name)
                             .font(Theme.serif(18))
                             .foregroundColor(Theme.gold)
-                        Text(name.isEmpty ? "Sign in with Apple, pick a name, get C$10,000 play money." : "C$10,000 play money. Trading opens in the next beta step.")
+                        Text(name.isEmpty ? "Sign in with Apple, pick a name, get C$10,000 play money." : "Your cash, holdings and orders. Tap to trade.")
                             .font(Theme.book(.footnote))
                             .foregroundColor(Theme.muted)
                             .multilineTextAlignment(.leading)
@@ -572,7 +575,7 @@ struct JoinGameSheet: View {
     var body: some View {
         VStack(spacing: 0) {
             HStack {
-                Text("Join the game").font(Theme.serif(22)).foregroundColor(Theme.gold)
+                Text(savedName.isEmpty ? "Join the game" : "My game").font(Theme.serif(22)).foregroundColor(Theme.gold)
                 Spacer()
                 Button { dismiss() } label: {
                     Image(systemName: "xmark.circle.fill").font(Theme.book(.title)).foregroundColor(Theme.gold)
@@ -607,18 +610,7 @@ struct JoinGameSheet: View {
     @ViewBuilder
     private var content: some View {
         if !savedName.isEmpty {
-            VStack(alignment: .leading, spacing: 8) {
-                Text("You're in as " + savedName).font(Theme.serif(20)).foregroundColor(Theme.cream)
-                Text("Starting cash C$10,000.00 in play money.").font(Theme.book(.subheadline)).foregroundColor(Theme.text)
-                Text("Trading and the leaderboard come in the next beta steps.").font(Theme.book(.footnote)).foregroundColor(Theme.muted)
-                    .fixedSize(horizontal: false, vertical: true)
-                Button("Leave the beta on this phone") { PlayersBeta.signOut() }
-                    .font(Theme.book(.subheadline, .semibold))
-                    .foregroundColor(Theme.gold)
-                    .frame(minHeight: 44, alignment: .leading)
-            }
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .card()
+            BetaTradePage(name: savedName)
         } else if appleUser.isEmpty {
             VStack(alignment: .leading, spacing: 10) {
                 Text("Play against the bots").font(Theme.serif(20)).foregroundColor(Theme.cream)
@@ -700,5 +692,344 @@ struct JoinGameSheet: View {
             PlayersBeta.signOut()
             appleUser = ""
         }
+    }
+}
+
+
+// MARK: - Players beta stage 2: trading
+
+/// data/open-test/game.json: the beta players' numbers, written by the referee (tools/opengame.py).
+struct OpenTestFile {
+    var game = GameData()
+    /// Player recordName -> standings name.
+    var idToName: [String: String] = [:]
+    /// Order recordNames the referee has filled.
+    var filled: Set<String> = []
+    struct Refused: Identifiable { let id: String; let player, action, ticker, reason, at: String; let shares: Double? }
+    var rejected: [Refused] = []
+
+    static let url = GameFeed.base + "data/open-test/game.json"
+
+    init() {}
+    init?(data: Data) {
+        guard let g = GameData(data: data), let root = J.object(data) else { return nil }
+        game = g
+        for s in J.dicts(root["standings"]) {
+            let id = J.text(s["Player id"]); if !id.isEmpty { idToName[id] = J.text(s["Player"]) }
+        }
+        filled = Set(J.dicts(root["trades"]).map { J.text($0["Order id"]) }.filter { !$0.isEmpty })
+        rejected = J.dicts(root["rejected"]).map {
+            Refused(id: J.text($0["Order id"]), player: J.text($0["Player"]), action: J.text($0["Action"]),
+                    ticker: J.text($0["Ticker"]), reason: J.text($0["Reason"]), at: J.text($0["At (ET)"]),
+                    shares: J.double($0["Shares"]))
+        }
+    }
+
+    static func fetch() async -> OpenTestFile? {
+        var req = URLRequest(url: URL(string: url)!)
+        req.cachePolicy = .reloadIgnoringLocalCacheData
+        guard let (data, resp) = try? await URLSession.shared.data(for: req),
+              (resp as? HTTPURLResponse)?.statusCode == 200 else { return nil }
+        return OpenTestFile(data: data)
+    }
+}
+
+/// One of my orders in CloudKit.
+struct BetaOrder: Identifiable, Hashable {
+    let id: String
+    let action, ticker, note: String
+    let shares: Int
+    let placed: Date
+}
+
+/// A row of data/quotes.json, used to look up a ticker and its latest price.
+struct QuoteRow: Identifiable, Hashable {
+    var id: String { ticker }
+    let ticker, name, time: String
+    let last, buy, sell: Double?
+}
+
+enum BetaOrders {
+    static func mine(playerID: String) async throws -> [BetaOrder] {
+        let q = CKQuery(recordType: "Order", predicate: NSPredicate(format: "player == %@", playerID))
+        q.sortDescriptors = [NSSortDescriptor(key: "placed", ascending: false)]
+        let page = try await PlayersBeta.database.records(matching: q, resultsLimit: 100)
+        return page.matchResults.compactMap { _, r in
+            guard let rec = try? r.get() else { return nil }
+            return BetaOrder(id: rec.recordID.recordName, action: rec["action"] as? String ?? "",
+                             ticker: rec["ticker"] as? String ?? "", note: rec["note"] as? String ?? "",
+                             shares: Int((rec["shares"] as? Int64) ?? 0), placed: rec["placed"] as? Date ?? Date())
+        }
+    }
+
+    static func place(playerID: String, action: String, ticker: String, shares: Int, note: String) async throws {
+        let id = CKRecord.ID(recordName: "order-" + UUID().uuidString)
+        let rec = CKRecord(recordType: "Order", recordID: id)
+        rec["player"] = playerID as CKRecordValue
+        rec["game"] = "open" as CKRecordValue
+        rec["action"] = action as CKRecordValue
+        rec["ticker"] = ticker as CKRecordValue
+        rec["shares"] = Int64(shares) as CKRecordValue
+        rec["note"] = String(note.prefix(200)) as CKRecordValue
+        rec["placed"] = Date() as CKRecordValue
+        let result = try await PlayersBeta.database.modifyRecords(saving: [rec], deleting: [], savePolicy: .allKeys)
+        if let r = result.saveResults[id], case .failure(let e) = r { throw e }
+    }
+
+    static func cancel(_ orderID: String) async throws {
+        _ = try await PlayersBeta.database.modifyRecords(saving: [], deleting: [CKRecord.ID(recordName: orderID)])
+    }
+
+    static func quotes() async -> [QuoteRow] {
+        guard let url = URL(string: GameFeed.base + "data/quotes.json"),
+              let (data, _) = try? await URLSession.shared.data(from: url),
+              let root = J.object(data) else { return [] }
+        return J.dicts(root["Quotes"]).map {
+            QuoteRow(ticker: J.text($0["Ticker"]), name: J.text($0["Name"]), time: J.text($0["Quote time (ET)"]),
+                     last: J.double($0["Last (C$)"]), buy: J.double($0["Buy fill (C$)"]), sell: J.double($0["Sell fill (C$)"]))
+        }.filter { !$0.ticker.isEmpty }
+    }
+}
+
+/// The beta player's own page: cash, holdings, orders, and the order form.
+struct BetaTradePage: View {
+    let name: String
+    @AppStorage(PlayersBeta.playerIDKey) private var playerID = ""
+    @State private var file: OpenTestFile?
+    @State private var orders: [BetaOrder] = []
+    @State private var quotes: [QuoteRow] = []
+    @State private var loading = true
+    @State private var problem: String?
+
+    // Order form
+    @State private var action = "Buy"
+    @State private var ticker = ""
+    @State private var sharesText = ""
+    @State private var note = ""
+    @State private var placing = false
+    @State private var placed: String?
+
+    private var displayName: String { file?.idToName[playerID] ?? name }
+    private var standing: Standing? { file?.game.standings.first { $0.player == displayName } }
+    private var positions: [Position] { file?.game.positions.filter { $0.player == displayName } ?? [] }
+    private var cash: Double { standing?.cash ?? PlayersBeta.startingCash }
+    private var pending: [BetaOrder] {
+        let done = (file?.filled ?? []).union(Set(file?.rejected.map(\.id) ?? []))
+        return orders.filter { !done.contains($0.id) }
+    }
+    private var myRefused: [OpenTestFile.Refused] {
+        let mine = Set(orders.map(\.id))
+        return (file?.rejected ?? []).filter { mine.contains($0.id) || $0.player == displayName }
+    }
+    private var cleanTicker: String { ticker.trimmingCharacters(in: .whitespaces).uppercased() }
+    private var match: QuoteRow? {
+        let t = cleanTicker
+        return quotes.first { $0.ticker == t || $0.ticker == t + ".V" || $0.ticker.replacingOccurrences(of: ".TO", with: "") == t }
+    }
+    private var suggestions: [QuoteRow] {
+        let t = cleanTicker
+        guard t.count >= 1, match?.ticker != t else { return [] }
+        return Array(quotes.filter { $0.ticker.hasPrefix(t) || $0.name.uppercased().contains(t) }.prefix(5))
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            summary
+            orderForm
+            if !pending.isEmpty { pendingCard }
+            if !myRefused.isEmpty { refusedCard }
+            if !positions.isEmpty {
+                HoldingsCard(player: displayName, positions: positions, cash: cash,
+                             trades: file?.game.trades.filter { $0.player == displayName } ?? [])
+            }
+            Button("Leave the beta on this phone") { PlayersBeta.signOut() }
+                .font(Theme.book(.footnote, .semibold))
+                .foregroundColor(Theme.muted)
+                .frame(minHeight: 44, alignment: .leading)
+        }
+        .task { await load() }
+    }
+
+    private func load() async {
+        loading = true
+        defer { loading = false }
+        if playerID.isEmpty, let id = try? await PlayersBeta.recordID() { playerID = id.recordName }
+        async let f = OpenTestFile.fetch()
+        async let q = BetaOrders.quotes()
+        file = await f
+        quotes = await q
+        if !playerID.isEmpty {
+            do { orders = try await BetaOrders.mine(playerID: playerID); problem = nil }
+            catch { problem = "Couldn't read your orders from iCloud just now." }
+        }
+    }
+
+    private var summary: some View {
+        VStack(alignment: .leading, spacing: 4) {
+            Text(displayName).font(Theme.serif(22)).foregroundColor(Theme.cream)
+            Text(Fmt.money(standing?.totalValue ?? PlayersBeta.startingCash))
+                .font(Theme.serif(30)).foregroundColor(Theme.text)
+            HStack(spacing: 14) {
+                Text("Cash " + Fmt.money(cash))
+                Text(Fmt.pct(standing?.returnPct ?? 0)).foregroundColor(PlayerStyle.tone(standing?.returnPct))
+            }
+            .font(Theme.book(.subheadline))
+            .foregroundColor(Theme.muted)
+            if let u = file?.game.updated, !u.isEmpty {
+                Text("Numbers as of " + Fmt.when(u) + " ET.")
+                    .font(Theme.book(.caption)).foregroundColor(Theme.muted)
+            } else if !loading {
+                Text("Your numbers appear after the referee's first run.")
+                    .font(Theme.book(.caption)).foregroundColor(Theme.muted)
+            }
+            if let problem { Text(problem).font(Theme.book(.footnote)).foregroundColor(Theme.amber) }
+            Button { Task { await load() } } label: {
+                Label(loading ? "Refreshing…" : "Refresh", systemImage: "arrow.clockwise")
+                    .font(Theme.book(.footnote, .semibold))
+                    .foregroundColor(Theme.gold)
+            }
+            .disabled(loading)
+            .frame(minHeight: 44)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .card()
+    }
+
+    private var orderForm: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Text("Place an order").font(Theme.serif(18)).foregroundColor(Theme.gold)
+            Picker("Action", selection: $action) {
+                Text("Buy").tag("Buy")
+                Text("Sell").tag("Sell")
+            }
+            .pickerStyle(.segmented)
+            TextField("Ticker or company, e.g. RY", text: $ticker)
+                .textInputAutocapitalization(.characters)
+                .autocorrectionDisabled()
+                .font(Theme.book(.body))
+                .padding(10)
+                .background(RoundedRectangle(cornerRadius: 10).fill(Theme.inset))
+                .overlay(RoundedRectangle(cornerRadius: 10).stroke(Theme.goldTrim, lineWidth: 1))
+            ForEach(suggestions) { q in
+                Button { ticker = q.ticker } label: {
+                    HStack {
+                        Text(q.ticker).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
+                        Text(q.name).font(Theme.book(.footnote)).foregroundColor(Theme.muted).lineLimit(1)
+                        Spacer()
+                        Text(Fmt.money(q.last)).font(Theme.book(.footnote)).foregroundColor(Theme.text)
+                    }
+                    .frame(minHeight: 36)
+                }
+                .buttonStyle(.plain)
+            }
+            if let m = match {
+                Text(m.name + " · last " + Fmt.money(m.last) + (m.time.isEmpty ? "" : " at " + Fmt.when(m.time) + " ET"))
+                    .font(Theme.book(.footnote)).foregroundColor(Theme.text)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            TextField("Shares", text: $sharesText)
+                .keyboardType(.numberPad)
+                .font(Theme.book(.body))
+                .padding(10)
+                .background(RoundedRectangle(cornerRadius: 10).fill(Theme.inset))
+                .overlay(RoundedRectangle(cornerRadius: 10).stroke(Theme.goldTrim, lineWidth: 1))
+            if let n = Int(sharesText), n > 0, let p = (action == "Buy" ? match?.buy : match?.sell) ?? match?.last {
+                Text("About " + Fmt.money(Double(n) * p) + (action == "Buy" ? " of your " + Fmt.money(cash) + " cash" : ""))
+                    .font(Theme.book(.footnote)).foregroundColor(Theme.muted)
+            }
+            TextField("Why? (optional)", text: $note)
+                .font(Theme.book(.body))
+                .padding(10)
+                .background(RoundedRectangle(cornerRadius: 10).fill(Theme.inset))
+                .overlay(RoundedRectangle(cornerRadius: 10).stroke(Theme.goldTrim, lineWidth: 1))
+            Button { Task { await place() } } label: {
+                Text(placing ? "Sending…" : action + " " + (sharesText.isEmpty ? "" : sharesText + " ") + (cleanTicker.isEmpty ? "" : cleanTicker))
+                    .font(Theme.book(.body, .bold))
+                    .foregroundColor(Theme.ink)
+                    .frame(maxWidth: .infinity, minHeight: 46)
+                    .background(Capsule().fill(Theme.gold))
+            }
+            .buttonStyle(.plain)
+            .disabled(placing)
+            if let placed { Text(placed).font(Theme.book(.footnote)).foregroundColor(Theme.cream).fixedSize(horizontal: false, vertical: true) }
+            Text("Orders fill at the referee's next 15-minute price (same rules as the bots: cash only, TSX shares and ETFs, 9:30 AM to 3:55 PM ET). Orders placed after hours wait for the next trading day.")
+                .font(Theme.book(.caption)).foregroundColor(Theme.muted)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .card()
+    }
+
+    private func place() async {
+        let t = cleanTicker
+        guard !t.isEmpty, t.range(of: " ") == nil else { placed = "Type a ticker, e.g. RY or SHOP."; return }
+        guard let n = Int(sharesText.trimmingCharacters(in: .whitespaces)), n >= 1, n <= 1_000_000 else {
+            placed = "Shares must be a whole number from 1 to 1,000,000."; return
+        }
+        if action == "Sell", !positions.contains(where: { $0.ticker.uppercased() == t }) {
+            placed = "You don't hold " + t + " to sell."; return
+        }
+        if playerID.isEmpty, let id = try? await PlayersBeta.recordID() { playerID = id.recordName }
+        guard !playerID.isEmpty else { placed = "Sign in to iCloud in the iPhone's Settings first."; return }
+        placing = true
+        defer { placing = false }
+        do {
+            try await BetaOrders.place(playerID: playerID, action: action, ticker: t, shares: n, note: note)
+            placed = action + " " + String(n) + " " + t + " sent. It fills at the next price run."
+            sharesText = ""; note = ""
+            orders = (try? await BetaOrders.mine(playerID: playerID)) ?? orders
+        } catch {
+            placed = "Couldn't send the order (\(error.localizedDescription)). Try again."
+        }
+    }
+
+    private var pendingCard: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Text("Waiting to fill").font(Theme.serif(18)).foregroundColor(Theme.gold)
+            ForEach(pending) { o in
+                HStack {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(o.action + " " + String(o.shares) + " " + o.ticker)
+                            .font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
+                        Text("Placed " + Self.when(o.placed)).font(Theme.book(.caption)).foregroundColor(Theme.muted)
+                    }
+                    Spacer()
+                    Button("Cancel") {
+                        Task {
+                            try? await BetaOrders.cancel(o.id)
+                            orders.removeAll { $0.id == o.id }
+                        }
+                    }
+                    .font(Theme.book(.footnote, .semibold))
+                    .foregroundColor(Theme.gold)
+                    .frame(minHeight: 44)
+                }
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .card()
+    }
+
+    private var refusedCard: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Text("Not filled").font(Theme.serif(18)).foregroundColor(Theme.gold)
+            ForEach(myRefused) { r in
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(r.action + " " + Fmt.shares(r.shares) + " " + r.ticker)
+                        .font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
+                    Text(r.reason).font(Theme.book(.footnote)).foregroundColor(Theme.amber)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .card()
+    }
+
+    private static func when(_ d: Date) -> String {
+        let f = DateFormatter()
+        f.locale = Locale(identifier: "en_US")
+        f.timeZone = TimeZone(identifier: "America/Toronto")
+        f.dateFormat = "MMM d, h:mm a 'ET'"
+        return f.string(from: d)
     }
 }
