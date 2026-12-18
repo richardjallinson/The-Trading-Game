@@ -2,16 +2,9 @@ name: iOS app build
 
 # Builds the iPhone app on a Mac to make sure it compiles, then takes
 # App Store screenshots on the 6.9-inch iPhone simulator.
-# Runs only when something under ios/ changes, so score updates don't trigger it.
+# Manual only (Actions tab > iOS app build > Run workflow): the repo is private now, and a Mac
+# build costs about US$0.78 of the monthly free allowance. The person builds in Xcode.
 on:
-  push:
-    paths:
-      - "ios/**"
-      - ".github/workflows/ios-build.yml"
-  pull_request:
-    paths:
-      - "ios/**"
-      - ".github/workflows/ios-build.yml"
   workflow_dispatch:
 
 jobs:
