@@ -74,6 +74,8 @@ jobs:
           if [ -f /tmp/oil-news.json ]; then cp /tmp/oil-news.json data/oil-news.json; fi
           python3 -I tools/marketnews.py /tmp/market-news.json || echo "Market news failed"
           if [ -f /tmp/market-news.json ]; then cp /tmp/market-news.json data/market-news.json; fi
+          python3 -I tools/indices.py /tmp/indices.json || echo "Indices failed"
+          if [ -f /tmp/indices.json ]; then cp /tmp/indices.json data/indices.json; fi
           # Shared learning tools (data/learning.json: post-mortems, backtests, mistakes, market mood). Not on 15-min price runs.
           if [ "$MODE" != prices ]; then
             python3 -I tools/scan/learn.py /tmp/learning.json || echo "Learning failed"
@@ -94,12 +96,13 @@ jobs:
             if [ -f /tmp/oil-news.json ]; then cp /tmp/oil-news.json data/oil-news.json; fi
             if [ -f /tmp/market-news.json ]; then cp /tmp/market-news.json data/market-news.json; fi
             if [ -f /tmp/learning.json ]; then cp /tmp/learning.json data/learning.json; fi
+            if [ -f /tmp/indices.json ]; then cp /tmp/indices.json data/indices.json; fi
             git show HEAD:data/game.json > /tmp/old.json
             git show HEAD:data/leveraged/game.json > /tmp/old-lev.json 2>/dev/null || echo '{}' > /tmp/old-lev.json
             if [ "$MODE" = brief ]; then
               # Morning brief: the bots' own news notes only; no trades, prices or scores.
-              if [ -z "$(git status --porcelain bots data/oil-news.json data/market-news.json data/learning.json)" ]; then echo "No briefs."; exit 0; fi
-              git add bots data/oil-news.json data/market-news.json data/learning.json && git commit -q -m "Morning briefs $(TZ=America/Toronto date '+%b %-d')"
+              if [ -z "$(git status --porcelain bots data/oil-news.json data/market-news.json data/learning.json data/indices.json)" ]; then echo "No briefs."; exit 0; fi
+              git add bots data/oil-news.json data/market-news.json data/learning.json data/indices.json && git commit -q -m "Morning briefs $(TZ=America/Toronto date '+%b %-d')"
               if git push -q origin HEAD:main; then exit 0; fi
               sleep $((i * 10)); continue
             fi
