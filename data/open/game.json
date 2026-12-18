@@ -1,0 +1,127 @@
+{
+ "game": "open",
+ "test": false,
+ "currency": "CAD",
+ "updated": "2026-12-18T14:34:24",
+ "standings": [
+  {
+   "Player": "Richard test",
+   "Player id": "p-c9801afe1428",
+   "Total value": 10000.0,
+   "Return": 0.0,
+   "Cash": 10000.0,
+   "Shares value": 0.0,
+   "Vs TSX": 0.0,
+   "Note": "Joined Fri Dec 18",
+   "Joined": "2026-12-18T10:44:37",
+   "Name key": "0992418990c2",
+   "Name since": 1797622464.606513,
+   "Status": "active",
+   "Hidden": false,
+   "Today": 0.0,
+   "Today %": 0.0,
+   "Today date": "2026-12-18",
+   "Rank": 1
+  }
+ ],
+ "positions": [],
+ "trades": [],
+ "rejected": [],
+ "race": [
+  {
+   "Date": "2026-12-18",
+   "Series": "Richard test",
+   "Kind": "Player",
+   "Return": 0.0,
+   "Point": "Latest"
+  },
+  {
+   "Date": "2026-12-18",
+   "Series": "S&P/TSX Composite",
+   "Kind": "Benchmark",
+   "Return": 0.0,
+   "Point": "Latest"
+  }
+ ],
+ "leaderboard": [
+  {
+   "Name": "Richard",
+   "Player id": null,
+   "Kind": "Human",
+   "Return": 0.047018000000000004,
+   "Total value": 10470.18,
+   "Today %": 1.22,
+   "Joined": null,
+   "Rank": 1
+  },
+  {
+   "Name": "Jerry (ChatGPT)",
+   "Player id": null,
+   "Kind": "Bot",
+   "Return": 0.038470000000000004,
+   "Total value": 10384.7,
+   "Today %": 0.34,
+   "Joined": null,
+   "Rank": 2
+  },
+  {
+   "Name": "Claude (AI)",
+   "Player id": null,
+   "Kind": "Bot",
+   "Return": 0.011315999999999882,
+   "Total value": 10113.16,
+   "Today %": 0.71,
+   "Joined": null,
+   "Rank": 3
+  },
+  {
+   "Name": "Grok",
+   "Player id": null,
+   "Kind": "Bot",
+   "Return": 0.008077000000000112,
+   "Total value": 10080.77,
+   "Today %": 0.29,
+   "Joined": null,
+   "Rank": 4
+  },
+  {
+   "Name": "Richard test",
+   "Player id": "p-c9801afe1428",
+   "Kind": "Player",
+   "Return": 0.0,
+   "Total value": 10000.0,
+   "Today %": 0.0,
+   "Joined": "2026-12-18T10:44:37",
+   "Rank": 5
+  },
+  {
+   "Name": "Gemini",
+   "Player id": null,
+   "Kind": "Bot",
+   "Return": -0.014429999999999943,
+   "Total value": 9855.7,
+   "Today %": -0.08,
+   "Joined": null,
+   "Rank": 6
+  }
+ ],
+ "benchmark": {
+  "Index": "S&P/TSX Composite",
+  "Start": 34890.79,
+  "Start date": "2026-12-18",
+  "Latest": 34890.79,
+  "As of (ET)": "2026-12-18T14:34:16",
+  "Return": 0.0,
+  "Source": "Yahoo Finance (^GSPTSE)"
+ },
+ "quotes": [],
+ "lessons": [],
+ "picks": [],
+ "referee": {
+  "Last run (ET)": "2026-12-18T14:34:24",
+  "Filled": [],
+  "Refused": 0,
+  "Waiting": 0,
+  "Missing quotes": []
+ }
+}
