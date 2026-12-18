@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-18T15:05:41",
+ "updated": "2026-12-18T15:20:43",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7368.0,
-   "Change %": 1.48,
-   "As of (ET)": "2026-12-18T14:55:42"
+   "Price": 7370.5,
+   "Change %": 1.51,
+   "As of (ET)": "2026-12-18T15:10:43"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28071.25,
-   "Change %": 1.46,
-   "As of (ET)": "2026-12-18T14:55:42"
+   "Price": 28080.25,
+   "Change %": 1.49,
+   "As of (ET)": "2026-12-18T15:10:42"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50072.0,
-   "Change %": 1.43,
-   "As of (ET)": "2026-12-18T14:55:41"
+   "Price": 50083.0,
+   "Change %": 1.45,
+   "As of (ET)": "2026-12-18T15:10:35"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34921.25,
+   "Price": 34918.84,
    "Change %": 1.13,
-   "As of (ET)": "2026-12-18T15:05:31"
+   "As of (ET)": "2026-12-18T15:20:31"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.51,
-   "Change %": -14.08,
-   "As of (ET)": "2026-12-18T14:50:31"
+   "Price": 17.32,
+   "Change %": -15.01,
+   "As of (ET)": "2026-12-18T15:05:31"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 4.98,
    "Change %": 0.16,
-   "As of (ET)": "2026-12-18T14:50:34"
+   "As of (ET)": "2026-12-18T14:59:54"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
    "Price": 0.6936,
    "Change %": 0.13,
-   "As of (ET)": "2026-12-18T15:05:42"
+   "As of (ET)": "2026-12-18T15:20:45"
   },
   {
    "Name": "Nikkei 225",
@@ -170,7 +170,14 @@
  ],
  "headlines": [
   {
-   "Time": "2026-12-18T14:56:03",
+   "Time": "2026-12-18T15:15:50",
+   "Title": "Cuban GDP collapses as US piles on pressure",
+   "Source": "The Weekly Times",
+   "URL": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNTEweGxMU0VUWUk3OUY5b2taNkhQMDMzdmtxQzEtZElHRnRxbnBPdEVhRXRaRDdONmFvZWU4LTJ1d0lJU1JoZERXN3RJa2ZGcEd3ZFY4YjBYOHRTQTBmcm0ycEtGRHd6d0gzYlZZZ0VoYmkwM3RHbXQ5OXE5OXktRloyNXJVeFlISGc4Q1FVZ0xCOTl5MnRSd0x2ZjRuQThiY19xVXhoTVIySGZ6UUZBU3NIaGd0dEVXanBUUDY3Vm9UWlNpSTRaR2tzbXE0WVJXX2ZibVFZbw?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-18T15:05:10",
    "Title": "NASDAQ Index, SP500, Dow Jones Forecasts – NASDAQ Rallies Despite Micron’s Pullback",
    "Source": "FXEmpire",
    "URL": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcGJtRzFvNE90RG92ci1FMXEtZkR5aUJLN2p5NlY1ajVFdGhOaEFmR3I4ckpzakN0a2Fla204NTBrRFlvN1J4ejJpUFVWU204SHNuRGRRcDhaRWlNVDgyckxoZzlneGJfcGEzOEdDT0ctNTBEdjN4OEtjRF9ZMXpOM1VYWFV4QkxidEVrUVQtYWZtS2dKa2U0RHlCTHRnLVd6NjVoYjhHdVVLZGhrdzVlcThhb3FZNnp3UktHWVM4THNsQkV4VnYzUQ?oc=5",
@@ -240,6 +247,13 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-18T14:25:36",
+   "Title": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPdUtYYzhSNkdVZVh1OUtwTmpvdGpySWlQYi0wSC1oUG43NWF1MnlRSVdEamV6T0lkaXpfLUdyMlZxNXowazZOMXF4LV94eVFSYkFEOExfcmhaN1FZbEloYS1XLTdVSkxSc1VMN0VKWm1XbHJBVmluTmdGdG5ULWFCenZUX3lqNmt4YVpCTzlYbDVhckV2TU9JVGctYzBJN0FCaUtBc3ZHdXZOb0lXTU5aTlBMM1Z6dHNibGRPcUl6ZjdUcWVDZ1ltdGl6aGxiUVhvbXJyYXMtaVNkZW9rUU80TkZpN2JJRy1qeGhwdS1HakJ6RWNsb1BWamowWE5ycV9YMzhxZzhR?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-18T14:24:00",
    "Title": "Christmas Tree Sales Offer Clues for Consumer Stocks This Holiday Season",
    "Source": "Yahoo Finance",
@@ -250,7 +264,7 @@
    "Time": "2026-12-18T14:23:00",
    "Title": "Victoria unemployment rate update",
    "Source": "crossroadstoday.com",
-   "URL": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMkFaVWduX2U3SWFGd0tPOGRoZGRReDZhWnBpbURYNHhIeXR1UGRkS2RGc2J0UlRmX3RnZkJ4eWFfMlRVck43V1FvX09JeUFzcGtTREZoLVJucVhZMVloYmZBa1NFU0NiZG9nTC15VFhZY3BRS2IwdXhack4xTmRfVHhEU3BPNElCUUVWOTR1dlJXX3FHOGlqOGVCRzl2bXNIcEVPd1pTel9pMl9oMW9iVDFEZ19JZVRRZFlXcw?oc=5",
+   "URL": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUjRocVM4ZlM4YXk0bmZ6M3hpeDNQUUVOdW5hVUZiNTJMUE5KS3Mwa2xuYlBhdEJZbHpraFY4cFFtdHdsVXZlZTJpbWhFVHRyS2wxbi1DZjQ0VnlEb3E4X1dDLTM5bHF1WjgzOUl4eEhIaUh3RGplemxRZXM5MUxmWGVBWnh6YlFQZTJzcVJFazYzVTdiNl94eWUtWm9HRV9tX0NVUDFYVS15WXhGeTFqVHNFLWljZnF4OWFKVFJkRkpQcjV6bUtKVU1VWQ?oc=5",
    "Tag": "Economy"
   },
   {
@@ -259,6 +273,13 @@
    "Source": "Morningstar",
    "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORFlMUGR2OVk2MlFvOFI1SGxzTTRELWJ6UlZNSnlnOWl3VFVwZ0VuZVp6cmlnNWUteVJhX2YxaHJVNGdFeXRsYURGdF9vUjNFemdONWRmSVFYa2xlUFk1RU5uUDlodEZlZDJBSmNpaHhmNElxNkl6cGVWSDd4dDdTZVM1eEFXbUxDb1dHa1F1bXJMQ05D?oc=5",
    "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-18T14:19:00",
+   "Title": "Wall Street rises as megacaps, financials offset Micron warning impact",
+   "Source": "The Detroit News",
+   "URL": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeUpTSjVZNzZIbGkzTFdVbzVlSkRzZzhEQUgyM3hxWFdGOHpMWTJuNFRybDR5UmhQVVhuVUJvZ0F5TFJyS0U0ZlBTc2dNQS1FajBIQkhzeEsxMmtHUUlrbERjanlPNW9zYnhIUjBIbEpGMnFzWFpMNXpNbm15d2lQTlpMRjhTYWpBaFhPZWxER2F0X0JoUUxPeGpXZHJwSl82UjlvYW11WXg3VWJMcmlWcHdWdEZ6VXhiTXpSVl9uUUNRZi1DOWJGNEN3TjZnWElkTnc?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-18T14:15:00",
@@ -303,13 +324,6 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-18T13:55:32",
-   "Title": "Cuban GDP collapses as US piles on pressure",
-   "Source": "France 24",
-   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZnRuV29aOVctc2JLMjAxS0E5SWxjODM3SDlhUlZQeU04QWZRVHVYdnR4QkVncUNySk14X0JXWlUyYUhSLWZlQlVaNU51UFVONUR5bWpHV0FvaG9ncm11dFItcC0wNGE3UDlOaHVxY0p6UmlTeUk4YW1zamFxSWhmZU1yYzlPczRBb0lSbVJfY2NzZDhL?oc=5",
-   "Tag": "Economy"
-  },
-  {
    "Time": "2026-12-18T13:50:55",
    "Title": "Blackberry, best performing stock on TSX in 2026, beats revenue forecast estimates",
    "Source": "BNN Bloomberg",
@@ -345,6 +359,13 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-18T13:38:01",
+   "Title": "Colombia Unexpectedly Increases Key Interest Rate to 12.5%",
+   "Source": "Bloomberg",
+   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNEZJY242al9JWDdDTWV3bk9pMmxxcURSNHlJRmQ4QXFVUnRYS2JRRVNpUHV2c1cwSHludTdnbVhVS2wxOXRXOEZjUTN5V0hqcllUZEFMazdva09TRzZ6VVdSdkxubHhScWJ5cmRmbVlaM2ZFQXVZNFIxWUF5S1B4RzJFU3VPZFBOcEJnRFRqTnVTRjFRbXd5QURYaGNwM0tHNllFOEhRS2ZKbVFX?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-18T13:36:25",
    "Title": "Wall Street Advances Intraday Following Strong Consumer Sentiment Report",
    "Source": "Yahoo Finance",
@@ -356,27 +377,6 @@
    "Title": "Why Wall Street’s 2028 Fears Ignore Micron’s Locked-In 2027 Cash—and a Path to $1,560",
    "Source": "The Globe and Mail",
    "URL": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQY29iMm9PenpxVUFfY01NcEZDYUxlSWhxZ3E3bU1vblRUMjlHM3h1NDNIdFBWa0xZajJGN1B6RGxocWtZU1c3Ukl2X0Nza09QbFRvOURVY1dZTmVKaFdPM0FhQ2I5V1ZCN2lELVpfT1EybmZQMlBNbVFVODFoMDJIX3ZEMVZSbmdIVG5KczJKc3pxb21YLWNsSWthLW5PSFU2RG0xcWlRakRBdGJBWnA5OFVmZW82YktqUzJaUmNtMFlFcVpyYmdKeHRxRExtNXhrcS16cXV4NVpObDk2ODcyajRXdG02c3hsaUpnM0dUUC1rRldPelE?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T13:31:56",
-   "Title": "CFOs Expect to Raise Prices 4.4% in 2027 as Inflation Sticks",
-   "Source": "WSJ",
-   "URL": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQTg4OXktemZGMGk1U0wwWm9SN2hWVjhGTzZTZHl4UGFYYTd5TlktUWlmbEtUVC1EV3FxUk04UDlJOTNtOUZwOW9sY0syeHljeEgyd1JvUlIxeFkxNWUtUzhULW5tZ01IWjFXN0hJMUJpckVNaEN3aHZnYVVrSGJmbF9WWWpqemJSRi1WNW9MVko5NkM4OG85YWpKYlJRVlp1dUE?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-18T13:29:28",
-   "Title": "Nvidia, AI and Other Tech Stocks Pop as Dow Soars 1,000 Points",
-   "Source": "Yahoo Finance",
-   "URL": "https://firstformoney.com/nvidia-ai-and-other-tech-stocks-pop-as-dow-soars-1000-points/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T13:23:38",
-   "Title": "The Stock Market in 2027: Every Sub-5% Gain for the S&P 500 Since 1965 Was Followed by a Double-Digit Year",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPb3RubFA2SGNONmVObF9fOVREME5LS3lCZ0Fic3BIWGdPQXlkVTFBS3d6bnJDa1B4amEzX3E3Nk5fWXhOOFZZMDc0NWZWcUxMSDVWcldtTFBLWmVvdmZCVHZndzlzOEFxM3pXWldEOTNwMVNsdHVERDJIQTJKMEI3eHFZNmpaMkhEMWpCQUZTUTBReFZiUUV5NzczYnoxMEpzMkVMZE5UdXFka1NUNnhERlZYZXQyLUVMeHJjZ0RlaFd0UzNEQVEwTzNadWlVVy03Y0MzaFZ6T1VVcDVseURMV3p0eVhaUnZrS1ZfVHBnZFFpYl9ERExmeUxneWY5QjNvaC1Nbkh6TlRHeDNCeEx5M25vTVp0YWdOM0E?oc=5",
    "Tag": "Markets"
   }
  ],
