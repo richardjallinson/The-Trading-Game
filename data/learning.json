@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:19:37",
+ "updated": "2026-12-18T16:54:28",
  "date": "2026-12-18",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
@@ -4445,11 +4445,11 @@
   },
   "XUT": {
    "Ticker": "XUT",
-   "Days": 244,
+   "Days": 252,
    "As of": "2026-12-18",
-   "Year %": 24.47,
-   "Daily swing %": 0.69,
-   "Any 5 days %": 0.48,
+   "Year %": 25.53,
+   "Daily swing %": 0.68,
+   "Any 5 days %": 0.47,
    "Any 5 days up": 0.67,
    "Today": [],
    "Setups": [
@@ -4462,10 +4462,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 58,
-     "Avg next day %": 0.18,
+     "Times": 61,
+     "Avg next day %": 0.17,
      "Avg 5 days %": 0.57,
-     "Up after 5 days": 0.67
+     "Up after 5 days": 0.69
     },
     {
      "Setup": "3 down days in a row",
@@ -6382,7 +6382,7 @@
    "Sector": "Energy",
    "Symbol": "XEG",
    "Oil": {
-    "Beta": 0.47,
+    "Beta": 0.48,
     "Corr": 0.69
    },
    "US 10-yr yield": {
@@ -6574,7 +6574,7 @@
     "Corr": -0.06
    },
    "Canadian dollar": {
-    "Beta": 1.05,
+    "Beta": 1.06,
     "Corr": 0.3
    }
   },
