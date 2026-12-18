@@ -1,0 +1,5 @@
+{
+ "note": "Players game moderation (edited by hand or by the automation thread at the person's ask). hidden: Player ids whose name is shown as 'Player xxxx'. banned: Player ids left out of every file and whose orders are refused. Ids are the public 'Player id' values (p-...). The person can also set a Player record's status to \"banned\" in the CloudKit dashboard. Two reports from different people hide a name until it changes.",
+ "hidden": [],
+ "banned": []
+}

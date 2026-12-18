@@ -8,7 +8,7 @@ Reads (never writes) the app's CloudKit public records with the referee's server
 An order counts only if the iCloud user who CREATED it owns that Player record, so nobody can trade
 for someone else.
 
-Writes only data/open-test/game.json (same shape as data/game.json: standings, positions, trades,
+Writes data/open/game.json and data/open/wallstreet/game.json (stage 3; open-test was stage 2) (same shape as data/game.json: standings, positions, trades,
 race, benchmark). Each filled trade carries "Order id" (the Order recordName); refused orders go to
 "rejected" with a reason. Nothing in the Regular or Leveraged games, alerts, votes or race changes.
 
@@ -20,17 +20,34 @@ for the next price run in the trading day.
   python3 -I tools/opengame.py --dry      print what would happen, write nothing
   python3 -I tools/opengame.py            fill and write data/open-test/game.json
 """
-import datetime, json, os, sys
+import datetime, hashlib, json, os, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import referee  # noqa: E402
 import votes    # noqa: E402  (CloudKit request signing)
 
-OUT = os.path.join(referee.REPO, "data", "open-test", "game.json")
-ENV = "test"
-GAME = "open"
 MAX_SHARES = 1_000_000
+MODERATION = os.path.join(referee.REPO, "data", "open", "moderation.json")
+REPORTS_TO_HIDE = 2          # distinct people reporting a name hides it (shown as "Player xxxx") until it changes
+BAD_WORDS = ("fuck", "shit", "cunt", "bitch", "nigg", "fag", "rape", "nazi", "hitler", "porn", "dick", "cock", "pussy",
+             "whore", "slut", "retard", "kill")
+
+# Order "game" -> output file. Test ("test") and App Store ("live") players play together in the public files;
+# data/open-test/game.json (stage 2) is no longer written.
+OUTS = {"open": "data/open/game.json", "open-wall": "data/open/wallstreet/game.json"}
+ENVS = ("test", "live")
+GAME, OUT = "open", os.path.join(referee.REPO, OUTS["open"])
+
+
+def public_id(record_name):
+    """The id shown in the public files: a short hash of the CloudKit Player recordName (never the iCloud id)."""
+    return "p-" + hashlib.sha256(record_name.encode()).hexdigest()[:12]
+
+
+def clean_name(name):
+    low = "".join(ch for ch in name.lower() if ch.isalnum())
+    return not any(w in low for w in BAD_WORDS)
 
 
 def query_all(record_type, filters):
@@ -65,52 +82,117 @@ def eq(name, value):
 
 
 def new_game(now):
-    q = referee.quote("^GSPTSE")
+    q = referee.quote(referee.BENCH_SYM)
     start, asof = (q["price"], referee.iso(q["time"])) if q else (None, None)
-    return {"game": "open-test", "test": True, "updated": referee.iso(now),
-            "standings": [], "positions": [], "trades": [], "rejected": [], "race": [],
+    return {"game": GAME, "test": False, "currency": referee.CURRENCY, "updated": referee.iso(now),
+            "standings": [], "positions": [], "trades": [], "rejected": [], "race": [], "leaderboard": [],
             "benchmark": {"Index": referee.INDEX, "Start": start, "Start date": now.date().isoformat(),
-                          "Latest": start, "As of (ET)": asof, "Return": 0.0, "Source": "Yahoo Finance (^GSPTSE)"},
+                          "Latest": start, "As of (ET)": asof, "Return": 0.0, "Source": f"Yahoo Finance ({referee.BENCH_SYM})"},
             "quotes": [], "lessons": [], "picks": []}
 
 
-def main():
-    dry = "--dry" in sys.argv
+def moderation():
+    try:
+        m = json.load(open(MODERATION, encoding="utf-8"))
+    except (OSError, ValueError):
+        m = {}
+    return set(m.get("hidden", [])), set(m.get("banned", []))
+
+
+def purge(game, pid, name):
+    """A deleted or banned player: remove every row of theirs (deleted accounts leave nothing behind)."""
+    game["standings"] = [s for s in game["standings"] if s.get("Player id") != pid]
+    for coll in ("positions", "trades", "rejected"):
+        game[coll] = [x for x in game.get(coll, []) if x.get("Player") != name and x.get("Player id") != pid]
+    game["race"] = [r for r in game.get("race", []) if r.get("Series") != name]
+
+
+def leaderboard(game):
+    """Everyone together: open-game players + the bots and Richard from the real game (read only), ranked by Return."""
+    real = os.path.join(referee.REPO, "data", "wallstreet" if GAME == "open-wall" else "", "game.json")
+    rows = [{"Name": s["Player"], "Player id": s["Player id"], "Kind": "Player", "Return": s["Return"],
+             "Total value": s["Total value"], "Today %": s.get("Today %"), "Joined": s.get("Joined")}
+            for s in game["standings"]]
+    try:
+        rg = json.load(open(real, encoding="utf-8"))
+        for s in rg["standings"]:
+            rows.append({"Name": s["Player"], "Player id": None, "Kind": "Human" if s["Player"] in referee.JOINERS else "Bot",
+                         "Return": s["Return"], "Total value": s["Total value"], "Today %": s.get("Today %"),
+                         "Joined": None, **({"Color": s["Color"]} if s.get("Color") else {})})
+    except (OSError, ValueError, KeyError):
+        pass
+    rows.sort(key=lambda r: -(r["Return"] or 0))
+    for i, r in enumerate(rows):
+        r["Rank"] = i + 1
+    return rows
+
+
+def run_one(dry):
     now = referee.now_et(); today = now.date()
-    players = query_all("Player", [eq("env", ENV)])
-    if players is None:
-        print("Open game: no CloudKit key here; nothing to do."); return 0
+    if GAME == "open-wall" and today.isoformat() < referee.SIDE_GAMES["wallstreet"]["start"]:
+        print(f"Open Wall Street starts {referee.SIDE_GAMES['wallstreet']['start']}; nothing to do."); return 0
+    players = []
+    for env in ENVS:
+        got = query_all("Player", [eq("env", env)])
+        if got is None:
+            print("Open game: no CloudKit key here; nothing to do."); return 0
+        players += got
     orders = query_all("Order", [eq("game", GAME)])
+    try:
+        reports = query_all("Report", []) or []
+    except Exception:          # record type not deployed yet
+        reports = []
+    hidden, banned = moderation()
+    reports = [(field(r, "player") or "", (r.get("created") or {}).get("userRecordName", ""),
+                ((r.get("created") or {}).get("timestamp") or 0) / 1000) for r in reports]
     game = json.load(open(OUT, encoding="utf-8")) if os.path.exists(OUT) else new_game(now)
     old = {k: v for k, v in game.items() if k not in ("updated", "referee")} if os.path.exists(OUT) else None
-    game.setdefault("rejected", [])
+    for k in ("rejected", "leaderboard"):
+        game.setdefault(k, [])
     if game["benchmark"].get("Start") is None:
         game["benchmark"] = new_game(now)["benchmark"]
 
-    # Players: one row each, C$10,000 to start. A player's name can change; their record stays the key.
-    by_id = {}
+    # Players: one row each, 10,000 to start. The public "Player id" is a hash; the CloudKit record stays private.
+    by_id, gone = {}, []
     for p in players:
-        rid, name = p.get("recordName", ""), (field(p, "name") or "").strip()
+        rid, name = p.get("recordName", ""), " ".join((field(p, "name") or "").split())[:20]
+        status = field(p, "status") or "active"
         if not rid.startswith("player-") or not name:
             continue
-        by_id[rid] = p
-        row = next((s for s in game["standings"] if s.get("Player id") == rid), None)
+        pid = public_id(rid)
+        if status in ("deleted", "banned") or pid in banned:
+            gone.append(pid); continue
+        by_id[rid] = (p, pid)
+        nkey = hashlib.sha256((rid + name).encode()).hexdigest()[:12]   # private salt: hidden names can't be guessed
+        row = next((s for s in game["standings"] if s.get("Player id") == pid), None)
         if row is None:
             joined = stamp(p, "joined") or now
-            row = {"Player": name, "Player id": rid, "Total value": referee.START_CASH, "Return": 0.0,
+            row = {"Player": name, "Player id": pid, "Total value": referee.START_CASH, "Return": 0.0,
                    "Cash": referee.START_CASH, "Shares value": 0.0, "Vs TSX": 0.0,
-                   "Note": f"Joined {joined:%a %b %-d}", "Joined": referee.iso(joined)}
+                   "Note": f"Joined {joined:%a %b %-d}", "Joined": referee.iso(joined),
+                   "Name key": nkey, "Name since": now.timestamp()}
             game["standings"].append(row)
-            print(f"New player: {name}")
-        if row["Player"] != name:          # renamed: carry the new name everywhere
-            for coll in ("positions", "trades"):
+            print(f"New player: {pid}")
+        if row.get("Name key") != nkey:     # renamed: earlier reports were about the old name
+            row["Name key"], row["Name since"] = nkey, now.timestamp()
+        nrep = len({who for p_, who, t in reports if p_ == pid and who and t >= row.get("Name since", 0)})
+        row["Status"] = status
+        row["Hidden"] = pid in hidden or not clean_name(name) or nrep >= REPORTS_TO_HIDE
+        show = f"Player {pid[2:6]}" if row["Hidden"] else name    # a hidden name never appears in the public file
+        if row["Player"] != show:          # carry the shown name everywhere
+            for coll in ("positions", "trades", "rejected"):
                 for x in game[coll]:
                     if x.get("Player") == row["Player"]:
-                        x["Player"] = name
-            row["Player"] = name
-        row["Status"] = field(p, "status") or "active"
+                        x["Player"] = show
+            game["race"] = [dict(r, Series=show) if r.get("Series") == row["Player"] else r for r in game["race"]]
+            row["Player"] = show
+    live_ids = {pid for _, pid in by_id.values()}
+    if players or len(game["standings"]) <= 1:        # never purge everyone on an empty (failed) query
+        for s in list(game["standings"]):
+            if s["Player id"] not in live_ids:
+                print(f"Removed player: {s['Player']} ({'banned' if s['Player id'] in banned else 'account deleted'})")
+                purge(game, s["Player id"], s["Player"])
     referee.totals(game)    # Total value is needed for the Venture 25% check
-
     done = {t.get("Order id") for t in game["trades"]} | {r.get("Order id") for r in game["rejected"]}
     open_now = referee.trading_day(today) and (9, 30) <= (now.hour, now.minute) and now <= referee.trade_deadline(today)
     filled, refused, waiting = [], [], 0
@@ -119,22 +201,23 @@ def main():
         if not oid or oid in done:
             continue
         placed = stamp(o, "placed") or now
-        pid = field(o, "player") or ""
-        row = next((s for s in game["standings"] if s.get("Player id") == pid), None)
+        rid = field(o, "player") or ""
+        pid = by_id[rid][1] if rid in by_id else ""
+        row = next((s for s in game["standings"] if s.get("Player id") == pid), None) if pid else None
         action = str(field(o, "action") or "").strip().capitalize()
         ticker = referee.norm_ticker(field(o, "ticker"))
         shares = field(o, "shares")
 
         def reject(why):
-            game["rejected"].append({"Order id": oid, "Player": row["Player"] if row else pid, "Action": action,
+            game["rejected"].append({"Order id": oid, "Player": row["Player"] if row else "unknown", "Player id": pid or None, "Action": action,
                                      "Ticker": ticker, "Shares": shares, "Placed (ET)": referee.iso(placed),
                                      "Reason": why, "At (ET)": referee.iso(now)})
-            refused.append(f"{row['Player'] if row else pid}: {action} {shares} {ticker} -> {why}")
+            refused.append(f"{row['Player'] if row else 'unknown'}: {action} {shares} {ticker} -> {why}")
 
         creator = (o.get("created") or {}).get("userRecordName", "")
-        if row is None or pid not in by_id:
-            reject("no such test player"); continue
-        if "player-" + creator != pid:
+        if row is None:
+            reject("no such player"); continue
+        if "player-" + creator != rid:
             reject("order wasn't placed by that player"); continue
         if row.get("Status", "active") != "active":
             reject("player isn't active"); continue
@@ -181,10 +264,11 @@ def main():
         referee.totals(game)
 
     missing = referee.reprice(game, "scan", today) if referee.trading_day(today) else []
+    game["leaderboard"] = leaderboard(game)
     game["updated"] = referee.iso(now)
     game["referee"] = {"Last run (ET)": referee.iso(now), "Filled": filled, "Refused": len(refused),
                        "Waiting": waiting, "Missing quotes": missing}
-    print(f"Open game (test) {referee.iso(now)} ET: {len(by_id)} player(s), {len(orders or [])} order(s); "
+    print(f"Open game {GAME} {referee.iso(now)} ET: {len(by_id)} player(s), {len(orders or [])} order(s); "
           f"filled {len(filled)}, refused {len(refused)}, waiting {waiting}. Missing quotes: {missing or 'none'}.")
     for x in filled:
         print("  FILLED", x)
@@ -201,6 +285,21 @@ def main():
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(game, f, indent=1, ensure_ascii=False); f.write("\n")
     return 0
+
+
+def main():
+    """No --game: run each game in its own process (the Wall Street one switches the referee to US quotes)."""
+    global GAME, OUT
+    g = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--game=")), None)
+    if g is None:
+        for name in OUTS:
+            subprocess.run([sys.executable, "-I", os.path.abspath(__file__), f"--game={name}"] +
+                           (["--dry"] if "--dry" in sys.argv else []), timeout=300)
+        return 0
+    GAME, OUT = g, os.path.join(referee.REPO, OUTS[g])
+    if g == "open-wall":
+        referee.use_game("wallstreet")
+    return run_one("--dry" in sys.argv)
 
 
 if __name__ == "__main__":
