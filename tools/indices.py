@@ -16,9 +16,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from oilnews import ET, REPO, get, iso  # noqa: E402
 
 INDICES = [("^GSPTSE", "S&P/TSX", "TSX"), ("TX60.TS", "TSX 60", "TSX 60"), ("^DJI", "Dow", "Dow"), ("^GSPC", "S&P 500", "S&P 500"),
-           ("CL=F", "WTI", "WTI"), ("CAD=X", "USD/CAD", "USD/CAD")]
-CHART = {"^GSPTSE": "$TSX", "^DJI": "$INDU", "^GSPC": "$SPX", "CL=F": "$WTIC", "CAD=X": "$USDCAD"}   # StockCharts (TSX 60: none)
-DIGITS = {"CAD=X": 4}   # USD/CAD = Canadian dollars per US dollar; WTI is US$ per barrel
+           ("CL=F", "WTI", "WTI"), ("CAD=X", "USD/CAD", "USD/CAD"), ("GC=F", "Gold", "Gold"), ("SI=F", "Silver", "Silver")]
+CHART = {"^GSPTSE": "$TSX", "^DJI": "$INDU", "^GSPC": "$SPX", "CL=F": "$WTIC", "CAD=X": "$USDCAD", "GC=F": "$GOLD", "SI=F": "$SILVER"}   # StockCharts (TSX 60: none)
+DIGITS = {"CAD=X": 4}   # USD/CAD = Canadian dollars per US dollar; WTI US$/barrel; gold and silver US$/ounce (futures)
 
 
 def one(sym, name, short):
