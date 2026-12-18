@@ -18,7 +18,7 @@ STEP 1 - CloudKit: add the Report record type (5 minutes)
 2. Go to the Development environment > Schema > Record Types > "+".
 3. Name it: Report
 4. Add these fields:
-     player    String
+     player    String   (the public "p-..." player id)
      name      String
      reason    String
      reporter  String

@@ -1,5 +1,6 @@
 import SwiftUI
 import CloudKit
+import CryptoKit
 
 /// The contest rules, the players, and where the numbers come from.
 struct RulesTab: View {
@@ -471,6 +472,17 @@ enum PlayersBeta {
 
     // MARK: iCloud
 
+    /// The id the referee publishes for a player: "p-" + the first 12 hex characters of SHA-256 of
+    /// the Player recordName, so iCloud ids never appear in the public files.
+    static func publicID(_ recordName: String) -> String {
+        guard !recordName.isEmpty else { return "" }
+        let digest = SHA256.hash(data: Data(recordName.utf8))
+        return "p-" + String(digest.map { String(format: "%02x", $0) }.joined().prefix(12))
+    }
+
+    /// This phone's player, as it appears in the public files.
+    static var myPublicID: String { publicID(UserDefaults.standard.string(forKey: playerIDKey) ?? "") }
+
     static func recordID() async throws -> CKRecord.ID {
         let me = try await CKContainer(identifier: InstantAlerts.containerID).userRecordID()
         return CKRecord.ID(recordName: "player-" + me.recordName)
@@ -538,7 +550,7 @@ enum PlayersBeta {
         rec["player"] = playerID as CKRecordValue
         rec["name"] = name as CKRecordValue
         rec["reason"] = reason as CKRecordValue
-        rec["reporter"] = (UserDefaults.standard.string(forKey: playerIDKey) ?? "") as CKRecordValue
+        rec["reporter"] = myPublicID as CKRecordValue
         rec["at"] = Date() as CKRecordValue
         _ = try await database.modifyRecords(saving: [rec], deleting: [])
     }
@@ -791,6 +803,8 @@ struct OpenTestFile {
     var filled: Set<String> = []
     struct Refused: Identifiable { let id: String; let player, action, ticker, reason, at: String; let shares: Double? }
     var rejected: [Refused] = []
+    /// The referee's "leaderboard": players, bots and Richard together, best return first.
+    var leaderboard: [LeaderRow] = []
 
     static let url = GameFeed.base + "data/open/game.json"
     static let wallURL = GameFeed.base + "data/open/wallstreet/game.json"
@@ -805,6 +819,19 @@ struct OpenTestFile {
             let id = J.text(s["Player id"]); if !id.isEmpty { idToName[id] = J.text(s["Player"]) }
         }
         filled = Set(J.dicts(root["trades"]).map { J.text($0["Order id"]) }.filter { !$0.isEmpty })
+        leaderboard = J.dicts(root["leaderboard"]).compactMap { d in
+            let name = J.text(d["Name"])
+            guard !name.isEmpty else { return nil }
+            let pid = J.text(d["Player id"])
+            let kind: LeaderRow.Kind
+            switch J.text(d["Kind"]).lowercased() {
+            case "player": kind = .player
+            case "human": kind = .human
+            default: kind = .bot
+            }
+            return LeaderRow(id: pid.isEmpty ? name : pid, name: name, kind: kind, value: J.double(d["Total value"]),
+                             ret: J.double(d["Return"]), today: J.double(d["Today %"]), since: J.text(d["Joined"]))
+        }
         rejected = J.dicts(root["rejected"]).map {
             Refused(id: J.text($0["Order id"]), player: J.text($0["Player"]), action: J.text($0["Action"]),
                     ticker: J.text($0["Ticker"]), reason: J.text($0["Reason"]), at: J.text($0["At (ET)"]),
@@ -912,7 +939,7 @@ struct BetaTradePage: View {
     @State private var placing = false
     @State private var placed: String?
 
-    private var displayName: String { file?.idToName[playerID] ?? name }
+    private var displayName: String { file?.idToName[PlayersBeta.publicID(playerID)] ?? file?.idToName[playerID] ?? name }
     private var standing: Standing? { file?.game.standings.first { $0.player == displayName } }
     private var positions: [Position] { file?.game.positions.filter { $0.player == displayName } ?? [] }
     private var cash: Double { standing?.cash ?? PlayersBeta.startingCash }
@@ -1216,7 +1243,7 @@ struct LeaderRow: Identifiable, Hashable {
 /// (from the game's own file) and the players (data/open/). Tabs: Everyone, Bots, Friends.
 struct LeaderboardSheet: View {
     @State var wall: Bool
-    @AppStorage(PlayersBeta.playerIDKey) private var myID = ""
+    @AppStorage(PlayersBeta.playerIDKey) private var myRecordName = ""
     @AppStorage(PlayersBeta.friendsKey) private var friendsRaw = ""
     @AppStorage(PlayersBeta.blockedKey) private var blockedRaw = ""
     @State private var tab = "Everyone"
@@ -1227,6 +1254,7 @@ struct LeaderboardSheet: View {
     @State private var note: String?
 
     private static let tabs = ["Everyone", "Bots", "Friends"]
+    private var myID: String { PlayersBeta.publicID(myRecordName) }
 
     var body: some View {
         PlayerSheetFrame(title: "Leaderboard") {
@@ -1342,6 +1370,12 @@ struct LeaderboardSheet: View {
             }
         }
         let file = await o
+        if let file, !file.leaderboard.isEmpty {
+            // The referee's ready-made table (same one the website shows).
+            updated = file.game.updated
+            rows = file.leaderboard
+            return
+        }
         if let file {
             updated = file.game.updated
             let byName = Dictionary(file.idToName.map { ($0.value, $0.key) }, uniquingKeysWith: { a, _ in a })
