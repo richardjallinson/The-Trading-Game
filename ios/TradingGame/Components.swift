@@ -175,31 +175,50 @@ struct QuoteLink: View {
 final class IndexFeed: ObservableObject {
     static let shared = IndexFeed()
     @Published var indices: [IndexQuote] = []
+    /// US row for Bots vs. Wall Street: S&P 500, Dow, Nasdaq, ... (data/indices.json "us").
+    @Published var us: [IndexQuote] = []
     private var loading = false
 
     func load() async {
         guard !loading else { return }
         loading = true
         defer { loading = false }
-        if let list = await GameFeed.fetchIndices() { indices = list }
+        guard let data = await GameFeed.fetchIndicesData() else { return }
+        if let list = IndexQuote.parse(data), !list.isEmpty { indices = list }
+        if let list = IndexQuote.parse(data, key: "us") { us = list }
+        // NYSE holidays and early closes from "us_market", on top of the built-in list.
+        if let root = J.object(data), let m = root["us_market"] as? JSONDict {
+            let hol = J.dicts(m["Holidays"]).map { String(J.text($0["Date"]).prefix(10)) }.filter { !$0.isEmpty }
+            let early = J.dicts(m["Early closes"]).map { String(J.text($0["Date"]).prefix(10)) }.filter { !$0.isEmpty }
+            USCalendar.extraHolidays = Set(hol)
+            USCalendar.extraEarlyCloses = Set(early)
+        }
+    }
+
+    /// The row to show: the US one on Wall Street (Canadian row until the US one is published).
+    func row(us wantUS: Bool) -> [IndexQuote] {
+        wantUS && !us.isEmpty ? us : indices
     }
 }
 
 /// The ticker: S&P/TSX, TSX 60, Dow and S&P 500 with level and today's change. Tap one for its chart.
 struct IndexTicker: View {
     @ObservedObject private var feed = IndexFeed.shared
+    /// Wall Street: NYSE status line and the US row (S&P 500, Dow, Nasdaq first).
+    var us = false
 
     var body: some View {
+        let rows = feed.row(us: us)
         Group {
-            if !feed.indices.isEmpty {
+            if !rows.isEmpty {
                 VStack(alignment: .leading, spacing: 4) {
                     TimelineView(.periodic(from: .now, by: 30)) { ctx in
-                        MarketStatusLine(now: ctx.date)
+                        MarketStatusLine(now: ctx.date, us: us)
                     }
                     // One slim row that slides sideways (person's ask, Dec 18).
                     ScrollView(.horizontal, showsIndicators: false) {
                         HStack(spacing: 0) {
-                            ForEach(Array(feed.indices.enumerated()), id: \.element.id) { i, q in
+                            ForEach(Array(rows.enumerated()), id: \.element.id) { i, q in
                                 if i > 0 {
                                     Rectangle().fill(Theme.line).frame(width: 1, height: 22)
                                 }
@@ -211,7 +230,7 @@ struct IndexTicker: View {
                     }
                     .background(RoundedRectangle(cornerRadius: 12).fill(Theme.inset))
                     .overlay(RoundedRectangle(cornerRadius: 12).stroke(Theme.goldTrim, lineWidth: 1))
-                    if let t = feed.indices.first?.asOf, !t.isEmpty {
+                    if let t = rows.first?.asOf, !t.isEmpty {
                         Text("Delayed · " + Fmt.when(t) + " ET · slide for more")
                             .font(Theme.serif(11, weight: .regular))
                             .lineLimit(1)
@@ -284,6 +303,12 @@ struct IndexTicker: View {
 /// Worked out on the phone from TSX hours (9:30 AM-4 PM ET, 1 PM on early-close days) and the holiday list.
 struct MarketStatusLine: View {
     let now: Date
+    /// Wall Street: NYSE hours and the US holiday list instead of the TSX's.
+    var us = false
+
+    private func isTrading(_ day: String) -> Bool { us ? USCalendar.isTradingDay(day) : TSXCalendar.isTradingDay(day) }
+    private func nextTrading(after day: String) -> String { us ? USCalendar.nextTradingDay(after: day) : TSXCalendar.nextTradingDay(after: day) }
+    private func isEarly(_ day: String) -> Bool { us ? USCalendar.earlyCloses.contains(day) : TSXCalendar.earlyCloses.contains(day) }
 
     private static let cal: Calendar = {
         var c = Calendar(identifier: .gregorian)
@@ -298,9 +323,9 @@ struct MarketStatusLine: View {
         return "\(h % 12 == 0 ? 12 : h % 12):" + String(format: "%02d", m) + (h >= 12 ? " PM" : " AM")
     }
 
-    private static func dayLabel(_ day: String, today: String) -> String {
+    private static func dayLabel(_ day: String, today: String, next: String) -> String {
         if day == today { return "" }
-        if day == TSXCalendar.nextTradingDay(after: today), let d = Fmt.day(day),
+        if day == next, let d = Fmt.day(day),
            cal.dateComponents([.day], from: Fmt.day(today) ?? d, to: d).day == 1 { return "tomorrow " }
         guard let d = Fmt.day(day) else { return "" }
         let names = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
@@ -312,8 +337,8 @@ struct MarketStatusLine: View {
         let c = Self.cal.dateComponents([.hour, .minute], from: now)
         let mins = (c.hour ?? 0) * 60 + (c.minute ?? 0)
         let openAt = 9 * 60 + 30
-        let trading = TSXCalendar.isTradingDay(today)
-        let early = TSXCalendar.earlyCloses.contains(today)
+        let trading = isTrading(today)
+        let early = isEarly(today)
         let closeAt = early ? 13 * 60 : 16 * 60
         let lastScan = early ? 12 * 60 + 45 : 15 * 60 + 45
         // Next scan at :45, 9:45 AM to the last scan of the day.
@@ -322,27 +347,27 @@ struct MarketStatusLine: View {
             if s % 60 > 45 { s = (s / 60 + 1) * 60 + 45 } else { s = (s / 60) * 60 + 45 }
             return s <= lastScan ? s : nil
         }
-        let nextDay = TSXCalendar.nextTradingDay(after: today)
+        let nextDay = nextTrading(after: today)
         if trading && mins >= openAt && mins < closeAt {
             let left = closeAt - mins
             let scan = firstScan(onOrAfter: mins).map { "Next scan " + Self.clock($0) }
-                ?? "Next scan " + Self.dayLabel(nextDay, today: today) + "9:45 AM"
+                ?? "Next scan " + Self.dayLabel(nextDay, today: today, next: nextDay) + "9:45 AM"
             return Status(open: true, text: "Open · closes in " + (left >= 60 ? "\(left / 60)h \(left % 60)m" : "\(left)m"), scan: scan)
         }
         let openDay = (trading && mins < openAt) ? today : nextDay
-        let label = Self.dayLabel(openDay, today: today)
+        let label = Self.dayLabel(openDay, today: today, next: nextDay)
         let scanDay = (trading && mins < lastScan) ? today : nextDay
         let scanToday = trading && mins < lastScan
         let scanAt = scanToday ? (firstScan(onOrAfter: mins) ?? 9 * 60 + 45) : 9 * 60 + 45
         return Status(open: false, text: "Closed · opens " + label + "9:30 AM",
-                      scan: "Next scan " + Self.dayLabel(scanDay, today: today) + Self.clock(scanAt))
+                      scan: "Next scan " + Self.dayLabel(scanDay, today: today, next: nextDay) + Self.clock(scanAt))
     }
 
     var body: some View {
         let s = status
         HStack(spacing: 6) {
             Circle().fill(s.open ? Theme.green : Theme.muted).frame(width: 7, height: 7)
-            Text("TSX " + s.text)
+            Text((us ? "NYSE " : "TSX ") + s.text)
                 .font(Theme.book(.caption, .semibold))
                 .foregroundColor(s.open ? Theme.cream : Theme.muted)
                 .lineLimit(1)

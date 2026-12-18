@@ -231,9 +231,9 @@ struct IndexQuote: Identifiable, Hashable {
     var short: String = ""
     var label: String { short.isEmpty ? name : short }
 
-    static func parse(_ data: Data) -> [IndexQuote]? {
+    static func parse(_ data: Data, key: String = "indices") -> [IndexQuote]? {
         guard let root = J.object(data) else { return nil }
-        return J.dicts(root["indices"]).map { d in
+        return J.dicts(root[key]).map { d in
             IndexQuote(name: J.text(d["Name"]), symbol: J.text(d["Symbol"]), price: J.double(d["Price"]),
                        change: J.double(d["Change"]), changePct: J.double(d["Change %"]),
                        asOf: J.text(d["As of (ET)"]), chart: J.text(d["Chart"]), short: J.text(d["Short"]))
@@ -317,6 +317,8 @@ struct GameData {
     /// The round these numbers belong to. game.json may say so under "round";
     /// otherwise it's the round that includes the last update.
     var round: RoundInfo = RoundInfo.forDay(Fmt.todayET())
+    /// True for data/wallstreet/game.json (US$, NYSE calendar).
+    var isWallStreet = false
 
     init() {}
 
@@ -326,7 +328,10 @@ struct GameData {
         standings = J.dicts(root["standings"]).map(Standing.init).filter { !$0.player.isEmpty }
         for s in standings where !s.color.isEmpty { PlayerStyle.register(s.player, hex: s.color) }
         for s in standings where s.note.lowercased().contains("human") { PlayerStyle.humans.insert(s.player) }
-        if let r = RoundInfo(json: root["round"]) {
+        isWallStreet = J.text(root["game"]) == "wallstreet" || J.text(root["currency"]) == "USD"
+        if isWallStreet {
+            round = RoundInfo.wallStreet(json: root["round"])
+        } else if let r = RoundInfo(json: root["round"]) {
             round = r
         } else {
             // Before the "round" field exists, the numbers are Round 1's (or the round of the last update).

@@ -32,7 +32,7 @@ struct HeaderView: View {
             Button {
                 showPoster = true
             } label: {
-                Image("Banner")
+                Image(Art.banner(store.league))
                     .resizable()
                     .aspectRatio(2.0, contentMode: .fit)
                     .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
@@ -42,7 +42,9 @@ struct HeaderView: View {
                     )
             }
             .buttonStyle(.plain)
-            .accessibilityLabel("Jerry, Gemini, Grok and Claude in business suits over the Toronto skyline, under the title Bots vs. Bay Street. Show the full poster")
+            .accessibilityLabel(Art.hasWall && store.league.isUS
+                ? "Jerry, Gemini, Grok and Claude in business suits over the New York skyline, under the title Bots vs. Wall Street. Show the full poster"
+                : "Jerry, Gemini, Grok and Claude in business suits over the Toronto skyline, under the title Bots vs. Bay Street. Show the full poster")
 
             Text(store.league.appTitle)
                 .font(Theme.serif(26))
@@ -55,9 +57,21 @@ struct HeaderView: View {
                 .foregroundColor(Theme.cream)
     }
 
+    /// "ROUND 1 · TRADING DAY 3 OF 10". On Wall Street it is that game's own round on the US calendar
+    /// ("ROUND 1 · STARTS TUE DEC 29" until then), even before its file exists.
+    private var roundLine: String {
+        let r: RoundInfo
+        if store.league == .wall {
+            r = store.game.isWallStreet ? store.game.round : RoundInfo.wallStreet(json: nil)
+        } else {
+            r = store.game.round
+        }
+        return r.name.uppercased() + " · " + r.dayLine.uppercased()
+    }
+
     @ViewBuilder
     private var bottom: some View {
-            Text(store.game.round.name.uppercased() + " · " + store.game.round.dayLine.uppercased())
+            Text(roundLine)
                 .font(Theme.serif(12, weight: .heavy))
                 .tracking(2)
                 .foregroundColor(Theme.goldTrim)
@@ -132,7 +146,7 @@ struct PosterSheet: View {
         ZStack(alignment: .topTrailing) {
             Theme.bg.ignoresSafeArea()
             ScrollView {
-                Image("Poster")
+                Image(Art.poster(League.current))
                     .resizable()
                     .aspectRatio(contentMode: .fit)
                     .accessibilityLabel("Bots vs. Bay Street poster: Jerry, Gemini, Grok and Claude in suits in a Bay Street trading office, with the CN Tower at sunset behind them.")
@@ -277,7 +291,7 @@ struct OilNewsSheet: View {
                 Text("Updated " + Fmt.when(n.updated) + " ET")
                     .font(Theme.book(.footnote)).foregroundColor(Theme.muted)
             }
-            if section == .markets { IndexTicker() }
+            if section == .markets { IndexTicker(us: League.current.isUS) }
             if !n.prices.isEmpty {
                 VStack(alignment: .leading, spacing: 6) {
                     Text(section == .oil ? "Oil prices" : "Markets").font(Theme.serif(18)).foregroundColor(Theme.gold)
@@ -373,5 +387,15 @@ struct OilNewsSheet: View {
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .card()
         }
+    }
+}
+
+/// The poster art for each game. Wall Street uses "BannerWall"/"PosterWall" once those images are in the
+/// asset catalog; until then every game shows the Bay Street poster.
+enum Art {
+    static let hasWall = UIImage(named: "BannerWall") != nil
+    static func banner(_ league: League) -> String { league.isUS && hasWall ? "BannerWall" : "Banner" }
+    static func poster(_ league: League) -> String {
+        league.isUS && UIImage(named: "PosterWall") != nil ? "PosterWall" : "Poster"
     }
 }

@@ -22,7 +22,7 @@ struct ScoreboardTab: View {
         GamePage(showsLeague: false) {
             HeaderView(part: .top)
             LeagueBlock()
-            IndexTicker()
+            IndexTicker(us: store.league.isUS)
             HeaderView(part: .bottom)
             JoinGameLink()
             LedeView(game: store.game)
