@@ -164,20 +164,52 @@ about the oil game only):
   "evidence": "what happened in the oil account today", "action": "what you'll do differently there tomorrow"}"""
 
 
+WS_GAME = os.path.join(REPO, "data", "wallstreet", "game.json")
+WS = None   # Bots vs. Wall Street (data/wallstreet/game.json), loaded in main() from its start (Tue Dec 29) on US trading days
+
+WS_RULES = """THIRD ACCOUNT: BOTS VS. WALL STREET (separate US$10,000 account, separate scoreboard, from Tue Dec 29)
+- NYSE and Nasdaq stocks and ETFs (NYSE Arca / NYSE American ETFs too), in US dollars. Plain US tickers: AAPL, BRK.B, SPY.
+  No OTC/pink sheets, no stocks under US$1, the stock must trade at least US$1 million a day (20-day average),
+  and no 3x leveraged funds (2x funds such as SSO, QLD, SDS, QID are allowed).
+- Same rules otherwise: whole shares, cash only (no margin, shorts or options), 3:55 PM ET last trade, the referee fills
+  at its own Yahoo quote (the last price), stop-loss / take-profit orders allowed (US$ price or % of cost).
+- Benchmarks to beat: the S&P 500, and simply holding QQQ (Nasdaq 100) from the start.
+- Decide this account on its own merits; holding cash is fine. The US SCAN below is the shared table for this game."""
+
+ASK_WS = """Also decide the WALL STREET account in the same JSON object, under "wallstreet":
+ "wallstreet": {{"trades": [{{"action": "Buy" or "Sell", "ticker": "NYSE or Nasdaq symbol, e.g. AAPL or BRK.B", "shares": whole number,
+   "reason": "one plain sentence"}}], "orders": [same format as above but US$ prices, optional]}}
+Use "wallstreet": {{"trades": []}} to hold."""
+
+ASK_WS_REPORT = """Also add, in the same JSON object, a SEPARATE report for your WALL STREET account (its own trash talk and lesson,
+about the Wall Street game only):
+ "wallstreet": {"quote": "one short, friendly trash-talk line about the Wall Street game", "lesson": "one lesson from today's Wall Street trading",
+  "evidence": "what happened in the Wall Street account today", "action": "what you'll do differently there tomorrow"}"""
+
+
+def ws_block(player, bot):
+    import usscan
+    return side_block(player, bot, WS, "wallstreet", WS_RULES, None, market="US") + ["", usscan.packet()]
+
+
 def lev_block(player, bot):
     return side_block(player, bot, LEV, "leveraged", LEV_RULES, referee.LEVERAGED)
 
 
-def side_block(player, bot, G, sub, rules, tickers):
+def side_block(player, bot, G, sub, rules, tickers, market=None):
     import scorecard
-    word = sub.upper()
+    word = "WALL STREET" if sub == "wallstreet" else sub.upper()
+    cur = "US$" if market == "US" else "C$"
     me = next(s for s in G["standings"] if s["Player"] == player)
     mine = [p for p in G["positions"] if p["Player"] == player]
     out = ["", rules, "", f"{word} STANDINGS:"]
     out += [f"  {s['Rank']}. {s['Player']}: ${s['Total value']:,.2f} ({s['Return']*100:+.2f}%)" for s in G["standings"]]
     b2 = G.get("benchmark2")
     if b2 and b2.get("Return") is not None:
-        out += [f"  Benchmark to beat: {b2['Index']} since the start = {b2['Return']*100:+.2f}% (C${b2.get('Value (C$)', 0):,.2f})"]
+        out += [f"  Benchmark to beat: {b2['Index']} since the start = {b2['Return']*100:+.2f}% ({cur}{b2.get('Value (C$)', 0):,.2f})"]
+    b = G.get("benchmark") or {}
+    if market == "US" and b.get("Return") is not None:
+        out += [f"  Index: {b.get('Index')} since the start = {b['Return']*100:+.2f}%"]
     out += [f"YOUR {word} ACCOUNT: cash ${me['Cash']:,.2f}"]
     out += [f"  {p['Shares']:g} {p['Ticker']} @ {p['Price']} (cost ${p['Cost']:,.2f}, gain ${p['Gain']:,.2f})" for p in mine] or ["  no holdings"]
     held = {p["Ticker"] for p in mine}
@@ -187,9 +219,10 @@ def side_block(player, bot, G, sub, rules, tickers):
     ords = [f"  {t}: stop {r.get('stop_loss') or '-'}, take-profit {r.get('take_profit') or '-'} (set {r.get('set_time_et', '')[5:16]})"
             for t, r in latest.items() if t in held and (r.get("stop_loss") or r.get("take_profit"))]
     out += [f"YOUR {word} ORDERS (fired orders drop off once the shares are sold):"] + (ords or ["  none"])
-    out += [f"{word} FUND QUOTES (referee's, ~15 min delayed):"]
-    for t in sorted(tickers):
-        q = referee.quote(t)
+    if tickers is not None:
+        out += [f"{word} FUND QUOTES (referee's, ~15 min delayed):"]
+    for t in sorted(tickers if tickers is not None else held):
+        q = referee.quote(t, market)
         out.append(f"  {t}: {q['price']} at {q['time']:%-I:%M %p %b %-d}" if q else f"  {t}: no quote")
     ll = [l for l in G.get("lessons", []) if l.get("Player") == player][-3:]
     if ll:
@@ -324,6 +357,8 @@ def build_prompt(player, game, scan_text, mode, now, bot=""):
         lines += lev_block(player, bot)
     if OIL and mode in ("scan", "report"):
         lines += side_block(player, bot, OIL, "oil", OIL_RULES, referee.OIL)
+    if WS and mode in ("scan", "report"):
+        lines += ws_block(player, bot)
     lines += ["", learning(player, mode, game)]
     lines += ["", "MARKET PACKET (same for every player):", scan_text, "", oil_news(), "", market_news(), "",
               "Use web search for news on the big movers, your holdings and today's events: at most 3 searches this turn "
@@ -337,10 +372,14 @@ def build_prompt(player, game, scan_text, mode, now, bot=""):
         lines += [ASK_OIL.format()]
     if OIL and mode == "report":
         lines += [ASK_OIL_REPORT]
+    if WS and mode == "scan":
+        lines += [ASK_WS.format()]
+    if WS and mode == "report":
+        lines += [ASK_WS_REPORT]
     return "\n".join(lines), me, mine
 
 
-def place(bot, player, game, trades, orders_in, now, sub):
+def place(bot, player, game, trades, orders_in, now, sub, market=None):
     """Price this turn's trades at the referee's quote and write them (and any orders) to bots/<bot>/<sub>."""
     stamp = now.strftime("%Y-%m-%d %H:%M")
     me = next(s for s in game["standings"] if s["Player"] == player)
@@ -356,7 +395,7 @@ def place(bot, player, game, trades, orders_in, now, sub):
             shares = int(float(t.get("shares", 0)))
         except (TypeError, ValueError):
             continue
-        q = referee.quote(ticker)
+        q = referee.quote(ticker, market)
         if not q or shares <= 0 or action not in ("Buy", "Sell"):
             print(f"  skipped {t}: no quote or bad order"); continue
         price = referee.fill_price(q, ticker, action)
@@ -438,11 +477,14 @@ def main():
             if any((r.get("date") or "")[:10] == today.isoformat() for r in referee.read_csv(f"bots/{bot}/daily.csv")):
                 print("Today's report is already in."); return 0
     game = json.load(open(referee.GAME, encoding="utf-8"))
-    global LEV, OIL
+    global LEV, OIL, WS
     if os.path.exists(LEV_GAME):
         LEV = json.load(open(LEV_GAME, encoding="utf-8"))
     if "oil" in referee.SIDE_GAMES and os.path.exists(OIL_GAME) and today.isoformat() >= referee.SIDE_GAMES["oil"]["start"]:
         OIL = json.load(open(OIL_GAME, encoding="utf-8"))
+    ws_start = referee.SIDE_GAMES.get("wallstreet", {}).get("start", "9999")
+    if os.path.exists(WS_GAME) and today.isoformat() >= ws_start and today.isoformat() not in referee.US_HOLIDAYS:
+        WS = json.load(open(WS_GAME, encoding="utf-8"))
     player = cfg["player"]
     me0 = next(s for s in game["standings"] if s["Player"] == player)
     hold = ",".join(f"{p['Ticker']}:{p['Shares']:g}" for p in game["positions"] if p["Player"] == player)
@@ -483,7 +525,7 @@ def main():
             f.write(json.dumps(rep, ensure_ascii=False) + "\n")
         append_csv(f"bots/{bot}/daily.csv", DAILY_HEAD, [[d, f"{me['Cash']:.2f}", f"{me['Shares value']:.2f}",
                                                           "0.00", f"{me['Total value']:.2f}", ans.get("summary", "")]])
-        for sub, G in (("leveraged", LEV), ("oil", OIL)):
+        for sub, G in (("leveraged", LEV), ("oil", OIL), ("wallstreet", WS)):
             if not G:
                 continue
             lr = ans.get(sub) if isinstance(ans.get(sub), dict) else None
@@ -499,14 +541,16 @@ def main():
         return 0
 
     n = place(bot, player, game, ans.get("trades"), ans.get("orders"), now, "")
-    for sub, G, allowed in (("leveraged", LEV, referee.LEVERAGED), ("oil", OIL, referee.OIL)):
+    for sub, G, allowed in (("leveraged", LEV, referee.LEVERAGED), ("oil", OIL, referee.OIL), ("wallstreet", WS, None)):
         if not G or not isinstance(ans.get(sub), dict):
             continue
         side = ans[sub]
-        bad = [t for t in side.get("trades") or [] if referee.norm_ticker(t.get("ticker", "")) not in allowed]
+        bad = [t for t in side.get("trades") or [] if not isinstance(t, dict) or
+               (allowed is not None and referee.norm_ticker(t.get("ticker", "")) not in allowed)]
         for t in bad:
-            print(f"  {sub}: skipped {t}, only {sorted(allowed)} allowed")
-        n += place(bot, player, G, [t for t in side.get("trades") or [] if t not in bad], side.get("orders"), now, sub + "/")
+            print(f"  {sub}: skipped {t}, only {sorted(allowed or [])} allowed")
+        n += place(bot, player, G, [t for t in side.get("trades") or [] if t not in bad], side.get("orders"), now, sub + "/",
+                   market="US" if sub == "wallstreet" else None)
     watch = [w for w in (ans.get("watch") or []) if isinstance(w, dict) and w.get("ticker")][:5]
     if "watch" in ans:
         with open(os.path.join(REPO, "bots", bot, "watchlist.csv"), "w", newline="", encoding="utf-8") as f:
