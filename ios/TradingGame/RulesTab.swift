@@ -1418,10 +1418,13 @@ struct LeaderLine: View {
             badge
             VStack(alignment: .leading, spacing: 1) {
                 HStack(spacing: 6) {
-                    Text(row.name)
+                    // Bots by short name ("Jerry"): the BOT tag says the rest.
+                    Text(row.kind == .bot ? row.name.shortPlayerName : row.name)
                         .font(Theme.book(.subheadline, .semibold))
                         .foregroundColor(mine ? Theme.gold : Theme.cream)
                         .lineLimit(1)
+                        .minimumScaleFactor(0.75)
+                        .layoutPriority(1)
                     if !tag.isEmpty {
                         Text(tag)
                             .font(Theme.serif(9, weight: .heavy))
