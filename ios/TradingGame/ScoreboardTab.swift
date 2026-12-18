@@ -18,9 +18,12 @@ struct ScoreboardTab: View {
     }
 
     var body: some View {
-        GamePage {
+        // Website order: picture, title, The Trading Game, game switch, ticker, then the rest.
+        GamePage(showsLeague: false) {
+            HeaderView(part: .top)
+            LeagueBlock()
             IndexTicker()
-            HeaderView()
+            HeaderView(part: .bottom)
             JoinGameLink()
             LedeView(game: store.game)
             if store.game.standings.isEmpty {
