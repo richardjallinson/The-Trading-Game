@@ -13,6 +13,9 @@ on:
         description: "Send one test alert"
         type: boolean
         default: true
+      before:
+        description: "After a game.json push to the public repo: its previous main commit (sends that push's alerts instead of a test)"
+        default: ""
 
 concurrency:
   group: instant-alerts
@@ -20,12 +23,27 @@ concurrency:
 
 jobs:
   alert:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
     timeout-minutes: 5
+    env:
+      SITE_REPO: ${{ secrets.PUBLIC_REPO_TOKEN != '' && 'richardjallinson/The-Trading-Game' || github.repository }}
+      SITE_TOKEN: ${{ secrets.PUBLIC_REPO_TOKEN || github.token }}
     steps:
       - uses: actions/checkout@v4
         with:
+          repository: ${{ env.SITE_REPO }}
+          token: ${{ env.SITE_TOKEN }}
           fetch-depth: 0
+
+      - name: Bring in the code (private repo)
+        uses: actions/checkout@v4
+        with:
+          path: code
+          sparse-checkout: tools
+
+      - name: Use this repo's tools on the public data
+        run: |
+          if [ "$SITE_REPO" != "${{ github.repository }}" ]; then rm -rf tools && cp -r code/tools tools; fi
 
       - run: pip install --quiet cryptography
 
@@ -35,10 +53,10 @@ jobs:
           CLOUDKIT_PRIVATE_KEY: ${{ secrets.CLOUDKIT_PRIVATE_KEY }}
           CLOUDKIT_ENV: ${{ vars.CLOUDKIT_ENV }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          BEFORE="${{ github.event.before || github.event.inputs.before }}"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -z "$BEFORE" ]; then
             python3 tools/push_alerts.py --test
             exit 0
           fi
-          BEFORE="${{ github.event.before }}"
           git show "$BEFORE:data/game.json" > /tmp/old.json 2>/dev/null || echo "{}" > /tmp/old.json
           python3 tools/push_alerts.py /tmp/old.json data/game.json
