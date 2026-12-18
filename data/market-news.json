@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-18T16:05:52",
+ "updated": "2026-12-18T16:10:41",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7367.0,
-   "Change %": 1.46,
-   "As of (ET)": "2026-12-18T15:55:52"
+   "Price": 7377.0,
+   "Change %": 1.6,
+   "As of (ET)": "2026-12-18T16:00:42"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28095.5,
-   "Change %": 1.55,
-   "As of (ET)": "2026-12-18T15:55:52"
+   "Price": 28127.0,
+   "Change %": 1.66,
+   "As of (ET)": "2026-12-18T16:00:42"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50005.0,
-   "Change %": 1.29,
-   "As of (ET)": "2026-12-18T15:55:51"
+   "Price": 50043.0,
+   "Change %": 1.37,
+   "As of (ET)": "2026-12-18T16:00:40"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
    "Price": 34779.31,
    "Change %": 0.72,
-   "As of (ET)": "2026-12-18T16:05:46"
+   "As of (ET)": "2026-12-18T16:10:31"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.55,
-   "Change %": -13.89,
-   "As of (ET)": "2026-12-18T15:50:46"
+   "Price": 17.42,
+   "Change %": -14.52,
+   "As of (ET)": "2026-12-18T15:55:31"
   },
   {
    "Name": "U.S. 10-year yield",
@@ -48,7 +48,7 @@
    "Symbol": "CADUSD=X",
    "Price": 0.6934,
    "Change %": 0.1,
-   "As of (ET)": "2026-12-18T16:05:53"
+   "As of (ET)": "2026-12-18T16:10:41"
   },
   {
    "Name": "Nikkei 225",
@@ -170,6 +170,34 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-18T16:07:00",
+   "Title": "CBO sees higher inflation, more rate hikes and almost jobless growth in 2027",
+   "Source": "Fortune",
+   "URL": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTZKRzZtWEx6SERjY2JaQzhCWjU0V1NiNk1YdDZGbnljWElyZ3FYM09hWDg1MS02RW9tWlhzSUdCVjVqRks4YkJvcEpXRmZFUzhaTHA4SzFDNlh2RkZPcUl1bXZHMnIwUGlHOHdMck1MdHhSeXl6TW5PZmphcENYNnM4N0VrLWdvS2VSZmhUUkFNU3pJWWE3eGV1cw?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-18T16:05:59",
+   "Title": "AI is fuelling unemployment in Switzerland, study shows",
+   "Source": "lenews.ch",
+   "URL": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNDd1aFI0TXJZMm1ORXhGMVJQaFpseExXOFcxRzZ3MmdnVUd2aF9hcFFLbG5SYnlPcWVrQkhucnI4cEhjZnRMVy1DREFoc1FpVF9Jb2FDbkJ2SVVFRHBUZF90N3ROT21UOGFTRHNnOTIyemdkVDhxUmtYQml6M1QzQ2RLN3JDenRMWlFlTw?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-18T16:00:00",
+   "Title": "Warren Buffett Loved Predictable Businesses: These 2 TSX Stocks Could Deliver for Decades",
+   "Source": "The Motley Fool Canada",
+   "URL": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMTRDenpSZmhsYmFoYzNvaXQ1YzBYUW5qRTZjamZVZGJYXzdzR3lycjU5YjJmcFdKemgxUWNSNGdiWURIODM2aVNqd3dCVFBSVWU5c21aUmV2TGVnVFE0UnNfOUhYUVJ1OE5SQ0U4TTF5ZmNfdjFjZkZQX0JpVjR5LV9RN0FHamlSWXBJUnBfRTZMNzVSWkVHYTVMcDNoRmwwbXo5dko4cXg3MElCMUxiSG5RZzBFTnNSMW1pbw?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-18T15:58:13",
+   "Title": "Trading Up: Northern Ireland’s labour paradox – record low unemployment meets private sector squeeze",
+   "Source": "The Irish News",
+   "URL": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcHZmSGxRMDVZLVFCWHdxRVZsRFppNXVjc0VVSXdtcmlfdGkzNlZ3eERad3VOdWJuTVlnaHlEMHpOb3RHOGExam4zN2JlUlppQ3BKdnZXbkxmM0dBbmZ4MXV3U2tZTS1Pc084X0MtVnl3Qk02V0ZwTVd0R2hLdXZHTDItOVZQVTNEbENvU016Zzdyd09VYXFNT0xlLWhJbktBVWwwbVQwUmRETkZxZXRSdGpGdlFtal9CNVpHQzBGUFExWmVib1FZVjRZNVJiaDFESzhyMnRDVjdBcnlicFJpY3ZucEtzazM1WUFsenAtMS1sSGRlb0JR?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-18T15:53:01",
    "Title": "Rigetti Computing Stock Is Skyrocketing Today",
    "Source": "Yahoo Finance",
@@ -191,11 +219,25 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-18T15:41:00",
+   "Title": "Why Vita Coco Stock Rallied Today",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VX3RYeGRLaHpiak1RM2FKeTN1OEQ0WWgzUmk1YTJBc1I1eGkwc1Z2aC1BeTJxRVNiRlh1UmVTOHZMaFNYOUpubDhtWlB1MGM2Ul94ZzY0VkFCRUdqMkJ2N045QmRtSTRfM29oM0JlLW9Ebmc?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-18T15:35:00",
    "Title": "Kaplan: AI's Disinflationary Effect Years Away; Fed Must Tackle Inflation First",
    "Source": "BigGo Finance",
    "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TR1JpMEJGNEJEUnFzRDRFVFZsTnBST0h1djRkN1BCRncyVXR2QVBVZEpIRk9IMFBnbEhiNmkwN2dJU211WEw0eDA4cE9IbzJPejZUbmljV1VoMzlpdHNZREZibmg0Y2xxWUxBa1pQVVZ1UlpnTHc?oc=5",
    "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-18T15:33:25",
+   "Title": "Kern County sees slight drop in November unemployment rate: report",
+   "Source": "KGET.com",
+   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRnBZUkJFaVZSRFBrMGg3QzV1dzRWMnp2bjVmLU4xR3VIQndWdFY4d0dwajRSR0wxWGZFQUwxZU1ZUWtCeURIOTRtWjYxTGtwVUlZMUNVMklhRk5GTHM1ZXBiMlRsWWZlVmNZOWxNZGhBaW9oZzBSQTl5d2syeTdPMmVNb0lfdDluMG9NZ2dVQ1ZIdEFnaE9vTm9iY2ZSQTkyZjNtWm1pZUFkM1R10gGyAUFVX3lxTE1GTXN0QzUtbFU3QlQtdW1UdTlGSkVjcGdiTy1xdXVSX0FXTnFGUW9SRUZwYzlLNjhhVXhwcnpGMG9pbjM0WG1scUZONkV6UEQyY2RGZDBrZFlESzNjNnhpZXNjVng5ekxnRHczcE5HTDhpeU05bm1LVUNXbHJ2dkpYb0x5dlAtMlVEdXAybEVObmllQnFzRTlsdUZMZXJRWGNaU1JGVjNGWkMyVjQ3Q1d1b2c?oc=5",
+   "Tag": "Economy"
   },
   {
    "Time": "2026-12-18T15:31:00",
@@ -238,6 +280,13 @@
    "Source": "IntelliNews",
    "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObE16WlJkc3pPa1gycFFocmpBV3FRaXdQaDFTeldwNU83SXpVOEpwVE5hbTdYQU81cjc5d1NjdzlfTUZDc202YWZXN2dYd2hBUXVvY09IeXpsRUVORkRYTE5qVFJhcUhuOGlGRE5iTk80cjZJNFlUbVpWUTVta2Q0WWRCVVVCaU9XVTVob1NtdlVjcFVFNC0wUXF4TGx4MnhJNHY4enM5UmFRdV9YZmxoNkFVNnFvWWVqM0E?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-18T15:09:02",
+   "Title": "CES Energy Solutions (TSX:CEU) Stock Looks Fully Priced Against Current Earnings",
+   "Source": "Yahoo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSzREeFRJNUt5T3dxSzNTeWxXUmxqbm82ZHY5QzhoZGhaWmQyc0pwRGxEYzNyN0JSZTNtUXNKYjNtekk0aFduV0JGOWlSQjVLa2JXNkp3TkkzWnZNMllCQnh0Y1pwbmFKY0pRM1ZBSW9GZ3E1Z21oX2pCbGluLUZkQnBEamFRNEJfTUNydjNoWWd5a2FQaU16Wg?oc=5",
+   "Tag": "TSX"
   },
   {
    "Time": "2026-12-18T15:05:10",
@@ -328,55 +377,6 @@
    "Title": "Will the Fed Have to Keep Raising Rates Next Year? Hammack Sees \"Several More Hikes,\" Goolsbee Worries AI Boom Is Fueling Inflation",
    "Source": "BigGo Finance",
    "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51dTQxOHozYTlPcER6Tlc1dmFrZlVMYl8wNExyWUhyUWFLQUhYU0NqdDMxQklhM3VSb0Z3NW53aC12MnNCSVZ2b25SS2NYcWFmbXVSaEVNVENKX1R5UkZ5by1iNldEWVd2QjFYTUNIcDE1N3hSY3c?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-18T14:24:00",
-   "Title": "Christmas Tree Sales Offer Clues for Consumer Stocks This Holiday Season",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/m/1310816e-32af-378d-be85-911aa5771793/christmas-tree-sales-offer.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T14:23:00",
-   "Title": "Victoria unemployment rate update",
-   "Source": "crossroadstoday.com",
-   "URL": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUjRocVM4ZlM4YXk0bmZ6M3hpeDNQUUVOdW5hVUZiNTJMUE5KS3Mwa2xuYlBhdEJZbHpraFY4cFFtdHdsVXZlZTJpbWhFVHRyS2wxbi1DZjQ0VnlEb3E4X1dDLTM5bHF1WjgzOUl4eEhIaUh3RGplemxRZXM5MUxmWGVBWnh6YlFQZTJzcVJFazYzVTdiNl94eWUtWm9HRV9tX0NVUDFYVS15WXhGeTFqVHNFLWljZnF4OWFKVFJkRkpQcjV6bUtKVU1VWQ?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-18T14:19:24",
-   "Title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027",
-   "Source": "Morningstar",
-   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORFlMUGR2OVk2MlFvOFI1SGxzTTRELWJ6UlZNSnlnOWl3VFVwZ0VuZVp6cmlnNWUteVJhX2YxaHJVNGdFeXRsYURGdF9vUjNFemdONWRmSVFYa2xlUFk1RU5uUDlodEZlZDJBSmNpaHhmNElxNkl6cGVWSDd4dDdTZVM1eEFXbUxDb1dHa1F1bXJMQ05D?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-18T14:19:00",
-   "Title": "Wall Street rises as megacaps, financials offset Micron warning impact",
-   "Source": "The Detroit News",
-   "URL": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeUpTSjVZNzZIbGkzTFdVbzVlSkRzZzhEQUgyM3hxWFdGOHpMWTJuNFRybDR5UmhQVVhuVUJvZ0F5TFJyS0U0ZlBTc2dNQS1FajBIQkhzeEsxMmtHUUlrbERjanlPNW9zYnhIUjBIbEpGMnFzWFpMNXpNbm15d2lQTlpMRjhTYWpBaFhPZWxER2F0X0JoUUxPeGpXZHJwSl82UjlvYW11WXg3VWJMcmlWcHdWdEZ6VXhiTXpSVl9uUUNRZi1DOWJGNEN3TjZnWElkTnc?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T14:15:00",
-   "Title": "TSX Today: Canadian Stocks Erase Weekly Losses as a Year-End Rally Builds",
-   "Source": "The Motley Fool Canada",
-   "URL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM1RwT0VrWERrbTdVOS1mLWlWSDZ4Y3VhVFRjYmRFNEN4QW9HdUNHZUZSOEFSeWZPUHlBdTdwaGkxcG9pb2xDX2dPZ1VWVEI0TUR1RnZOdDR5S3RwMFB6ZWV2UWdQcDN6VnNmZllPanR0cDBFNUpDRU5VQzVQR2l3SUNSZmV6MzVlQ0VDRXAydFlwYmpDRkc5N0U4NHNPS0NjeHg3YmlGYw?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-18T14:04:02",
-   "Title": "Why Nike Stock Is Sinking Today",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.fool.com/investing/2026/12/18/why-nike-stock-is-sinking-today/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-18T14:02:14",
-   "Title": "Fed Officials Signal More 2027 Rate Hikes to Fight Inflation",
-   "Source": "Bitcoin News",
-   "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT3ByMGNkeS1KVWZ3YkdWalBqRGUtR0tyUUlrdXAzYzFuOXdUaFpvaVgyRXAxVkllYktzaElfVEl0T3JXVHFRQ0k5X2xZRjJFZmlVN05PVEo1Y1U0MVVrbzJESTJJQjZzQlFzR2pGV29rS2RSYzZ4eGczX1NhZHN0Mi1BM0VrMk1uU1lacUV6OGlKMEl1b0E?oc=5",
    "Tag": "Central banks"
   }
  ],
