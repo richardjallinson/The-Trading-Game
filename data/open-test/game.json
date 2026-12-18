@@ -1,0 +1,61 @@
+{
+ "game": "open-test",
+ "test": true,
+ "updated": "2026-12-18T10:48:09",
+ "standings": [
+  {
+   "Player": "Richard test",
+   "Player id": "player-_5d787b92de65d032cb04ee5781ce598d",
+   "Total value": 10000.0,
+   "Return": 0.0,
+   "Cash": 10000.0,
+   "Shares value": 0.0,
+   "Vs TSX": 0.0,
+   "Note": "Joined Fri Dec 18",
+   "Joined": "2026-12-18T10:44:37",
+   "Status": "active",
+   "Today": 0.0,
+   "Today %": 0.0,
+   "Today date": "2026-12-18",
+   "Rank": 1
+  }
+ ],
+ "positions": [],
+ "trades": [],
+ "rejected": [],
+ "race": [
+  {
+   "Date": "2026-12-18",
+   "Series": "Richard test",
+   "Kind": "Player",
+   "Return": 0.0,
+   "Point": "Latest"
+  },
+  {
+   "Date": "2026-12-18",
+   "Series": "S&P/TSX Composite",
+   "Kind": "Benchmark",
+   "Return": 0.0,
+   "Point": "Latest"
+  }
+ ],
+ "benchmark": {
+  "Index": "S&P/TSX Composite",
+  "Start": 34798.56,
+  "Start date": "2026-12-18",
+  "Latest": 34798.56,
+  "As of (ET)": "2026-12-18T10:48:01",
+  "Return": 0.0,
+  "Source": "Yahoo Finance (^GSPTSE)"
+ },
+ "quotes": [],
+ "lessons": [],
+ "picks": [],
+ "referee": {
+  "Last run (ET)": "2026-12-18T10:48:09",
+  "Filled": [],
+  "Refused": 0,
+  "Waiting": 0,
+  "Missing quotes": []
+ }
+}
