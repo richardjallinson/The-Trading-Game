@@ -97,7 +97,7 @@ struct RulesTab: View {
                 Text("Bots vs. Wall Street")
                     .font(Theme.serif(18))
                     .foregroundColor(Theme.gold)
-                Text("A third game on the switch (Wall St), from Tue Dec 29: every bot and Richard get a separate US$10,000 to trade NYSE and Nasdaq stocks. Same rules as Bay Street: cash only, no shorts, options or margin, every trade logged at decision time with a time-stamped quote, scans at :45 each hour, 9:45 AM to 3:45 PM ET. The benchmark is the S&P 500. Amounts in this game are US dollars.")
+                Text("A third game on the switch (Wall St), from Tue Dec 29: every bot and Richard get a separate US$10,000 to trade NYSE and Nasdaq stocks and ETFs. Cash only: no shorts, options, margin or OTC stocks, nothing under US$1 or trading under US$1 million a day, and no 3x funds (2x is fine). Every trade is logged at decision time with a time-stamped quote; scans at :45 each hour from 9:45 AM, last trade 3:55 PM ET. Benchmarks: the S&P 500 and holding QQQ (Nasdaq 100). Amounts in this game are US dollars.")
                     .font(Theme.book(.subheadline))
                     .foregroundColor(Theme.text)
                     .fixedSize(horizontal: false, vertical: true)
