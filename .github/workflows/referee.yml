@@ -109,6 +109,7 @@ jobs:
             if [ -f /tmp/indices.json ]; then cp /tmp/indices.json data/indices.json; fi
             git show HEAD:data/game.json > /tmp/old.json
             git show HEAD:data/leveraged/game.json > /tmp/old-lev.json 2>/dev/null || echo '{}' > /tmp/old-lev.json
+            git show HEAD:data/wallstreet/game.json > /tmp/old-ws.json 2>/dev/null || echo '{}' > /tmp/old-ws.json
             if [ "$MODE" = brief ]; then
               # Morning brief: the bots' own news notes only; no trades, prices or scores.
               if [ -z "$(git status --porcelain bots data/oil-news.json data/market-news.json data/learning.json data/indices.json)" ]; then echo "No briefs."; exit 0; fi
@@ -121,6 +122,8 @@ jobs:
             python3 -I tools/build.py --json data/game.json
             # The leveraged game (second account per player, data/leveraged/game.json).
             python3 -I tools/referee.py "$MODE" --game=leveraged || echo "Leveraged referee failed"
+            # Bots vs. Wall Street (US$ account per player, NYSE/Nasdaq; data/wallstreet/). Skips itself before Tue Dec 29.
+            python3 -I tools/referee.py "$MODE" --game=wallstreet || echo "Wall Street referee failed"
             # Open game (Players beta, TEST ONLY): fills app players' orders into data/open-test/ only.
             case "$MODE" in prices|scan|close) python3 -I tools/opengame.py || echo "Open game failed" ;; esac
             if [ -z "$(git status --porcelain data index.html bots)" ]; then echo "No changes."; exit 0; fi
@@ -147,6 +150,7 @@ jobs:
           pip install --quiet cryptography
           python3 tools/push_alerts.py /tmp/old.json data/game.json
           ALERT_PREFIX="[Leveraged] " python3 tools/push_alerts.py /tmp/old-lev.json data/leveraged/game.json || true
+          if [ -f data/wallstreet/game.json ]; then ALERT_PREFIX="[Wall Street] " python3 tools/push_alerts.py /tmp/old-ws.json data/wallstreet/game.json || true; fi
 
       - name: Rebuild the website
         if: steps.save.outputs.pushed == 'yes'
