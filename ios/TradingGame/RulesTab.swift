@@ -685,7 +685,9 @@ struct PlayerSheetFrame<Content: View>: View {
             }
             .padding(.horizontal, 18)
             .padding(.top, 8)
+            .padding(.bottom, 6)
             .background(Theme.bgTop)
+            Rectangle().fill(Theme.goldTrim.opacity(0.5)).frame(height: 1)
             ZStack {
                 ScreenBackground()
                 ScrollView {
@@ -697,6 +699,7 @@ struct PlayerSheetFrame<Content: View>: View {
                     .readable()
                 }
             }
+            .clipped()
         }
         .modifier(AppTextSize())
         .preferredColorScheme(Theme.colorScheme)
