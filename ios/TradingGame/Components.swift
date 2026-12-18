@@ -95,7 +95,9 @@ enum StockCharts {
     }
 
     static func url(_ ticker: String) -> URL? {
-        guard let s = symbol(ticker),
+        // Wall Street game: US tickers as they are (no .TO).
+        let us = League.current.isUS ? ticker.trimmingCharacters(in: .whitespaces).uppercased() : nil
+        guard let s = us ?? symbol(ticker),
               let q = s.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) else { return nil }
         // Daily bars over 3 months (p=D, yr=0, mn=3, dy=0, as in StockCharts' own links).
         // Chart type and size can't be set by link: StockCharts remembers the last ones used in Safari.
@@ -134,6 +136,12 @@ enum TMXMoney {
     }
 
     static func url(_ ticker: String) -> URL? {
+        if League.current.isUS {
+            // US stocks aren't on TMX Money: use Yahoo Finance's quote page.
+            let t = ticker.trimmingCharacters(in: .whitespaces).uppercased().replacingOccurrences(of: ".", with: "-")
+            guard !t.isEmpty, let q = t.addingPercentEncoding(withAllowedCharacters: .alphanumerics.union(CharacterSet(charactersIn: "-"))) else { return nil }
+            return URL(string: "https://finance.yahoo.com/quote/" + q)
+        }
         guard let s = symbol(ticker),
               let q = s.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) else { return nil }
         return URL(string: "https://money.tmx.com/en/quote/" + q)

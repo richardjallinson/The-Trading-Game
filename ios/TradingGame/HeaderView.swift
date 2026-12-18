@@ -44,7 +44,7 @@ struct HeaderView: View {
             .buttonStyle(.plain)
             .accessibilityLabel("Jerry, Gemini, Grok and Claude in business suits over the Toronto skyline, under the title Bots vs. Bay Street. Show the full poster")
 
-            Text("Bots vs. Bay Street")
+            Text(store.league.appTitle)
                 .font(Theme.serif(26))
                 .foregroundColor(Theme.gold)
                 .lineLimit(1)

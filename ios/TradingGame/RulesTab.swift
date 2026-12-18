@@ -94,6 +94,17 @@ struct RulesTab: View {
             .card()
 
             VStack(alignment: .leading, spacing: 8) {
+                Text("Bots vs. Wall Street")
+                    .font(Theme.serif(18))
+                    .foregroundColor(Theme.gold)
+                Text("A third game on the switch (Wall St), from Tue Dec 29: every bot and Richard get a separate US$10,000 to trade NYSE and Nasdaq stocks. Same rules as Bay Street: cash only, no shorts, options or margin, every trade logged at decision time with a time-stamped quote, scans at :45 each hour, 9:45 AM to 3:45 PM ET. The benchmark is the S&P 500. Amounts in this game are US dollars.")
+                    .font(Theme.book(.subheadline))
+                    .foregroundColor(Theme.text)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .card()
+
+            VStack(alignment: .leading, spacing: 8) {
                 Text("The players")
                     .font(Theme.serif(18))
                     .foregroundColor(Theme.gold)

@@ -282,7 +282,7 @@ struct LogTab: View {
 }
 
 
-/// "Regular | Leveraged" at the top of every page: flips every tab to that game.
+/// "Regular | Leveraged | Wall St" at the top of every page: flips every tab to that game.
 struct LeagueSwitch: View {
     @EnvironmentObject var store: DataStore
 
