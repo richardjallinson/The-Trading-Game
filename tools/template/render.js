@@ -94,6 +94,45 @@
   }));
   document.querySelectorAll('#tg-full').forEach((img) => img.addEventListener('click', () => { img.hidden = true; document.querySelectorAll('.tg-banner').forEach((btn) => btn.setAttribute('aria-expanded', 'false')); }));
 
+  // Ticker strip: index levels and the day's change (data/indices.json from the referee), plus whether the TSX is open.
+  const HOLIDAYS = ['2026-12-25', '2026-12-28', '2027-01-01', '2027-02-15', '2027-03-26', '2027-05-24', '2027-07-01', '2027-08-02', '2027-09-06', '2027-10-11', '2027-12-27', '2027-12-28'];
+  const EARLY = ['2026-12-24', '2027-12-24'];
+  const etParts = () => { const f = new Intl.DateTimeFormat('en-CA', {timeZone: 'America/Toronto', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false}).formatToParts(new Date());
+    const g = (t) => (f.find((x) => x.type === t) || {}).value; return {day: g('year') + '-' + g('month') + '-' + g('day'), min: (+g('hour') % 24) * 60 + (+g('minute'))}; };
+  const isTradingDay = (d) => { const m = d.match(/^(\d{4})-(\d{2})-(\d{2})$/); const wd = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3])).getUTCDay(); return wd > 0 && wd < 6 && !HOLIDAYS.includes(d); };
+  const nextDay = (d) => { const m = d.match(/^(\d{4})-(\d{2})-(\d{2})$/); const x = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3] + 1)); return x.toISOString().slice(0, 10); };
+  const hm = (mins) => { let h = Math.floor(mins / 60), mm = mins % 60; const ap = h >= 12 ? 'PM' : 'AM'; h = h % 12 || 12; return h + ':' + String(mm).padStart(2, '0') + ' ' + ap; };
+  const marketStatus = () => {
+    const {day, min} = etParts(); const close = EARLY.includes(day) ? 13 * 60 : 16 * 60, open = 9 * 60 + 30;
+    const lastScan = EARLY.includes(day) ? 12 * 60 + 45 : 15 * 60 + 45;
+    if (isTradingDay(day) && min >= open && min < close) {
+      const left = close - min; const nextScan = min < 9 * 60 + 45 ? 9 * 60 + 45 : (min % 60 < 45 ? min - (min % 60) + 45 : min - (min % 60) + 105);
+      return {open: true, text: 'Open · closes in ' + (left >= 60 ? Math.floor(left / 60) + 'h ' : '') + (left % 60) + 'm', scan: nextScan <= lastScan ? 'Next scan ' + hm(nextScan) + ' ET' : 'Scans done for today'};
+    }
+    let d = day; if (!(isTradingDay(d) && min < open)) { d = nextDay(d); while (!isTradingDay(d)) d = nextDay(d); }
+    const label = d === day ? 'today' : d === nextDay(day) ? 'tomorrow' : ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][new Date(d + 'T12:00:00Z').getUTCDay()];
+    return {open: false, text: 'Closed · opens ' + label + ' 9:30 AM ET', scan: 'Next scan ' + (d === day ? 'today' : label) + ' 9:45 AM ET'};
+  };
+  const IDX = await (async () => { try { const res = await fetch('data/indices.json?t=' + Date.now(), {cache: 'no-store'}); if (res.ok) return await res.json(); } catch (e) { /* not there */ } return null; })();
+  const tickerStrip = () => {
+    const wrap = el('div', 'tg-ticker');
+    const list = (IDX && Array.isArray(IDX.indices)) ? IDX.indices : [];
+    const row = el('div', 'tg-ticker-row');
+    list.forEach((q) => {
+      const it = el('div', 'tg-tick'); const ch = num(q['Change %']) ? +q['Change %'] : null;
+      const nm = String(q.Short || q.Name || '');
+      const lv = num(q.Price) ? (/CAD|USD/i.test(nm) ? fix(q.Price, 4) : /WTI|oil/i.test(nm) ? '$' + fix(q.Price, 2) : fix(q.Price, 2)) : '—';
+      it.append(el('span', 'tg-tick-n', nm), el('b', null, lv), el('span', 'tg-tick-c ' + tone(ch), ch == null ? '' : (ch > 0 ? '▲ ' : ch < 0 ? '▼ ' : '') + Math.abs(ch).toFixed(2) + '%'));
+      if (q['As of (ET)']) it.title = nm + ' as of ' + when(q['As of (ET)']) + ' ET';
+      row.append(it);
+    });
+    const st = marketStatus(); const sl = el('div', 'tg-mkt');
+    sl.append(el('span', 'tg-mkt-dot' + (st.open ? ' is-open' : '')), el('span', null, st.text), el('span', 'tg-mkt-scan', st.scan));
+    wrap.append(sl); if (list.length) wrap.append(row);
+    return wrap;
+  };
+  { const host = $('tg-ticker-top'); if (host) host.replaceWith(tickerStrip()); }
+
   // Day counter
   const t = new Intl.DateTimeFormat('en-CA', {timeZone: 'America/Toronto', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date());
   const rStart = (D.round && D.round.Start) || (LEV ? G.start : days[0]);
@@ -439,6 +478,7 @@
       $('tg-news-lead').textContent = F.lead;
       $('tg-news-src').textContent = ' Public sources (' + F.sources + '), not investment advice.';
       $('tg-news-upd').textContent = N && N.updated ? ' Updated ' + when(N.updated) + ' ET.' : '';
+      if (newsTab === 'markets') box.append(tickerStrip());
       if (!N || typeof N !== 'object') { box.append(el('p', 'tg-empty', F.title + ' is coming soon.')); return; }
       const prices = arr(N.prices);
       if (prices.length) { const c = el('div', 'tg-card'); c.append(el('h3', 'tg-radar-h tg-serif', F.pricesH));
