@@ -13,7 +13,7 @@
   "SPXD",
   "SPXU"
  ],
- "updated": "2026-12-18T14:47:32",
+ "updated": "2026-12-18T14:51:03",
  "standings": [
   {
    "Player": "Richard",
@@ -21,7 +21,7 @@
    "Return": 0.042940999999999896,
    "Cash": 10429.41,
    "Shares value": 0.0,
-   "Vs TSX": 0.02841374420487064,
+   "Vs TSX": 0.0281485814452358,
    "Note": "Human player, joined Tue Dec 15",
    "Rank": 1,
    "Vs hold": 0.01448571544715449,
@@ -36,7 +36,7 @@
    "Return": 0.0250999999999999,
    "Cash": 7633.4,
    "Shares value": 2617.6,
-   "Vs TSX": 0.010572744204870643,
+   "Vs TSX": 0.010307581445235803,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 2,
    "Report": "Due 4 PM",
@@ -51,7 +51,7 @@
    "Return": 0.004250000000000087,
    "Cash": 6770.5,
    "Shares value": 3272.0,
-   "Vs TSX": -0.01027725579512917,
+   "Vs TSX": -0.01054241855476401,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 3,
    "Report": "Due 4 PM",
@@ -66,7 +66,7 @@
    "Return": 0.0024699999999999722,
    "Cash": 8388.7,
    "Shares value": 1636.0,
-   "Vs TSX": -0.012057255795129285,
+   "Vs TSX": -0.012322418554764125,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 4,
    "Report": "Due 4 PM",
@@ -81,7 +81,7 @@
    "Return": -0.012900000000000023,
    "Cash": 9871.0,
    "Shares value": 0.0,
-   "Vs TSX": -0.02742725579512928,
+   "Vs TSX": -0.02769241855476412,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 5,
    "Report": "Due 4 PM",
@@ -95,9 +95,9 @@
   "Index": "S&P/TSX Composite",
   "Start": 34393.97,
   "Start date": "2026-12-14",
-  "Latest": 34893.62,
-  "As of (ET)": "2026-12-18T14:47:31",
-  "Return": 0.014527255795129257,
+  "Latest": 34902.74,
+  "As of (ET)": "2026-12-18T14:51:01",
+  "Return": 0.014792418554764097,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
  "positions": [
@@ -338,7 +338,7 @@
    "Date": "2026-12-18",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
-   "Return": 0.014527255795129257,
+   "Return": 0.014792418554764097,
    "Point": "Latest"
   },
   {
@@ -1018,7 +1018,7 @@
  ],
  "picks": [],
  "radar": {
-  "Updated": "2026-12-18T14:47:32",
+  "Updated": "2026-12-18T14:51:03",
   "Crowd": [
    {
     "Ticker": "SPXU",
@@ -1160,7 +1160,7 @@
   ]
  },
  "referee": {
-  "Last run (ET)": "2026-12-18T14:47:32",
+  "Last run (ET)": "2026-12-18T14:51:03",
   "Mode": "scan",
   "Missing quotes": [],
   "Trades added": []

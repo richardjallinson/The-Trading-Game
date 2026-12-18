@@ -1,5 +1,5 @@
 {
- "Updated (ET)": "2026-12-18T14:47:32",
+ "Updated (ET)": "2026-12-18T14:51:03",
  "Sectors": [
   {
    "Sector": "Tech",
@@ -7,8 +7,17 @@
    "Today %": 1.55,
    "Week %": 5.89,
    "Month %": 15.01,
-   "Vs TSX (week)": 5.37,
+   "Vs TSX (week)": 5.34,
    "Quote (ET)": "2026-12-18 14:36"
+  },
+  {
+   "Sector": "Real estate",
+   "ETF": "XRE",
+   "Today %": 0.94,
+   "Week %": 1.95,
+   "Month %": 3.58,
+   "Vs TSX (week)": 1.4,
+   "Quote (ET)": "2026-12-18 14:50"
   },
   {
    "Sector": "Industrials",
@@ -16,17 +25,8 @@
    "Today %": 2.53,
    "Week %": 1.92,
    "Month %": 8.25,
-   "Vs TSX (week)": 1.4,
+   "Vs TSX (week)": 1.37,
    "Quote (ET)": "2026-12-18 12:24"
-  },
-  {
-   "Sector": "Real estate",
-   "ETF": "XRE",
-   "Today %": 0.9,
-   "Week %": 1.92,
-   "Month %": 3.55,
-   "Vs TSX (week)": 1.4,
-   "Quote (ET)": "2026-12-18 14:46"
   },
   {
    "Sector": "Energy",
@@ -34,17 +34,17 @@
    "Today %": 1.9,
    "Week %": 1.9,
    "Month %": 1.21,
-   "Vs TSX (week)": 1.38,
-   "Quote (ET)": "2026-12-18 14:46"
+   "Vs TSX (week)": 1.35,
+   "Quote (ET)": "2026-12-18 14:50"
   },
   {
    "Sector": "Financials",
    "ETF": "XFN",
-   "Today %": 0.85,
-   "Week %": 0.12,
-   "Month %": -0.31,
-   "Vs TSX (week)": -0.4,
-   "Quote (ET)": "2026-12-18 14:26"
+   "Today %": 0.83,
+   "Week %": 0.1,
+   "Month %": -0.34,
+   "Vs TSX (week)": -0.45,
+   "Quote (ET)": "2026-12-18 14:48"
   },
   {
    "Sector": "Utilities",
@@ -52,17 +52,17 @@
    "Today %": 0.58,
    "Week %": 0.03,
    "Month %": 5.98,
-   "Vs TSX (week)": -0.49,
+   "Vs TSX (week)": -0.52,
    "Quote (ET)": "2026-12-18 14:34"
   },
   {
    "Sector": "Banks",
    "ETF": "ZEB",
-   "Today %": 0.8,
-   "Week %": -0.48,
-   "Month %": -1.99,
-   "Vs TSX (week)": -1.0,
-   "Quote (ET)": "2026-12-18 14:47"
+   "Today %": 0.85,
+   "Week %": -0.42,
+   "Month %": -1.93,
+   "Vs TSX (week)": -0.97,
+   "Quote (ET)": "2026-12-18 14:50"
   },
   {
    "Sector": "Materials",
@@ -70,7 +70,7 @@
    "Today %": 0.4,
    "Week %": -0.81,
    "Month %": 12.99,
-   "Vs TSX (week)": -1.33,
+   "Vs TSX (week)": -1.36,
    "Quote (ET)": "2026-12-18 14:45"
   },
   {
@@ -79,7 +79,7 @@
    "Today %": 0.15,
    "Week %": -0.91,
    "Month %": 1.59,
-   "Vs TSX (week)": -1.43,
+   "Vs TSX (week)": -1.46,
    "Quote (ET)": "2026-12-18 13:25"
   },
   {
@@ -88,70 +88,70 @@
    "Today %": 1.03,
    "Week %": -0.97,
    "Month %": -0.17,
-   "Vs TSX (week)": -1.49,
+   "Vs TSX (week)": -1.52,
    "Quote (ET)": "2026-12-18 14:22"
   },
   {
    "Sector": "Gold miners",
    "ETF": "XGD",
-   "Today %": 0.32,
-   "Week %": -1.52,
-   "Month %": 13.88,
-   "Vs TSX (week)": -2.04,
-   "Quote (ET)": "2026-12-18 14:47"
+   "Today %": 0.28,
+   "Week %": -1.56,
+   "Month %": 13.84,
+   "Vs TSX (week)": -2.11,
+   "Quote (ET)": "2026-12-18 14:50"
   },
   {
    "Sector": "TSX index",
    "ETF": "^GSPTSE",
-   "Today %": 1.05,
-   "Week %": 0.52,
-   "Month %": 5.13,
+   "Today %": 1.08,
+   "Week %": 0.55,
+   "Month %": 5.16,
    "Vs TSX (week)": 0.0,
-   "Quote (ET)": "2026-12-18 14:47"
+   "Quote (ET)": "2026-12-18 14:51"
   }
  ],
  "Live cues": [
   {
    "Cue": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7361.25,
-   "Day %": 1.38,
-   "Time (ET)": "2026-12-18 14:37"
+   "Price": 7364.5,
+   "Day %": 1.43,
+   "Time (ET)": "2026-12-18 14:41"
   },
   {
    "Cue": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28050.25,
-   "Day %": 1.38,
-   "Time (ET)": "2026-12-18 14:37"
+   "Price": 28067.0,
+   "Day %": 1.44,
+   "Time (ET)": "2026-12-18 14:41"
   },
   {
    "Cue": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50043.0,
-   "Day %": 1.37,
-   "Time (ET)": "2026-12-18 14:37"
+   "Price": 50055.0,
+   "Day %": 1.4,
+   "Time (ET)": "2026-12-18 14:41"
   },
   {
    "Cue": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.76,
-   "Day %": -12.86,
-   "Time (ET)": "2026-12-18 14:32"
+   "Price": 17.75,
+   "Day %": -12.9,
+   "Time (ET)": "2026-12-18 14:36"
   },
   {
    "Cue": "TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34893.62,
-   "Day %": 1.05,
-   "Time (ET)": "2026-12-18 14:47"
+   "Price": 34902.74,
+   "Day %": 1.08,
+   "Time (ET)": "2026-12-18 14:51"
   },
   {
    "Cue": "WTI oil",
    "Symbol": "CL=F",
-   "Price": 80.64,
-   "Day %": -0.33,
-   "Time (ET)": "2026-12-18 14:37"
+   "Price": 80.75,
+   "Day %": -0.2,
+   "Time (ET)": "2026-12-18 14:41"
   }
  ],
  "Scorecards": {
