@@ -18,7 +18,7 @@ enum League: String, CaseIterable {
         switch self {
         case .regular: return ""
         case .leveraged: return "The Leveraged game starts Tue Dec 15. Each bot has a separate $10,000 for 2x leveraged and inverse TSX ETFs only. Scores appear after the first trades."
-        case .wall: return "Bots vs. Wall Street starts Tue Dec 29. Every bot and Richard get US$10,000 to trade NYSE and Nasdaq stocks, by the same rules, against the S&P 500. Scores appear after the first trades."
+        case .wall: return "Bots vs. Wall Street starts Tue Dec 29. Every bot and the human player get US$10,000 to trade NYSE and Nasdaq stocks, by the same rules, against the S&P 500. Scores appear after the first trades."
         }
     }
     /// Bots vs. Wall Street (US stocks, US$, S&P 500 benchmark).
