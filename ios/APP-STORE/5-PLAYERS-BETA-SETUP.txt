@@ -1,4 +1,4 @@
-BOTS VS. BAY STREET — PLAYERS BETA SETUP (stage 1, build 69)
+BOTS VS. BAY STREET — PLAYERS BETA SETUP (stage 1, build 70)
 ============================================================
 
 What this is: a hidden test switch that lets people join the game
@@ -6,7 +6,7 @@ with Sign in with Apple, a player name and C$10,000 play money.
 It is OFF by default. With it off the app looks and works exactly
 as before. Only someone who knows the trick can turn it on.
 
-Do these once, on the Mac, before uploading build 69.
+Do these once, on the Mac, before uploading build 70.
 
 1. Open the project in Xcode. Click the blue "TradingGame" project at
    the top left, pick the "TradingGame" target, then the
@@ -52,10 +52,10 @@ Do these once, on the Mac, before uploading build 69.
    Production. TestFlight builds use Production, so this step is
    needed or joining will fail with an error.
 
-8. Build, archive and upload build 69 as usual.
+8. Build, archive and upload build 70 as usual.
 
 9. To test on your iPhone: tap the gold cog (Settings), then tap the
-   gold line "Version 1.0 (69) · v3O" seven times. A "Players beta" card
+   gold line "Version 1.0 (70) · v3P" seven times. A "Players beta" card
    appears. Turn the switch on, close Settings, and a "Join the game
    (beta)" card shows on the Scoreboard under the title. Tap it, Sign
    in with Apple, pick a name and join.
