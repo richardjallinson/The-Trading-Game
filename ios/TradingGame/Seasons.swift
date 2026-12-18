@@ -186,3 +186,69 @@ struct RoundsFile {
         return count.map { ($0.key, $0.value) }.sorted { $0.wins == $1.wins ? $0.player < $1.player : $0.wins > $1.wins }
     }
 }
+
+/// The NYSE / Nasdaq calendar for Bots vs. Wall Street.
+/// Built-in days are from the Wall Street spec; data/indices.json "us_market" can add more.
+enum USCalendar {
+    static let builtInHolidays: Set<String> = [
+        "2026-12-25",
+        "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18",
+        "2027-07-05", "2027-09-06", "2027-11-25", "2027-12-24",
+        "2028-01-17", "2028-02-21", "2028-04-14", "2028-05-29", "2028-06-19", "2028-07-04",
+        "2028-09-04", "2028-11-23", "2028-12-25"
+    ]
+    static var extraHolidays: Set<String> = []
+    static let builtInEarlyCloses: Set<String> = ["2026-12-24", "2027-11-26", "2028-07-03", "2028-11-24"]
+    static var extraEarlyCloses: Set<String> = []
+    static var earlyCloses: Set<String> { builtInEarlyCloses.union(extraEarlyCloses) }
+
+    private static let cal: Calendar = {
+        var c = Calendar(identifier: .gregorian)
+        c.timeZone = TimeZone(identifier: "America/Toronto")!
+        return c
+    }()
+
+    static func isTradingDay(_ day: String) -> Bool {
+        guard let d = Fmt.day(day) else { return false }
+        let wd = cal.component(.weekday, from: d)
+        if wd == 1 || wd == 7 { return false }
+        return !builtInHolidays.contains(day) && !extraHolidays.contains(day)
+    }
+
+    static func tradingDays(from start: String, count: Int) -> [String] {
+        guard var d = Fmt.day(start) else { return [] }
+        var out: [String] = []
+        var guardCount = 0
+        while out.count < count && guardCount < 400 {
+            let s = Fmt.dayString(d)
+            if isTradingDay(s) { out.append(s) }
+            d = cal.date(byAdding: .day, value: 1, to: d) ?? d.addingTimeInterval(86_400)
+            guardCount += 1
+        }
+        return out
+    }
+
+    static func nextTradingDay(after day: String) -> String {
+        guard let d = Fmt.day(day), let n = cal.date(byAdding: .day, value: 1, to: d) else { return day }
+        return tradingDays(from: Fmt.dayString(n), count: 1).first ?? day
+    }
+}
+
+extension RoundInfo {
+    /// Bots vs. Wall Street Round 1 (Tue Dec 29, 2026 for 10 US trading days), used until its game.json exists.
+    static let wallStreetStart = "2026-12-29"
+
+    /// A Wall Street round from game.json's "round" ({"Number", "Start", "End"}; "Days" optional), on the US calendar.
+    static func wallStreet(json: Any?) -> RoundInfo {
+        let d = json as? JSONDict ?? [:]
+        let n = max(Int(J.double(d["Number"]) ?? 1), 1)
+        let name = J.text(d["Name"]).isEmpty ? "Round \(n)" : J.text(d["Name"])
+        let listed = (d["Days"] as? [Any])?.map { String(J.text($0).prefix(10)) }.filter { !$0.isEmpty } ?? []
+        if !listed.isEmpty { return RoundInfo(number: n, name: name, days: listed) }
+        let start = String(J.text(d["Start"]).prefix(10))
+        let end = String(J.text(d["End"]).prefix(10))
+        var days = USCalendar.tradingDays(from: start.isEmpty ? wallStreetStart : start, count: 40)
+        if !end.isEmpty { days = days.filter { $0 <= end } } else { days = Array(days.prefix(length)) }
+        return RoundInfo(number: n, name: name, days: days)
+    }
+}
