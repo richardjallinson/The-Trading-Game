@@ -263,6 +263,7 @@ struct OilNewsSheet: View {
                 Text("Updated " + Fmt.when(n.updated) + " ET")
                     .font(Theme.book(.footnote)).foregroundColor(Theme.muted)
             }
+            if section == .markets { IndexTicker() }
             if !n.prices.isEmpty {
                 VStack(alignment: .leading, spacing: 6) {
                     Text(section == .oil ? "Oil prices" : "Markets").font(Theme.serif(18)).foregroundColor(Theme.gold)

@@ -70,6 +70,8 @@ struct HoldingsCard: View {
     var note: String = ""
     /// This player's trades, used to show when each holding was bought.
     var trades: [Trade] = []
+    /// Holdings tapped open to show today's high and low.
+    @State private var open: Set<String> = []
 
     // Same fonts and colours as the GitHub Pages Holdings table.
     private let row = Theme.serif(16, weight: .regular)
@@ -156,6 +158,15 @@ struct HoldingsCard: View {
                                             .fixedSize(horizontal: false, vertical: true)
                                     }
                                 }
+ if open.contains(p.id) {
+                                    if let lo = p.dayLow, let hi = p.dayHigh {
+                                        Text("Day " + Fmt.money(lo) + " – " + Fmt.money(hi))
+                                            .font(small).foregroundColor(Theme.cream)
+                                            .lineLimit(1).fixedSize()
+                                    } else {
+                                        Text("Day range not in yet").font(small).foregroundColor(Theme.muted)
+                                    }
+                                }
                                 if !p.quoteTime.isEmpty {
                                     Text("Price at " + Fmt.when(p.quoteTime)).font(small).foregroundColor(Theme.muted)
                                         .multilineTextAlignment(.trailing)
@@ -178,7 +189,12 @@ struct HoldingsCard: View {
                             }
                         }
                         .padding(.vertical, 10)
+                        .contentShape(Rectangle())
+                        .onTapGesture {
+                            if open.contains(p.id) { open.remove(p.id) } else { open.insert(p.id) }
+                        }
                         .accessibilityElement(children: .combine)
+                        .accessibilityHint("Tap to show today's high and low")
                         if i < positions.count - 1 {
                             Rectangle().fill(Theme.line.opacity(0.6)).frame(height: 1).gridCellUnsizedAxes(.horizontal)
                         }

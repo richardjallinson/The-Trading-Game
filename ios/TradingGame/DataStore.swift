@@ -9,7 +9,7 @@ enum Site {
     static let web = "https://richardjallinson.github.io/The-Trading-Game/"
     static let privacy = "https://richardjallinson.github.io/The-Trading-Game/privacy.html"
     /// The name of this build, shown in the Rules tab.
-    static let buildName = "v3I"
+    static let buildName = "v3J"
 }
 
 /// Downloads data/game.json, keeps the last good copy for offline use,
@@ -53,6 +53,7 @@ final class DataStore: ObservableObject {
         isLoading = true
         defer { isLoading = false; hasLoadedOnce = true; lastChecked = Date() }
         if let r = await GameFeed.fetchRounds() { rounds = r }
+        Task { await IndexFeed.shared.load() }
         let wanted = league
         let result = await GameFeed.fetch(wanted)
         guard wanted == league else { return }   // switched games while loading
