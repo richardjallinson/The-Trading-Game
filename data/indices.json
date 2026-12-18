@@ -1,110 +1,281 @@
 {
- "updated": "2026-12-18T12:35:49",
+ "updated": "2026-12-18T12:40:31",
  "indices": [
   {
    "Name": "S&P/TSX",
    "Short": "TSX",
    "Symbol": "^GSPTSE",
-   "Price": 34890.36,
-   "Level": 34890.36,
+   "Price": 34888.89,
+   "Level": 34888.89,
    "Chart": "$TSX",
-   "Change": 360.27,
+   "Change": 358.8,
    "Change %": 1.04,
    "Previous close": 34530.09,
-   "As of (ET)": "2026-12-18T12:35:46",
+   "As of (ET)": "2026-12-18T12:40:16",
    "Market": "Open"
   },
   {
    "Name": "TSX 60",
    "Short": "TSX 60",
    "Symbol": "TX60.TS",
-   "Price": 2066.35,
-   "Level": 2066.35,
+   "Price": 2066.34,
+   "Level": 2066.34,
    "Chart": null,
-   "Change": 22.69,
+   "Change": 22.68,
    "Change %": 1.11,
    "Previous close": 2043.66,
-   "As of (ET)": "2026-12-18T12:35:46",
+   "As of (ET)": "2026-12-18T12:40:16",
    "Market": "Open"
   },
   {
    "Name": "Dow",
    "Short": "Dow",
    "Symbol": "^DJI",
-   "Price": 49776.6,
-   "Level": 49776.6,
+   "Price": 49724.14,
+   "Level": 49724.14,
    "Chart": "$INDU",
-   "Change": 802.81,
-   "Change %": 1.64,
+   "Change": 750.35,
+   "Change %": 1.53,
    "Previous close": 48973.79,
-   "As of (ET)": "2026-12-18T12:35:40",
+   "As of (ET)": "2026-12-18T12:40:29",
    "Market": "Open"
   },
   {
    "Name": "S&P 500",
    "Short": "S&P 500",
    "Symbol": "^GSPC",
-   "Price": 7306.83,
-   "Level": 7306.83,
+   "Price": 7300.62,
+   "Level": 7300.62,
    "Chart": "$SPX",
-   "Change": 110.23,
-   "Change %": 1.53,
+   "Change": 104.02,
+   "Change %": 1.45,
    "Previous close": 7196.6,
-   "As of (ET)": "2026-12-18T12:35:48",
+   "As of (ET)": "2026-12-18T12:40:28",
    "Market": "Open"
   },
   {
    "Name": "WTI",
    "Short": "WTI",
    "Symbol": "CL=F",
-   "Price": 80.96,
-   "Level": 80.96,
+   "Price": 80.98,
+   "Level": 80.98,
    "Chart": "$WTIC",
-   "Change": 0.05,
-   "Change %": 0.06,
+   "Change": 0.07,
+   "Change %": 0.09,
    "Previous close": 80.91,
-   "As of (ET)": "2026-12-18T12:25:42",
+   "As of (ET)": "2026-12-18T12:30:25",
    "Market": "Open"
   },
   {
    "Name": "USD/CAD",
    "Short": "USD/CAD",
    "Symbol": "CAD=X",
-   "Price": 1.4414,
-   "Level": 1.4414,
+   "Price": 1.4416,
+   "Level": 1.4416,
    "Chart": "$USDCAD",
-   "Change": -0.0022,
-   "Change %": -0.15,
+   "Change": -0.002,
+   "Change %": -0.14,
    "Previous close": 1.4436,
-   "As of (ET)": "2026-12-18T12:35:47",
+   "As of (ET)": "2026-12-18T12:40:29",
    "Market": "Open"
   },
   {
    "Name": "Gold",
    "Short": "Gold",
    "Symbol": "GC=F",
-   "Price": 3663.1,
-   "Level": 3663.1,
+   "Price": 3664.4,
+   "Level": 3664.4,
    "Chart": "$GOLD",
-   "Change": -71.5,
-   "Change %": -1.91,
+   "Change": -70.2,
+   "Change %": -1.88,
    "Previous close": 3734.6,
-   "As of (ET)": "2026-12-18T12:25:46",
+   "As of (ET)": "2026-12-18T12:30:23",
    "Market": "Open"
   },
   {
    "Name": "Silver",
    "Short": "Silver",
    "Symbol": "SI=F",
-   "Price": 42.93,
-   "Level": 42.93,
+   "Price": 42.97,
+   "Level": 42.97,
    "Chart": "$SILVER",
-   "Change": -0.79,
-   "Change %": -1.81,
+   "Change": -0.76,
+   "Change %": -1.73,
    "Previous close": 43.72,
-   "As of (ET)": "2026-12-18T12:25:46",
+   "As of (ET)": "2026-12-18T12:30:23",
    "Market": "Open"
   }
  ],
+ "us": [
+  {
+   "Name": "S&P 500",
+   "Short": "S&P 500",
+   "Symbol": "^GSPC",
+   "Price": 7300.62,
+   "Level": 7300.62,
+   "Chart": "$SPX",
+   "Change": 104.02,
+   "Change %": 1.45,
+   "Previous close": 7196.6,
+   "As of (ET)": "2026-12-18T12:40:28",
+   "Market": "Open"
+  },
+  {
+   "Name": "Dow",
+   "Short": "Dow",
+   "Symbol": "^DJI",
+   "Price": 49724.14,
+   "Level": 49724.14,
+   "Chart": "$INDU",
+   "Change": 750.35,
+   "Change %": 1.53,
+   "Previous close": 48973.79,
+   "As of (ET)": "2026-12-18T12:40:29",
+   "Market": "Open"
+  },
+  {
+   "Name": "Nasdaq Composite",
+   "Short": "Nasdaq",
+   "Symbol": "^IXIC",
+   "Price": 24787.69,
+   "Level": 24787.69,
+   "Chart": "$COMPQ",
+   "Change": 367.51,
+   "Change %": 1.5,
+   "Previous close": 24420.18,
+   "As of (ET)": "2026-12-18T12:40:26",
+   "Market": "Open"
+  },
+  {
+   "Name": "Russell 2000",
+   "Short": "Russell 2000",
+   "Symbol": "^RUT",
+   "Price": 2699.27,
+   "Level": 2699.27,
+   "Chart": "$RUT",
+   "Change": 31.41,
+   "Change %": 1.18,
+   "Previous close": 2667.86,
+   "As of (ET)": "2026-12-18T12:25:30",
+   "Market": "Open"
+  },
+  {
+   "Name": "VIX",
+   "Short": "VIX",
+   "Symbol": "^VIX",
+   "Price": 17.89,
+   "Level": 17.89,
+   "Chart": "$VIX",
+   "Change": -2.49,
+   "Change %": -12.22,
+   "Previous close": 20.38,
+   "As of (ET)": "2026-12-18T12:25:16",
+   "Market": "Open"
+  },
+  {
+   "Name": "US 10-year yield",
+   "Short": "10-yr",
+   "Symbol": "^TNX",
+   "Price": 4.98,
+   "Level": 4.98,
+   "Chart": "$UST10Y",
+   "Change": 0.01,
+   "Change %": 0.28,
+   "Previous close": 4.97,
+   "As of (ET)": "2026-12-18T12:25:24",
+   "Market": "Open"
+  },
+  {
+   "Name": "WTI",
+   "Short": "WTI",
+   "Symbol": "CL=F",
+   "Price": 80.98,
+   "Level": 80.98,
+   "Chart": "$WTIC",
+   "Change": 0.07,
+   "Change %": 0.09,
+   "Previous close": 80.91,
+   "As of (ET)": "2026-12-18T12:30:25",
+   "Market": "Open"
+  },
+  {
+   "Name": "Gold",
+   "Short": "Gold",
+   "Symbol": "GC=F",
+   "Price": 3664.4,
+   "Level": 3664.4,
+   "Chart": "$GOLD",
+   "Change": -70.2,
+   "Change %": -1.88,
+   "Previous close": 3734.6,
+   "As of (ET)": "2026-12-18T12:30:23",
+   "Market": "Open"
+  }
+ ],
+ "us_market": {
+  "Exchange": "NYSE / Nasdaq",
+  "Status": "Open",
+  "Holiday": null,
+  "Today open (ET)": "09:30",
+  "Today close (ET)": "16:00",
+  "Early close": false,
+  "Next open (ET)": "2026-12-21T09:30:00",
+  "Holidays": [
+   {
+    "Date": "2026-12-25",
+    "Name": "Christmas"
+   },
+   {
+    "Date": "2027-01-01",
+    "Name": "New Year's Day"
+   },
+   {
+    "Date": "2027-01-18",
+    "Name": "Martin Luther King Jr. Day"
+   },
+   {
+    "Date": "2027-02-15",
+    "Name": "Presidents' Day"
+   },
+   {
+    "Date": "2027-03-26",
+    "Name": "Good Friday"
+   },
+   {
+    "Date": "2027-05-31",
+    "Name": "Memorial Day"
+   },
+   {
+    "Date": "2027-06-18",
+    "Name": "Juneteenth (observed)"
+   },
+   {
+    "Date": "2027-07-05",
+    "Name": "Independence Day (observed)"
+   },
+   {
+    "Date": "2027-09-06",
+    "Name": "Labor Day"
+   },
+   {
+    "Date": "2027-11-25",
+    "Name": "Thanksgiving"
+   },
+   {
+    "Date": "2027-12-24",
+    "Name": "Christmas (observed)"
+   }
+  ],
+  "Early closes": [
+   {
+    "Date": "2026-12-24",
+    "Close (ET)": "13:00"
+   },
+   {
+    "Date": "2027-11-26",
+    "Close (ET)": "13:00"
+   }
+  ]
+ },
  "source": "Yahoo Finance (TSX about 15 min delayed)"
 }
