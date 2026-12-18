@@ -122,7 +122,7 @@
       // The day's change in points (or dollars for oil), as the person asked; the % stays in the tooltip.
       const nm = String(q.Short || q.Name || '');
       const ch = num(q.Change) ? +q.Change : num(q['Change %']) && num(q.Price) ? +q.Price - +q.Price / (1 + +q['Change %'] / 100) : null;
-      const fmt = (v) => (/CAD|USD/i.test(nm) ? fix(v, 4) : /WTI|oil/i.test(nm) ? '$' + fix(v, 2) : fix(v, 2));
+      const fmt = (v) => (/CAD|USD/i.test(nm) ? fix(v, 4) : /WTI|oil|gold|silver/i.test(nm) ? '$' + fix(v, 2) : fix(v, 2));
       const it = el('div', 'tg-tick'); const lv = num(q.Price) ? fmt(q.Price) : '—';
       it.append(el('span', 'tg-tick-n', nm), el('b', null, lv), el('span', 'tg-tick-c ' + tone(ch), ch == null ? '' : (ch > 0 ? '▲ ' : ch < 0 ? '▼ ' : '') + fmt(Math.abs(ch))));
       it.title = nm + (num(q['Change %']) ? ' ' + (+q['Change %'] > 0 ? '+' : '') + (+q['Change %']).toFixed(2) + '%' : '') + (q['As of (ET)'] ? ' as of ' + when(q['As of (ET)']) + ' ET' : '');
@@ -130,9 +130,12 @@
     });
     // One slim row that scrolls sideways (person's choice, Dec 18): market status first, then the tiles.
     const st = marketStatus(); const sl = el('div', 'tg-mkt');
-    sl.append(el('span', 'tg-mkt-dot' + (st.open ? ' is-open' : '')), el('span', null, st.text));
+    sl.append(el('span', 'tg-mkt-dot' + (st.open ? ' is-open' : '')), el('span', null, st.open ? 'Open' : 'Closed'));
     sl.title = st.scan || '';
     row.prepend(sl); wrap.append(row);
+    // One-line "As of" note under the strip (matches the app).
+    const asof = list.map((q) => q['As of (ET)']).filter(Boolean).sort().pop() || (IDX && IDX.updated);
+    if (asof) wrap.append(el('div', 'tg-ticker-asof', st.text + ' · prices as of ' + when(asof) + ' ET, ~15 min delayed'));
     return wrap;
   };
   { const host = $('tg-ticker-top'); if (host) host.replaceWith(tickerStrip()); }
