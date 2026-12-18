@@ -21,6 +21,11 @@
   if (G && G.title) {
     const h = document.querySelector('.tg-title'); if (h) h.textContent = G.title;
     document.title = G.title + ' - The Trading Game';
+  }
+  // A game with its own poster (Wall Street: New York skyline) swaps the banner and the full poster.
+  if (G && G.banner) {
+    const bi = document.querySelector('.tg-banner img'); if (bi) { bi.src = G.banner; bi.alt = G.bannerAlt || bi.alt; }
+    const fp = document.getElementById('tg-full'); if (fp) { fp.src = G.poster || G.banner; fp.alt = G.bannerAlt || fp.alt; }
   }  // the benchmark's short name in this game
   let regular = null, lev = null;
   try {
@@ -105,8 +110,12 @@
   document.querySelectorAll('#tg-full').forEach((img) => img.addEventListener('click', () => { img.hidden = true; document.querySelectorAll('.tg-banner').forEach((btn) => btn.setAttribute('aria-expanded', 'false')); }));
 
   // Ticker strip: index levels and the day's change (data/indices.json from the referee), plus whether the TSX is open.
-  const HOLIDAYS = ['2026-12-25', '2026-12-28', '2027-01-01', '2027-02-15', '2027-03-26', '2027-05-24', '2027-07-01', '2027-08-02', '2027-09-06', '2027-10-11', '2027-12-27', '2027-12-28'];
-  const EARLY = ['2026-12-24', '2027-12-24'];
+  // Wall Street follows the NYSE calendar; the Canadian games follow the TSX.
+  const US = GAME === 'wallstreet';
+  const EXCH = US ? 'NYSE' : 'TSX';
+  const HOLIDAYS = US ? ['2026-12-25', '2027-01-01', '2027-01-18', '2027-02-15', '2027-03-26', '2027-05-31', '2027-06-18', '2027-07-05', '2027-09-06', '2027-11-25', '2027-12-24']
+    : ['2026-12-25', '2026-12-28', '2027-01-01', '2027-02-15', '2027-03-26', '2027-05-24', '2027-07-01', '2027-08-02', '2027-09-06', '2027-10-11', '2027-12-27', '2027-12-28'];
+  const EARLY = US ? ['2026-11-27', '2026-12-24', '2027-11-26'] : ['2026-12-24', '2027-12-24'];
   const etParts = () => { const f = new Intl.DateTimeFormat('en-CA', {timeZone: 'America/Toronto', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false}).formatToParts(new Date());
     const g = (t) => (f.find((x) => x.type === t) || {}).value; return {day: g('year') + '-' + g('month') + '-' + g('day'), min: (+g('hour') % 24) * 60 + (+g('minute'))}; };
   const isTradingDay = (d) => { const m = d.match(/^(\d{4})-(\d{2})-(\d{2})$/); const wd = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3])).getUTCDay(); return wd > 0 && wd < 6 && !HOLIDAYS.includes(d); };
@@ -126,7 +135,9 @@
   const IDX = await (async () => { try { const res = await fetch('data/indices.json?t=' + Date.now(), {cache: 'no-store'}); if (res.ok) return await res.json(); } catch (e) { /* not there */ } return null; })();
   const tickerStrip = () => {
     const wrap = el('div', 'tg-ticker');
-    const list = (IDX && Array.isArray(IDX.indices)) ? IDX.indices : [];
+    let list = (IDX && Array.isArray(IDX.indices)) ? IDX.indices.slice() : [];
+    // On Wall Street the U.S. indexes lead: S&P 500, Dow, Nasdaq, then the rest.
+    if (US) { const rank = (q) => { const n = String(q.Short || q.Name || ''); const i = [/S&P 500/i, /Dow/i, /Nasdaq/i].findIndex((re) => re.test(n)); return i < 0 ? 9 : i; }; list = list.map((q, i) => [q, i]).sort((a, c) => rank(a[0]) - rank(c[0]) || a[1] - c[1]).map((x) => x[0]); }
     const row = el('div', 'tg-ticker-row');
     list.forEach((q) => {
       // The day's change in points (or dollars for oil), as the person asked; the % stays in the tooltip.
@@ -140,7 +151,7 @@
     });
     // One slim row that scrolls sideways (person's choice, Dec 18): market status first, then the tiles.
     const st = marketStatus(); const sl = el('div', 'tg-mkt');
-    sl.append(el('span', 'tg-mkt-dot' + (st.open ? ' is-open' : '')), el('span', null, st.open ? 'Open' : 'Closed'));
+    sl.append(el('span', 'tg-mkt-dot' + (st.open ? ' is-open' : '')), el('span', null, EXCH + ' ' + (st.open ? 'open' : 'closed')));
     sl.title = st.scan || '';
     row.prepend(sl); wrap.append(row);
     // One-line "As of" note under the strip (matches the app).
@@ -161,6 +172,10 @@
   $('tg-day').textContent = n === 0 ? 'Starts ' + when(rDays[0], true) : t > rDays[rDays.length - 1] ? 'Round finished' : rDays.includes(t) ? 'Trading day ' + n + ' of ' + rDays.length : 'After day ' + n + ' of ' + rDays.length;
   if (LEV) {
     $('tg-kicker-game').textContent = G.kicker;
+    // A game that hasn't started yet: "Round 1 starts Tue Dec 29" (its own round, not Bay Street's).
+    const rn = (D.round && D.round.Number) || G.round || 1; const kp = $('tg-kicker-game').parentNode;
+    if (n === 0 && kp) { const wd = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][new Date(rDays[0] + 'T12:00:00Z').getUTCDay()]; kp.textContent = G.kicker + 'Round ' + rn + ' starts ' + wd + ' ' + when(rDays[0], true); }
+    else if (kp && kp.childNodes[1] && kp.childNodes[1].nodeType === 3) kp.childNodes[1].nodeValue = 'Round ' + rn + ' · ';
     $('tg-sub-game').textContent = G.sub + ' · ' + (G.money || '$10,000') + ' of pretend money each';
     if (G.bench) { const tl = $('tg-tsxline'); if (tl && tl.firstChild && tl.firstChild.nodeType === 3) tl.firstChild.nodeValue = ' The ' + BM + ' is '; }
     $('tg-since').textContent = 'the ' + when(startDate, true) + ' close';
