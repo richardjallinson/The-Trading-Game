@@ -1,0 +1,70 @@
+BOTS VS. BAY STREET - PLAYERS GAME GOES PUBLIC (v3U, build 75)
+=============================================================
+
+What changed in the app
+- The 7-tap secret is gone. On Bay Street and Wall Street, the Scoreboard has a
+  "Play the game" card (join or open My game) and a "Leaderboard" card.
+- Joining no longer uses Sign in with Apple. The player is tied to the anonymous
+  iCloud ID the app already uses (so no Apple sign-in token to revoke).
+- Players get C$10,000 on Bay Street now and US$10,000 on Wall Street from Tue Dec 29.
+- Leaderboard: Everyone / Bots / Friends, ranked by return. Tap a player to add a
+  friend, report the name or hide the player.
+- Name filter (bot names, Richard, links, rude words), "Delete my player" in
+  Settings and in My game, updated privacy page and About text.
+- Leveraged stays bots + Richard only (no join card there).
+
+STEP 1 - CloudKit: add the Report record type (5 minutes)
+1. Open https://icloud.developer.apple.com and pick iCloud.com.richardallinson.botsvsbaystreet.
+2. Go to the Development environment > Schema > Record Types > "+".
+3. Name it: Report
+4. Add these fields:
+     player    String
+     name      String
+     reason    String
+     reporter  String
+     at        Date/Time
+5. Save.
+6. Indexes > Report: add "recordName" QUERYABLE and "at" SORTABLE. Save.
+7. Click "Deploy Schema Changes..." and deploy to Production.
+(Nothing else is new: Player and Order are the same as before.)
+
+STEP 2 - Upload build 75 and test with your own player
+1. Archive and upload v3U (build 75), then add it to Me and Family in TestFlight.
+2. Open the app: Scoreboard > "Play the game". If you were "Richard test" you
+   should land on My game. Try: Bay Street / Wall Street switch, a small order,
+   Leaderboard (Everyone / Bots / Friends).
+3. Optional: Settings > My player > "Delete my player" removes you, and you can
+   join again with a fresh $10,000.
+
+STEP 3 - Moderation (you, about once a day)
+Apple requires that reported names are dealt with within 24 hours.
+1. CloudKit Console > Production > Public Database > Records > type "Report".
+2. For a bad name: open Record type "Player", find the player (the "player"
+   field in the report is its record name) and set status to: banned
+   The referee leaves banned players out of the leaderboard, and that iCloud
+   account can't join again. (Or delete the Player record.)
+
+STEP 4 - App Store Connect, before you submit for App Review
+A. App Privacy (App Store Connect > the app > App Privacy > Edit):
+   It can no longer say "Data Not Collected". Declare:
+   - User Content > Other User Content (player name, play-money orders,
+     report reasons): Linked to the user: YES. Used for tracking: NO.
+     Purpose: App Functionality.
+   - Identifiers > User ID (the anonymous iCloud ID for the player and votes):
+     Linked: YES. Tracking: NO. Purpose: App Functionality.
+   Nothing else (no contact info, location, usage data or diagnostics).
+B. Age rating questionnaire: answer YES to user-generated content (player names);
+   NO to chat/messaging, gambling with real money and unrestricted web access.
+   "Simulated gambling": NO (it's a stock-market game with play money).
+C. Privacy Policy URL stays:
+   https://richardjallinson.github.io/The-Trading-Game/privacy.html
+   (updated today for players, delete and reports).
+D. Support URL: App Store Connect needs one. If you have a support email or page
+   you'd like players to use, tell me and I'll add it to the privacy page and the app.
+E. App Review notes (paste into "Notes" under App Review Information):
+   "Viewing needs no account. To try the player game: Scoreboard > Play the game,
+   enter a name, accept the name rule, Join (needs iCloud sign-in on the device).
+   Players trade with play money only; no real money. Delete: Settings > My player >
+   Delete my player (removes the player and all orders immediately). Report/hide:
+   Leaderboard > tap a player. Names are filtered in the app and by the server;
+   reports are reviewed within 24 hours."
