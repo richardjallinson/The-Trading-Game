@@ -15,8 +15,10 @@ from datetime import datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from oilnews import ET, REPO, get, iso  # noqa: E402
 
-INDICES = [("^GSPTSE", "S&P/TSX", "TSX"), ("TX60.TS", "TSX 60", "TSX 60"), ("^DJI", "Dow", "Dow"), ("^GSPC", "S&P 500", "S&P 500")]
-CHART = {"^GSPTSE": "$TSX", "^DJI": "$INDU", "^GSPC": "$SPX"}   # StockCharts symbols (TSX 60: none confirmed)
+INDICES = [("^GSPTSE", "S&P/TSX", "TSX"), ("TX60.TS", "TSX 60", "TSX 60"), ("^DJI", "Dow", "Dow"), ("^GSPC", "S&P 500", "S&P 500"),
+           ("CL=F", "WTI", "WTI"), ("CAD=X", "USD/CAD", "USD/CAD")]
+CHART = {"^GSPTSE": "$TSX", "^DJI": "$INDU", "^GSPC": "$SPX", "CL=F": "$WTIC", "CAD=X": "$USDCAD"}   # StockCharts (TSX 60: none)
+DIGITS = {"CAD=X": 4}   # USD/CAD = Canadian dollars per US dollar; WTI is US$ per barrel
 
 
 def one(sym, name, short):
@@ -25,10 +27,10 @@ def one(sym, name, short):
     px, prev = m["regularMarketPrice"], m.get("chartPreviousClose") or m.get("previousClose")
     per = m.get("currentTradingPeriod", {}).get("regular", {})
     now = datetime.now(ET).timestamp()
-    return {"Name": name, "Short": short, "Symbol": sym, "Price": round(px, 2), "Level": round(px, 2), "Chart": CHART.get(sym),
-            "Change": round(px - prev, 2) if prev else None,
+    return {"Name": name, "Short": short, "Symbol": sym, "Price": round(px, DIGITS.get(sym, 2)), "Level": round(px, DIGITS.get(sym, 2)), "Chart": CHART.get(sym),
+            "Change": round(px - prev, DIGITS.get(sym, 2)) if prev else None,
             "Change %": round((px / prev - 1) * 100, 2) if prev else None,
-            "Previous close": round(prev, 2) if prev else None,
+            "Previous close": round(prev, DIGITS.get(sym, 2)) if prev else None,
             "As of (ET)": iso(datetime.fromtimestamp(m["regularMarketTime"], ET)),
             "Market": "Open" if per.get("start", 0) <= now < per.get("end", 0) else "Closed"}
 
@@ -53,7 +55,7 @@ def main():
             "source": "Yahoo Finance (TSX about 15 min delayed)"}
     with open(out, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=1, ensure_ascii=False); f.write("\n")
-    print("Indices: " + ", ".join(f"{r['Short']} {r['Level']:,.2f} ({r['Change %']:+.2f}%)" for r in rows if r.get("Change %") is not None))
+    print("Indices: " + ", ".join(f"{r['Short']} {r['Level']:,} ({r['Change %']:+.2f}%)" for r in rows if r.get("Change %") is not None))
 
 
 if __name__ == "__main__":

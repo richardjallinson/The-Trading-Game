@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:59:48",
+ "updated": "2026-12-18T01:00:57",
  "indices": [
   {
    "Name": "S&P/TSX",
@@ -52,6 +52,32 @@
    "Previous close": 6974.08,
    "As of (ET)": "2026-12-17T17:04:54",
    "Market": "Closed"
+  },
+  {
+   "Name": "WTI",
+   "Short": "WTI",
+   "Symbol": "CL=F",
+   "Price": 80.58,
+   "Level": 80.58,
+   "Chart": "$WTIC",
+   "Change": -0.33,
+   "Change %": -0.41,
+   "Previous close": 80.91,
+   "As of (ET)": "2026-12-18T00:50:49",
+   "Market": "Open"
+  },
+  {
+   "Name": "USD/CAD",
+   "Short": "USD/CAD",
+   "Symbol": "CAD=X",
+   "Price": 1.4413,
+   "Level": 1.4413,
+   "Chart": "$USDCAD",
+   "Change": -0.0023,
+   "Change %": -0.16,
+   "Previous close": 1.4436,
+   "As of (ET)": "2026-12-18T01:00:56",
+   "Market": "Open"
   }
  ],
  "source": "Yahoo Finance (TSX about 15 min delayed)"
