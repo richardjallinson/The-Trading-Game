@@ -903,60 +903,86 @@ struct BetaTradePage: View {
                 Text("Sell").tag("Sell")
             }
             .pickerStyle(.segmented)
-            TextField("Ticker or company, e.g. RY", text: $ticker)
-                .textInputAutocapitalization(.characters)
-                .autocorrectionDisabled()
-                .font(Theme.book(.body))
-                .padding(10)
-                .background(RoundedRectangle(cornerRadius: 10).fill(Theme.inset))
-                .overlay(RoundedRectangle(cornerRadius: 10).stroke(Theme.goldTrim, lineWidth: 1))
-            ForEach(suggestions) { q in
-                Button { ticker = q.ticker } label: {
-                    HStack {
-                        Text(q.ticker).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
-                        Text(q.name).font(Theme.book(.footnote)).foregroundColor(Theme.muted).lineLimit(1)
-                        Spacer()
-                        Text(Fmt.money(q.last)).font(Theme.book(.footnote)).foregroundColor(Theme.text)
-                    }
-                    .frame(minHeight: 36)
-                }
-                .buttonStyle(.plain)
-            }
-            if let m = match {
-                Text(m.name + " · last " + Fmt.money(m.last) + (m.time.isEmpty ? "" : " at " + Fmt.when(m.time) + " ET"))
-                    .font(Theme.book(.footnote)).foregroundColor(Theme.text)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
-            TextField("Shares", text: $sharesText)
-                .keyboardType(.numberPad)
-                .font(Theme.book(.body))
-                .padding(10)
-                .background(RoundedRectangle(cornerRadius: 10).fill(Theme.inset))
-                .overlay(RoundedRectangle(cornerRadius: 10).stroke(Theme.goldTrim, lineWidth: 1))
-            if let n = Int(sharesText), n > 0, let p = (action == "Buy" ? match?.buy : match?.sell) ?? match?.last {
-                Text("About " + Fmt.money(Double(n) * p) + (action == "Buy" ? " of your " + Fmt.money(cash) + " cash" : ""))
-                    .font(Theme.book(.footnote)).foregroundColor(Theme.muted)
-            }
-            TextField("Why? (optional)", text: $note)
-                .font(Theme.book(.body))
-                .padding(10)
-                .background(RoundedRectangle(cornerRadius: 10).fill(Theme.inset))
-                .overlay(RoundedRectangle(cornerRadius: 10).stroke(Theme.goldTrim, lineWidth: 1))
-            Button { Task { await place() } } label: {
-                Text(placing ? "Sending…" : action + " " + (sharesText.isEmpty ? "" : sharesText + " ") + (cleanTicker.isEmpty ? "" : cleanTicker))
-                    .font(Theme.book(.body, .bold))
-                    .foregroundColor(Theme.ink)
-                    .frame(maxWidth: .infinity, minHeight: 46)
-                    .background(Capsule().fill(Theme.gold))
-            }
-            .buttonStyle(.plain)
-            .disabled(placing)
-            if let placed { Text(placed).font(Theme.book(.footnote)).foregroundColor(Theme.cream).fixedSize(horizontal: false, vertical: true) }
-            Text("Orders fill at the referee's next 15-minute price (same rules as the bots: cash only, TSX shares and ETFs, 9:30 AM to 3:55 PM ET). Orders placed after hours wait for the next trading day.")
-                .font(Theme.book(.caption)).foregroundColor(Theme.muted)
-                .fixedSize(horizontal: false, vertical: true)
+            tickerField
+            suggestionList
+            if let line = matchLine { smallLine(line, Theme.text) }
+            sharesField
+            if let est = estimateLine { smallLine(est, Theme.muted) }
+            noteField
+            placeButton
+            if let placed { smallLine(placed, Theme.cream) }
+            smallLine("Orders fill at the referee's next 15-minute price (same rules as the bots: cash only, TSX shares and ETFs, 9:30 AM to 3:55 PM ET). Orders placed after hours wait for the next trading day.", Theme.muted)
         }
         .card()
+    }
+
+    private func smallLine(_ text: String, _ color: Color) -> some View {
+        Text(text)
+            .font(Theme.book(.footnote))
+            .foregroundColor(color)
+            .fixedSize(horizontal: false, vertical: true)
+    }
+
+    private var tickerField: some View {
+        TextField("Ticker or company, e.g. RY", text: $ticker)
+            .textInputAutocapitalization(.characters)
+            .autocorrectionDisabled()
+            .modifier(BetaFieldStyle())
+    }
+
+    private var sharesField: some View {
+        TextField("Shares", text: $sharesText)
+            .keyboardType(.numberPad)
+            .modifier(BetaFieldStyle())
+    }
+
+    private var noteField: some View {
+        TextField("Why? (optional)", text: $note)
+            .modifier(BetaFieldStyle())
+    }
+
+    private var suggestionList: some View {
+        ForEach(suggestions) { q in
+            Button { ticker = q.ticker } label: {
+                SuggestionRow(quote: q)
+            }
+            .buttonStyle(.plain)
+        }
+    }
+
+    private var matchLine: String? {
+        guard let m = match else { return nil }
+        let time = m.time.isEmpty ? "" : " at " + Fmt.when(m.time) + " ET"
+        return m.name + " · last " + Fmt.money(m.last) + time
+    }
+
+    private var estimateLine: String? {
+        guard let n = Int(sharesText), n > 0 else { return nil }
+        let side: Double? = action == "Buy" ? match?.buy : match?.sell
+        guard let p = side ?? match?.last else { return nil }
+        let total = Fmt.money(Double(n) * p)
+        let tail = action == "Buy" ? " of your " + Fmt.money(cash) + " cash" : ""
+        return "About " + total + tail
+    }
+
+    private var placeTitle: String {
+        if placing { return "Sending…" }
+        var parts: [String] = [action]
+        if !sharesText.isEmpty { parts.append(sharesText) }
+        if !cleanTicker.isEmpty { parts.append(cleanTicker) }
+        return parts.joined(separator: " ")
+    }
+
+    private var placeButton: some View {
+        Button { Task { await place() } } label: {
+            Text(placeTitle)
+                .font(Theme.book(.body, .bold))
+                .foregroundColor(Theme.ink)
+                .frame(maxWidth: .infinity, minHeight: 46)
+                .background(Capsule().fill(Theme.gold))
+        }
+        .buttonStyle(.plain)
+        .disabled(placing)
     }
 
     private func place() async {
@@ -1031,5 +1057,31 @@ struct BetaTradePage: View {
         f.timeZone = TimeZone(identifier: "America/Toronto")
         f.dateFormat = "MMM d, h:mm a 'ET'"
         return f.string(from: d)
+    }
+}
+
+
+/// Text field look for the beta forms.
+struct BetaFieldStyle: ViewModifier {
+    func body(content: Content) -> some View {
+        content
+            .font(Theme.book(.body))
+            .padding(10)
+            .background(RoundedRectangle(cornerRadius: 10).fill(Theme.inset))
+            .overlay(RoundedRectangle(cornerRadius: 10).stroke(Theme.goldTrim, lineWidth: 1))
+    }
+}
+
+/// One search result under the ticker field.
+struct SuggestionRow: View {
+    let quote: QuoteRow
+    var body: some View {
+        HStack {
+            Text(quote.ticker).font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
+            Text(quote.name).font(Theme.book(.footnote)).foregroundColor(Theme.muted).lineLimit(1)
+            Spacer()
+            Text(Fmt.money(quote.last)).font(Theme.book(.footnote)).foregroundColor(Theme.text)
+        }
+        .frame(minHeight: 36)
     }
 }
