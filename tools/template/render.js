@@ -172,6 +172,9 @@
   const quotes = D.quotes || [];
   const latestQuote = (name) => quotes.filter((q) => q.Player === name).sort((a, c) => (a.Date < c.Date ? 1 : -1))[0];
 
+  // Today's change for a player (standings "Today", C$ vs the previous trading day's close).
+  const todayLine = (r) => { if (!num(r.Today)) return null; const v = Math.round(+r.Today * 100) / 100;
+    const d = el('div', 'tg-todaychg ' + tone(v)); d.append(document.createTextNode((v > 0 ? '+' : '') + money(v) + (num(r['Today %']) ? ' (' + (+r['Today %'] > 0 ? '+' : +r['Today %'] < 0 ? '−' : '') + Math.abs(+r['Today %']).toFixed(2) + '%)' : '') + ' today')); return d; };
   // Cards. The gold border marks the player last opened (remembered on this device), or the leader.
   const cards = $('tg-cards');
   const store = { get: (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* private mode */ } } };
@@ -195,6 +198,7 @@
     const bigRow = el('div', 'tg-bigrow'); bigRow.append(el('div', 'tg-big tg-serif', money(r['Total value'])));
     if (gain != null) bigRow.append(el('div', 'tg-gain tg-serif ' + tone(gain), (gain > 0 ? '+' : '') + money(gain)));
     c.append(bigRow);
+    { const tl = todayLine(r); if (tl) c.append(tl); }
     const r1 = el('div', 'tg-row'); const vs = el('span'); vs.append(el('b', tone(r['Vs TSX']), pts(r['Vs TSX'])), document.createTextNode(' vs TSX'));
     r1.append(el('b', tone(r.Return), pct(r.Return)), vs);
     if (num(r['Vs hold'])) { const vh = el('span'); vh.append(el('b', tone(r['Vs hold']), pts(r['Vs hold'])), document.createTextNode(' vs hold')); r1.append(vh); }
@@ -349,6 +353,13 @@
       const c4 = el('td', null, money(r.Value));
       if (num(r.Gain)) c4.append(el('span', 'tg-small ' + tone(r.Gain), (+r.Gain > 0 ? '+' : '') + money(r.Gain)));
       tr.append(c1, el('td', null, String(r.Shares)), c3, c4); body.append(tr);
+      // Tap a holding to see today's high and low (positions "Day high"/"Day low", only during today's session).
+      if (num(r['Day high']) && num(r['Day low'])) {
+        const dr = el('tr', 'tg-dayrange'); dr.hidden = true; const td = el('td'); td.colSpan = 4;
+        td.append(document.createTextNode("Today's range " + money(r['Day low']) + ' – ' + money(r['Day high'])));
+        dr.append(td); body.append(dr); tr.classList.add('is-tap'); tr.title = "Tap for today's high and low";
+        tr.addEventListener('click', () => { dr.hidden = !dr.hidden; tr.classList.toggle('is-open', !dr.hidden); });
+      }
     });
     tb.append(body); wrapT.append(tb); card.append(wrapT); return card;
   };
@@ -596,6 +607,7 @@
     const big = el('div', 'tg-bigrow'); big.append(el('div', 'tg-big tg-serif', money(p['Total value'])));
     if (gain != null) big.append(el('div', 'tg-gain tg-serif ' + tone(gain), (gain > 0 ? '+' : '') + money(gain)));
     head.append(big);
+    { const tl = todayLine(p); if (tl) head.append(tl); }
     const r1 = el('div', 'tg-row'); const vs = el('span'); vs.append(el('b', tone(p['Vs TSX']), pts(p['Vs TSX'])), document.createTextNode(' vs TSX'));
     r1.append(el('b', tone(p.Return), pct(p.Return)), vs);
     if (num(p['Vs hold'])) { const vh = el('span'); vh.append(el('b', tone(p['Vs hold']), pts(p['Vs hold'])), document.createTextNode(' vs hold')); r1.append(vh); }

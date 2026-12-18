@@ -32,11 +32,17 @@ body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 
 .tg-mkt-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--muted); display: inline-block; }
 .tg-mkt-dot.is-open { background: var(--up); box-shadow: 0 0 0 3px rgba(95,208,138,.2); }
 .tg-mkt-scan::before { content: "·"; margin-right: 6px; }
-.tg-ticker-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(78px, 1fr)); gap: 4px 6px; margin-top: 6px; }
+.tg-ticker-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px 6px; margin-top: 6px; }
+@media (min-width: 560px) { .tg-ticker-row { grid-template-columns: repeat(6, 1fr); } }
 .tg-tick { display: flex; flex-direction: column; align-items: center; line-height: 1.2; padding: 2px 0; }
 .tg-tick-n { font-size: 10.5px; color: var(--gold-trim); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; }
 .tg-tick b { font-size: 14px; color: var(--cream); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .tg-tick-c { font-size: 11px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tg-todaychg { font-size: 13px; font-weight: 600; margin: -2px 0 2px; font-variant-numeric: tabular-nums; }
+.tg-table tr.is-tap { cursor: pointer; }
+.tg-table tr.is-tap td:first-child b::after { content: " ›"; color: var(--gold-dark); font-weight: 400; }
+.tg-table tr.is-tap.is-open td:first-child b::after { content: " ⌄"; }
+.tg-dayrange td { text-align: left !important; font-size: 12.5px; color: var(--cream); padding-top: 0 !important; background: rgba(201,162,74,.07); }
 .tg-kicker { color: var(--gold-trim); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 4px; font-weight: 600; }
 .tg-title { color: var(--gold); font-size: 28px; font-weight: 700; margin: 0; line-height: 1.1; }
 .tg-banner { display: block; width: 100%; max-width: 560px; margin: 0 auto 12px; padding: 0; border: 1.5px solid var(--gold-dark); border-radius: 14px; overflow: hidden; background: none; cursor: zoom-in; }
