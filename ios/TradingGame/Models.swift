@@ -156,8 +156,11 @@ struct Trade: Identifiable, Hashable {
     let cashLeft: Double?
     let quote: String
     let notes: String
+    /// The players game's CloudKit order this trade filled ("Order id"; empty for the bots).
+    var orderID: String = ""
 
     init(_ d: JSONDict, index: Int) {
+        orderID = J.text(d["Order id"])
         id = index
         player = J.text(d["Player"])
         decisionTime = J.text(d["Decision time (ET)"])
