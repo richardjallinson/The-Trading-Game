@@ -869,6 +869,8 @@ struct OpenTestFile {
     var rejected: [Refused] = []
     /// The referee's "leaderboard": players, bots and Richard together, best return first.
     var leaderboard: [LeaderRow] = []
+    /// The standings rows as written, for building a player's own card.
+    var rawStandings: [JSONDict] = []
 
     static let url = GameFeed.base + "data/open/game.json"
     static let wallURL = GameFeed.base + "data/open/wallstreet/game.json"
@@ -883,6 +885,7 @@ struct OpenTestFile {
             let id = J.text(s["Player id"]); if !id.isEmpty { idToName[id] = J.text(s["Player"]) }
         }
         filled = Set(J.dicts(root["trades"]).map { J.text($0["Order id"]) }.filter { !$0.isEmpty })
+        rawStandings = J.dicts(root["standings"])
         leaderboard = J.dicts(root["leaderboard"]).compactMap { d in
             let name = J.text(d["Name"])
             guard !name.isEmpty else { return nil }
@@ -1859,5 +1862,128 @@ struct AppIconCard: View {
         }
         .buttonStyle(.plain)
         .accessibilityLabel(label + " icon" + (on ? ", selected" : ""))
+    }
+}
+
+
+// MARK: - My game on the Scoreboard and Holdings (joined players only)
+
+/// The joined player's own numbers for Bay Street and Wall Street, shared by the Scoreboard and Holdings.
+@MainActor
+final class MyGameFeed: ObservableObject {
+    static let shared = MyGameFeed()
+    @Published var bay: OpenTestFile?
+    @Published var wall: OpenTestFile?
+
+    func load(wall isWall: Bool) async {
+        guard UserDefaults.standard.string(forKey: PlayersBeta.nameKey)?.isEmpty == false else { return }
+        let f = await OpenTestFile.fetch(wall: isWall)
+        if isWall { wall = f } else { bay = f }
+    }
+
+    func file(wall: Bool) -> OpenTestFile? { wall ? self.wall : bay }
+
+    /// My row in the players' file, matched on the public player id.
+    func standingRow(wall: Bool) -> JSONDict? {
+        let me = PlayersBeta.myPublicID
+        guard !me.isEmpty else { return nil }
+        return file(wall: wall)?.rawStandings.first { J.text($0["Player id"]) == me }
+    }
+}
+
+/// Scoreboard, joined players only: their own card in gold, ranked among everyone, and a verdict line.
+struct MyScoreBlock: View {
+    @EnvironmentObject var store: DataStore
+    @ObservedObject private var feed = MyGameFeed.shared
+    @AppStorage(PlayersBeta.nameKey) private var myName = ""
+    @State private var showGame = false
+
+    private var wall: Bool { store.league.isUS }
+
+    var body: some View {
+        Group {
+            if !myName.isEmpty && store.league != .leveraged, let row = feed.standingRow(wall: wall) {
+                content(row)
+            }
+        }
+        .task(id: store.league.rawValue + store.game.updated) {
+            if !myName.isEmpty && store.league != .leveraged { await feed.load(wall: wall) }
+        }
+    }
+
+    @ViewBuilder
+    private func content(_ row: JSONDict) -> some View {
+        let me = PlayersBeta.myPublicID
+        let board = feed.file(wall: wall)?.leaderboard ?? []
+        let place = board.firstIndex { $0.id == me }.map { $0 + 1 }
+        let standing = Self.standing(row, rank: place)
+        VStack(alignment: .leading, spacing: 8) {
+            Text("YOU VS. THE BOTS")
+                .font(Theme.serif(12, weight: .heavy))
+                .tracking(2)
+                .foregroundColor(Theme.goldTrim)
+            PlayerCard(standing: standing, isLeader: place == 1, highlight: true)
+                .contentShape(Rectangle())
+                .onTapGesture { showGame = true }
+                .accessibilityAddTraits(.isButton)
+                .accessibilityHint("Opens My game")
+            Text(verdict(mine: standing.returnPct, board: board, place: place))
+                .font(Theme.book(.footnote, .semibold))
+                .foregroundColor(Theme.cream)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .sheet(isPresented: $showGame) { JoinGameSheet() }
+    }
+
+    /// My row with the rank among everyone (players and bots) instead of among players only.
+    private static func standing(_ row: JSONDict, rank: Int?) -> Standing {
+        var d = row
+        if let rank { d["Rank"] = rank }
+        return Standing(d)
+    }
+
+    private func verdict(mine: Double?, board: [LeaderRow], place: Int?) -> String {
+        let bots = board.filter { $0.kind == .bot }
+        let beaten = bots.filter { ($0.ret ?? 0) < (mine ?? 0) }.count
+        var parts: [String] = []
+        if !bots.isEmpty {
+            parts.append(beaten == bots.count ? "You're beating all \(bots.count) bots!"
+                         : beaten == 0 ? "The bots are all ahead of you so far."
+                         : "You're beating \(beaten) of \(bots.count) bots.")
+        }
+        if let place { parts.append("#\(place) of \(board.count) on the leaderboard.") }
+        parts.append("Tap your card to trade.")
+        return parts.joined(separator: " ")
+    }
+}
+
+/// Holdings, joined players only: their own stocks above the bots'. Other players' holdings stay private.
+struct MyHoldingsBlock: View {
+    @EnvironmentObject var store: DataStore
+    @ObservedObject private var feed = MyGameFeed.shared
+    @AppStorage(PlayersBeta.nameKey) private var myName = ""
+
+    private var wall: Bool { store.league.isUS }
+
+    var body: some View {
+        Group {
+            if !myName.isEmpty && store.league != .leveraged, let row = feed.standingRow(wall: wall),
+               let file = feed.file(wall: wall) {
+                let name = J.text(row["Player"])
+                VStack(alignment: .leading, spacing: 8) {
+                    Text("MY HOLDINGS")
+                        .font(Theme.serif(12, weight: .heavy))
+                        .tracking(2)
+                        .foregroundColor(Theme.goldTrim)
+                    HoldingsCard(player: name,
+                                 positions: file.game.positions.filter { $0.player == name },
+                                 cash: J.double(row["Cash"]),
+                                 trades: file.game.trades.filter { $0.player == name })
+                }
+            }
+        }
+        .task(id: store.league.rawValue + store.game.updated) {
+            if !myName.isEmpty && store.league != .leveraged { await feed.load(wall: wall) }
+        }
     }
 }

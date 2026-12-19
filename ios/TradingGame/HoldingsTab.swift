@@ -15,6 +15,7 @@ struct HoldingsTab: View {
         GamePage {
             SectionTitle("What each player owns")
             Note("Shares held now, valued at the latest logged price.")
+            MyHoldingsBlock()
             ForEach(players, id: \.self) { name in
                 HoldingsCard(
                     player: name,
