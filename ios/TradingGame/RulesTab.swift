@@ -590,6 +590,30 @@ enum PlayersBeta {
         d.removeObject(forKey: "playersBetaAppleUser")
     }
 
+    // MARK: Sharing holdings
+
+    static let shareKey = "playersShare"
+
+    /// "off" (default), "friends" or "everyone", saved on the Player record for the referee.
+    static func saveSharing(_ mode: String, friends: Set<String>) async throws {
+        let id = try await recordID()
+        let record = try await database.record(for: id)
+        record["share"] = mode as CKRecordValue
+        record["shareWith"] = (mode == "friends" ? friends.sorted().joined(separator: ",") : "") as CKRecordValue
+        let result = try await database.modifyRecords(saving: [record], deleting: [], savePolicy: .allKeys)
+        if let r = result.saveResults[id], case .failure(let e) = r { throw e }
+        UserDefaults.standard.set(mode, forKey: shareKey)
+    }
+
+    /// Opens a sealed blob from the referee: AES-256-GCM, key = SHA-256("bvbs-private-v1:" + recordName).
+    static func unseal(_ base64: String, recordName: String) -> JSONDict? {
+        guard !recordName.isEmpty, let data = Data(base64Encoded: base64) else { return nil }
+        let key = SymmetricKey(data: SHA256.hash(data: Data(("bvbs-private-v1:" + recordName).utf8)))
+        guard let box = try? AES.GCM.SealedBox(combined: data),
+              let plain = try? AES.GCM.open(box, using: key) else { return nil }
+        return J.object(plain)
+    }
+
     // MARK: Friends and hidden players (kept on this phone)
 
     static func ids(_ raw: String) -> Set<String> { Set(raw.split(separator: ",").map(String.init)) }
@@ -603,6 +627,9 @@ enum PlayersBeta {
 /// Settings card for a player who has joined: their name and Delete my player.
 struct MyPlayerCard: View {
     @AppStorage(PlayersBeta.nameKey) private var name = ""
+    @AppStorage(PlayersBeta.shareKey) private var share = "off"
+    @AppStorage(PlayersBeta.friendsKey) private var friendsRaw = ""
+    @State private var savingShare = false
     @State private var renaming = false
     @State private var newName = ""
     @State private var confirm = false
@@ -617,6 +644,17 @@ struct MyPlayerCard: View {
             }
             Text("You play as " + name + ".")
                 .font(Theme.book(.subheadline)).foregroundColor(Theme.text)
+            Text("Share my holdings").font(Theme.book(.subheadline, .semibold)).foregroundColor(Theme.cream)
+            Picker("Share my holdings", selection: Binding(get: { share }, set: { v in Task { await saveShare(v) } })) {
+                Text("Off").tag("off")
+                Text("Friends").tag("friends")
+                Text("Everyone").tag("everyone")
+            }
+            .pickerStyle(.segmented)
+            .disabled(savingShare)
+            Text(shareNote)
+                .font(Theme.book(.footnote)).foregroundColor(Theme.muted)
+                .fixedSize(horizontal: false, vertical: true)
             Button { newName = ""; renaming = true } label: {
                 Text("Change my player name")
                     .font(Theme.book(.subheadline, .semibold))
@@ -648,6 +686,21 @@ struct MyPlayerCard: View {
         } message: {
             Text("This removes your player name, your orders and your trades from the game for good. You can join again later with a fresh $10,000.")
         }
+    }
+
+    private var shareNote: String {
+        switch share {
+        case "friends": return "Players on your Friends list can see your stocks from the Leaderboard. Changes show at the referee's next run."
+        case "everyone": return "Every player can see your stocks from the Leaderboard. Changes show at the referee's next run."
+        default: return "Only you can see your stocks. Other players see just your name and score."
+        }
+    }
+
+    private func saveShare(_ mode: String) async {
+        savingShare = true
+        defer { savingShare = false }
+        do { try await PlayersBeta.saveSharing(mode, friends: PlayersBeta.ids(friendsRaw)); problem = nil }
+        catch { problem = "Couldn't save the sharing choice (\(error.localizedDescription)). Try again." }
     }
 
     private func rename() async {
@@ -871,6 +924,8 @@ struct OpenTestFile {
     var leaderboard: [LeaderRow] = []
     /// The standings rows as written, for building a player's own card.
     var rawStandings: [JSONDict] = []
+    /// Sealed holdings per viewer p-id ("private"): the viewer's own, plus friends who share with them.
+    var privateBlobs: [String: String] = [:]
 
     static let url = GameFeed.base + "data/open/game.json"
     static let wallURL = GameFeed.base + "data/open/wallstreet/game.json"
@@ -886,6 +941,9 @@ struct OpenTestFile {
         }
         filled = Set(J.dicts(root["trades"]).map { J.text($0["Order id"]) }.filter { !$0.isEmpty })
         rawStandings = J.dicts(root["standings"])
+        if let priv = root["private"] as? JSONDict {
+            for (k, v) in priv { if let b = v as? String { privateBlobs[k] = b } }
+        }
         leaderboard = J.dicts(root["leaderboard"]).compactMap { d in
             let name = J.text(d["Name"])
             guard !name.isEmpty else { return nil }
@@ -900,6 +958,37 @@ struct OpenTestFile {
                              ret: J.double(d["Return"]), today: J.double(d["Today %"]), since: J.text(d["Joined"]))
         }
         rejected = J.dicts(root["rejected"]).map {
+            Refused(id: J.text($0["Order id"]), player: J.text($0["Player"]), action: J.text($0["Action"]),
+                    ticker: J.text($0["Ticker"]), reason: J.text($0["Reason"]), at: J.text($0["At (ET)"]),
+                    shares: J.double($0["Shares"]))
+        }
+    }
+
+    /// The sealed object for this phone's player (own holdings, refused orders, friends who share with them).
+    func opened(viewerRecordName: String) -> JSONDict? {
+        guard let blob = privateBlobs[PlayersBeta.publicID(viewerRecordName)] else { return nil }
+        return PlayersBeta.unseal(blob, recordName: viewerRecordName)
+    }
+
+    /// Holdings this phone may see for a player: the referee's sealed copy for this viewer
+    /// (own holdings, and friends who share with this viewer), else the public rows of players who share with everyone.
+    func holdings(ownerID: String, name: String, viewerRecordName: String) -> (positions: [Position], trades: [Trade])? {
+        if let opened = opened(viewerRecordName: viewerRecordName), let mine = opened[ownerID] as? JSONDict {
+            let pos = J.dicts(mine["positions"]).map(Position.init)
+            let tr = J.dicts(mine["trades"]).enumerated().map { Trade($0.element, index: $0.offset) }
+            return (pos, tr)
+        }
+        let pos = game.positions.filter { $0.player == name }
+        let tr = game.trades.filter { $0.player == name }
+        if pos.isEmpty && tr.isEmpty { return nil }
+        return (pos, tr)
+    }
+
+    /// My refused orders from the sealed copy (they leave the public file once holdings are private).
+    func myRejected(viewerRecordName: String) -> [Refused] {
+        guard let opened = opened(viewerRecordName: viewerRecordName),
+              let mine = opened[PlayersBeta.publicID(viewerRecordName)] as? JSONDict else { return [] }
+        return J.dicts(mine["rejected"]).map {
             Refused(id: J.text($0["Order id"]), player: J.text($0["Player"]), action: J.text($0["Action"]),
                     ticker: J.text($0["Ticker"]), reason: J.text($0["Reason"]), at: J.text($0["At (ET)"]),
                     shares: J.double($0["Shares"]))
@@ -1008,15 +1097,21 @@ struct BetaTradePage: View {
 
     private var displayName: String { file?.idToName[PlayersBeta.publicID(playerID)] ?? file?.idToName[playerID] ?? name }
     private var standing: Standing? { file?.game.standings.first { $0.player == displayName } }
-    private var positions: [Position] { file?.game.positions.filter { $0.player == displayName } ?? [] }
+    private var mine: (positions: [Position], trades: [Trade])? {
+        file?.holdings(ownerID: PlayersBeta.publicID(playerID), name: displayName, viewerRecordName: playerID)
+    }
+    private var positions: [Position] { mine?.positions ?? [] }
     private var cash: Double { standing?.cash ?? PlayersBeta.startingCash }
     private var pending: [BetaOrder] {
-        let done = (file?.filled ?? []).union(Set(file?.rejected.map(\.id) ?? []))
+        let sealedTrades = Set((mine?.trades ?? []).map(\.orderID))
+        let sealedRefused = Set((file?.myRejected(viewerRecordName: playerID) ?? []).map(\.id))
+        let done = (file?.filled ?? []).union(Set(file?.rejected.map(\.id) ?? [])).union(sealedTrades).union(sealedRefused)
         return orders.filter { !done.contains($0.id) }
     }
     private var myRefused: [OpenTestFile.Refused] {
         let mine = Set(orders.map(\.id))
-        return (file?.rejected ?? []).filter { mine.contains($0.id) || $0.player == displayName }
+        let sealed = file?.myRejected(viewerRecordName: playerID) ?? []
+        return (sealed + (file?.rejected ?? [])).filter { mine.contains($0.id) || $0.player == displayName }
     }
     private var cleanTicker: String { ticker.trimmingCharacters(in: .whitespaces).uppercased() }
     private var match: QuoteRow? {
@@ -1037,7 +1132,7 @@ struct BetaTradePage: View {
             if !myRefused.isEmpty { refusedCard }
             if !positions.isEmpty {
                 HoldingsCard(player: displayName, positions: positions, cash: cash,
-                             trades: file?.game.trades.filter { $0.player == displayName } ?? [])
+                             trades: mine?.trades ?? [])
             }
             MyPlayerCard()
         }
@@ -1319,6 +1414,8 @@ struct LeaderboardSheet: View {
     @State private var loading = true
     @State private var picked: LeaderRow?
     @State private var note: String?
+    @State private var file: OpenTestFile?
+    @State private var viewing: LeaderRow?
 
     private static let tabs = ["Everyone", "Bots", "Friends"]
     private var myID: String { PlayersBeta.publicID(myRecordName) }
@@ -1339,9 +1436,19 @@ struct LeaderboardSheet: View {
             footer
         }
         .task(id: wall) { await load() }
+        .sheet(item: $viewing) { r in
+            SharedHoldingsSheet(name: r.name, holdings: holdings(r))
+        }
         .confirmationDialog(picked?.name ?? "", isPresented: Binding(get: { picked != nil }, set: { if !$0 { picked = nil } }), titleVisibility: .visible) {
             if let p = picked {
-                Button(isFriend(p) ? "Remove from friends" : "Add to friends") { friendsRaw = PlayersBeta.toggled(friendsRaw, p.id) }
+                if holdings(p) != nil { Button("View holdings") { viewing = p } }
+                Button(isFriend(p) ? "Remove from friends" : "Add to friends") {
+                    friendsRaw = PlayersBeta.toggled(friendsRaw, p.id)
+                    if UserDefaults.standard.string(forKey: PlayersBeta.shareKey) == "friends" {
+                        let f = PlayersBeta.ids(friendsRaw)
+                        Task { try? await PlayersBeta.saveSharing("friends", friends: f) }
+                    }
+                }
                 Button("Report this name", role: .destructive) { Task { await report(p) } }
                 Button("Hide this player") { hide(p) }
                 Button("Cancel", role: .cancel) {}
@@ -1408,6 +1515,13 @@ struct LeaderboardSheet: View {
 
     private func isFriend(_ r: LeaderRow) -> Bool { PlayersBeta.ids(friendsRaw).contains(r.id) }
 
+    private func holdings(_ r: LeaderRow) -> (positions: [Position], trades: [Trade])? {
+        guard r.kind == .player, r.id != myID, let file,
+              let h = file.holdings(ownerID: r.id, name: r.name, viewerRecordName: myRecordName),
+              !h.positions.isEmpty else { return nil }
+        return h
+    }
+
     private func hide(_ r: LeaderRow) {
         if !PlayersBeta.ids(blockedRaw).contains(r.id) { blockedRaw = PlayersBeta.toggled(blockedRaw, r.id) }
         note = r.name + " is hidden on this phone."
@@ -1437,6 +1551,7 @@ struct LeaderboardSheet: View {
             }
         }
         let file = await o
+        self.file = file
         if let file, !file.leaderboard.isEmpty {
             // The referee's ready-made table (same one the website shows).
             updated = file.game.updated
@@ -1975,15 +2090,32 @@ struct MyHoldingsBlock: View {
                         .font(Theme.serif(12, weight: .heavy))
                         .tracking(2)
                         .foregroundColor(Theme.goldTrim)
-                    HoldingsCard(player: name,
-                                 positions: file.game.positions.filter { $0.player == name },
-                                 cash: J.double(row["Cash"]),
-                                 trades: file.game.trades.filter { $0.player == name })
+                    let h = file.holdings(ownerID: PlayersBeta.myPublicID, name: name,
+                                      viewerRecordName: UserDefaults.standard.string(forKey: PlayersBeta.playerIDKey) ?? "")
+                HoldingsCard(player: name,
+                             positions: h?.positions ?? [],
+                             cash: J.double(row["Cash"]),
+                             trades: h?.trades ?? [])
                 }
             }
         }
         .task(id: store.league.rawValue + store.game.updated) {
             if !myName.isEmpty && store.league != .leveraged { await feed.load(wall: wall) }
+        }
+    }
+}
+
+
+/// Another player's shared stocks (from the Leaderboard).
+struct SharedHoldingsSheet: View {
+    let name: String
+    let holdings: (positions: [Position], trades: [Trade])?
+
+    var body: some View {
+        PlayerSheetFrame(title: name) {
+            HoldingsCard(player: name, positions: holdings?.positions ?? [], cash: nil, trades: holdings?.trades ?? [])
+            Text(name + " shares these holdings. Play money only.")
+                .font(Theme.book(.footnote)).foregroundColor(Theme.muted)
         }
     }
 }

@@ -1,0 +1,15 @@
+SHARE MY HOLDINGS - ONE CLOUDKIT STEP (v4A, build 81)
+=====================================================
+1. https://icloud.developer.apple.com > iCloud.com.richardallinson.botsvsbaystreet
+   > Development > Schema > Record Types > Player
+2. Add two fields:
+     share      String
+     shareWith  String
+3. Save, then "Deploy Schema Changes..." > Deploy (to Production).
+4. Upload build 81.
+
+How it works: Settings > My player > "Share my holdings": Off (default),
+Friends or Everyone. Players who share show a "View holdings" option when
+you tap them on the Leaderboard. Holdings of players who don't share are no
+longer in the public files: the referee seals each player's own holdings so
+only their phone can open them.
