@@ -56,6 +56,7 @@ struct RulesTab: View {
                 .foregroundColor(Theme.goldTrim)
             if !myName.isEmpty { MyPlayerCard() }
             AppearanceCard()
+            AppIconCard()
             TextSizeCard()
             AlertsCard()
 
@@ -1792,5 +1793,71 @@ struct ChatLine: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .contentShape(Rectangle())
         .accessibilityElement(children: .combine)
+    }
+}
+
+
+// MARK: - App icon (Bay Street default, Wall Street alternate)
+
+enum AppIconChoice {
+    static let wall = "AppIconWall"
+    static let autoKey = "appIconAutoPicked"
+
+    @MainActor static var isWall: Bool { UIApplication.shared.alternateIconName == wall }
+
+    @MainActor static func set(wall: Bool) async {
+        guard UIApplication.shared.supportsAlternateIcons, isWall != wall else { return }
+        try? await UIApplication.shared.setAlternateIconName(wall ? Self.wall : nil)
+    }
+
+    /// Once, on the first launch with this build: phones set to the United States get the Wall Street icon.
+    /// After that the icon only changes from Settings.
+    @MainActor static func autoPickOnce() async {
+        let d = UserDefaults.standard
+        guard !d.bool(forKey: autoKey) else { return }
+        d.set(true, forKey: autoKey)
+        guard Locale.current.region?.identifier == "US" else { return }
+        try? await Task.sleep(nanoseconds: 1_500_000_000)   // iOS only changes the icon once the app is on screen
+        await set(wall: true)
+    }
+}
+
+/// Settings card: pick the Home Screen icon.
+struct AppIconCard: View {
+    @State private var wall = false
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Text("App icon").font(Theme.serif(18)).foregroundColor(Theme.gold)
+            HStack(spacing: 16) {
+                option(image: "IconThumbBay", label: "Bay Street", isWall: false)
+                option(image: "IconThumbWall", label: "Wall Street", isWall: true)
+                Spacer(minLength: 0)
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .card()
+        .task { wall = AppIconChoice.isWall }
+    }
+
+    private func option(image: String, label: String, isWall: Bool) -> some View {
+        let on = wall == isWall
+        return Button {
+            Task { await AppIconChoice.set(wall: isWall); wall = AppIconChoice.isWall }
+        } label: {
+            VStack(spacing: 6) {
+                Image(image)
+                    .resizable()
+                    .frame(width: 64, height: 64)
+                    .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
+                    .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous)
+                        .stroke(on ? Theme.gold : Theme.line, lineWidth: on ? 2.5 : 1))
+                Text(label)
+                    .font(Theme.book(.caption, on ? .semibold : .regular))
+                    .foregroundColor(on ? Theme.gold : Theme.muted)
+            }
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(label + " icon" + (on ? ", selected" : ""))
     }
 }
