@@ -64,7 +64,7 @@ jobs:
             rm -rf tools && cp -r code/tools tools && echo "tools/" >> .git/info/exclude
           fi
 
-      - run: pip install --quiet cryptography
+      - run: pip install --quiet cryptography anthropic
 
       - name: Bots take their turn, then the referee scores
         id: save
@@ -76,6 +76,8 @@ jobs:
           CLOUDKIT_PRIVATE_KEY: ${{ secrets.CLOUDKIT_PRIVATE_KEY }}
           CLOUDKIT_ENV: ${{ vars.CLOUDKIT_ENV }}
           GROK_MODEL: ${{ vars.GROK_MODEL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CHAT_MODEL: ${{ vars.CHAT_MODEL }}
           GH_TOKEN: ${{ env.SITE_TOKEN }}
         run: |
           MODE="${{ github.event.inputs.mode || 'scan' }}"
@@ -85,10 +87,11 @@ jobs:
           if [ "$MODE" = "probe" ]; then python3 -I tools/votes.py --probe; exit 0; fi
           if [ "$MODE" = "open" ]; then   # Open game (test only): fills app players' CloudKit orders into data/open-test/
             python3 -I tools/opengame.py $DRY
-            if [ -z "$DRY" ] && [ -n "$(git status --porcelain data/open data/open-test)" ]; then
+            python3 -I tools/chat.py $DRY   # Trash Talk rooms (also the evening chat-only checks)
+            if [ -z "$DRY" ] && [ -n "$(git status --porcelain data/open data/open-test data/chat-moderation.json)" ]; then
               git config user.name "Bots vs. Bay Street referee"
               git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-              git add data/open data/open-test && git commit -q -m "Open game (test): fill orders"
+              git add data/open data/open-test data/chat-moderation.json && git commit -q -m "Open game and Trash Talk check"
               for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
             fi
             exit 0
@@ -146,6 +149,8 @@ jobs:
             python3 -I tools/referee.py "$MODE" --game=wallstreet || echo "Wall Street referee failed"
             # Open game (Players beta, TEST ONLY): fills app players' orders into data/open-test/ only.
             case "$MODE" in prices|scan|close) python3 -I tools/opengame.py || echo "Open game failed" ;; esac
+            # Trash Talk rooms: hides bad messages (data/chat-moderation.json); room text never reaches the bots' turns.
+            python3 -I tools/chat.py || echo "Chat check failed"
             if [ -z "$(git status --porcelain data index.html bots)" ]; then echo "No changes."; exit 0; fi
             git add data index.html bots
             git commit -q -m "Referee: scores at $(TZ=America/Toronto date '+%-I:%M %p ET %b %-d')"
