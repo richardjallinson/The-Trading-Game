@@ -25,6 +25,7 @@ struct ScoreboardTab: View {
             IndexTicker(us: store.league.isUS)
             HeaderView(part: .bottom)
             JoinGameLink()
+            MyScoreBlock()
             LedeView(game: store.game)
             if store.game.standings.isEmpty {
                 Text(store.hasLoadedOnce ? "No scores yet." : "Loading the scores…")
