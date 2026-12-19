@@ -32,6 +32,7 @@ struct TradingGameApp: App {
                 // Changing the look rebuilds every screen in the new colours and fonts.
                 .id(appearance)
                 .onChange(of: appearance) { _ in Theme.applyUIKit() }
+                .task { await AppIconChoice.autoPickOnce() }
         }
         .onChange(of: scenePhase) { phase in
             // Each time the app goes to the background, ask iOS for the next check.
