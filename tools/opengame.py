@@ -20,7 +20,7 @@ for the next price run in the trading day.
   python3 -I tools/opengame.py --dry      print what would happen, write nothing
   python3 -I tools/opengame.py            fill and write data/open-test/game.json
 """
-import datetime, hashlib, json, os, subprocess, sys
+import base64, datetime, hashlib, json, os, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -43,6 +43,75 @@ GAME, OUT = "open", os.path.join(referee.REPO, OUTS["open"])
 def public_id(record_name):
     """The id shown in the public files: a short hash of the CloudKit Player recordName (never the iCloud id)."""
     return "p-" + hashlib.sha256(record_name.encode()).hexdigest()[:12]
+
+
+# ---- Share my holdings (app v4A): Player "share" = off / friends / everyone, "shareWith" = friends' p-ids.
+# Public files carry positions/trades only for "everyone". Each player gets a "private" blob (AES-256-GCM, key =
+# SHA-256("bvbs-private-v1:" + Player recordName), which only the referee and that player's phone know) holding
+# their own rows plus those of friends who share with them. The full state lives encrypted in state.enc.
+SHARES = ("off", "friends", "everyone")
+
+
+def _state_key():
+    pem = os.environ.get("CLOUDKIT_PRIVATE_KEY", "").strip()
+    return hashlib.sha256(("bvbs-state-v1:" + pem).encode()).digest() if pem else None
+
+
+def seal(key, data):
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    nonce = os.urandom(12)
+    return base64.b64encode(nonce + AESGCM(key).encrypt(nonce, data, None)).decode()
+
+
+def unseal(key, blob):
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    raw = base64.b64decode(blob)
+    return AESGCM(key).decrypt(raw[:12], raw[12:], None)
+
+
+def state_path():
+    return os.path.join(os.path.dirname(OUT), "state.enc")
+
+
+def load_state():
+    """The full game (everyone's holdings), or None if there's no readable state yet."""
+    key, path = _state_key(), state_path()
+    if not key or not os.path.exists(path):
+        return None
+    try:
+        return json.loads(unseal(key, open(path, encoding="utf-8").read().strip()))
+    except Exception as e:
+        print("Open game: state.enc can't be read (key changed?); starting from the public file.", repr(e)[:100])
+        return None
+
+
+def public_view(game, info):
+    """info: public id -> (Player recordName, share, shareWith set). Returns the public file content."""
+    by_name = {s["Player"]: s.get("Player id") for s in game["standings"]}
+    everyone = {pid for pid, (_, sh, _) in info.items() if sh == "everyone"}
+    pub = {k: v for k, v in game.items() if not k.startswith("_")}
+    for coll in ("positions", "trades", "rejected"):
+        pub[coll] = [x for x in game[coll] if by_name.get(x.get("Player")) in everyone]
+    rows = {}
+    for coll in ("positions", "trades", "rejected"):
+        for x in game[coll]:
+            pid = by_name.get(x.get("Player"))
+            if pid:
+                rows.setdefault(pid, {"positions": [], "trades": [], "rejected": []})[coll].append(x)
+    cache, private = game.setdefault("_cache", {}), {}
+    for viewer, (rid, _, _) in info.items():
+        owners = [viewer] + sorted(o for o, (_, sh, w) in info.items() if o != viewer and sh == "friends" and viewer in w)
+        body = {o: {k: v for k, v in rows.get(o, {"positions": [], "trades": [], "rejected": []}).items()
+                    if o == viewer or k != "rejected"} for o in owners}
+        plain = json.dumps(body, sort_keys=True, ensure_ascii=False).encode()
+        digest = hashlib.sha256(plain).hexdigest()
+        if cache.get(viewer, [None])[0] != digest:     # re-seal only when the contents change
+            cache[viewer] = [digest, seal(hashlib.sha256(("bvbs-private-v1:" + rid).encode()).digest(), plain)]
+        private[viewer] = cache[viewer][1]
+    for v in [v for v in cache if v not in info]:
+        del cache[v]
+    pub["private"] = private
+    return pub
 
 
 def clean_name(name):
@@ -146,8 +215,13 @@ def run_one(dry):
     reports = [(field(r, "player") or "", (r.get("created") or {}).get("userRecordName", ""),
                 ((r.get("created") or {}).get("timestamp") or 0) / 1000) for r in reports
                if not (field(r, "reason") or "").startswith("Chat ")]   # chat reports hide a message, not the name
-    game = json.load(open(OUT, encoding="utf-8")) if os.path.exists(OUT) else new_game(now)
-    old = {k: v for k, v in game.items() if k not in ("updated", "referee")} if os.path.exists(OUT) else None
+    game = load_state()
+    if game is None:
+        game = json.load(open(OUT, encoding="utf-8")) if os.path.exists(OUT) else new_game(now)
+        game.pop("private", None)
+    old = {k: v for k, v in game.items() if k not in ("updated", "referee", "_cache")} if os.path.exists(OUT) else None
+    old = None if old is None else dict(old, _share=old.get("_share"))
+    share_info = {}
     for k in ("rejected", "leaderboard"):
         game.setdefault(k, [])
     if game["benchmark"].get("Start") is None:
@@ -178,6 +252,10 @@ def run_one(dry):
             row["Name key"], row["Name since"] = nkey, now.timestamp()
         nrep = len({who for p_, who, t in reports if p_ == pid and who and t >= row.get("Name since", 0)})
         row["Status"] = status
+        share = (field(p, "share") or "off").strip().lower()
+        share = share if share in SHARES else "off"
+        row["Share"] = share
+        share_info[pid] = (rid, share, {x.strip() for x in (field(p, "shareWith") or "").split(",") if x.strip()})
         row["Hidden"] = pid in hidden or not clean_name(name) or nrep >= REPORTS_TO_HIDE
         show = f"Player {pid[2:6]}" if row["Hidden"] else name    # a hidden name never appears in the public file
         if row["Player"] != show:          # carry the shown name everywhere
@@ -279,12 +357,22 @@ def run_one(dry):
         print(f"  {s.get('Rank')}. {s['Player']}: C${s['Total value']:,.2f} ({s['Return']*100:+.2f}%)")
     if dry:
         print("(dry run, nothing written)"); return 0
-    if old is not None and json.dumps(old, sort_keys=True) == json.dumps(
-            {k: v for k, v in game.items() if k not in ("updated", "referee")}, sort_keys=True):
+    key = _state_key()
+    if not key:
+        print("Open game: no CloudKit key, so holdings can't be kept private; nothing written."); return 0
+    share_info = {pid: v for pid, v in share_info.items() if any(s.get("Player id") == pid for s in game["standings"])}
+    game["_share"] = {pid: [v[1], sorted(v[2])] for pid, v in sorted(share_info.items())}   # so a change re-writes
+    pub = public_view(game, share_info)      # also refreshes game["_cache"] (sealed blobs)
+    if old is not None and os.path.exists(state_path()) and json.dumps(old, sort_keys=True) == json.dumps(
+            {k: v for k, v in game.items() if k not in ("updated", "referee", "_cache")}, sort_keys=True):
         print("No change; file left as it is."); return 0
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
-        json.dump(game, f, indent=1, ensure_ascii=False); f.write("\n")
+        json.dump(pub, f, indent=1, ensure_ascii=False); f.write("\n")
+    with open(state_path(), "w", encoding="utf-8") as f:
+        f.write(seal(key, json.dumps(game, ensure_ascii=False).encode()) + "\n")
+    shared = sum(1 for v in share_info.values() if v[1] != "off")
+    print(f"Open game: wrote public file ({len(pub['positions'])} public holding row(s), {shared} sharing) and state.enc.")
     return 0
 
 
