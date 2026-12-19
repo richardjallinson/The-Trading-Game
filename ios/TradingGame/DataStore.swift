@@ -11,7 +11,7 @@ enum Site {
     static let support = "https://richardjallinson.github.io/The-Trading-Game/support.html"
     static let supportEmail = "richardjallinson@gmail.com"
     /// The name of this build, shown in the Rules tab.
-    static let buildName = "v3W"
+    static let buildName = "v3Z"
 }
 
 /// Downloads data/game.json, keeps the last good copy for offline use,
