@@ -28,6 +28,7 @@ import referee  # noqa: E402
 import votes    # noqa: E402  (CloudKit request signing)
 
 MAX_SHARES = 1_000_000
+DUP_SECONDS = 20             # an identical order this soon after the last one is treated as a double tap
 MODERATION = os.path.join(referee.REPO, "data", "open", "moderation.json")
 REPORTS_TO_HIDE = 2          # distinct people reporting a name hides it (shown as "Player xxxx") until it changes
 BAD_WORDS = ("fuck", "shit", "cunt", "bitch", "nigg", "fag", "rape", "nazi", "hitler", "porn", "dick", "cock", "pussy",
@@ -275,12 +276,19 @@ def run_one(dry):
     done = {t.get("Order id") for t in game["trades"]} | {r.get("Order id") for r in game["rejected"]}
     open_now = referee.trading_day(today) and (9, 30) <= (now.hour, now.minute) and now <= referee.trade_deadline(today)
     filled, refused, waiting = [], [], 0
+    seen = {}
     for o in sorted(orders or [], key=lambda r: stamp(r, "placed") or now):
         oid = o.get("recordName")
-        if not oid or oid in done:
-            continue
         placed = stamp(o, "placed") or now
         rid = field(o, "player") or ""
+        # Same player, same order, placed within DUP_SECONDS of the last one: a double tap or app retry, not a new order.
+        dkey = (rid, str(field(o, "action") or "").strip().lower(), str(field(o, "ticker") or "").strip().upper(),
+                field(o, "shares"))
+        prev = seen.get(dkey)
+        seen[dkey] = placed
+        if not oid or oid in done:
+            continue
+        dup = prev is not None and abs((placed - prev).total_seconds()) <= DUP_SECONDS
         pid = by_id[rid][1] if rid in by_id else ""
         row = next((s for s in game["standings"] if s.get("Player id") == pid), None) if pid else None
         action = str(field(o, "action") or "").strip().capitalize()
@@ -296,6 +304,8 @@ def run_one(dry):
         creator = (o.get("created") or {}).get("userRecordName", "")
         if row is None:
             reject("no such player"); continue
+        if dup:
+            reject("duplicate: the same order was placed seconds earlier"); continue
         if "player-" + creator != rid:
             reject("order wasn't placed by that player"); continue
         if row.get("Status", "active") != "active":
