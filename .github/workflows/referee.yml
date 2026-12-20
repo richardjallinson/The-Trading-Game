@@ -88,10 +88,11 @@ jobs:
           if [ "$MODE" = "open" ]; then   # Open game (test only): fills app players' CloudKit orders into data/open-test/
             python3 -I tools/opengame.py $DRY
             python3 -I tools/chat.py $DRY   # Trash Talk rooms (also the evening chat-only checks)
-            if [ -z "$DRY" ] && [ -n "$(git status --porcelain data/open data/open-test data/chat-moderation.json)" ]; then
+            python3 -I tools/askbots.py $DRY   # Ask the bots: screen and list waiting questions (answers come after scans)
+            if [ -z "$DRY" ] && [ -n "$(git status --porcelain data/open data/open-test data/chat-moderation.json data/ask.json)" ]; then
               git config user.name "Bots vs. Bay Street referee"
               git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-              git add data/open data/open-test data/chat-moderation.json && git commit -q -m "Open game and Trash Talk check"
+              git add data/open data/open-test data/chat-moderation.json data/ask.json && git commit -q -m "Open game and Trash Talk check"
               for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
             fi
             exit 0
@@ -151,6 +152,8 @@ jobs:
             case "$MODE" in prices|scan|close) python3 -I tools/opengame.py || echo "Open game failed" ;; esac
             # Trash Talk rooms: hides bad messages (data/chat-moderation.json); room text never reaches the bots' turns.
             python3 -I tools/chat.py || echo "Chat check failed"
+            # Ask the bots: Claude answers up to 3 waiting player questions after each scan (data/ask.json); never feeds trading.
+            if [ "$MODE" = scan ]; then python3 -I tools/askbots.py --answer || true; else python3 -I tools/askbots.py || true; fi
             if [ -z "$(git status --porcelain data index.html bots)" ]; then echo "No changes."; exit 0; fi
             git add data index.html bots
             git commit -q -m "Referee: scores at $(TZ=America/Toronto date '+%-I:%M %p ET %b %-d')"
