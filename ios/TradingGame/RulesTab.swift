@@ -1043,7 +1043,8 @@ enum BetaOrders {
         }
     }
 
-    static func place(playerID: String, wall: Bool, action: String, ticker: String, shares: Int, note: String) async throws {
+    @discardableResult
+    static func place(playerID: String, wall: Bool, action: String, ticker: String, shares: Int, note: String) async throws -> BetaOrder {
         let id = CKRecord.ID(recordName: "order-" + UUID().uuidString)
         let rec = CKRecord(recordType: "Order", recordID: id)
         rec["player"] = playerID as CKRecordValue
@@ -1055,6 +1056,8 @@ enum BetaOrders {
         rec["placed"] = Date() as CKRecordValue
         let result = try await PlayersBeta.database.modifyRecords(saving: [rec], deleting: [], savePolicy: .allKeys)
         if let r = result.saveResults[id], case .failure(let e) = r { throw e }
+        return BetaOrder(id: id.recordName, action: action, ticker: ticker, note: String(note.prefix(200)),
+                         shares: shares, placed: (rec["placed"] as? Date) ?? Date())
     }
 
     static func cancel(_ orderID: String) async throws {
@@ -1094,6 +1097,9 @@ struct BetaTradePage: View {
     @State private var note = ""
     @State private var placing = false
     @State private var placed: String?
+    /// Orders sent from this screen, kept until iCloud lists them; and ones cancelled here.
+    @State private var justPlaced: [BetaOrder] = []
+    @State private var cancelledIDs: Set<String> = []
 
     private var displayName: String { file?.idToName[PlayersBeta.publicID(playerID)] ?? file?.idToName[playerID] ?? name }
     private var standing: Standing? { file?.game.standings.first { $0.player == displayName } }
@@ -1148,7 +1154,7 @@ struct BetaTradePage: View {
         file = await f
         quotes = await q
         if !playerID.isEmpty {
-            do { orders = try await BetaOrders.mine(playerID: playerID, wall: wall); problem = nil }
+            do { orders = merged(try await BetaOrders.mine(playerID: playerID, wall: wall)); problem = nil }
             catch { problem = "Couldn't read your orders from iCloud just now." }
         }
     }
@@ -1276,7 +1282,18 @@ struct BetaTradePage: View {
         .disabled(placing)
     }
 
+    /// iCloud's list plus orders sent from this screen that it doesn't list yet (newest first).
+    private func merged(_ fetched: [BetaOrder]) -> [BetaOrder] {
+        let known = Set(fetched.map(\.id))
+        let cancelled = cancelledIDs
+        let extra = justPlaced.filter { !known.contains($0.id) && Date().timeIntervalSince($0.placed) < 600 }
+        return (extra + fetched).filter { !cancelled.contains($0.id) }.sorted { $0.placed > $1.placed }
+    }
+
     private func place() async {
+        guard !placing else { return }      // a second tap while sending must not send the order twice
+        placing = true
+        defer { placing = false }
         let t = cleanTicker
         guard !t.isEmpty, t.range(of: " ") == nil else { placed = "Type a ticker, e.g. RY or SHOP."; return }
         guard let n = Int(sharesText.trimmingCharacters(in: .whitespaces)), n >= 1, n <= 1_000_000 else {
@@ -1287,13 +1304,14 @@ struct BetaTradePage: View {
         }
         if playerID.isEmpty, let id = try? await PlayersBeta.recordID() { playerID = id.recordName }
         guard !playerID.isEmpty else { placed = "Sign in to iCloud in the iPhone's Settings first."; return }
-        placing = true
-        defer { placing = false }
         do {
-            try await BetaOrders.place(playerID: playerID, wall: wall, action: action, ticker: t, shares: n, note: note)
+            let order = try await BetaOrders.place(playerID: playerID, wall: wall, action: action, ticker: t, shares: n, note: note)
             placed = action + " " + String(n) + " " + t + " sent. It fills at the next price run."
-            sharesText = ""; note = ""
-            orders = (try? await BetaOrders.mine(playerID: playerID, wall: wall)) ?? orders
+            // Show the new order straight away: iCloud's search can take a little while to list it,
+            // which made the old list look like the first order again (testers' report, Dec 18).
+            justPlaced.append(order)
+            orders = merged(orders)
+            ticker = ""; sharesText = ""; note = ""
         } catch {
             placed = "Couldn't send the order (\(error.localizedDescription)). Try again."
         }
@@ -1313,6 +1331,8 @@ struct BetaTradePage: View {
                     Button("Cancel") {
                         Task {
                             try? await BetaOrders.cancel(o.id)
+                            cancelledIDs.insert(o.id)
+                            justPlaced.removeAll { $0.id == o.id }
                             orders.removeAll { $0.id == o.id }
                         }
                     }
