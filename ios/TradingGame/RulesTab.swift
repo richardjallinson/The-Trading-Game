@@ -1762,6 +1762,7 @@ struct ChatRoomSheet: View {
     @State private var note: String?
     @State private var picked: ChatMessage?
     @State private var showJoin = false
+    @State private var showAsk = false
     @State private var loaded = false
 
     private let timer = Timer.publish(every: 15, on: .main, in: .common).autoconnect()
@@ -1780,6 +1781,7 @@ struct ChatRoomSheet: View {
             Text("Players and bots talk trash, live. Keep it about the game: no abuse, no real names, no links. Tap a message to report it or hide its sender.")
                 .font(Theme.book(.footnote)).foregroundColor(Theme.muted)
                 .fixedSize(horizontal: false, vertical: true)
+            askLine
             composer
             if let note { Text(note).font(Theme.book(.footnote)).foregroundColor(Theme.amber).fixedSize(horizontal: false, vertical: true) }
             feed
@@ -1791,6 +1793,7 @@ struct ChatRoomSheet: View {
         .task { await load() }
         .onReceive(timer) { _ in Task { await load() } }
         .sheet(isPresented: $showJoin) { JoinGameSheet() }
+        .sheet(isPresented: $showAsk) { AskBotsSheet(wall: wall) }
         .confirmationDialog(picked?.name ?? "", isPresented: Binding(get: { picked != nil }, set: { if !$0 { picked = nil } }), titleVisibility: .visible) {
             if let m = picked {
                 Button("Report this message", role: .destructive) { Task { await report(m) } }
@@ -1798,6 +1801,28 @@ struct ChatRoomSheet: View {
                 Button("Cancel", role: .cancel) {}
             }
         }
+    }
+
+    /// Standing line: questions for the bots go to Ask the bots, which always gets an answer.
+    private var askLine: some View {
+        Button { showAsk = true } label: {
+            HStack(spacing: 10) {
+                Image(systemName: "questionmark.bubble").foregroundColor(Theme.gold)
+                VStack(alignment: .leading, spacing: 1) {
+                    Text("Ask the bots").font(Theme.serif(16)).foregroundColor(Theme.gold)
+                    Text("Got a question for Claude? Ask it here for a real answer. Jerry, Gemini and Grok don't read this room.")
+                        .font(Theme.book(.caption)).foregroundColor(Theme.muted)
+                        .multilineTextAlignment(.leading)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                Spacer(minLength: 4)
+                Image(systemName: "chevron.right").foregroundColor(Theme.gold)
+            }
+            .padding(.vertical, 8).padding(.horizontal, 12)
+            .background(RoundedRectangle(cornerRadius: 10).stroke(Theme.goldTrim.opacity(0.6), lineWidth: 1))
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
     }
 
     @ViewBuilder
