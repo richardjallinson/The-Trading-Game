@@ -2183,13 +2183,15 @@ enum AskBots {
         return nil
     }
 
-    /// data/ask.json: the answered questions, newest first.
-    static func answers() async -> [AskItem] {
-        guard let url = URL(string: GameFeed.base + "data/ask.json") else { return [] }
+    /// data/ask.json: the answered questions (newest first) and declined ids with the reason.
+    struct Feed { var answers: [AskItem] = []; var declined: [String: String] = [:] }
+
+    static func feed() async -> Feed {
+        guard let url = URL(string: GameFeed.base + "data/ask.json") else { return Feed() }
         var req = URLRequest(url: url)
         req.cachePolicy = .reloadIgnoringLocalCacheData
         guard let (data, resp) = try? await URLSession.shared.data(for: req),
-              (resp as? HTTPURLResponse)?.statusCode == 200, let root = J.object(data) else { return [] }
+              (resp as? HTTPURLResponse)?.statusCode == 200, let root = J.object(data) else { return Feed() }
         let iso = ISO8601DateFormatter()
         func date(_ v: Any?) -> Date? {
             let s = J.text(v)
@@ -2198,7 +2200,9 @@ enum AskBots {
             let f = ISO8601DateFormatter(); f.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
             return f.date(from: s)
         }
-        return J.dicts(root["answers"]).compactMap { a in
+        var declined: [String: String] = [:]
+        for d in J.dicts(root["declined"]) where !J.text(d["id"]).isEmpty { declined[J.text(d["id"])] = J.text(d["reason"]) }
+        let list: [AskItem] = J.dicts(root["answers"]).compactMap { a in
             let id = J.text(a["id"]), answer = J.text(a["answer"])
             guard !id.isEmpty, !answer.isEmpty else { return nil }
             return AskItem(id: id, player: J.text(a["player"]), name: J.text(a["name"]).isEmpty ? "Player" : J.text(a["name"]),
@@ -2207,6 +2211,7 @@ enum AskBots {
                            answered: date(a["answered"]))
         }
         .sorted { ($0.answered ?? $0.asked) > ($1.answered ?? $1.asked) }
+        return Feed(answers: list, declined: declined)
     }
 
     /// My questions from the last 7 days (answered or not), newest first.
@@ -2247,6 +2252,7 @@ struct AskBotsSheet: View {
     @AppStorage(PlayersBeta.playerIDKey) private var myRecordName = ""
     @AppStorage(PlayersBeta.blockedKey) private var blockedRaw = ""
     @State private var answers: [AskItem] = []
+    @State private var declined: [String: String] = [:]
     @State private var mine: [AskItem] = []
     @State private var moderation = ChatRoom.Moderation()
     @State private var draft = ""
@@ -2292,7 +2298,7 @@ struct AskBotsSheet: View {
                 VStack(alignment: .leading, spacing: 0) {
                     ForEach(Array(waiting.enumerated()), id: \.element.id) { i, q in
                         if i > 0 { Rectangle().fill(Theme.line).frame(height: 1) }
-                        AskLine(item: q, mine: true)
+                        AskLine(item: q, mine: true, declined: declined[q.id])
                     }
                 }
                 .card()
@@ -2388,14 +2394,16 @@ struct AskBotsSheet: View {
 
     private func load() async {
         async let mod = ChatRoom.moderation()
-        async let list = AskBots.answers()
+        async let list = AskBots.feed()
         if myRecordName.isEmpty, !myName.isEmpty, let id = try? await PlayersBeta.recordID() { myRecordName = id.recordName }
         if !myName.isEmpty, let mineNow = try? await AskBots.mine(player: myID) {
             // Keep a question just asked even if iCloud hasn't caught up yet.
             let fresh = mine.filter { q in !mineNow.contains { $0.id == q.id } && Date().timeIntervalSince(q.asked) < 300 }
             mine = (fresh + mineNow).sorted { $0.asked > $1.asked }
         }
-        answers = await list
+        let f = await list
+        answers = f.answers
+        declined = f.declined
         moderation = await mod
         loaded = true
     }
@@ -2439,6 +2447,8 @@ struct AskBotsSheet: View {
 struct AskLine: View {
     let item: AskItem
     let mine: Bool
+    /// The referee's reason when it won't answer this question.
+    var declined: String? = nil
 
     private func time(_ d: Date) -> String {
         let f = DateFormatter()
@@ -2477,6 +2487,10 @@ struct AskLine: View {
                     }
                 }
                 .padding(.leading, 4)
+            } else if let declined {
+                Text("Not answered" + (declined.isEmpty ? "." : ": " + declined))
+                    .font(Theme.book(.caption)).foregroundColor(Theme.amber)
+                    .fixedSize(horizontal: false, vertical: true)
             } else {
                 Text("Waiting for Claude…").font(Theme.book(.caption)).foregroundColor(Theme.muted)
             }

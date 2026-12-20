@@ -1,29 +1,39 @@
 ASK THE BOTS - ONE CLOUDKIT STEP (v4C, build 83)
 ================================================
-Joined players ask Claude up to 2 questions a day. Everyone can read the answers.
-Every answer is labelled "Play money, not financial advice".
-It uses the same word filter, report and hide as the Trash Talk room.
-You can delete any question in the CloudKit console (Records > Question > delete).
 
-STEP 1 - CloudKit (5 minutes)
-1. Go to https://icloud.developer.apple.com, open iCloud.com.richardallinson.botsvsbaystreet,
-   then Development > Schema > Record Types > "+". Name it: Question
+ASK THE BOTS: CLOUDKIT SETUP (about 5 minutes, on your Mac)
 
-2. Add these fields:
-     player  String
-     name    String
-     text    String
-     at      Date/Time
-     game    String
-     day     String
+Type every field name exactly as shown: lower case, with NO space before or after.
 
-3. Save. Then go to Indexes > Question and add:
-     recordName  QUERYABLE
-     player      QUERYABLE
-     day         QUERYABLE
-     at          QUERYABLE
-     at          SORTABLE
+1. Go to icloud.developer.apple.com and open CloudKit Database.
+   Choose the container iCloud.com.richardallinson.botsvsbaystreet.
+   Make sure the environment at the top says Development.
 
-4. Click Deploy Schema Changes... > Deploy (to Production).
+2. Go to Schema > Record Types and click "+". Name it: Question
 
-STEP 2 - Upload build 83. Then open the Scoreboard and tap "Ask the bots".
+3. Add these 6 fields:
+     player   String
+     name     String
+     text     String
+     at       Date/Time
+     game     String
+     day      String
+   Click Save.
+
+4. Go to Schema > Indexes and click "+" once for each index below. Record Type is always Question.
+   After you pick the Type, a Field box appears: pick the field there too.
+     Name         Type        Field
+     at           QUERYABLE   at
+     atSort       SORTABLE    at
+     player       QUERYABLE   player
+     day          QUERYABLE   day
+     recordName   QUERYABLE   recordName
+   Click Add after each one.
+
+5. Click "Deploy Schema Changes...", then Deploy, to send it to Production.
+
+That's all. Ask the bots also needs the Anthropic key from 7-TRASH-TALK-CLAUDE-KEY.txt; without it,
+questions wait unanswered.
+
+
+Then upload build 83 and tap "Ask the bots" on the Scoreboard card.
