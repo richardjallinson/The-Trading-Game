@@ -1,6 +1,7 @@
 import SwiftUI
 import CloudKit
 import CryptoKit
+import UserNotifications
 
 /// The contest rules, the players, and where the numbers come from.
 struct RulesTab: View {
@@ -547,6 +548,7 @@ enum PlayersBeta {
     /// Their trades leave the leaderboard at the referee's next run.
     static func deleteAccount() async throws {
         let id = try await recordID()
+        await MentionAlerts.remove()
         var doomed: [CKRecord.ID] = []
         let q = CKQuery(recordType: "Order", predicate: NSPredicate(format: "player == %@", id.recordName))
         var page = try await database.records(matching: q, resultsLimit: 200)
@@ -1681,6 +1683,8 @@ struct ChatMessage: Identifiable, Hashable {
     let isBot: Bool
     let text: String
     let at: Date
+    /// p-id of the player this message @mentions ("" for none).
+    var mention: String = ""
 }
 
 enum ChatRoom {
@@ -1715,16 +1719,21 @@ enum ChatRoom {
             guard !text.isEmpty else { return nil }
             return ChatMessage(id: rec.recordID.recordName, player: rec["player"] as? String ?? "",
                                name: rec["name"] as? String ?? "Player", isBot: (rec["kind"] as? String) == "bot",
-                               text: String(text.prefix(maxLength)), at: rec["at"] as? Date ?? Date())
+                               text: String(text.prefix(maxLength)), at: rec["at"] as? Date ?? Date(),
+                               mention: rec["mention"] as? String ?? "")
         }
         return list.sorted { $0.at < $1.at }
     }
 
-    /// nil when the message is fine, otherwise why not.
-    static func problem(with raw: String) -> String? {
-        let text = raw.trimmingCharacters(in: .whitespacesAndNewlines)
+    /// nil when the message is fine, otherwise why not. `mention` is the "@Name" the message may start with.
+    static func problem(with raw: String, mention: String? = nil) -> String? {
+        var text = raw.trimmingCharacters(in: .whitespacesAndNewlines)
         if text.isEmpty { return "" }
         if text.count > maxLength { return "Keep it under \(maxLength) characters." }
+        if let mention, text.lowercased().hasPrefix(mention.lowercased()) {
+            text = String(text.dropFirst(mention.count)).trimmingCharacters(in: .whitespacesAndNewlines)
+            if text.isEmpty { return "" }
+        }
         let lower = text.lowercased()
         if lower.contains("http") || lower.contains("www.") || lower.contains(".com") || lower.contains("@") {
             return "Links and handles aren't allowed in the room."
@@ -1733,8 +1742,18 @@ enum ChatRoom {
         return nil
     }
 
-    static func post(_ text: String, name: String, player: String, wall: Bool) async throws {
+    static func post(_ text: String, name: String, player: String, wall: Bool, mention: String = "") async throws {
+        do {
+            try await save(text, name: name, player: player, wall: wall, mention: mention)
+        } catch where !mention.isEmpty {
+            // The "mention" field isn't in CloudKit yet: send the message without the notification.
+            try await save(text, name: name, player: player, wall: wall, mention: "")
+        }
+    }
+
+    private static func save(_ text: String, name: String, player: String, wall: Bool, mention: String) async throws {
         let rec = CKRecord(recordType: "Chat", recordID: CKRecord.ID(recordName: "chat-" + UUID().uuidString))
+        if !mention.isEmpty { rec["mention"] = mention as CKRecordValue }
         rec["player"] = player as CKRecordValue
         rec["name"] = name as CKRecordValue
         rec["kind"] = "player" as CKRecordValue
@@ -1742,6 +1761,46 @@ enum ChatRoom {
         rec["at"] = Date() as CKRecordValue
         rec["room"] = room(wall: wall) as CKRecordValue
         _ = try await PlayersBeta.database.modifyRecords(saving: [rec], deleting: [])
+    }
+}
+
+/// "@Name" notifications: one CloudKit subscription per phone for Chat records whose "mention" is me.
+enum MentionAlerts {
+    static let subscriptionID = "chat-mentions"
+    private static let doneKey = "mentionAlertsFor"
+
+    /// Subscribes once per player (again if the player changes). Quietly does nothing until the
+    /// "mention" field has a Queryable index in CloudKit.
+    @MainActor
+    static func ensure(player: String) async {
+        guard !player.isEmpty, UserDefaults.standard.string(forKey: doneKey) != player else { return }
+        let center = UNUserNotificationCenter.current()
+        let settings = await center.notificationSettings()
+        if settings.authorizationStatus == .notDetermined {
+            _ = try? await center.requestAuthorization(options: [.alert, .sound, .badge])
+        }
+        UIApplication.shared.registerForRemoteNotifications()
+        let sub = CKQuerySubscription(recordType: "Chat", predicate: NSPredicate(format: "mention == %@", player),
+                                      subscriptionID: subscriptionID, options: [.firesOnRecordCreation])
+        let info = CKSubscription.NotificationInfo()
+        info.titleLocalizationKey = "%1$@ mentioned you in Trash Talk"
+        info.titleLocalizationArgs = ["name"]
+        info.alertLocalizationKey = "%1$@"
+        info.alertLocalizationArgs = ["text"]
+        info.desiredKeys = ["room"]
+        info.soundName = "default"
+        sub.notificationInfo = info
+        do {
+            _ = try await PlayersBeta.database.save(sub)
+            UserDefaults.standard.set(player, forKey: doneKey)
+        } catch {
+            // Not set up yet (no index) or offline: try again next time the room opens.
+        }
+    }
+
+    static func remove() async {
+        UserDefaults.standard.removeObject(forKey: doneKey)
+        _ = try? await PlayersBeta.database.deleteSubscription(withID: subscriptionID)
     }
 }
 
@@ -1764,6 +1823,9 @@ struct ChatRoomSheet: View {
     @State private var showJoin = false
     @State private var showAsk = false
     @State private var loaded = false
+    /// The message being written is a reply to this player ("@Name …").
+    @State private var replyTo: (player: String, name: String)?
+    @FocusState private var typing: Bool
 
     private let timer = Timer.publish(every: 15, on: .main, in: .common).autoconnect()
     private var myID: String { PlayersBeta.publicID(myRecordName) }
@@ -1778,7 +1840,7 @@ struct ChatRoomSheet: View {
 
     var body: some View {
         PlayerSheetFrame(title: wall ? "Wall Street Trash Talk" : "Bay Street Trash Talk") {
-            Text("Players and bots talk trash, live. Keep it about the game: no abuse, no real names, no links. Tap a message to report it or hide its sender.")
+            Text("Players and bots talk trash, live. Keep it about the game: no abuse, no real names, no links. Tap a message to reply with @name, report it or hide its sender. You get a notification when someone @mentions you.")
                 .font(Theme.book(.footnote)).foregroundColor(Theme.muted)
                 .fixedSize(horizontal: false, vertical: true)
             askLine
@@ -1796,6 +1858,7 @@ struct ChatRoomSheet: View {
         .sheet(isPresented: $showAsk) { AskBotsSheet(wall: wall) }
         .confirmationDialog(picked?.name ?? "", isPresented: Binding(get: { picked != nil }, set: { if !$0 { picked = nil } }), titleVisibility: .visible) {
             if let m = picked {
+                if !myName.isEmpty { Button("Reply to @" + m.name) { startReply(m) } }
                 Button("Report this message", role: .destructive) { Task { await report(m) } }
                 if !m.isBot { Button("Hide " + m.name) { hide(m.player.isEmpty ? m.id : m.player, m.name) } }
                 Button("Cancel", role: .cancel) {}
@@ -1839,6 +1902,7 @@ struct ChatRoomSheet: View {
             HStack(spacing: 8) {
                 TextField("Say something, " + myName, text: $draft)
                     .modifier(BetaFieldStyle())
+                    .focused($typing)
                     .submitLabel(.send)
                     .onSubmit { Task { await send() } }
                 Button { Task { await send() } } label: {
@@ -1867,7 +1931,8 @@ struct ChatRoomSheet: View {
                 ForEach(Array(shown.reversed().enumerated()), id: \.element.id) { i, m in
                     if i > 0 { Rectangle().fill(Theme.line).frame(height: 1) }
                     Button { if m.player != myID || m.isBot { picked = m } } label: {
-                        ChatLine(message: m, mine: !m.isBot && m.player == myID)
+                        ChatLine(message: m, mine: !m.isBot && m.player == myID,
+                                 mentionsMe: !myID.isEmpty && m.mention == myID)
                     }
                     .buttonStyle(.plain)
                 }
@@ -1876,8 +1941,16 @@ struct ChatRoomSheet: View {
         }
     }
 
+    private func startReply(_ m: ChatMessage) {
+        replyTo = (m.isBot ? "" : m.player, m.name)
+        let tag = "@" + m.name + " "
+        if !draft.hasPrefix(tag) { draft = tag + draft }
+        typing = true
+    }
+
     private func load() async {
         async let mod = ChatRoom.moderation()
+        if !myName.isEmpty, !myID.isEmpty { await MentionAlerts.ensure(player: myID) }
         if names.isEmpty || !loaded, let file = await OpenTestFile.fetch(wall: false) {
             names = file.idToName
         }
@@ -1885,7 +1958,7 @@ struct ChatRoomSheet: View {
             let list = try await ChatRoom.recent(wall: wall)
             messages = list.map { m in
                 guard !m.isBot, let current = names[m.player], !current.isEmpty else { return m }
-                return ChatMessage(id: m.id, player: m.player, name: current, isBot: false, text: m.text, at: m.at)
+                return ChatMessage(id: m.id, player: m.player, name: current, isBot: false, text: m.text, at: m.at, mention: m.mention)
             }
         } catch {
             if !loaded { note = "Couldn't open the room just now. Check your connection and iCloud." }
@@ -1896,16 +1969,20 @@ struct ChatRoomSheet: View {
 
     private func send() async {
         let text = draft.trimmingCharacters(in: .whitespacesAndNewlines)
-        if let p = ChatRoom.problem(with: text) { note = p.isEmpty ? nil : p; return }
+        let tag = replyTo.map { "@" + $0.name }
+        let replying = tag.map { text.lowercased().hasPrefix($0.lowercased()) } ?? false
+        if let p = ChatRoom.problem(with: text, mention: replying ? tag : nil) { note = p.isEmpty ? nil : p; return }
         let wait = 10 - (Date().timeIntervalSince1970 - lastPost)
         if wait > 0 { note = "Easy, tiger. Wait \(Int(wait.rounded(.up))) seconds."; return }
         if myRecordName.isEmpty, let id = try? await PlayersBeta.recordID() { myRecordName = id.recordName }
         sending = true
         defer { sending = false }
         do {
-            try await ChatRoom.post(text, name: myName, player: myID, wall: wall)
+            let mention = replying ? (replyTo?.player ?? "") : ""
+            try await ChatRoom.post(text, name: myName, player: myID, wall: wall, mention: mention == myID ? "" : mention)
             lastPost = Date().timeIntervalSince1970
             draft = ""
+            replyTo = nil
             note = nil
             await load()
         } catch {
@@ -1933,6 +2010,7 @@ struct ChatRoomSheet: View {
 struct ChatLine: View {
     let message: ChatMessage
     let mine: Bool
+    var mentionsMe = false
 
     private var time: String {
         let f = DateFormatter()
@@ -1951,6 +2029,9 @@ struct ChatLine: View {
                     .lineLimit(1)
                 if message.isBot {
                     Text("BOT").font(Theme.serif(9, weight: .heavy)).tracking(1).foregroundColor(Theme.goldTrim)
+                }
+                if mentionsMe {
+                    Text("@YOU").font(Theme.serif(9, weight: .heavy)).tracking(1).foregroundColor(Theme.gold)
                 }
                 Spacer(minLength: 4)
                 Text(time).font(Theme.book(.caption)).foregroundColor(Theme.muted)

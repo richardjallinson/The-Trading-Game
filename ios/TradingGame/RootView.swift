@@ -108,6 +108,9 @@ struct RootView: View {
         .sheet(isPresented: $router.showOilNews) {
             OilNewsSheet()
         }
+        .sheet(isPresented: Binding(get: { router.chatRoom != nil }, set: { if !$0 { router.chatRoom = nil } })) {
+            ChatRoomSheet(wall: router.chatRoom == "wall")
+        }
         .task {
             if !seenHowItWorks && UserDefaults.standard.string(forKey: "startTab") == nil && !router.showSettings {
                 showWelcome = true

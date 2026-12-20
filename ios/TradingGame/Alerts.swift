@@ -193,6 +193,8 @@ final class NotificationRouter: NSObject, ObservableObject, UNUserNotificationCe
     @Published var showSettings = false
     /// Opens the News page, Oil | Markets (header newspaper button or the Scoreboard link).
     @Published var showOilNews = false
+    /// Opens a Trash Talk room ("bay" or "wall") when an @mention notification is tapped.
+    @Published var chatRoom: String?
 
     func userNotificationCenter(_ center: UNUserNotificationCenter,
                                 willPresent notification: UNNotification,
@@ -211,6 +213,12 @@ final class NotificationRouter: NSObject, ObservableObject, UNUserNotificationCe
             tab = t
         }
         // Leveraged alerts' titles start with "[Leveraged] "; every other alert is the regular game's.
+        if let ck = CKNotification(fromRemoteNotificationDictionary: info) as? CKQueryNotification,
+           let room = ck.recordFields?["room"] as? String, !room.isEmpty {
+            DispatchQueue.main.async { self.chatRoom = room }
+            completionHandler()
+            return
+        }
         let title = response.notification.request.content.title
         let league: League = title.hasPrefix("[Leveraged]") ? .leveraged
             : (title.hasPrefix("[Wall Street]") ? .wall : .regular)
