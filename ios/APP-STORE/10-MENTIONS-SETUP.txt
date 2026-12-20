@@ -1,0 +1,24 @@
+@MENTIONS - ONE CLOUDKIT STEP (v4E, build 86)
+=============================================
+In the Trash Talk rooms, tap a message and pick "Reply to @Name". The reply starts
+with "@Name" and stays public. The player you mention gets a notification
+("<you> mentioned you in Trash Talk"). Tapping the notification opens the room.
+There are no private messages. The same word filter, report and hide apply.
+
+Until you do this step, replies still post, but nobody gets a notification.
+
+1. Go to https://icloud.developer.apple.com and open iCloud.com.richardallinson.botsvsbaystreet.
+   Make sure the environment at the top says Development.
+
+2. Go to Schema > Record Types > Chat. Click "+" to add a field:
+     mention   String
+   Type the name exactly: all lower case, no spaces. Click Save.
+
+3. Go to Schema > Indexes and click "+". Fill it in:
+     Record Type: Chat    Name: mention    Type: QUERYABLE    Field: mention
+   Click Save.
+
+4. Click "Deploy Schema Changes...", then Deploy, to send it to Production.
+
+5. Upload build 86. Each player is asked once to allow notifications the next time
+   they open a Trash Talk room.
