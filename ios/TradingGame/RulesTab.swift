@@ -728,6 +728,7 @@ struct JoinGameLink: View {
     @State private var showJoin = false
     @State private var showBoard = false
     @State private var showChat = false
+    @State private var showAsk = false
 
     var body: some View {
         if store.league != .leveraged {
@@ -749,8 +750,15 @@ struct JoinGameLink: View {
                         sub: (store.league.isUS ? "Wall Street" : "Bay Street") + " live chat with the players and the bots.")
                 }
                 .buttonStyle(.plain)
+                Rectangle().fill(Theme.line).frame(height: 1).padding(.vertical, 8)
+                Button { showAsk = true } label: {
+                    row(icon: "questionmark.bubble", title: "Ask the bots",
+                        sub: "Players ask Claude about the game, 2 questions a day. Everyone can read the answers.")
+                }
+                .buttonStyle(.plain)
             }
             .card()
+            .sheet(isPresented: $showAsk) { AskBotsSheet(wall: store.league.isUS) }
             .sheet(isPresented: $showChat) { ChatRoomSheet(wall: store.league.isUS) }
             .sheet(isPresented: $showJoin) { JoinGameSheet() }
             .sheet(isPresented: $showBoard) { LeaderboardSheet(wall: store.league.isUS) }
@@ -2137,5 +2145,359 @@ struct SharedHoldingsSheet: View {
             Text(name + " shares these holdings. Play money only.")
                 .font(Theme.book(.footnote)).foregroundColor(Theme.muted)
         }
+    }
+}
+
+
+// MARK: - Ask the bots
+
+/// One question and (once the referee posts it) the bot's answer.
+struct AskItem: Identifiable, Hashable {
+    let id: String          // the Question recordName
+    let player: String      // public p-id
+    let name: String
+    let question: String
+    let asked: Date
+    let answer: String
+    let by: String
+    let answered: Date?
+}
+
+enum AskBots {
+    static let maxLength = 200
+    static let perDay = 2
+
+    static func game(wall: Bool) -> String { wall ? "wall" : "bay" }
+
+    /// nil when the question is fine, otherwise why not ("" for an empty box).
+    static func problem(with raw: String) -> String? {
+        let text = raw.trimmingCharacters(in: .whitespacesAndNewlines)
+        if text.isEmpty { return "" }
+        if text.count < 8 { return "Ask a full question." }
+        if text.count > maxLength { return "Keep it under \(maxLength) characters." }
+        let lower = text.lowercased()
+        if lower.contains("http") || lower.contains("www.") || lower.contains(".com") || lower.contains("@") {
+            return "Links and handles aren't allowed."
+        }
+        if PlayersBeta.isRude(text) { return "Keep it clean, please." }
+        return nil
+    }
+
+    /// data/ask.json: the answered questions (newest first) and declined ids with the reason.
+    struct Feed { var answers: [AskItem] = []; var declined: [String: String] = [:] }
+
+    static func feed() async -> Feed {
+        guard let url = URL(string: GameFeed.base + "data/ask.json") else { return Feed() }
+        var req = URLRequest(url: url)
+        req.cachePolicy = .reloadIgnoringLocalCacheData
+        guard let (data, resp) = try? await URLSession.shared.data(for: req),
+              (resp as? HTTPURLResponse)?.statusCode == 200, let root = J.object(data) else { return Feed() }
+        let iso = ISO8601DateFormatter()
+        func date(_ v: Any?) -> Date? {
+            let s = J.text(v)
+            if s.isEmpty { return nil }
+            if let d = iso.date(from: s) { return d }
+            let f = ISO8601DateFormatter(); f.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
+            return f.date(from: s)
+        }
+        var declined: [String: String] = [:]
+        for d in J.dicts(root["declined"]) where !J.text(d["id"]).isEmpty { declined[J.text(d["id"])] = J.text(d["reason"]) }
+        let list: [AskItem] = J.dicts(root["answers"]).compactMap { a in
+            let id = J.text(a["id"]), answer = J.text(a["answer"])
+            guard !id.isEmpty, !answer.isEmpty else { return nil }
+            return AskItem(id: id, player: J.text(a["player"]), name: J.text(a["name"]).isEmpty ? "Player" : J.text(a["name"]),
+                           question: J.text(a["question"]), asked: date(a["asked"]) ?? Date(),
+                           answer: answer, by: J.text(a["by"]).isEmpty ? "Claude" : J.text(a["by"]),
+                           answered: date(a["answered"]))
+        }
+        .sorted { ($0.answered ?? $0.asked) > ($1.answered ?? $1.asked) }
+        return Feed(answers: list, declined: declined)
+    }
+
+    /// My questions from the last 7 days (answered or not), newest first.
+    static func mine(player: String) async throws -> [AskItem] {
+        guard !player.isEmpty else { return [] }
+        let q = CKQuery(recordType: "Question", predicate: NSPredicate(format: "player == %@", player))
+        q.sortDescriptors = [NSSortDescriptor(key: "at", ascending: false)]
+        let page = try await PlayersBeta.database.records(matching: q, resultsLimit: 30)
+        let since = Date().addingTimeInterval(-7 * 86400)
+        return page.matchResults.compactMap { _, r in
+            guard let rec = try? r.get() else { return nil }
+            let at = rec["at"] as? Date ?? Date()
+            guard at > since else { return nil }
+            return AskItem(id: rec.recordID.recordName, player: player, name: rec["name"] as? String ?? "",
+                           question: rec["text"] as? String ?? "", asked: at, answer: "", by: "", answered: nil)
+        }
+    }
+
+    static func ask(_ text: String, name: String, player: String, wall: Bool) async throws -> AskItem {
+        let id = "ask-" + UUID().uuidString
+        let now = Date()
+        let rec = CKRecord(recordType: "Question", recordID: CKRecord.ID(recordName: id))
+        rec["player"] = player as CKRecordValue
+        rec["name"] = name as CKRecordValue
+        rec["text"] = String(text.prefix(maxLength)) as CKRecordValue
+        rec["at"] = now as CKRecordValue
+        rec["game"] = game(wall: wall) as CKRecordValue
+        rec["day"] = Fmt.todayET() as CKRecordValue
+        _ = try await PlayersBeta.database.modifyRecords(saving: [rec], deleting: [])
+        return AskItem(id: id, player: player, name: name, question: text, asked: now, answer: "", by: "", answered: nil)
+    }
+}
+
+/// Ask the bots: joined players ask up to 2 questions a day; Claude's answers are open to everyone.
+struct AskBotsSheet: View {
+    var wall = false
+    @AppStorage(PlayersBeta.nameKey) private var myName = ""
+    @AppStorage(PlayersBeta.playerIDKey) private var myRecordName = ""
+    @AppStorage(PlayersBeta.blockedKey) private var blockedRaw = ""
+    @State private var answers: [AskItem] = []
+    @State private var declined: [String: String] = [:]
+    @State private var mine: [AskItem] = []
+    @State private var moderation = ChatRoom.Moderation()
+    @State private var draft = ""
+    @State private var sending = false
+    @State private var note: String?
+    @State private var picked: AskItem?
+    @State private var showJoin = false
+    @State private var loaded = false
+    @State private var showAll = false
+
+    private let timer = Timer.publish(every: 60, on: .main, in: .common).autoconnect()
+    private var myID: String { PlayersBeta.publicID(myRecordName) }
+
+    private var shown: [AskItem] {
+        let hidden = PlayersBeta.ids(blockedRaw)
+        return answers.filter {
+            !moderation.hidden.contains($0.id) && !moderation.muted.contains($0.player)
+                && !hidden.contains($0.player) && !hidden.contains($0.id)
+        }
+    }
+
+    /// My questions that don't have an answer yet.
+    private var waiting: [AskItem] {
+        let done = Set(answers.map(\.id))
+        return mine.filter { !done.contains($0.id) && !moderation.hidden.contains($0.id) }
+    }
+
+    private var usedToday: Int {
+        let today = Fmt.todayET()
+        return mine.filter { Fmt.dayString($0.asked) == today }.count
+    }
+
+    var body: some View {
+        PlayerSheetFrame(title: "Ask the bots") {
+            Text("Ask Claude about the game: a trade, a stock, the rules, the market. Players get \(AskBots.perDay) questions a day, and every answer is open for all to read. No real names, no links.")
+                .font(Theme.book(.footnote)).foregroundColor(Theme.muted)
+                .fixedSize(horizontal: false, vertical: true)
+            disclaimer
+            composer
+            if let note { Text(note).font(Theme.book(.footnote)).foregroundColor(Theme.amber).fixedSize(horizontal: false, vertical: true) }
+            if !waiting.isEmpty {
+                SectionTitle("Waiting for an answer")
+                VStack(alignment: .leading, spacing: 0) {
+                    ForEach(Array(waiting.enumerated()), id: \.element.id) { i, q in
+                        if i > 0 { Rectangle().fill(Theme.line).frame(height: 1) }
+                        AskLine(item: q, mine: true, declined: declined[q.id])
+                    }
+                }
+                .card()
+            }
+            SectionTitle("Answers")
+            feed
+            if !blockedRaw.isEmpty {
+                Button("Show hidden players again") { blockedRaw = "" }
+                    .font(Theme.book(.footnote, .semibold)).foregroundColor(Theme.gold).frame(minHeight: 44)
+            }
+        }
+        .task { await load() }
+        .onReceive(timer) { _ in Task { await load() } }
+        .sheet(isPresented: $showJoin) { JoinGameSheet() }
+        .confirmationDialog(picked?.name ?? "", isPresented: Binding(get: { picked != nil }, set: { if !$0 { picked = nil } }), titleVisibility: .visible) {
+            if let a = picked {
+                Button("Report this question or answer", role: .destructive) { Task { await report(a) } }
+                Button("Hide " + a.name) { hide(a.player.isEmpty ? a.id : a.player, a.name) }
+                Button("Cancel", role: .cancel) {}
+            }
+        }
+    }
+
+    private var disclaimer: some View {
+        HStack(alignment: .top, spacing: 8) {
+            Image(systemName: "exclamationmark.shield").foregroundColor(Theme.amber)
+            Text("Play money, not financial advice. Answers come from an AI player in a game and can be wrong.")
+                .font(Theme.book(.caption, .semibold)).foregroundColor(Theme.amber)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+    }
+
+    @ViewBuilder
+    private var composer: some View {
+        if myName.isEmpty {
+            Button { showJoin = true } label: {
+                Text("Join the game to ask")
+                    .font(Theme.book(.body, .bold)).foregroundColor(Theme.ink)
+                    .frame(maxWidth: .infinity, minHeight: 44)
+                    .background(Capsule().fill(Theme.gold))
+            }
+            .buttonStyle(.plain)
+        } else {
+            VStack(alignment: .leading, spacing: 6) {
+                HStack(spacing: 8) {
+                    TextField("Your question, " + myName, text: $draft, axis: .vertical)
+                        .lineLimit(1...4)
+                        .modifier(BetaFieldStyle())
+                        .submitLabel(.send)
+                        .onSubmit { Task { await send() } }
+                    Button { Task { await send() } } label: {
+                        Image(systemName: "paperplane.fill")
+                            .foregroundColor(Theme.ink)
+                            .frame(width: 44, height: 44)
+                            .background(Circle().fill(usedToday >= AskBots.perDay ? Theme.muted : Theme.gold))
+                    }
+                    .buttonStyle(.plain)
+                    .disabled(sending || usedToday >= AskBots.perDay)
+                    .accessibilityLabel("Ask")
+                }
+                Text(usedToday >= AskBots.perDay ? "That's your \(AskBots.perDay) for today. New questions tomorrow."
+                     : "\(AskBots.perDay - usedToday) of \(AskBots.perDay) questions left today. Answers usually come within the hour on trading days.")
+                    .font(Theme.book(.caption)).foregroundColor(Theme.muted)
+            }
+        }
+    }
+
+    @ViewBuilder
+    private var feed: some View {
+        if shown.isEmpty {
+            Text(loaded ? "No answers yet. Be the first to ask." : "Loading…")
+                .font(Theme.book(.subheadline)).foregroundColor(Theme.muted)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .card()
+        } else {
+            let list = showAll ? shown : Array(shown.prefix(15))
+            VStack(alignment: .leading, spacing: 0) {
+                ForEach(Array(list.enumerated()), id: \.element.id) { i, a in
+                    if i > 0 { Rectangle().fill(Theme.line).frame(height: 1) }
+                    Button { if a.player != myID { picked = a } } label: {
+                        AskLine(item: a, mine: a.player == myID)
+                    }
+                    .buttonStyle(.plain)
+                }
+            }
+            .card()
+            if shown.count > list.count {
+                Button("Show all \(shown.count)") { showAll = true }
+                    .font(Theme.book(.footnote, .semibold)).foregroundColor(Theme.gold).frame(minHeight: 44)
+            }
+        }
+    }
+
+    private func load() async {
+        async let mod = ChatRoom.moderation()
+        async let list = AskBots.feed()
+        if myRecordName.isEmpty, !myName.isEmpty, let id = try? await PlayersBeta.recordID() { myRecordName = id.recordName }
+        if !myName.isEmpty, let mineNow = try? await AskBots.mine(player: myID) {
+            // Keep a question just asked even if iCloud hasn't caught up yet.
+            let fresh = mine.filter { q in !mineNow.contains { $0.id == q.id } && Date().timeIntervalSince(q.asked) < 300 }
+            mine = (fresh + mineNow).sorted { $0.asked > $1.asked }
+        }
+        let f = await list
+        answers = f.answers
+        declined = f.declined
+        moderation = await mod
+        loaded = true
+    }
+
+    private func send() async {
+        guard !sending else { return }
+        let text = draft.trimmingCharacters(in: .whitespacesAndNewlines)
+        if let p = AskBots.problem(with: text) { note = p.isEmpty ? nil : p; return }
+        if usedToday >= AskBots.perDay { note = "That's your \(AskBots.perDay) for today."; return }
+        if moderation.muted.contains(myID) { note = "Your questions are paused by the moderators."; return }
+        if myRecordName.isEmpty, let id = try? await PlayersBeta.recordID() { myRecordName = id.recordName }
+        sending = true
+        defer { sending = false }
+        do {
+            let q = try await AskBots.ask(text, name: myName, player: myID, wall: wall)
+            mine.insert(q, at: 0)
+            draft = ""
+            note = "Sent. Claude's answer will show here for everyone."
+        } catch {
+            note = "Couldn't send (\(error.localizedDescription)). Try again."
+        }
+    }
+
+    private func hide(_ key: String, _ name: String) {
+        if !PlayersBeta.ids(blockedRaw).contains(key) { blockedRaw = PlayersBeta.toggled(blockedRaw, key) }
+        note = name + " is hidden on this phone."
+    }
+
+    private func report(_ a: AskItem) async {
+        hide(a.player.isEmpty ? a.id : a.player, a.name)
+        do {
+            try await PlayersBeta.report(playerID: a.player, name: a.name, reason: "Ask " + a.id + ": " + a.question)
+            note = "Thanks. It was reported and is hidden on this phone. Reports are reviewed within 24 hours."
+        } catch {
+            note = "Hidden on this phone, but the report couldn't be sent just now."
+        }
+    }
+}
+
+/// One question, and the bot's answer under it when there is one.
+struct AskLine: View {
+    let item: AskItem
+    let mine: Bool
+    /// The referee's reason when it won't answer this question.
+    var declined: String? = nil
+
+    private func time(_ d: Date) -> String {
+        let f = DateFormatter()
+        f.locale = Locale(identifier: "en_US")
+        f.timeZone = TimeZone(identifier: "America/Toronto")
+        f.dateFormat = Calendar.current.isDateInToday(d) ? "h:mm a" : "MMM d, h:mm a"
+        return f.string(from: d)
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack(spacing: 6) {
+                Text(mine ? "You asked" : item.name + " asked")
+                    .font(Theme.book(.subheadline, .semibold))
+                    .foregroundColor(mine ? Theme.gold : Theme.cream)
+                    .lineLimit(1)
+                Spacer(minLength: 4)
+                Text(time(item.asked)).font(Theme.book(.caption)).foregroundColor(Theme.muted)
+            }
+            Text(item.question)
+                .font(Theme.book(.subheadline)).italic()
+                .foregroundColor(Theme.text)
+                .fixedSize(horizontal: false, vertical: true)
+            if !item.answer.isEmpty {
+                HStack(alignment: .top, spacing: 8) {
+                    Rectangle().fill(PlayerStyle.color(item.by)).frame(width: 2)
+                    VStack(alignment: .leading, spacing: 3) {
+                        HStack(spacing: 6) {
+                            Text(item.by).font(Theme.book(.subheadline, .semibold)).foregroundColor(PlayerStyle.color(item.by))
+                            Text("BOT").font(Theme.serif(9, weight: .heavy)).tracking(1).foregroundColor(Theme.goldTrim)
+                        }
+                        Text(item.answer)
+                            .font(Theme.book(.subheadline))
+                            .foregroundColor(Theme.text)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                }
+                .padding(.leading, 4)
+            } else if let declined {
+                Text("Not answered" + (declined.isEmpty ? "." : ": " + declined))
+                    .font(Theme.book(.caption)).foregroundColor(Theme.amber)
+                    .fixedSize(horizontal: false, vertical: true)
+            } else {
+                Text("Waiting for Claude…").font(Theme.book(.caption)).foregroundColor(Theme.muted)
+            }
+        }
+        .padding(.vertical, 8)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .contentShape(Rectangle())
+        .accessibilityElement(children: .combine)
     }
 }
