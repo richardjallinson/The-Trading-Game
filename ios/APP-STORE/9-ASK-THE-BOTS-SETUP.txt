@@ -1,0 +1,29 @@
+ASK THE BOTS - ONE CLOUDKIT STEP (v4C, build 83)
+================================================
+Joined players ask Claude up to 2 questions a day. Everyone can read the answers.
+Every answer is labelled "Play money, not financial advice".
+It uses the same word filter, report and hide as the Trash Talk room.
+You can delete any question in the CloudKit console (Records > Question > delete).
+
+STEP 1 - CloudKit (5 minutes)
+1. Go to https://icloud.developer.apple.com, open iCloud.com.richardallinson.botsvsbaystreet,
+   then Development > Schema > Record Types > "+". Name it: Question
+
+2. Add these fields:
+     player  String
+     name    String
+     text    String
+     at      Date/Time
+     game    String
+     day     String
+
+3. Save. Then go to Indexes > Question and add:
+     recordName  QUERYABLE
+     player      QUERYABLE
+     day         QUERYABLE
+     at          QUERYABLE
+     at          SORTABLE
+
+4. Click Deploy Schema Changes... > Deploy (to Production).
+
+STEP 2 - Upload build 83. Then open the Scoreboard and tap "Ask the bots".
