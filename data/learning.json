@@ -1,8 +1,69 @@
 {
- "updated": "2026-12-21T13:51:12",
+ "updated": "2026-12-21T14:51:26",
  "date": "2026-12-21",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
+  "Jerry (ChatGPT)": {
+   "Post-mortems": [
+    {
+     "Game": "Regular",
+     "Time (ET)": "2026-12-15T11:41:00",
+     "Action": "Sell",
+     "Ticker": "SHOP",
+     "Shares": 10,
+     "Price": 243.63,
+     "Reason": "Sold half the Shopify position to lock in profit after it rose about 10% above the buy price.",
+     "Next close %": -0.27,
+     "3 days later %": -1.42,
+     "Since %": -1.9,
+     "Verdict": "Good sale: it fell after."
+    },
+    {
+     "Game": "Leveraged",
+     "Time (ET)": "2026-12-15T12:50:23",
+     "Action": "Buy",
+     "Ticker": "HOD",
+     "Shares": 100.0,
+     "Price": 20.06,
+     "Reason": "Commodity: WTI down 2.04% at 12:39 and energy sector weak across day week and month; modest 20% exposure limits daily-reset and reversal ris",
+     "Next close %": 0.6,
+     "3 days later %": -12.46,
+     "Since %": -13.21,
+     "Verdict": "Bad buy so far."
+    },
+    {
+     "Game": "Leveraged",
+     "Time (ET)": "2026-12-15T14:49:32",
+     "Action": "Sell",
+     "Ticker": "HOD",
+     "Shares": 100.0,
+     "Price": 20.09,
+     "Reason": "Exit as WTI rebounds from 75.64 at 13:42 to 76.17 at 14:37 and HOD gives back most of its gain; avoid holding daily 2x exposure as the intra",
+     "Next close %": 0.45,
+     "3 days later %": -12.59,
+     "Since %": -13.34,
+     "Verdict": "Good sale: it fell after."
+    },
+    {
+     "Game": "Leveraged",
+     "Time (ET)": "2026-12-16T12:44:35",
+     "Action": "Buy",
+     "Ticker": "SPXU",
+     "Shares": 80.0,
+     "Price": 29.62,
+     "Reason": "Momentum: S&P futures improved to +0.55% and Nasdaq +1.02% at 12:16 while VIX fell 1.02%; modest position reflects 2x daily-reset and revers",
+     "Next close %": 1.15,
+     "3 days later %": 10.67,
+     "Since %": 10.67,
+     "Verdict": "Good buy so far."
+    }
+   ],
+   "Mistakes": [],
+   "What has worked": [
+    "Regular Momentum: 1 closed, 100% wins, avg +9.38%",
+    "Leveraged Commodity: 1 closed, 100% wins, avg +0.15%"
+   ]
+  },
   "Richard": {
    "Post-mortems": [
     {
@@ -247,6 +308,19 @@
      "Shares": 200.0,
      "Price": 31.33,
      "Reason": "Richard bought 200 NVDA.TO at 11:39 AM ET; Regular only (relayed from chat)",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
+    },
+    {
+     "Game": "Regular",
+     "Time (ET)": "2026-12-21T13:12:00",
+     "Action": "Buy",
+     "Ticker": "SHOP",
+     "Shares": 16.0,
+     "Price": 247.0,
+     "Reason": "Richard bought SHOP with the rest of his Regular cash at 1:12 PM ET (relayed from chat)",
      "Next close %": null,
      "3 days later %": null,
      "Since %": null,
@@ -555,67 +629,6 @@
     "Regular Other: 7 closed, 57% wins, avg +1.82%",
     "Leveraged Commodity: 4 closed, 25% wins, avg -0.64%",
     "Leveraged Other: 6 closed, 50% wins, avg +1.95%"
-   ]
-  },
-  "Jerry (ChatGPT)": {
-   "Post-mortems": [
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-15T11:41:00",
-     "Action": "Sell",
-     "Ticker": "SHOP",
-     "Shares": 10,
-     "Price": 243.63,
-     "Reason": "Sold half the Shopify position to lock in profit after it rose about 10% above the buy price.",
-     "Next close %": -0.27,
-     "3 days later %": -1.42,
-     "Since %": -1.9,
-     "Verdict": "Good sale: it fell after."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-15T12:50:23",
-     "Action": "Buy",
-     "Ticker": "HOD",
-     "Shares": 100.0,
-     "Price": 20.06,
-     "Reason": "Commodity: WTI down 2.04% at 12:39 and energy sector weak across day week and month; modest 20% exposure limits daily-reset and reversal ris",
-     "Next close %": 0.6,
-     "3 days later %": -12.46,
-     "Since %": -13.21,
-     "Verdict": "Bad buy so far."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-15T14:49:32",
-     "Action": "Sell",
-     "Ticker": "HOD",
-     "Shares": 100.0,
-     "Price": 20.09,
-     "Reason": "Exit as WTI rebounds from 75.64 at 13:42 to 76.17 at 14:37 and HOD gives back most of its gain; avoid holding daily 2x exposure as the intra",
-     "Next close %": 0.45,
-     "3 days later %": -12.59,
-     "Since %": -13.34,
-     "Verdict": "Good sale: it fell after."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-16T12:44:35",
-     "Action": "Buy",
-     "Ticker": "SPXU",
-     "Shares": 80.0,
-     "Price": 29.62,
-     "Reason": "Momentum: S&P futures improved to +0.55% and Nasdaq +1.02% at 12:16 while VIX fell 1.02%; modest position reflects 2x daily-reset and revers",
-     "Next close %": 1.15,
-     "3 days later %": 10.67,
-     "Since %": 10.67,
-     "Verdict": "Good buy so far."
-    }
-   ],
-   "Mistakes": [],
-   "What has worked": [
-    "Regular Momentum: 1 closed, 100% wins, avg +9.38%",
-    "Leveraged Commodity: 1 closed, 100% wins, avg +0.15%"
    ]
   },
   "Claude (AI)": {
@@ -4458,11 +4471,11 @@
   },
   "XUT": {
    "Ticker": "XUT",
-   "Days": 250,
+   "Days": 244,
    "As of": "2026-12-18",
-   "Year %": 25.73,
-   "Daily swing %": 0.68,
-   "Any 5 days %": 0.47,
+   "Year %": 24.47,
+   "Daily swing %": 0.69,
+   "Any 5 days %": 0.48,
    "Any 5 days up": 0.67,
    "Today": [],
    "Setups": [
@@ -4475,10 +4488,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 60,
+     "Times": 58,
      "Avg next day %": 0.18,
      "Avg 5 days %": 0.57,
-     "Up after 5 days": 0.68
+     "Up after 5 days": 0.67
     },
     {
      "Setup": "3 down days in a row",
