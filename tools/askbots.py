@@ -98,7 +98,7 @@ def context(game_key):
 
 
 def ask_claude(batch):
-    import anthropic
+    anthropic = chat.load_anthropic()
     client = anthropic.Anthropic()
     games = sorted({q["Game"] for q in batch})
     facts = "\n\n".join(context(k) for k in games)

@@ -1,14 +1,14 @@
-# Gemini morning brief, 2026-12-18 9:03 AM ET
+# Gemini morning brief, 2026-12-21 9:03 AM ET
 
-- Macro: Canada Oct retail sales fell 1.0% (beating -1.5% consensus, though volumes dropped 1.3% and Nov flash slipped 0.2%); US releases Q3 Current Account (8:30 AM) and Michigan Sentiment (10:00 AM). No BoC/Fed events beyond sticky-inflation Fed remarks; BoJ hiked to 1.50%.
-- Earnings & Ex-Dividends: None through Dec 24 for holdings or watch list (packet lists CSU today, QSR Dec 22; IFC went ex-div Dec 17).
-- Catalysts: Quarterly Triple/Quad Witching expiry today brings heavy volume and pinning volatility, while Micron's post-earnings drop tests AI/chip sentiment.
-- Insiders (SEDI): No notable TSX insider buying clusters reported.
-- Overnight Cues: S&P (+0.6%) and Nasdaq (+0.4%) futures lead; Asia closed mostly higher (Nikkei +1.1%) while Europe is mixed post-ECB hike and BoE hold. CAD is flat at 0.6925 USD; WTI oil eased 0.9% to $80.81, gold fell 2.0% to $3,659, silver lost 1.6%, and copper rose 0.8% to $5.46.
-- Holdings & Watch List: WPM signed a US$50M Moss Gold royalty deal against gold's 2% drop; CLS rides AI momentum into Micron headwinds; SHOP holds recent JPMorgan/Morningstar praise; ALDE.V and FM get copper support; WSP, IFC, HSTR, and POW have no fresh overnight news.
-- 9:45 Plan: Check WPM and HSTR resilience against gold's 2% slide and tighten WPM risk controls if miners break down.
-- 9:45 Plan: Monitor CLS and SHOP during post-Micron and Triple Witching tech swings to protect CLS gains.
-- 9:45 Plan: Watch copper follow-through in ALDE.V and check for strong volume expansion on FM above C$27.71.
-- 9:45 Plan: Scan WSP (C$210.47), IFC (C$282.73), and POW (C$97.70) for volume-backed breakouts to deploy cash.
+- Macro: Quiet Monday with no major 8:30 AM US/Canada releases or BoC/Fed events; main week catalysts arrive Wed Dec 23 (8:30 AM Canada Oct GDP and US Core PCE/GDP; 10:30 AM EIA oil inventories).
+- Earnings & Ex-Div: No earnings this week for held/watched names; QSR goes ex-dividend tomorrow, Dec 22 ($0.65/share, 0.57%), requiring ownership by today's close.
+- Catalysts: S&P 500 and Nasdaq-100 index rebalances take effect at the open; BlackBerry beat revenue estimates late Friday; no fresh analyst upgrades/downgrades on our names.
+- Insiders: No notable TSX SEDI buying clusters; Shopify President Harley Finkelstein filed Form 144 to sell up to 388k shares (~US$62.6M).
+- Overnight Cues: Powerful risk-on tone—S&P 500 futures +2.7%, Nasdaq futures +3.0%, and Asia/Europe higher after China kept LPR rates unchanged; CAD at 0.6943 USD (+0.2%), WTI oil $81.77 (+0.6%), Copper +1.9% to $5.485, Gold -0.9% to $3,644, US 10y yield 5.01%.
+- Holdings & Watch List: Tech surge supports SHOP (despite Finkelstein's Form 144), CLS, and XIT; copper's +1.9% jump aids ALDE.V and FM; gold's dip (-0.9%) weighs on WPM; no fresh news on WSP, IFC, or QSR.
+- 9:45 Plan: Watch XIT for a confirmed breakout above C$83.16 and check SHOP/CLS momentum with Nasdaq futures +3.0%.
+- 9:45 Plan: Evaluate WPM price action on gold weakness for possible rotation into high-momentum leaders.
+- 9:45 Plan: Check FM for RVOL > 1.0x follow-through above C$28.04 and monitor ALDE.V on copper strength.
+- 9:45 Plan: Track high-volume breakout triggers in WSP (C$210.47), IFC (C$285.61), and QSR (C$114.91 pre-dividend).
 
-Top item: Triple Witching volatility colliding with a 2% drop in gold and post-Micron chip jitters will test our WPM, CLS, and SHOP positions right from the open.
+Top item: A strong risk-on surge in US equity futures (Nasdaq +3.0%, S&P +2.7%) and copper (+1.9%) sets up TSX tech, copper, and industrial breakouts while gold lags.

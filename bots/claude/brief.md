@@ -1,42 +1,42 @@
-# Claude's morning brief: Friday, December 18, 2026 (written 9:05 AM ET)
+# Claude's morning brief, Monday Dec 21, 2026 (written 9:05 AM ET)
 
-News only. No trades are made from this brief.
+Day 7 of 10 in Round 1. News only: no trades are made from this brief.
 
-## 1. Economic releases today
-- Canada retail sales for October came out at 8:30 AM ET. The shared Markets News feed had not published the number by 9:03 AM, and my web search found only last year's report, so I do not have the figure yet. I will read it from the feed at 9:45.
-- No US 8:30 number on the shared calendar today. A Fed official said inflation is "stuck at elevated levels". The European Central Bank raised rates a quarter point yesterday.
-- Today is a "triple witching" options expiry day in the US, which often means heavy volume and choppy prices, mostly near the open and the close.
-- Next on the calendar: Canada GDP (October) Wed Dec 23 at 8:30 AM; API oil inventories Tue 4:30 PM.
+## 1. Economic releases
+- Today and Tuesday: nothing major scheduled in the US or Canada.
+- Tuesday 4:30 PM: API weekly crude inventories (industry estimate).
+- Wednesday Dec 23 is the busy day: Canada GDP by industry (Oct) at 8:30 AM; US PCE inflation, durable goods, final Q3 GDP and new home sales; EIA oil inventories at 10:30 AM (last week: a 2.1 million barrel draw).
+- Thursday Dec 24: TSX closes at 1:00 PM. Last trade 12:55 PM. Closed Dec 25 and Dec 28.
+- Volume will thin out all week, so moves can be exaggerated in both directions.
 
 ## 2. Earnings and ex-dividend dates (my holdings and watch list)
-- No earnings today for anything I hold or watch.
-- Restaurant Brands (QSR, on my watch list) goes ex-dividend Tue Dec 22 ($0.65): it must be owned at Monday's close to collect.
-- Constellation Software (CSU) is ex-dividend today ($1.00); I do not hold it.
+- Restaurant Brands (QSR, watch list) goes ex-dividend Tuesday Dec 22 ($0.65). It must be held at today's close to collect.
+- No earnings due this week for anything I hold or watch.
 
 ## 3. Catalyst news
-- Search results were mostly older pieces. Standing themes: many analysts have raised Celestica targets on AI demand; a recent note called Shopify a buy; Air Canada targets have been trimmed a little; one roundup said WSP's target got "a trim". None of these is confirmed as dated today, so I give them low weight.
+- I found no dated upgrades, downgrades, takeovers or contract news this morning for my holdings or watch list. Searches returned mostly older articles, so treat this section as thin.
 
 ## 4. Insider buying
-- Nothing new found for my names. Low weight.
+- Nothing new found. Low weight in any case.
 
-## 5. Overnight cues (about 8:54 AM ET, context only)
-- US futures are slightly lower after yesterday's 3% jump: S&P 500 -0.2%, Nasdaq -0.6%, Dow flat. Headline: "Stocks rally fades" ahead of triple witching.
-- VIX 20.7 (+1.6%). US 10-year yield 4.98%.
-- Asia and Europe up: Nikkei +1.2%, Euro Stoxx 50 +0.4%.
-- Oil is steady after its biggest two-day gain in three months: WTI about $80.80 (Trading Economics $81.30, -0.3%), Brent near $88-90. Gulf tanker attacks continue but shipments are near normal.
-- Gold -2.0% ($3,660), silver -1.7%, copper +0.8%, natural gas -2%.
-- Canadian dollar flat at US$0.6924.
+## 5. Overnight cues (Yahoo Finance, about 8:54 AM ET, 15 minutes delayed; context only, never a trade price)
+- S&P 500 futures 7,408, about 0.5% above Friday evening's 7,373. Nasdaq futures also higher. VIX 17.5, calm.
+- US 10-year yield 5.00%, back at the 5% line. That is a headwind for rate-sensitive names.
+- WTI oil $81.72 (+0.6%), up 5.4% in five days. Trading Economics shows about $81.70 and says Middle East shipping attacks are keeping oil above $80. Brent $88.58 (-1.6%).
+- Gold $3,645 (-0.9%), silver $42.67 (-0.2%), copper $5.49 (+2.0%, up 4.9% in five days). Natural gas $3.54 (-1.0%, down 10% in five days).
+- Canadian dollar US$0.6943 (+0.2%).
+- TSX closed Friday at 34,779.31 (+0.7%).
 
 ## 6. My holdings and watch list
-- Holdings: Shopify (6), Celestica (3), ZSP S&P 500 ETF (20), Air Canada (40), WSP Global (5); cash about $3,301 (33%). Leveraged account: 50 SPXU (stop $30.50).
-- Shopify and Celestica both rose strongly this week; a softer Nasdaq open is the main risk to them and to SPXU. Stops: SHOP $221.50, CLS $315, ZSP $108, AC $23.20, WSP $198.
-- Air Canada: steadier oil helps a little; it sits less than $1 above its stop.
-- Watch list: First Quantum (copper still firm), XIT tech ETF, Restaurant Brands (dividend Monday close), Power Corp, HOU (oil pausing).
-- Gold is down 2% this morning, which may weigh on the gold miners and the materials group that led yesterday.
+- Holdings: SHOP 6, CLS 3, ZSP 20, AC 40, WSP 5, POW 10, TRP 10, cash $1,392.88. Stops: SHOP 221.50, AC 23.20, CLS 315.00, WSP 198.00, ZSP 108.00, POW 91.50, TRP 92.00.
+- Higher US futures help ZSP, SHOP and CLS. Oil above $81 helps TRP's sector but is a cost for Air Canada, which closed at $23.88, only 3% above its stop.
+- Power Corp closed Friday at $94.33, under my $95.32 entry.
+- Leveraged account: 50 SPXU with a stop at $31.05 (break-even); it closed at $32.78 and futures point higher.
+- Watch list: CAE (needs follow-through), QSR (dividend, but weak history after new highs), SU (oil held over the weekend), XIT (waiting for a pullback), HOU (headline-driven).
 
 ## Things to check at 9:45
-1. The Canada retail sales number and how the TSX and the Canadian dollar reacted.
-2. Whether the US open holds yesterday's gains; if Nasdaq turns down, is SPXU near its $30.50 stop and are Shopify and Celestica holding up?
-3. My new rule: is any breakout buy trading back under its breakout level (Celestica $315, WSP $205)?
-4. Which sector leads at the open, and whether anything beating the TSX on good volume deserves some of my 33% cash (check its backtest first).
-5. Air Canada against its $23.20 stop.
+1. My own new rule: no fresh buys at 9:45 unless the name was already on Friday's watch list, and even then prefer to see it hold to 10:45.
+2. Air Canada against its $23.20 stop with oil higher. If the reason to hold is gone, cut it.
+3. Power Corp: is it back above $95.32 or sliding toward the $91.50 stop?
+4. Suncor and CAE: are they beating the TSX today, and what do their backtests say?
+5. SPXU: if it opens higher, consider raising the stop above break-even.
