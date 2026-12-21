@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-21T14:20:57",
+ "updated": "2026-12-21T14:36:09",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7402.0,
-   "Change %": 0.41,
-   "As of (ET)": "2026-12-21T14:10:57"
+   "Price": 7403.75,
+   "Change %": 0.43,
+   "As of (ET)": "2026-12-21T14:26:10"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28094.25,
-   "Change %": -0.09,
-   "As of (ET)": "2026-12-21T14:10:58"
+   "Price": 28110.75,
+   "Change %": -0.03,
+   "As of (ET)": "2026-12-21T14:26:10"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50137.0,
-   "Change %": 0.27,
-   "As of (ET)": "2026-12-21T14:10:52"
+   "Price": 50160.0,
+   "Change %": 0.31,
+   "As of (ET)": "2026-12-21T14:26:00"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34901.36,
-   "Change %": 0.35,
-   "As of (ET)": "2026-12-21T14:20:46"
+   "Price": 34921.03,
+   "Change %": 0.41,
+   "As of (ET)": "2026-12-21T14:36:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.17,
-   "Change %": -1.27,
-   "As of (ET)": "2026-12-21T14:05:46"
+   "Price": 17.11,
+   "Change %": -1.61,
+   "As of (ET)": "2026-12-21T14:21:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.02,
-   "Change %": 0.74,
-   "As of (ET)": "2026-12-21T14:05:52"
+   "Price": 5.01,
+   "Change %": 0.68,
+   "As of (ET)": "2026-12-21T14:21:02"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6952,
-   "Change %": 0.26,
-   "As of (ET)": "2026-12-21T14:20:58"
+   "Price": 0.6954,
+   "Change %": 0.29,
+   "As of (ET)": "2026-12-21T14:36:10"
   },
   {
    "Name": "Nikkei 225",
@@ -170,6 +170,48 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-21T14:31:32",
+   "Title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
+   "Source": "Bloomberg.com",
+   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-21T14:29:30",
+   "Title": "Congo approves stock market regulator ahead of planned 2027 launch",
+   "Source": "Mining.com",
+   "URL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYjYzenNvWV83X3p3V21Bcmh4d3VUaDYxZTBuRWhSMVhDU3JmbG9KbEV4OW5QRllzaEtSc3FhV1hFN0FHUlJEa09lUUdTMHktbmhuSEtnU2lhNDRKWFBKQ1RiTnRjWDJVTUp4T1JEZjkwV1dYMU1DN1ZGSTVnSkoxc1ZGd1lYY2U2alcxX2llX2FiT3UwN3pHSDFn?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-21T14:25:00",
+   "Title": "Wall Street Rallies as AI Jitters and Inflation Data Loom Over Markets",
+   "Source": "BigGo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11QVA1OUdQSXhQZFJndTVQNFRGbUVFZW5oUUR1aUtteEVmaUtmODV1Unp3cEdJWjZISHBrVldFS3FrUzQ2TUlQLUtnR0FiTnNDUVhNX1JvUDd0VnBxcUpqZldydC1CNDhSTlg5NU9XTGVZbTFxb1E?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-21T14:22:13",
+   "Title": "Morgan Stanley’s Wilson Says Path Clear for Robust S&P 500 Rally",
+   "Source": "Bloomberg.com",
+   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQXRXMU1vMFZCNDNFLUtURk03b2sxZmNNVjMyMnI5elYzVkphVXEydUdjRzEzZjRJbmpFbmtNZWs1OWhpcG1wZVIxalRtOFJmR1NSUGtMalFNbEFOZTIydm1FLS1QTHNoRDlveHZYN2xMaDZYemZtbF85cXhtdGlMeTdBcjNWdG1uaDF0UENNT1FvNU82YTRrYjR5VU9XWThRc2h4c2lVLTVFMzFwWnpnTmQ4Zy1sQQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-21T14:22:01",
+   "Title": "Wall Street Analysts Say This AI Stock Could Double by the End of 2027",
+   "Source": "The Motley Fool",
+   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeXRpWnhDekFVUUVGdm9EN19FalhFZnQ0LWxVRDV5aUhHVXExUW9zR0hmNUQ5RDVPODAyeWhaTHZ3NUhDMmNaRVdCQ0t1S1plSjRZOHhtSHFNZWwyaHVQeFBPdUFtZFNtSmg3Ukswdkc0VHV0OWxLeGR4VmpBNmk5c01LR2Q2MWZOY1ZCdno0TEZDMUlVUEZqcUJVOWpIaUZhTGxPcEZwT1c0bnl5cXV0U2RxTQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-21T14:16:46",
+   "Title": "Federal Reserve wants to wait, but markets and data could force January hike – Natixis’ Hodge",
+   "Source": "Kitco",
+   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXM5OEZpeElYUHpQdGo2VjNzcXNIUGNzMWxhN2M1TTI2U2lzeDAxTHdUcFN1bW1EcWJhUWZFeXJ3clNwZklic0tZSTJUdnVidktnZThYYm04MHVuNEdDQzdabWpzZWVNVXpnazRYbm5wWmtGUmlJd2VyTXNGWDE4RDIxV0ppM3VXVUpsZzlNcGoxY3ZURjFJdlZyb1dqVFNqdUp3M1gtZjFwMWNNaGU3MXh3MHg?oc=5",
+   "Tag": "Central banks"
+  },
+  {
    "Time": "2026-12-21T14:15:17",
    "Title": "GDP Revision and PCE Prices on Tap -- Data Week Ahead Update",
    "Source": "www.marketscreener.com",
@@ -201,7 +243,7 @@
    "Time": "2026-12-21T14:09:47",
    "Title": "S&P 500 Rallies Ahead of Christmas, But Could Still Face Historic Year-End Losing Streak",
    "Source": "Yahoo Finance",
-   "URL": "https://firstformoney.com/sp-500-rallies-ahead-of-christmas-but-could-still-face-historic-year-end-losing-streak/?.tsrc=rss",
+   "URL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOWp2S0Nlck13NWVsZXVvaUdXcURwZURCdHBoXzBHUWh1X1RGTTU0YWo4aWxheTQwWW5NWHA1R0RsNG55TkE0RUxkYUlzYjdYWmk5Yks1bTQ2bXJtcV91aldNV0tkbDJPQmJTRE9kMzV6NFVkeGRqcktRMVR3VnU4NUhJS2VGTnNPVmJERG5RaFZ5Tk9nMFdVblJ3?oc=5",
    "Tag": "Markets"
   },
   {
@@ -219,6 +261,13 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-21T14:03:11",
+   "Title": "Why Anthropic Stock Is Down Today",
+   "Source": "Forbes",
+   "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaUdlcEQ5TXlmdTctb2ZzMzBHMUc1aEdxcWxIbXE0VW8xbVI2cEo1QXNUdjhOX29WN0p2cDhSTFAxNnNLRld2am14bFlNSUdoMG9tZnVFVllQcmRrc2Q4WU5rekpfeXBIS2d0N1RaWTBOOE5TSDUwUE8tUDVoNlhXZmJoMzlabTU1S3VBQ3JSZy1vV1RleTFWUjdVU3NZeTRUaC16eg?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-21T14:03:03",
    "Title": "TSX rises despite gold slump as investors await U.S. inflation data By Investing.com",
    "Source": "Investing.com Canada",
@@ -233,10 +282,10 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-21T13:50:14",
+   "Time": "2026-12-21T13:51:56",
    "Title": "Wall Street higher as investors eye AI, inflation risks",
-   "Source": "TradingView",
-   "URL": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcTZydmdFNmstckFtNTIwLXhGZWdmcFRHWHdveFVFb1NiRzJ0bk9RbTQ1NjFFaVc1c2tnN0g4WlVILVA1QmRFYkFULWtxUU9xLVQ1c0VBSzhrUTRlekF1QndhMFdzbFc1VUhqVk5Sc1dFSzlBUG5Nbm1ndXBCcjVweVZqWWdDRzhwSjEtZWlKZkhJaDJoTUpLZzZtM3NZLUMwWUZCbzN2d1FtZ19iRUtIR0t4TEFJMXhXMTRGa2NyQk8yZw?oc=5",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
    "Tag": "Economy"
   },
   {
@@ -303,6 +352,13 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-21T13:20:50",
+   "Title": "Watch Bloomberg Surveillance 12/21/2026 | S&P 500 Set for Longest Winning Run Since October",
+   "Source": "Bloomberg.com",
+   "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTTB5VDBZZE9wd3ktNEx3NG5RVEVObkd2TWxrSEp1Q1RtUDRaMlR5X0p0RzA2X1ZVcGZOcGRXdlh5c2tNM0F2WmFCeE9mVjlZQm5zbWNKNjhzRl9md29vZnhmY2xzWWZVTHhoZWdpTGgzMXlFX1l4VVROVlJYb2JjZkJ4Nm1naGRIWDdTVUdZY3NCUQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-21T13:18:42",
    "Title": "Anthropic Slides 7% on Its First Day in the Nasdaq 100, Snapping a Six-Day Winning Streak as Index-Driven Support Is Put to the Test",
    "Source": "The Globe and Mail",
@@ -322,62 +378,6 @@
    "Source": "Yahoo Finance",
    "URL": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMWFXMEVFVGlJVmRKdXcydWE2LWpCN3hVYlNYQjlib2Y0X0dUZHM4RkR0OXQ5YlowMU42QjJ3eDBETjBXSWYwNEV4aTZjR1JtMHZzRmZMQk43ZmZRVWhvOE9FNkxaUGFmR3BNdE1ESU1rQmZpRWRRRGJIUktqdGFkaFZZeGdQbTFnMjVVcnJ3?oc=5",
    "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-21T13:05:00",
-   "Title": "Atlanta Fed Sees Weak Year-End GDP Growth. Why It Isn’t Time to Worry Just Yet.",
-   "Source": "Barron's",
-   "URL": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kX1NNWmx0YTZvTGlUOE9pb3preHQxaW5oQkQyQlRMblhXS21OdzhMSThQNUF0UnFIU3JIUUFqQmg4ZXVXcENzbmcyMFA4bVlqWkFFdE91cTBpbDhPWEYydDlCa0xaTl8teEQyVUEyb1ctanViN2RjVg?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-21T13:01:32",
-   "Title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-21T13:01:22",
-   "Title": "Why Passive Doesn’t Mean Static: Inside the 2026 Nasdaq-100 Reconstitution",
-   "Source": "ETF Database",
-   "URL": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeUxMeWN4LW5DNG5hSHphT2Mxdm81TWlyMzZoN1AycmV2emlKQU1qakdfdElBY251YnVZeEllSUZVaWt6LXpabGFETnItaFhyNTdHZDVNbmpQNjFQTGpSNGktVDN6MUU3WGU2LVN0VURTRElzQ2pWdXFWOHdKMUdGbFVwN19PQQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T13:00:38",
-   "Title": "S&P/TSX composite up Monday morning, U.S. stock markets also rise",
-   "Source": "MoneySense",
-   "URL": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNalVpLVBESFR6NmlfWTlLUU1QWnhjV1Z4eE96QkVuckJNVkxwLUhNMHZWc2VlQmFEZ0JFODE2VTBQZ01BZ0hZbFc0Q3dYX2VLNHBoam1UNDJpbnJ3UHlsX2JIZlF3Wl9NSmZNRzdJdm01STh6dldvX05oVk5fdFlzNTJR?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-21T12:59:00",
-   "Title": "Haleon plc Announces Transactions in Own Shares",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVllEbG5nVTVCd1NScU1WMHQ1eTR1cE1pTTc2Y2VJejB2Q0xHX0NrbERhUzRFeU5jMmpVZF9HcUZYQWRzakhHUEZEck13UnV6Q05TV29sX3oxbmRlQlB5VFE1VG9iT2dfMXdFbE5vdEFybWZJQlhDdWpRUEhmZ1I5LS00TXg?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T12:58:13",
-   "Title": "US Stock Futures Rise as Megacap Tech Fuels Year-End Rally Hopes",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc1g1SGxNcUlzOXZKNkNVVFkyMHJvVktWbjZubWZFUEowZ3VSZVZ5ZmhiYzUtdFR6VmxySk1sZFJkQy12aXFwbFNEeDRSeFFyNlRIUUQwcTluSVhFbFlwbUZ6S2kwdE5QamJDTjlJX2ZtNnQ2Q0UxMm1HT3IxUUpkOTNmNHFfaGFIQlhyanU0ZHZQVFNZV2ZBTmlSNjVvLWNZQ3VDVlE1NVNycGlIalE5SXdmcTVTUQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T12:57:52",
-   "Title": "How Inflation Could Raise Your Retirement Taxes In 2027",
-   "Source": "Forbes",
-   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOEY5d2NaQ05id2pqRmVBRVlOT3Rmb2RPRmFjYm9JTm5LT1FEWm16V3JPSmFRSFJ0UmIxV3pFOEtvM0VlYW9ubVB0VWYxa0FtbkdLVWRaMU0tUkZfMnB2cUM1V3NncnlVMzh2aHNGU05EcVhYOWV0RkNXLTBpREZIdFJMYjFkQU1xSHpoNVdjWE9FMmdKQ1pGbGxNLWNqUG5PQUFJTkJsQlRQd2s?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-21T12:56:30",
-   "Title": "Anthropic Erases $147 Billion in Nasdaq 100 Debut, 10-Year Yield Tops 5%: Stock Market Today",
-   "Source": "Benzinga",
-   "URL": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdE9QNTBiWEFQT3Y2RkYxM1ktWFQ4NThEQWx1dm9RQzdwWWJ1VzA4QmJ6bkF1MUJxak1YaXgxbnRwaHJoUDFFZGlrY3VkUlZkaWI3eUZyUGQ5UnZWVWpYTGh6VXZQZkFvMjZMRDRhLUdHMnRiM0s5TnpLMmpIcURPdVJ1NHQ5M2JlOURNWFB4TWtUcFpqb09CMkxrLXFMUkdLZG1BenZST3RUeW82dUhtSEdHWUg4bDNIUkZxUWU2a3h3b3NScUF6Wk5hTHVDdw?oc=5",
-   "Tag": "Markets"
   }
  ],
  "sources": [
