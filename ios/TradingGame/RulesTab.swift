@@ -1094,6 +1094,8 @@ struct BetaTradePage: View {
     /// Wall Street account (US$, NYSE/Nasdaq) instead of Bay Street.
     var wall = false
     @AppStorage(PlayersBeta.playerIDKey) private var playerID = ""
+    /// Order ids of "Not filled" cards the player cleared.
+    @AppStorage("clearedRefused") private var clearedRefused = ""
     @State private var file: OpenTestFile?
     @State private var orders: [BetaOrder] = []
     @State private var quotes: [QuoteRow] = []
@@ -1124,10 +1126,16 @@ struct BetaTradePage: View {
         let done = (file?.filled ?? []).union(Set(file?.rejected.map(\.id) ?? [])).union(sealedTrades).union(sealedRefused)
         return orders.filter { !done.contains($0.id) }
     }
+    /// Refused orders to show: only today's (ET), and none the player has cleared.
     private var myRefused: [OpenTestFile.Refused] {
         let mine = Set(orders.map(\.id))
         let sealed = file?.myRejected(viewerRecordName: playerID) ?? []
-        return (sealed + (file?.rejected ?? [])).filter { mine.contains($0.id) || $0.player == displayName }
+        let cleared = Set(clearedRefused.split(separator: ",").map(String.init))
+        let today = Fmt.todayET()
+        return (sealed + (file?.rejected ?? [])).filter {
+            (mine.contains($0.id) || $0.player == displayName) && !cleared.contains($0.id)
+                && ($0.at.isEmpty || String($0.at.prefix(10)) == today)
+        }
     }
     private var cleanTicker: String { ticker.trimmingCharacters(in: .whitespaces).uppercased() }
     private var match: QuoteRow? {
@@ -1367,7 +1375,16 @@ struct BetaTradePage: View {
 
     private var refusedCard: some View {
         VStack(alignment: .leading, spacing: 8) {
-            Text("Not filled").font(Theme.serif(18)).foregroundColor(Theme.gold)
+            HStack {
+                Text("Not filled").font(Theme.serif(18)).foregroundColor(Theme.gold)
+                Spacer()
+                Button("Clear") {
+                    let ids = myRefused.map(\.id)
+                    clearedRefused = (clearedRefused.split(separator: ",").map(String.init) + ids).suffix(200).joined(separator: ",")
+                }
+                .font(Theme.book(.footnote, .semibold)).foregroundColor(Theme.gold)
+                .frame(minHeight: 44)
+            }
             ForEach(myRefused) { r in
                 VStack(alignment: .leading, spacing: 2) {
                     Text(r.action + " " + Fmt.shares(r.shares) + " " + r.ticker)
