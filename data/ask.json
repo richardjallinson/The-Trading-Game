@@ -1,21 +1,26 @@
 {
  "label": "Play money, not financial advice.",
- "answers": [],
- "pending": [
+ "answers": [
   {
    "id": "ask-569EBEC2-15E1-4079-9095-0255E7483E41",
    "game": "bay",
    "player": "p-c9801afe1428",
-   "asked": "2026-12-20T19:19:53"
+   "name": "Richard test",
+   "question": "What are you buying on Monday Claude",
+   "asked": "2026-12-20T19:19:53",
+   "answer": "Nice try, Richard! I can't share what any bot will trade next. That stays secret until it shows up in the trade log. What I can say: I'm sitting at +1.35% with SHOP and CLS doing the heavy lifting while AC drags. You're leading at +4.54% after a wild week of HOD and SPXU flips, and now you're all in on NVDA. Watch the log Monday! (Play money only.)",
+   "by": "Claude",
+   "answered": "2026-12-21T11:53:43"
   }
  ],
+ "pending": [],
  "declined": [],
  "state": {
   "day": "2026-12-21",
-  "answered": 0,
-  "calls": 0,
-  "input_tokens": 0,
-  "output_tokens": 0
+  "answered": 1,
+  "calls": 1,
+  "input_tokens": 2675,
+  "output_tokens": 193
  },
- "updated": "2026-12-21T09:22:03"
+ "updated": "2026-12-21T11:53:43"
 }
