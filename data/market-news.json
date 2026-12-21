@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-21T12:51:28",
+ "updated": "2026-12-21T13:05:56",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7410.5,
-   "Change %": 0.52,
-   "As of (ET)": "2026-12-21T12:41:29"
+   "Price": 7409.25,
+   "Change %": 0.51,
+   "As of (ET)": "2026-12-21T12:55:55"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28140.75,
-   "Change %": 0.08,
-   "As of (ET)": "2026-12-21T12:41:29"
+   "Price": 28118.25,
+   "Change %": 0.0,
+   "As of (ET)": "2026-12-21T12:55:55"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50193.0,
-   "Change %": 0.38,
-   "As of (ET)": "2026-12-21T12:41:24"
+   "Price": 50179.0,
+   "Change %": 0.35,
+   "As of (ET)": "2026-12-21T12:55:46"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34866.11,
+   "Price": 34867.25,
    "Change %": 0.25,
-   "As of (ET)": "2026-12-21T12:51:16"
+   "As of (ET)": "2026-12-21T13:05:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.62,
-   "Change %": 1.32,
-   "As of (ET)": "2026-12-21T12:36:16"
+   "Price": 17.34,
+   "Change %": -0.29,
+   "As of (ET)": "2026-12-21T12:50:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.01,
-   "Change %": 0.64,
-   "As of (ET)": "2026-12-21T12:36:22"
+   "Price": 5.02,
+   "Change %": 0.74,
+   "As of (ET)": "2026-12-21T12:50:52"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6952,
-   "Change %": 0.26,
-   "As of (ET)": "2026-12-21T12:51:29"
+   "Price": 0.6954,
+   "Change %": 0.29,
+   "As of (ET)": "2026-12-21T13:05:57"
   },
   {
    "Name": "Nikkei 225",
@@ -170,11 +170,60 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-21T13:01:32",
+   "Title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
+   "Source": "Bloomberg.com",
+   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-21T12:57:52",
+   "Title": "How Inflation Could Raise Your Retirement Taxes In 2027",
+   "Source": "Forbes",
+   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOEY5d2NaQ05id2pqRmVBRVlOT3Rmb2RPRmFjYm9JTm5LT1FEWm16V3JPSmFRSFJ0UmIxV3pFOEtvM0VlYW9ubVB0VWYxa0FtbkdLVWRaMU0tUkZfMnB2cUM1V3NncnlVMzh2aHNGU05EcVhYOWV0RkNXLTBpREZIdFJMYjFkQU1xSHpoNVdjWE9FMmdKQ1pGbGxNLWNqUG5PQUFJTkJsQlRQd2s?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-21T12:50:02",
+   "Title": "Why Anthropic Stock Is Down Today",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.fool.com/investing/2026/12/21/why-anthropic-stock-is-down-today/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-21T12:48:44",
+   "Title": "Update: US Equity Indexes Rise Amid Tighter AI Chip Export Rules",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-amid-174844180.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-21T12:43:00",
    "Title": "PCE Inflation Report: Prices May Have Stopped Rising in November. The Fed Might Hike Anyway",
    "Source": "24/7 Wall St.",
    "URL": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONngzUWprZFVjSVBXWG1aS2NUN0Y1OTMzSnNDSkx1dWdnUmNsVk5qeEc4SHFnREJBbnFYLXZheWRLNTNIVUdScXNVSDRfY2pHck9LMFdNbzNYMGZLSWJDSGlDWk53Zm5UejJ6UmViQk5NMHpPd1NjSVRsbzBSdzlybkE0M0MzRFpGZ21QTk9SSnlwOUtwYXROeTZPeU02UHpOYU1HU0RVc2JLYlVRSzVvZF9ZbmFuMl9LcU0zMTkxSXZCUURrT3Z3Sk1MSnZQQQ?oc=5",
    "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-21T12:38:49",
+   "Title": "Stock Market Midday, Dec. 21: Markets Edge Higher, Google's Gemini Helium Lifts Alphabet",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-21T12:38:00",
+   "Title": "22nd Century Group, Inc. Announces 1-for-10 Reverse Stock Split",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORVk5NHN4NVlCWThBRi1OM2NRa2JFZnBwSW41QVdPQWVrX1I2Tk1ITURiYTFhRnJ3TEJldXU1Yl9UbW43RW84R1J6UU5CVVFOd2o4dU9XNUxVeFBDYzJvSTRpYWpZOVltU2ZhdlJiclF3REphb3h1VHJnTHZvd3FYRVk2ZnVWWlJJYnVycnBxWmtkdnM?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-21T12:33:42",
+   "Title": "Slovenian producer price inflation highest since June 2023",
+   "Source": "Yahoo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd18yTG5aQ0lHci1tSXQ0UHdpZkZBVU5JSFp1LThwcGk5eTNyRVo3akJjQW12Y2xLeFVQdTlCcU1NNUhFNDFsUlRFanlnWDJfcGI0ZjhDSG1mVkNpUWVhTmpKeEtFOFRGVEFQTTlma1ppX1pHMHFibHl0UU9IeVFmVmczSXEyUVNfdlZnc3dOWngwY1ZnS05ySDdrNl9LcUpXc2c?oc=5",
+   "Tag": "Economy"
   },
   {
    "Time": "2026-12-21T12:31:02",
@@ -191,11 +240,25 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-21T12:30:00",
+   "Title": "Nvidia Rose 1%, but Amazon’s 20-Year Nuclear Power Deal Sent Vistra Stock Up 6%",
+   "Source": "Yahoo Finance",
+   "URL": "https://247wallst.com/investing/2026/12/21/nvidia-rose-1-but-amazons-20-year-nuclear-power-deal-sent-vistra-stock-up-6/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-21T12:28:57",
    "Title": "CPI | Chile Fines Salmon Feed Makers $42.5 Million Over Price-Fixing",
    "Source": "PYMNTS.com",
    "URL": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWUhMVFlXV1ByeXh4MUMzTUhUaGNHTWhrSVN6RVpNNnJkRndIQmJzWlk1ajZyQ0RCQTNUVHUxSXNmX3hPSWtLZklLc2VBS0x6Q1dTSy1PRmlqazhYWjY0MWRkcWFadjk0eElnUFpJd2NkajREeVRxdU9MUFY2SElicnNyakdBVWQ4UFg4M1g3NllmQ1BiVjY1amlVUQ?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-21T12:25:20",
+   "Title": "Cerebras Systems Inc (CBRS: NASDAQ) Stock Price & News",
+   "Source": "Google",
+   "URL": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yd3N5NlRYX0FWcnBEcHlFaFd1RVZDWU15cnBBck0wZndtNTg2bTIzYWtVSVoyRF81ODRSczlTaUc4UUs4MVFwZW5kNUptRzNtT2EtWWN2N3pnWWpC?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-21T12:24:22",
@@ -209,6 +272,13 @@
    "Title": "Stocks Supported by AI Optimism and Positive Seasonal Trends",
    "Source": "Nasdaq",
    "URL": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWi1DUUUzZFNlQndVZV9HeG1DY0duSUZ3N0w4dWEtZktfM2R6ZjlWWGhrczVpeDB4dUcwWm9kNXNyX2hkU1F4d3F0cUxfaENKZWZHWVdjSUhQQ1ZQWjEzZVltXzFJYnRVM3N4Z1ItQ2ZfUWx2VlBvWnhQQW5jak9YSklsS09SRi1vOHVUYUxHOVJ0c0k?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-21T12:20:32",
+   "Title": "Nvidia Is Driving “About a Quarter of S&P Earnings Growth,” per Goldman. Index Funds Can’t Escape Its Slump",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.tikr.com/blog/nvidia-is-driving-about-a-quarter-of-sp-earnings-growth-per-goldman-index-funds-cant-escape-its-slump?ref=yahoofinance&tlnk=yf-261221-x4q2rvhg&.tsrc=rss",
    "Tag": "Markets"
   },
   {
@@ -270,8 +340,8 @@
   {
    "Time": "2026-12-21T11:44:38",
    "Title": "S&P/TSX composite up Monday morning, U.S. stock markets also rise",
-   "Source": "CP24",
-   "URL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONXpsWTVhTElzaXlWdGNrNXUxR2VuVTBxZE1VOEt2WXgtYUFOTlJWUUhtMFJUTHl1c3VBbzhLSnMyUF9vLWswMHFVSkVJR0txRlBTMHMzY1NwcXRZQ0d3Wjd2RmlWWEZha3RLVjQtTUZEYUJrQXo0RUVZSW51N1NnTGJaSEt3YjhtWi10bUZaLWxObW8wUXNBOEtLM0doekdhMnFLUjBTdw?oc=5",
+   "Source": "CTV News",
+   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMUFPelM0ZWp5RDhHend4dTIxUk1kWW9UWl9jOE9KUHd4aEEzeVJsdTJadE5QQnRsX0Z4eUtRY0V4SkNzZjNLeVdGai1FU0dVVTJFN1RGbjZUUGdybE94UEx3TDA0VUwtNWd4b3FfTVUzczk1QnZadmxWWUVDZ3cydC1WOGI4OE9yWjZXdnU0Qk5icVVReGhrZEpuYUdIenY1T3pN?oc=5",
    "Tag": "TSX"
   },
   {
@@ -296,13 +366,6 @@
    "Tag": "TSX"
   },
   {
-   "Time": "2026-12-21T11:31:31",
-   "Title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5",
-   "Tag": "Central banks"
-  },
-  {
    "Time": "2026-12-21T11:28:00",
    "Title": "Anthropic Stock Dives After Replacing CoreWeave in Nasdaq 100",
    "Source": "Barron's",
@@ -315,69 +378,6 @@
    "Source": "Trefis",
    "URL": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV1FuNUtaeERiNVpZRXB5UVdJOGxnMjhLaUtOMTEwLW5YeVJyODY4V2wyR2tqRGFQUDB3S0FZbTNFc25lV3I4M29OazJmQzFNUmlwTWtZR1V2amVuYmV0TENJMUh3a28xeGpRd1JNcmxaX0hnek8yZUdNTEhUdVBqeExXMzk4N01RVDdhaGROaXV1WU5LeExjd3p2WnBGaUZOX1Iwd05SMHBYV1dZMjhGRVpjWWlxVEhiODdieWs3dk9ETXR3SXN6ZnFDV3liMXpJQmRmT1dMODJ6Rms?oc=5",
    "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-21T11:26:30",
-   "Title": "This investor likes iShares NASDAQ 100 Index ETF Canadian Hedged",
-   "Source": "Cantech Letter",
-   "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOejJTOGkzY3MtNEU0M3pORTA1bU91V3lLZjk3amM3WDdjV2tzU2gwX2V3Q2tXSGd6Tm1LN18wbTB2Mm9uLV8xdGk3dkh4ZEt1bVZIMFozUmN4ZE5MSDFMazdmS09Xd01LUTdSMTducksycExOUm4tOVhzYTFCVEVZWVVfeEVVdWE0ckQxRGpxQ2RKLUpGUWptd295clhySVhVeURZVXdn?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-21T11:25:19",
-   "Title": "CT to resume unemployment payments, partially restore system following cyberattack",
-   "Source": "Hartford Business Journal",
-   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRDRRWkRmTEdEMlFORnR1c20yWkxiSGJFOHU4QlljVmZVRlZDOENGVHZ5c0tlZDN1V2ZvRkVZbXBKMlFsdFlXbDF3c3FoZHhYSl9aREdPV2MtUFF2THNkM1ZqLVJrM1BaUEdTZFFzb0lnRDY0XzFKYlpyZWVhcEc1aWJxNkZxOXVLMUZBZ3VOcFEzSDJLYW1FOUhXMVkxSXBGdjNBd0Y5Z0ptaDJkZ0psTWF3LWZ6Sk5MUTdj?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-21T11:23:49",
-   "Title": "Cerebras Systems Inc (CBRS: NASDAQ) Stock Price & News",
-   "Source": "Google",
-   "URL": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yd3N5NlRYX0FWcnBEcHlFaFd1RVZDWU15cnBBck0wZndtNTg2bTIzYWtVSVoyRF81ODRSczlTaUc4UUs4MVFwZW5kNUptRzNtT2EtWWN2N3pnWWpC?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T11:19:35",
-   "Title": "Wall Street rises as megacaps extend rally, offset chip weakness",
-   "Source": "Kitco",
-   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOW1VZkJHRG5ELXBHM1M4RlpTaEFRYXNkaF8yQmtWcllFR1pEZEt1VzlZeXBGSTNIaUhRMEdSTThLV0ItMzVWY040cEUtUl9zdkRpLXV2OTYwNlBha2hYZkYtRFRicllhMEtDYWtuUkVoa3RsX0dkbm9WQVlITlZuRk9admQzVVVKLWk4aElwTzc5aHk2dTNDMExZSXJhdmRiOTBkZFJydS1fNjAzNjNHNw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T11:14:25",
-   "Title": "TSX flat as energy, tech gains offset mining losses; US inflation data in focus",
-   "Source": "marketscreener.com",
-   "URL": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX2wtSDNmWkl6SzdYWmhpT2Vha29mS3dkUTNmVURpWVZpS1c1UnlnSGhXbmtkZnYxdUU3R0NtQ3lFQ0VSdXpZMEkzRnN5ZTA2THF2TWtFeEtxN0FVUHl6TVNUUWl5eTF2WlgtOVVGV0FlQkNONlA0SWFmeTVfQnNGa0VRWEpFX3g1empXUkhaUnNaaGN3UXFHc251VUkwdnRLcnFEMTVKbDhsTUI2SE5MeFJCMnE0ZXNYbjc1TGUzRHByREl4cVJCQmxn?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-21T11:11:01",
-   "Title": "Core PCE Inflation Stays Sticky and Keeps Fed Rate Hikes in Play",
-   "Source": "www.stonex.com",
-   "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeGxWNTNwXzJXaFpla0pyUFRKMnpXVms4bE1pUXFNQzBOdW8tM2tZdjJkOFdBTFI0aDNMQ19veTluaWRIOW5aajRadllvOW0yaDFiWkx1VmRhMVUtaGdKTWVwY21FT3FfSTZUYWp5bExpMkV6bTZmRGhiMHl4MGtPdkxVdW5vR2xxWEhSYXVTUmdBeTJ2MzVGTnlDUTZrYVAwb1ZjaGlR?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-21T11:08:56",
-   "Title": "How I Read DXY Before Trading Gold (Real CPI Example) for OANDA:XAUUSD by TGSignals",
-   "Source": "TradingView",
-   "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORS13c2FYRnQtQy1wbTdvTjQtLUJzTXhZbXJKN19mcFZNX2JfZ3JFbHpiZFhUa21mYm1TYlcyWlhGQmhJNF9EZXdqcmVZeGlLbGJwQjNlWXJYdlFYSGpBZWp6bjJ1SFhxREVETVU2NW1tTkZ3a1NGWkw5TlB4cnlyVTlkenZ0cTV2eS0xTTFJT3p0d1lGb3RCOFZUN3FCdVBVYmFweQ?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-21T11:08:19",
-   "Title": "‘Guilty Until Proven Innocent,’ Says Dan Ives of Memory Stocks. SanDisk Is Sliding 4% Today, Denting Its 199% Rally This Year",
-   "Source": "Yahoo Finance",
-   "URL": "https://247wallst.com/investing/2026/12/21/guilty-until-proven-innocent-says-dan-ives-of-memory-stocks-sandisk-is-sliding-4-today-denting-its-199-rally-this-year/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T11:08:00",
-   "Title": "Lulu's Fashion Lounge Holdings, Inc. Receives Nasdaq Notice of Non-Compliance with $35 million Minimum Market Value Requirement",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYUpYMWRDWU0zZUgzbXFaSFliOVFlZzJ3c1pOdW41MjltTFlyUTlwOWl1a0NiTmNjMkpaM2cxSjR1cUlCUWRiUU1fWU5yUWN4VVdfWWJCZW9rNXNNZHFMbGtLbFdyNTB6eHdNWkZ4RDdkRWZvZG1VUTN4WE5RQzQwRkV5MDNlVy1KaHBhTEtUR0l4ZnpYb0d5VVRHWE1Sd1REYm9YVy10OGF2RFBydlBaSEdvQml1Nml2QnNSaDJWTQ?oc=5",
-   "Tag": "Markets"
   }
  ],
  "sources": [
