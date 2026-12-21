@@ -29,6 +29,20 @@ import referee   # noqa: E402
 import votes     # noqa: E402  (CloudKit request signing)
 import opengame  # noqa: E402  (players, public ids, word filter)
 
+
+def load_anthropic():
+    """python3 -I ignores the user site, where pip may have put the SDK on a runner: look there too."""
+    try:
+        import anthropic
+        return anthropic
+    except ImportError:
+        import glob, site
+        for d in [site.getusersitepackages()] + glob.glob(os.path.expanduser("~/.local/lib/python*/site-packages")):
+            if os.path.isdir(d) and d not in sys.path:
+                sys.path.append(d)
+        import anthropic
+        return anthropic
+
 ET = ZoneInfo("America/Toronto")
 OUT = os.path.join(referee.REPO, "data", "chat-moderation.json")
 LOOKBACK_H = 72              # the app shows the last 3 days
@@ -89,7 +103,7 @@ def rule_problem(text):
 
 def ask_claude(room, history, new, replies_left):
     """One call for one room. Returns ({id: reason} to hide, reply text or None, usage)."""
-    import anthropic
+    anthropic = load_anthropic()
     client = anthropic.Anthropic()
     lines = lambda rows: "\n".join(f'[{r["id"]}] {r["name"]}{" (bot)" if r["bot"] else ""}: {r["text"]}' for r in rows)
     system = (
