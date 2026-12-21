@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-21T14:51:21",
+ "updated": "2026-12-21T15:06:53",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7403.25,
-   "Change %": 0.42,
-   "As of (ET)": "2026-12-21T14:41:17"
+   "Price": 7405.5,
+   "Change %": 0.45,
+   "As of (ET)": "2026-12-21T14:56:53"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28086.5,
-   "Change %": -0.11,
-   "As of (ET)": "2026-12-21T14:41:21"
+   "Price": 28105.0,
+   "Change %": -0.05,
+   "As of (ET)": "2026-12-21T14:56:53"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50183.0,
-   "Change %": 0.36,
-   "As of (ET)": "2026-12-21T14:41:13"
+   "Price": 50174.0,
+   "Change %": 0.34,
+   "As of (ET)": "2026-12-21T14:56:50"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34919.77,
-   "Change %": 0.4,
-   "As of (ET)": "2026-12-21T14:51:16"
+   "Price": 34927.44,
+   "Change %": 0.43,
+   "As of (ET)": "2026-12-21T15:06:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.11,
-   "Change %": -1.61,
-   "As of (ET)": "2026-12-21T14:36:16"
+   "Price": 17.03,
+   "Change %": -2.07,
+   "As of (ET)": "2026-12-21T14:51:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 5.01,
-   "Change %": 0.64,
-   "As of (ET)": "2026-12-21T14:36:22"
+   "Change %": 0.56,
+   "As of (ET)": "2026-12-21T14:51:52"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
    "Price": 0.6954,
    "Change %": 0.29,
-   "As of (ET)": "2026-12-21T14:51:23"
+   "As of (ET)": "2026-12-21T15:06:54"
   },
   {
    "Name": "Nikkei 225",
@@ -170,6 +170,34 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-21T14:54:47",
+   "Title": "Wall Street Analysts Say This AI Stock Could Double by the End of 2027",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMTNFNm9YeWpobl9rbkw5ZWhWNFdhcWNUdEZkdW9BWWgyT01tUVNfeTB5ODl5dW9BTWpUVndzUVFlY2JMZVdPdDNTWkpvM2VFUW9Xc1VQc0ZINEsydlNUVEhwUGEwbmdibER1cXEwNzhxbHA2Q2x2WlZMTEIwRjNJSDB5cGIwRVNEUFVDbkZhZFVuTlVCSm01NnA3anBCamlobkU4RnQ4WDlzbVdjby1wMGhWUkZGV3FyZ0JCNGRkVnBKLTBhZ3I1WHdQNzhoNHdtSWJXeUpfclZNekhGZ01SYUg4R2R0RXRSWEJlRA?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-21T14:53:30",
+   "Title": "Inflation, Unemployment, and a Choice",
+   "Source": "Haver Analytics",
+   "URL": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxYkE3THZ5bVZqa1VJTHFZbDNPTnVJMVRXSDhmNE5kcmwycFdpRE9DdzRQNU9YbmozZ09Mb3lXakhQc1JqRmk4bUN0allmUlVqcG14bkhySnhtYm9WQkRCUmlHVDZTTEkzajVES3pkMG51cDZI?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-21T14:47:58",
+   "Title": "Australia: GDP Forecasts and Nowcasts",
+   "Source": "Econbrowser",
+   "URL": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04dnQzclRmV21qclVYYXlBVFU0dmRkWFN2RlAtYUNSN2FTTGRiX2JhTU40NFZoVTYzd0ZQa1VDYl85Rm54ZEhfYUxjUVpueVQycHduc3ZJVGsza0xzaVNDYksyeS05eTEyd3gxaXVDT2NoOVdFX2tiNFRMN093UQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-21T14:47:38",
+   "Title": "Santa Rally Watchlist: 5 Nasdaq 100 Stocks Primed for a Holiday Bounce",
+   "Source": "Benzinga",
+   "URL": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEMtaEhyR0xuX3lPa3BLN2JmX2owaTByUW1HQXI3ZThxeFBEaG03VDVmRG11enZhdlBGMHM4VFNTbzVNdmZFQkx4NjUtcHlfb3FUM1pITEpPVFBJSTVQbWRzRlFJd0c0MVZCWkF1SE9ZcUpQS3hhdktjQy1fRF9qZkd0WU5WWDNoUVlLclVOaUt4ak5LZFR6UkJ3ODlScDdUMWNqYVF1dXByS0djVXFfVFl3OGhDVFBDVTAxa1lJYmEzR0pm?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-21T14:45:25",
    "Title": "S&P 500 Set for Longest Winning Run Since October: Markets Wrap",
    "Source": "Bloomberg.com",
@@ -177,10 +205,17 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-21T14:42:01",
-   "Title": "Wall Street Analysts Say This AI Stock Could Double by the End of 2027",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN2RJaVBQeU11cmdTa0FqUlNKZEVyUkZRWWtjRHlZM2xVRmlsMHFtbF8xVmhGY1dfNHRqMDRyMWlsNWJmelhpUzhBZmxmTDBZb1JNV0xVTXhLR0FUeTJMTWNYelV6Mm9UMHZFaWJ4MElGNnNoOUVwSGVXeXYyTjcwWDluOVIxclMtS1NtX2ZuVlI5c3hQTlVfV01n?oc=5",
+   "Time": "2026-12-21T14:43:05",
+   "Title": "Warren Buffett Wrote That Investors Unwilling to Own a Stock for 10 Years Shouldn't Own It for 10 Minutes. The Stock Market's History Says He Was Right.",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOdVRzZTY2N2JxZlhDLW9laUVOZm9WVi1jSEFHVndhMmowVHlBNFhlT3M0TkNFVFpHVTJHbERVQk11alhnSUZUUnNjYnNwTEtRWW1USEZQQW1QV09Cdl9YS1N6cFduUmFBcENEYzc0cExZWTBvQm1aNGdnYTVkLWFiV2RDb21tYi1qLWF2X2dfby1PclNzdlpsS3Z1eHpobDBzd0plbnZVbW51QngzT0JqMDVkRWYzWFNFMTloN3VBQmhVOGxKdHFCb0lmckpIdHl4eVJxNllnWmJnWTRDRVV0UnVnSjR2V0otSGRNYUJXWjZTV3k4Q0ZtbE1NR3VFQmpQVGRPcnJ0YTNfZ0pkNC1OejZ3ZllpWUVQR184Z0xlX0tUenpoTm96RFV0YkJCWHpqUWtVcnFvaGQ5a2ZxQkF4TWVNejFYbGtZcEdqT29wWklIdzRESENj?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-21T14:40:00",
+   "Title": "U.S. Stocks Extend Winning Streak, but AI Jitters Persist",
+   "Source": "WSJ",
+   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTBiZ3hwUTQzaE1uYW03NkVpc2hZT19zNzdKOVRBdGJTQ0xPVUl1NVNWWk4ydWxhSy03cE4xMkFuZ3A1eWVWcWlVOU1SM2phMHZFWWdaRk4xVGptd3JXQ2p1dml5VmFxQjVNM2pOS0gweVNKWTIwdTRMY18yWmtLX2x0WDJMTEphWUp2WWFLSjVnUWdRWk5qck9mRFlJeDJiSkZZ?oc=5",
    "Tag": "Markets"
   },
   {
@@ -196,13 +231,6 @@
    "Source": "CBS News",
    "URL": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeFFaLVNzR08tZkdVRGJoNVpEVU9IVUsweTBsOHhQbVd4TVVXc3NXNFA5cUFNSFhvekRPSFczRDI3RFhxRHpvY3RfT0pGNGg1SlFSTUpncDV6Z2NNZjZ0c3dSQ29pSHZLU3ZPWDRTZWJ0Vkc1NjFBUnJ5Y0oyLWdINDB5UjRiSHlwQ2RLSzgzTk1zX2ZJZWV4a0o4WlgyN0ppSl9HVFhEaG1rY0FCWnhSSmpVSnN4ekItVlVrbGE3MXdsV0t3WEdoOTE5M2tKQQ?oc=5",
    "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-21T14:33:02",
-   "Title": "Warren Buffett Wrote That Investors Unwilling to Own a Stock for 10 Years Shouldn't Own It for 10 Minutes. The Stock Market's History Says He Was Right.",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.fool.com/investing/2026/12/21/warren-buffett-wrote-that-investors-unwilling-to-own-a-stock-for-10-years-shouldn-t-own-it-for-10-minutes-the-stock-market-s-history-says-he-was-right/?.tsrc=rss",
-   "Tag": "Markets"
   },
   {
    "Time": "2026-12-21T14:31:32",
@@ -349,34 +377,6 @@
    "Title": "Forget the Magnificent Seven. These 3 Boring Stocks Could Be Magnificent Investments in 2027.",
    "Source": "Yahoo Finance",
    "URL": "https://www.fool.com/investing/2026/12/21/forget-the-magnificent-seven-these-3-boring-stocks-could-be-magnificent-investments-in-2027/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T13:35:52",
-   "Title": "A Decade Ago, $1,000 in TJX Companies Would Have Become More Than $4,000, Even With Shares Down More Than 7% This Year",
-   "Source": "Yahoo Finance",
-   "URL": "https://247wallst.com/investing/2026/12/21/a-decade-ago-1000-in-tjx-companies-would-have-become-more-than-4000-even-with-shares-down-more-than-7-this-year/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T13:32:09",
-   "Title": "Berkshire Hathaway Stock Hasn’t Had a Losing Year Since 2015",
-   "Source": "Yahoo Finance",
-   "URL": "https://247wallst.com/investing/2026/12/21/berkshire-hathaway-stock-hasnt-had-a-losing-year-since-2015/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T13:29:01",
-   "Title": "Equity Market Selloff May Temporarily 'Constrain' Bank M&A Deal Activity, Deutsche Bank Says",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/equity-market-selloff-may-temporarily-182901945.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T13:28:45",
-   "Title": "Cerebras Systems Inc (CBRS: NASDAQ) Stock Price & News",
-   "Source": "Google",
-   "URL": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yd3N5NlRYX0FWcnBEcHlFaFd1RVZDWU15cnBBck0wZndtNTg2bTIzYWtVSVoyRF81ODRSczlTaUc4UUs4MVFwZW5kNUptRzNtT2EtWWN2N3pnWWpC?oc=5",
    "Tag": "Markets"
   }
  ],
