@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-21T10:51:17",
+ "updated": "2026-12-21T11:05:58",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7411.5,
-   "Change %": 0.54,
-   "As of (ET)": "2026-12-21T10:41:16"
+   "Price": 7427.5,
+   "Change %": 0.75,
+   "As of (ET)": "2026-12-21T10:55:59"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28083.0,
-   "Change %": -0.13,
-   "As of (ET)": "2026-12-21T10:41:17"
+   "Price": 28138.25,
+   "Change %": 0.07,
+   "As of (ET)": "2026-12-21T10:55:59"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50159.0,
-   "Change %": 0.31,
-   "As of (ET)": "2026-12-21T10:41:10"
+   "Price": 50293.0,
+   "Change %": 0.58,
+   "As of (ET)": "2026-12-21T10:55:57"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34795.84,
-   "Change %": 0.05,
-   "As of (ET)": "2026-12-21T10:51:16"
+   "Price": 34822.66,
+   "Change %": 0.12,
+   "As of (ET)": "2026-12-21T11:05:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.3,
-   "Change %": -0.52,
-   "As of (ET)": "2026-12-21T10:36:16"
+   "Price": 17.14,
+   "Change %": -1.44,
+   "As of (ET)": "2026-12-21T10:50:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 5.02,
-   "Change %": 0.86,
-   "As of (ET)": "2026-12-21T10:36:12"
+   "Change %": 0.82,
+   "As of (ET)": "2026-12-21T10:50:52"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6943,
-   "Change %": 0.13,
-   "As of (ET)": "2026-12-21T10:51:18"
+   "Price": 0.6946,
+   "Change %": 0.17,
+   "As of (ET)": "2026-12-21T11:05:59"
   },
   {
    "Name": "Nikkei 225",
@@ -60,9 +60,9 @@
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 6156.92,
-   "Change %": 0.59,
-   "As of (ET)": "2026-12-21T10:36:15"
+   "Price": 6157.05,
+   "Change %": 0.6,
+   "As of (ET)": "2026-12-21T10:51:00"
   }
  ],
  "brief": {
@@ -170,11 +170,144 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-21T10:58:51",
+   "Title": "Most Latam currencies rise ahead of key inflation data",
+   "Source": "TradingView",
+   "URL": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPXzIyVGtZY3ZIZ3lYQUs0SFQ5RTlGU2RUS0Z1Uk5rZDh6VlltcEpwSXZBU25vdnNMMWlpLXRuUHRERHY0NTVfZDZidzk1eTM1YzBTMzNYQk5UdE1FYU9sS2wzQXAwd05MT0N4NTd0dklCQXdKZHU5ZWFaczA0N2xrVWdiOEtqN2RzUk8yOXNtc2htMzBKN0FGVU5ZRHBNaUlLUnJpLXpKeFZiTnBpWGpkUlJCYWJlSnhkeWJQWl9zYUc0dw?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-21T10:57:15",
+   "Title": "Nasdaq 100 and S&P500: Alphabet Gains 4%, but Nasdaq Composite Falls",
+   "Source": "FXEmpire",
+   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQkJPQWlEYUIyVmpLN2ZyV2ZvQnJfSm5pcjFvWHpIdk1leFJHX2pUMlRCd1V5OVZPc2NUUkt2dkxvVDQzM2NIUFVUUnpZM2tCOF9lbEFPRHpQaU5NaFdSQTZ6dFAycHZaa0NvalNHLXNyUnoxdG9pSzZvdFRmLWRYaURHM3ZvOVg2dVZDNldqc1U3SWlxQ0dMaUU0TF9KdHZvamNha3FEd21WcTRVTnpuWHBWRXZ5QQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-21T10:53:54",
+   "Title": "Anthropic stock sinks 10% on its first day in the Nasdaq-100",
+   "Source": "Yahoo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcnRZWFQ5OGRVOFZ3RXd3bzNSa3BQTUNQRHpyS1A4bFpjczRidEU2OElWT1BJbFlvMUNxelU0Zng0VV85bGZ3V2NVV2pwQVBqbkdsX0xLM0UtdUZHN3BOdXJRMU90cEJmcDItemNJZVFkQ0VQdVRLVDVIcTczQ2dkajhSbHZnNUlMZXF4YlU4SWNVNTFkR0VfbnJkektlVVFHWFFZUWRlNENOTDBqcG54aDZUc0s1QWFHODIw?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-21T10:48:13",
    "Title": "Anthropic shares sink on first day in Nasdaq 100 By Investing.com",
    "Source": "Investing.com Canada",
    "URL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbFVmLXhUQ0RxcWRuOURzc1F2NEZaZHVMY0x3NFZheHBFeWh5czV6ejNvLUoteTZLMFNDVkFUVTE2QnYwa3hYaWpDQktGcWswY3R0aTlwOVJBcUVWRnpvQkN6RTFudkdTOUVHQ29ydzJaQVVZY3dkV3pvN1VrU2U0NnBuY2JiekE5TUljSTJNNDNOc3dXMGFyVGRSNUlTYlg4VS0tdTJSVQ?oc=5",
    "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-21T10:48:00",
+   "Title": "Algoma Central Corporation (TSX:ALC) in Focus: The Next Catalyst as the S&P/TSX Composite and TSXV Set the Tone",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaHNuV0taUkhhYTdwcko2OERvUm0yMW9Yalp0b0lMT0FhaXFtNlFFb19XNXJYc1hFRmxRa1o1SVVCaHJmbV91QXZIcmYyWlE2WEFWNGJrNTRmcXU4NG9Ud0xZNVdkYzRmSEh3ZE5BNENGWjRVQi12U0Q5WW1xSnNkZVJma0Y4V3cxa01VLWk0MFNvWV9MRTVBRUpIOEcxamlPaDRwdDV0Rl91WjVzZnM3blBKYnJIam1tcTg5WnVCM0hDYnV4S1RCVHFkODRlN21vQm85Yy14SGM?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-21T10:48:00",
+   "Title": "AbraSilver Resource Corp. (TSX:ABRA) in Focus: The Next Catalyst as the S&P/TSX Composite and TSXV Set the Tone",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdU0yYU5RTjBZVkNiYlFHalVjZGFMTUFOYTNkeV9JZERySjM1Smo5ODQ1V09tUVNmanpnc2s3T3YwVXlsR0lqX0FWOHhsU0xzaklWVlZTdFNLYXBLUTVRT0szU3B5d1BfRWdUbWdVUk8yVlZUcVB0OTZ0Mkc5eXVpWXVhem0weFNqZ3IxR1JmMVhwZlBkaElHYjBmZnA0TDBJZXBMT01ZeUgwc2FGMG9xcmNlM2VjTThnMExHUm9Ja3d4UW10OER5WEtWMjhDN1l6?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-21T10:48:00",
+   "Title": "Energy Fuels Inc. (TSX:EFR) in Focus: The Next Catalyst as the S&P/TSX Composite and TSXV Set the Tone",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLWg0dERDWmtDSkJramozbEhLNU1RQkw1RXVnNXhRNVZYZlZDajhRVl9UZVFNMVhfZkE1YkZzNEdBQlhjekMwUUVPLXZycC1LenAwdnBBNUh1TFEwd1hfLU4tZ20zeDU3aHR4c0h3SmpzdFkwU3BLTkdHbUcyeENpODB0WVZXUVpQN1ZSSHRsTVk0M2hRVXVOZ3VvQ3QwVTFfVGhsX1M5NFk5NDFkSjRVc19MSjdPRXNhUWhJQ255eTRsTEFi?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-21T10:48:00",
+   "Title": "Cardiol Therapeutics Inc. Class A (TSX:CRDL) in Focus: The Next Catalyst as the S&P/TSX Composite and TSXV Set the Tone",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQU2l6am10ZC14V0hmVFdxUk9TZkhhenlHQTdmRUM0UGZkUDAtNzVkM0t2TmR5Q0tjY1NKdm9kRnFDY05HY2UycmF5MHBpY19rTnpiWU5WYTFxQlhiQ0plX3ktSk01WmZta0NVc3dFVmVQX21RSFFjWURCd0YzZUpMdHZMVDJPYXpuZGZ4ZUZtY2RBQWRGSkpDdzZ3SWowOEpBaHY4eS1pd0QwdjhfcnNWZVg4RzRvOEdrN3RkeUt3d3NhUms1Wnh0Y3JuRmJZR0pQNDlRMUlpRzk0WFotZmg2cg?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-21T10:48:00",
+   "Title": "High Arctic Energy Services Inc. (TSX:HWO) in Focus: The Next Catalyst as the S&P/TSX Composite and TSXV Set the Tone",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUTRqeUdZcEItV3RqT3MyVUlyLWQtYmdGelk3R1M2dF9DWmZ0RXNZVV9GbXRjcktPazRHWDhFb3Fpem01WFp0YzJLRzhLUFlJV3VoVVZ2RU8wdy1BX3FwV005VlVuYnVXb1hRdE1HWThWTFFyM20yTldKa040c21VMkpTY2pqVDRNVlJZZHVxN1hTNzNFM1Y4dVJRa2RuWE1RbUYzTHQyVU1OYXNKQVlsY2VGOFRkMVAybnBIamVWdHZidHg4dmc1bGVUVnJLeFZhNzE4SjRxZXM?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-21T10:47:00",
+   "Title": "S&P/TSX Composite Strength Puts Roxmore Resources’s Latest Move Under the Spotlight (TSX:RM)",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObzlQX3d0TUFQS2U4Q1NJR1REUkdZWUFQanE2U3E1UjUxRWQzMUhPUHpkSk5jMnRqVVJFcV9Jd1hhMExnck1SVER4S0RkTXhlRTFVNVlKb3J1UVRqa2M1SG9VVDhwcG0wSlZEcmdIaG0zYTRjY2h3d0JZUGt2UEVFdGthRlZ3WjFKVVNpRVZEUnJpMjlteUtTc25CWEtUYl9sWnkwV1Q4aWZrUGhudlVRaW5jV2ZqMS1N?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-21T10:47:00",
+   "Title": "Hut 8 Maps Its Next Milestone as TSX and Venture Markets Stabilize (TSX:HUT)",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNXNxdm5fRG81UlBkWjNTLWk3eWZ2NU5uZDZIamkwdjM3YURhT3c0TUNOeGNIUHpuWDhqdC1MREJQc2JHX0tuTFlVUElHN2phbHNCMmNGUFVsT2pVekRXd0Jvb3BMZ1BIekR5UWxmWXlha21JM2p4SDQzTkVyemRWRkczR0Rhdk8wbXgtOE9qUnA0Q3REeGN5d3VlVjY4d0d1eVpTVVVYVjZlODNT?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-21T10:47:00",
+   "Title": "California Nanotechnologies Maps Its Next Milestone as TSX and Venture Markets Stabilize (TSXV:CNO)",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcU14VWwxZFZTMk5hMm9TV3Rrejc2cXMzNjc0cVdfQ0FQLXNIa3puVllJNU1nSWhXR2lJQm1qdkc1MDJFNlc1OUV3Q3AzYVpkcHRKaXQ1ZnNBaVd4c0ZnUW1BN0ctdE04TGZrUzZ6ZFJxNlhtbWxIRlZDN3VEQjA2RjA0MHZlV01BRlIxdnlzbllETFZpNEFTRE5uZFdpc2NTNExaVlYwc1VGMzBHclBBV2ZvV3Y4RzhzN19rS09ON2ZEeFRWLTdhcXpXVlA?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-21T10:47:00",
+   "Title": "Viva Gold Maps Its Next Milestone as TSX and Venture Markets Stabilize (TSXV:VAU)",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLVU0alRkV29xSnBYVlNFZ2VHZXJ2cnhIdFY0WDJTbVBlbXZPTmZVMnpMbXZVdm5KSVlreTZEYy0tbm9wZVVLdnJPSHVOam83QW1jNFBiSm42QjBBWHFKTzhXQ2NRc21uOGhiNjQ2eHY4NXN5Z2dITnVORlc1dnJiMkJPRFNuaC1DbU5QNDJjWHEyamVXUmhFUklXWmZ5eDJOTVRhS3VCLVpBeVlYUlE?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-21T10:47:00",
+   "Title": "Investors Reassess Krait Critical Minerals as the S&P/TSX Composite Finds Firmer Ground (CN:KRIT)",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOHFLN0dWblhTLUljRURvQnY3NFlsbVZUMFcxc19mam1CX3E4cGRmbVlPckNVbTQ0S1FJY1NzUGVKaXJYa3JScjUzSmZvUjJhR1NkTE9lb0MtNVVWSnpkNzZkTXJTQVFScFRwWHFGV3NKQmlMd2NWZlVmcUJUM1V0STdycVhaTGxDZFpvVGVHOHNXYjBzcllFWFhBZXNvLXc0c3hzSFF5RWY1TXVBbE1pNXJKSWhYLW9yaThCaFlwdnA?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-21T10:47:00",
+   "Title": "Investors Reassess Search Minerals as the S&P/TSX Composite Finds Firmer Ground (TSXV:SMY)",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSXl1c3kyV0UzeUZUUmxWczR1S0ZROHZoTmd3UkFkT3IzMWpYc2RVT19JR3hIMHRUTkZDQU0tYVlyQTlhbHNQRlVCZE1maUlFNkRhd0hOcTFEOFlzYnNKeGo5WVBDQkxoODhkelBqeUl1MUVOczlxQWIwbTZoVERtNlV5dnR5NXhEVVBGNmxsb05xenhQRjgxSGphaGhRSGIxWkJiWTFCQWx0QlFTeldHTHVuZWdjLW8?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-21T10:47:00",
+   "Title": "Investors Reassess Cambria Gold Mines as the S&P/TSX Composite Finds Firmer Ground (TSXV:CAMB)",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMWwtUVVTT0d1WEtjWkZUTElhUzM3SFBnbXdtaTZtOUk5ZFBsTVpIWHRsVkhfVGdyNnNtUElUNC1RWW9qWUVpbU5QSkFXUVZzQjlKRnZEdEtMTnRPcE81X0JMNEFJdkJ5Yy10REMyV3V3dVRHNGJVT2pfWXB1azBMdnByQmxRVFF4WmVicDNjUy1uZ3c3VG4tQTlrc3BlUDhteXo1MjFlYi1IMG9pdHRZNjNYVVVQNkpOMkNGTg?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-21T10:47:00",
+   "Title": "Investors Reassess High Arctic Energy Services as the S&P/TSX Composite Finds Firmer Ground (TSX:HWO)",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYmVfSFI4MDdkbTAweXRQOUVtcmdMUDdCRFdGSjR5YllJblBaZldwVXJIOWxFaHhpa09lTkpYeFBmc2pGQXdJc0RPdDBXaDhxVWxhc2F5Vzl4SGJBbGl1UVFOVHVoZUk1dTMzNXhzZzFodHhzWk1idTJEaXY1NEx6U0tCZVdST2ZNZDhjOWZFbEVDNkY5SW93aFdOUE9tWUYtcklpLWtjbnNWd0txSkF3cERObVlyRDcyaHNpczlLQXRRRlV5QXc?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-21T10:47:00",
+   "Title": "Blue Star Gold Maps Its Next Milestone as TSX and Venture Markets Stabilize (TSXV:BAU)",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSDc2SDhoVnJ4Mmp4MUZXZEpqVFk0RWM3dDBtQ0VYNXgtVE0zc0M5VHdzU2xDbDZvMUYwbVJuRU9aZHpoY0pxZ1hINkxyN1BGTHlVaGNITXExaGhLN2JBM2dTaExqTjRvRDNHdHF0MGo5elNXb3VGR1NQM1oxYWpZVk5PRE5MWDZyTmdrbV9TSWdhNzVENnNfVU1kM1RuMUtuS2YzbHpjNTZSWDNnZHRXM0M3UDY?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-21T10:47:00",
+   "Title": "S&P/TSX Composite Strength Puts Northstar Clean Technologies’s Latest Move Under the Spotlight (TSXV:ROOF)",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRVJQeFl5YUdBUm9ONDBRSV9WM2U0WkdTVjVVYXdIR3JSWVIxR2Z3dWV5ekVaSmo1bjFldHEtUUtCMUdueGM0SnhTT2lSQk5mdFdVS3pFNnVkaXFxdk14Y3huV3dvY01KUHM2MjI1eldZZFpDSHQtOFhoRXFYMzNBYUhDRXdyUjUxbUN3X19fM1R3djVkcXZRLS1MUHI2SUNTMTZQSVExSnVvNzgxQlFUQXR1dGtpaWh4M1hjOWtWOGpFSXU2eFBkRHF0b09UWWhkR1E?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-21T10:47:00",
+   "Title": "Newterra Resources Sets a New Catalyst in Focus as the S&P/TSX Composite Rebounds (CN:NT)",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVEtb3lzZ2l0T1h4TGVLSkl2X01rQ0VXMUxjQUxfa0hZLWNqeVR5S0tWZk5jS1I4aDYxaHRKY1VfaWZYaFMzU3drWmt1cEhiT2t6Sm1Ya00yUUZMMXczMEktd1dZNUxNaW5CMGpEWURMM3diTG5HTUZ1UUMzdTFhcjVGcE8wNVQ1Znc5MTBBUUpKRzBVZV9EQVBsS3pBa1hYVjdCTEVIaHlRMDBKa1RQcTlrWXdQUQ?oc=5",
+   "Tag": "TSX"
   },
   {
    "Time": "2026-12-21T10:46:17",
@@ -212,172 +345,39 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-21T10:34:00",
+   "Title": "Currency Swings Complicate Inflation Planning for Importers",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOWpWT1FpLWxjU0RWSWpTWHBNSlltM3lJS1NPTTlYYWo2bmhTN05QVEIzM05kZXFHWDZldjNkX0VXNFhlcHZpTkt5Z0JDQ3JiUTNvSmlNX1FuM25SMW4zRnNPUTBXQWNpVE9hNFZYM1ZqSXQzZTdUUV9RVmZhR2g1Q3JjQ3NMOVh6Sm5YcVNHVkRWbU9VQXZ0SkhrNVJjZw?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-21T10:34:00",
+   "Title": "Wage Growth and Service Prices Keep Inflation Debates Alive",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQVNBODk2dUtfbHVubzVUTXphZzdOeDlCM1N0UlZpRC11R2VXYlp6WC1hSTRiaDl4c2tIZkozeHRnVnN5TUJZV0NJUTFLd2NtTmp5WlludzJxVTFCZ3Vtelp2ZGVMNHBoWFlVWlNfSU40MFZwLVp3N3o3THFnRWJUV3FCdk9vbnJmV0wtNTgydS1TY2hLSFJGcEdmWWFQdw?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-21T10:34:00",
+   "Title": "Inflation’s Last Mile Is Complicated by Energy and Food",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT3F3N0syU0VkNWdDTVN2UXZWNmtMOFNQVGxtX3ZEdG5yTUVkTWhfSFZ2ZENfZ19PNm1ScXdIbE0zbHFVRlFRVzVmRmZLUzVXcVFpODJkWmd5ZE01dzJXa2MzRDQ3Ykt2dkhUZncxd1JfM0Z4bkswVkkzSnJPdnNjNGZfZnFPcE9FbWFtTFlfTVQzVXE2cUlZ?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-21T10:33:00",
+   "Title": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
+   "Source": "MarketWatch",
+   "URL": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObGhZdk10M1FvRGF6aHpmcHVqdTZLajZyN09SZjJtZk54dFZDV1puX0JMNk5ZWHNPR0hRdm9IU2g3Wmh3SEU2bkhJbXVyeWtQUFBuUjJrVEFrYmhjTFFfU1gyUnRyNWNCRF9LZzMyYmFPaTVNRnlTTUh2bTVWdWdpbGlEODJRWF9BeW8zVmJ6YUJEYnVpS25yVW4wR25VZExSY2Q5WEV4VXJUejczUEtJdC02dkR1NUtRODdrblhqSVVEUFEtWnIzeVA2NU1Ga0xINWZn?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-21T10:26:24",
    "Title": "AZIO AI Holdings (NASDAQ: AZIO) Provides Corporate Update on AI Infrastructure and Power Development Initiatives",
    "Source": "The Globe and Mail",
    "URL": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOUURTczNmZjNhUmVWdjlvcEZkYU50WUliLXJZU3NmZHhKQnlVM2dlaDVXQktDZEFKdnhhSEJpLXlSZlNRSmxFem0wU2xCa2c4SkZBamY3VkxFV2ZIZWxkaEFHS1l6N3A3RUE5NTJYSHVSOHI4YUU1clFWQTZCQ3A0YjBycGt4djhiOXo4bmhUQVMyMHlvUUVXUEhrb0pySVNYVl9QbVY2TFl0Q0NuUGEzWTk2MzVpTV8xc1ZxNVl3VGlhc3lzdDZoSVhfZHI2TkNYSkk5b2dXZlk3VlU0aXk3T0Z3UHBVZkcyZ2lIb2xIUUpEOHpWeE1nOHRSUU9BTnhKNVV5VlRERkJfbEppc2ZFTzBpeEJWMWx6Tkt3Z0I2N1JJby0yM2lKcjRXRm00c1hIX1E?oc=5",
    "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T10:25:57",
-   "Title": "Market Watch — Dec. 18, 2026",
-   "Source": "rdnewsnow.com",
-   "URL": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81QnFzR2ZaZlE2QlRSY1pxS0ZzMXQxUXBLOFZENnI1MFNnTVZ6aGFGc0xWT0ZSYk50alU0NF9SWUF6LXFqTDFWSDQxSE1obk5vcUdSVWVia1ZPZjRlbzF0QWMzYlBjTXNtdmc?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T10:25:11",
-   "Title": "TSX Unchanged to Begin Christmas Week",
-   "Source": "Baystreet.ca",
-   "URL": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00OVRDd0wyY3lEMURYdV9zMko3MnNVb2xfTW9fTy1ZWUpKRGwyaXpYZWtVYjQ1Rlo2RVgwRG0wV1BaVHRyMFJVSllibm85VzJjTWNJeDh1QkNyM1VEclUyMklGb3dDaTViV19ENDNscEJ5RXBCZy1QVdIBfkFVX3lxTE4waERWaTdpVko2YldOajQzTHc2NDc3VWlETy1nZ1ByQUFZVVJSUkpKakJnSmd5cEZ3bTVqYU5TT1JNNzFQN0c1WTVCTEpmVmVtYnZFUWxsNFZaVTV1QjczUVRkeGk5V1RQZHlUeXU1WnR2Q0lIUDdaVEd0TUVsUQ?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-21T10:20:59",
-   "Title": "Anthropic Sinks 10% on Nasdaq-100 Debut as Index Buying Fades, Yann LeCun Says “Time to Declaude,” Per Unusual Whales",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ2xrQWJqY1VLd25Bd1RscW5FRGUwQlE4WG85NXgzSm9CNEpEVk9uTVFvWmVranNnZnllUjZadEgyQWQ4M2tzLTVlcndXeEtQS09MTnNNVkl3NWRJUEVkclU1RG5zbnNKRkNYck02a3l2QWx3b1JWYUp1UGV4dzRlemZvV2NweE9ianQxVXFSQjN0a0VRX1J6ZGZ3?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T10:20:49",
-   "Title": "Stocks Rise as Inflation Keeps Markets on Alert Ahead of Decisive Week",
-   "Source": "International Business Times",
-   "URL": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFR0JtaU5wbmNMQ1FDbmstSGtHN185R1pvMmsxUUtFRW5LXzV5WTh5dV9HTEdGS1NNbWJMdWZUNzNkQWVMMW1IOUM5bU1sWVRQRU4zcWFCbFB3M0x0ckJIdjhveHMwaWt0N2x4R2J0Yw?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-21T10:20:03",
-   "Title": "How SCHD Held Up in the 2020 Crash and the 2022 Bear Market, and What That Means for 2027",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.fool.com/investing/2026/12/21/how-schd-held-up-in-the-2020-crash-and-the-2022-bear-market-and-what-that-means-for-2027/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T10:20:00",
-   "Title": "Is Nvidia Stock Heading Below $100? Here's My Honest Answer.",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeHh6WUtIMDBGQnM3NTNqOFQweWJfdUFhdzZsa0pVLVd0SDVVSzktdWJJTmpxYWhvd0V5cm5oT1lrb0U3a0IyaEJKWW1hUklFdi1GNVBlNDJXbzVYQ29RTU9kbjEwWDZmN2V4eUN6cURINDhjLTBPSHZhYVVFZGdRbXhLM1hpRnhXV3hXZV93?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T10:18:35",
-   "Title": "Wall Street climbs as investors weigh AI, inflation risks",
-   "Source": "TradingView",
-   "URL": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcVJ2d3V6UkZxOVpqbnU2a0RhQUZDUFJmakZUS0pralFEbEVFQk5NYlRtTlRVdGh3R2U4dUZ4dFhBTTB2eFNRWU91aENhV1QwWEdhdHQ2Ykg5MDh4QldQZkY0aERYWUlhVzVITlptXzBYVzlDRVJPUk5wcWtvTnlMUmJENWMybzNKTHhfR2t3d0N5RVNxZFpQWTRCUE9keWJLY0ViTU9hVGZyVU5uQTZUcHFyWmxqZFB6c29qQ2hyak5BTWF6?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-21T10:18:25",
-   "Title": "Market Open: Anthropic Hits Record High Ahead of Nasdaq 100 Debut as AI Leads Again | Dec 21st",
-   "Source": "Stockhouse",
-   "URL": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORXBoOUNrdzVHYTB0clQ4V3Vsc2hnb0ZRbnlGeG1RdkZUQnlGZ3NnXzI5RmlOTnd0SjdYSmMyTUN5RVc5cXcwU09RcFZWNFF3WC14ZU13NUxTNEQ4c1UxQW4tTjBkY1AyLVpNWGdpNTdxUklNN1poVlR4Rm4tQTRGUEJxcnNQTXRVeXNuem1XcTVaa1lqeUVqN05xZ25rbnc3dlY1VnRnajZRcVYxQ2dhbk9uT1QyVHZPRkhnVGtCZmJUaG8yRF8wS2RYMnJidw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T10:16:36",
-   "Title": "Gold Down As Global Rate Hikes Continue",
-   "Source": "Canadian Mining Report",
-   "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeFZDaEFXT3ROQnBCMmVmSkJMSHdLZXJsUVpUZ1dfZUFYbUF2Q0ZLTTIzQlptb3BsYzN3N3lUOWg1N1luYWpKM21BRjd4UlgyVGpxQ0daQ1FKQnB3V2lxSHBVbjd0aUh3S0V5WDZvVkp3U21xRE5Jblp2OUdkSzU4M3ZuSnZaVlAwb2RLWU1hWHBzZw?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-21T10:13:45",
-   "Title": "US stocks tick higher as Wall Street heads for a 4th straight gain",
-   "Source": "Yakima Herald-Republic",
-   "URL": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMngxeVdVcnFHRjNYaE1kV1hLY1lONTY5aGt0OUJSb2VjUUJWal9fWGNfdlJXTm5jYTVjU1Rra0pXNG1fc0F1ZWxRckNldzB6QzJuSWxSVDIwc1c1NHZ0clU1TFkydXoyNEFva1JwcnhaUEZxUkF3Z0FhenA2SE5laldycHI0OGpScDFBSHd1Skt4SC1ZbUhtQWM1VkpCNC1FTWwyaFc2Y2hDeFhiMzBqRlZMXy03SHV6YXlxQ3BsS3VpWnhLdndKMGYwQzhxMDRoQkRjZFhyUlBpTEpmMXBBSTNjZjJxNDRqYmpsWmppVGdEM3dCaGd3NjZlamJrRGhVb2tLN1dRRdIBjAJBVV95cUxNM2ZZakZ3aVBxSThKbjJlR3N6RDBxV2p5S0xqUWFERVNBV1dRQXBYNHA0Y2JpdjM4aHFya2pIYnRPNEtvWFA4aXJWLThZSVZkem1FUzRERlk5dUY0UkpQMkUxeWtlZF82YzUyUXVhMmJaSll1dHZ1WDFsaDJmcVQtbzRPd3gtMGc2ZEl6aHVaOGpFVjVwWGpGZVZzR1l6bDdCbWRhUVVsdWtwTk5KT2g0ZVpvbUVRM2NTMk1Lb0JkNTZBSV9nd2ZWRm1aNHgxTW5yeXlTVjN0SXlZQ2NTUU81SzgtRkp3eEJtMFZSd21qQXVJcmUwOWtzS0tjczBHblE5MERrcklzc1dmNDNC?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T10:09:00",
-   "Title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-   "Source": "CNBC",
-   "URL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVW8tZDliY3YwdzcwX2JRdmJXVi0tTzRmcWhPSzFmbDhaY0w0eGlSQXY2aFJ3Z1V5dTlLSWxlTjRYY29vNmFUUXhXenYwdXRyWF9GVy13WF9YTlpFa0ttRnlfWGhaNm4zcXg1ck1WOS1VMjVrZVI3UWJvbW16dm9wbVB4eFVjbmJsZDVvbUZZRHUzM0NiWFVab2Z5aUpUTElxTnFsMzV1ONIBrAFBVV95cUxPbkJCTHhDbzhQaEFHTUR6VUJVSDhxaEVwcWxvTUxKc1JTcWhLeDVvVENHQTVMc1RQUGw0eGJmZmVxWEJkNGJZVFBTQWQwYXlPT0NuQlNGc0RiM1NLUkplTFF3M1ZzdGFCU1drZnk4cXhEUGo3ME83SVRJSmcwM0Naa0x3b01WMTFJNFZWTWliaU1tTTN5VjRTMFdscFBlc01FcVI2Wm9zY3B5MkpS?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T10:08:46",
-   "Title": "Why Galiano Gold (TSX:GAU) Bears Were Right Before The Drop",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSEcwRGVYMmNLaDUyTmhUcE1DcXlEMkQ4V1AxQjYyRHczRzhIOVhpRUV1a0pUOEVoUklfWXBZdllVOFIwTkZUZVNJWXNfRlExOFdxWEZpOV9RR25RLTJHbXhwWTE1SlZUWjhlbUZFNVZYR2dYZGFCX3RqZlNvN1RqT3QzVEY2UF9YQ242dEU1OUkzOFk?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-21T10:05:00",
-   "Title": "Anthropic Stock Replaces CoreWeave in Nasdaq 100’s Ironic Twist on the AI Trade",
-   "Source": "Barron's",
-   "URL": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSGgyOXhyVElma2VoWmpxWEY3WWpTZEx2bVR2STR1amctRXNFc05CWS1naE1WMHdVVE14VEpXQThYYUNnOFBMUE9uWkdKTmZWLTQ3R2RRcklZeWIwV09pY19qNmFZRWZZaUNIcFhCQ3FscW1DTmk3SjNNQWFYN2tlNVhER0s?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T10:01:31",
-   "Title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-21T10:00:46",
-   "Title": "Retirees Protest Poverty, Inflation, and Repression in Seven Iranian Cities",
-   "Source": "Iran News Update",
-   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUy13RDNMOThLSGVQeF9DaWozZG1zS2JoaDR3ZjZtTU1xczIwU21TNmdTWlJYaWh3WTVsbmh5N1cwdHJyU3d6R2pZaFdjd1VrM1FqZ3ItVk94ZXA0Nmp3UWpTbl9xNXByS2lEMlNsU2JVM2FJdWx3Qjg4cFVyZFoyZTJ0U2ZaVjl6cjZlUUZZU3dtNmdGNGJhU2tjQ2RwM1Z2T3MxdDkweV96SHh3QWVPeTZqUWTSAbQBQVVfeXFMUFMtd0QzTDk4S0hlUHhfQ2lqM2Rtc0tiaGg0d2Y2bU1NcXMyMFNtUzZnU1pSWGlod1k1bG5oeTdXMHRyclN3ekdqWWhXY3dVazNRamdyLVZPeGVwNDZqd1FqU25fcTVwcktpRDJTbFNiVTNhSXVsd0I4OHBVcmRaMmUydFNmWlY5enI2ZVFGWVN3bTZnRjRiYVNrY0NkcDNWdk9zMXQ5MHlfekh4d0FlT3k2alFk?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-21T09:59:00",
-   "Title": "US Treasury Market Watches Inflation, Issuance and the Federal Reserve",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN2RBV0pYRHAycTZJNmotc3E5eEhSMjctUS1GOWQ1UlNNdl9haHVkcW1fb1NkRHZONkNKTjBEZ1RXbTJOVkdsRzNaOXRENThPREJRenZJTzBYd0JVRWJTbnVFRjQ3UGkzbkhRVTJtZkJzQzdQRXM4aWsxbUVOdWlVdzI0c0tfN0ZxR2RJY1hfbW5IbkZKVmdkSkxrRzdINVZqcGl3dGx2amphQQ?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-21T09:59:00",
-   "Title": "US Equity Futures Rise as Markets Await the Next Inflation Signal",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMl9XYzlZVnFNM2VmRUZxQWRiMzVTTV9zX2Y1Y0pDVTVDTElKXzZsMGRRWERQbWtnY2pwdlNnYzRRd3BkdmV5Wktoc1pteTFLLVIxWmR3QW5qbUo0U0FlbzVXWnNveTFtVmw5R0I4WXJFTTZxNEJWMldocDNMdGZxWjNJQmNIcmE4Nm16T0hKYWhLY3FVRVBhTDJNZmtQdldMdUUyVw?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-21T09:59:00",
-   "Title": "Global Bond Yields Climb as Investors Price Persistent Inflation",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ0lIX3Z3SjVhSXVINUlzYnZadDhTa1JsSjcyTS1Oc1lSUmJqTFpIaFlYcmEtbVF0T0NBN3pLZlJmdWJBOFJmbEF0cnJGdUdPRlhxLVdzcUZMMlJMZ0dndjVQclZLc3ZHRFNkSE03OWttLXJMSlVjTjVmSTdYY0U3QWY1UzRVTnZ3YVBWWVlEUVoyRnkwbW5ZblU0SG9ha1ZtbC0w?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-21T09:59:00",
-   "Title": "Global Stocks Edge Higher as Investors Reassess Inflation and AI Risks",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVjBBNURpeHQ0SVV4WjA1cGJMaXlMdURsSVhCbjktRk9qMHNvUGJFbFZXaTRKeVp5NEpnQ0h6WXdkYUExQVJMQ0xfNWZuREpSdDhFNHlhdFJyZlNjVThDdlNtQjU1MjFQTl9QMDVmZkdGRHVuMElEanFGVkFlbmhRSThpc3pVdXVnRFFHRnlXRGZBUUY0WGJKOTJQNTBMUzl1Mk1SQkRINTEyZEU?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-21T09:56:44",
-   "Title": "Berkshire Hathaway Stock Fell Less Than the Nasdaq in Every Correction Since 1992. History Says It Usually Lags the Rebound.",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNV0t0WjZONE0yZlFERmpDYUZHRmpKODFmMVQ3dW5YNGZ0Wm9PcXZaRHo1dGMwaWcyRFd6MkZjSHU0cmdKNlc2Tmt1bjZmZnA5bDBsUDFudW1jeVR3dGRzbnRzYmxOQkRjc202bHpTTXFVMHpVZW5XTS16bTk0VjdGTzA0VG4xZmJPOHZJamdkcERsRUhlU1pPMXMwUy1uai1PNGlPenpzSkd0dGJoYXc3akFyMEo4V2JrSnhDTFR4cmlWLUd0bmFEOFdLYlFrcXRmYnM0OUdCRU15Vkc0Ui1wMVNabVRVMHhBV1NTY29YVHJhZVBPeFRKOHB6X05sZ0U3NkpBUk0zdE5jaTZpVHBzRkpuZXVrYmJleXIzWXFuYU5XZ3BScDRRcUJLbUdzT1ZoT25Hag?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T09:56:29",
-   "Title": "Wall Street rises toward a 4th straight gain",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOc2ZuVDJKU3E3UEhwV1hoUGlqUk9PY0E0U1FiTHIwVkg0bk42b3dVUGxxRWJQOElFY1Rwc1Q1V0k3Q1FhUGxfcjdkOWljcVN2ajJhSVNqejc1MzNzSy1YSnJwODh4M1d4M2JvOHpLeEFVejlJYzVoUGtQYUYycmUzYWVnaERxcXRYVmZNMWkxbWlOSmt2b2pTbmdXOUhnU0I1MXV1emY0NjhvOTFveWhkT3VXMGRnclBVckVtNFNBU0Zwc09ldmdoY0pZclp2Q1JSamhzUThVNlpyWnB2b3VLcERHTzVXaFU?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T09:55:05",
-   "Title": "US Stocks Advance as Megacap Tech Fuels Year-End Rally Hopes",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc1g1SGxNcUlzOXZKNkNVVFkyMHJvVktWbjZubWZFUEowZ3VSZVZ5ZmhiYzUtdFR6VmxySk1sZFJkQy12aXFwbFNEeDRSeFFyNlRIUUQwcTluSVhFbFlwbUZ6S2kwdE5QamJDTjlJX2ZtNnQ2Q0UxMm1HT3IxUUpkOTNmNHFfaGFIQlhyanU0ZHZQVFNZV2ZBTmlSNjVvLWNZQ3VDVlE1NVNycGlIalE5SXdmcTVTUQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T09:54:00",
-   "Title": "Inflation causing increased ingredient prices for tamales",
-   "Source": "cbs8.com",
-   "URL": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPenoyeGF5b0Fna1Nodkd4dUNEblZJamszUE5tWU5iT2dMTVFlZjk1WVExN2pvUGRuWmQ2LVVjcEduQ0NTMUhfVlU0QWJRQzJCemFsZ2JVOVFWMUs2cnJON2J2RlBWU0k0ZUdQYVM4N1d3UUUzd1NObzNJckRvdkloLW5LLTNXX21ydUN6bU9Bdnc2bi12MElZUDRLMUx0aUd2N3BwakFPUHVId3lSczh4VDhocnYyajFoNktXSnRxSDZEV0V2ZWJJTGZyWUhIUHBXcUlQelhZOA?oc=5",
-   "Tag": "Economy"
   }
  ],
  "sources": [
