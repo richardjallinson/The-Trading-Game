@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T21:04:45",
- "date": "2026-12-18",
+ "updated": "2026-12-21T09:03:11",
+ "date": "2026-12-21",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
   "Richard": {
@@ -483,32 +483,6 @@
    "Post-mortems": [
     {
      "Game": "Regular",
-     "Time (ET)": "2026-12-11",
-     "Action": "Buy",
-     "Ticker": "RY",
-     "Shares": 10,
-     "Price": 261.0,
-     "Reason": "Opening position in Canada's biggest bank, a steady core holding.",
-     "Next close %": 0.52,
-     "3 days later %": -1.9,
-     "Since %": -1.14,
-     "Verdict": "Bad buy so far."
-    },
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-11T14:04:00",
-     "Action": "Buy",
-     "Ticker": "SHOP",
-     "Shares": 20,
-     "Price": 222.74,
-     "Reason": "Bought into Shopify's strong rally that afternoon.",
-     "Next close %": 3.91,
-     "3 days later %": 9.08,
-     "Since %": 7.3,
-     "Verdict": "Good buy so far."
-    },
-    {
-     "Game": "Regular",
      "Time (ET)": "2026-12-15T11:41:00",
      "Action": "Sell",
      "Ticker": "SHOP",
@@ -568,45 +542,6 @@
   },
   "Claude (AI)": {
    "Post-mortems": [
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-11T13:48:00",
-     "Action": "Buy",
-     "Ticker": "SHOP",
-     "Shares": 18,
-     "Price": 224.26,
-     "Reason": "Tech momentum: up 6.3% on the day while the index was down.",
-     "Next close %": 3.21,
-     "3 days later %": 8.34,
-     "Since %": 6.58,
-     "Verdict": "Good buy so far."
-    },
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-11T13:48:00",
-     "Action": "Buy",
-     "Ticker": "CVE",
-     "Shares": 80,
-     "Price": 37.28,
-     "Reason": "Buying the dip: down 6% on the oil drop. Partly offsets the Air Canada bet on cheap oil.",
-     "Next close %": -1.1,
-     "3 days later %": -4.35,
-     "Since %": 0.13,
-     "Verdict": "Flat so far."
-    },
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-11T13:48:00",
-     "Action": "Buy",
-     "Ticker": "AC",
-     "Shares": 110,
-     "Price": 26.31,
-     "Reason": "Airlines gain when fuel gets cheaper. Up 8.9% on the day.",
-     "Next close %": -1.03,
-     "3 days later %": -4.75,
-     "Since %": -9.24,
-     "Verdict": "Bad buy so far."
-    },
     {
      "Game": "Regular",
      "Time (ET)": "2026-12-14T09:48:00",
@@ -6394,8 +6329,8 @@
     "Corr": 0.09
    },
    "Canadian dollar": {
-    "Beta": 1.15,
-    "Corr": 0.18
+    "Beta": 1.06,
+    "Corr": 0.16
    }
   },
   {
@@ -6414,7 +6349,7 @@
     "Corr": 0.68
    },
    "Canadian dollar": {
-    "Beta": 1.77,
+    "Beta": 1.76,
     "Corr": 0.39
    }
   },
@@ -6434,7 +6369,7 @@
     "Corr": 0.73
    },
    "Canadian dollar": {
-    "Beta": 1.83,
+    "Beta": 1.82,
     "Corr": 0.42
    }
   },
@@ -6454,7 +6389,7 @@
     "Corr": 0.54
    },
    "Canadian dollar": {
-    "Beta": 2.3,
+    "Beta": 2.31,
     "Corr": 0.21
    }
   },
@@ -6474,7 +6409,7 @@
     "Corr": 0.61
    },
    "Canadian dollar": {
-    "Beta": 2.07,
+    "Beta": 2.08,
     "Corr": 0.21
    }
   },
@@ -6494,8 +6429,8 @@
     "Corr": 0.76
    },
    "Canadian dollar": {
-    "Beta": 0.84,
-    "Corr": 0.14
+    "Beta": 0.8,
+    "Corr": 0.13
    }
   },
   {
@@ -6514,8 +6449,8 @@
     "Corr": 0.66
    },
    "Canadian dollar": {
-    "Beta": 0.97,
-    "Corr": 0.21
+    "Beta": 0.88,
+    "Corr": 0.2
    }
   },
   {
@@ -6523,7 +6458,7 @@
    "Symbol": "XUT",
    "Oil": {
     "Beta": -0.08,
-    "Corr": -0.35
+    "Corr": -0.34
    },
    "US 10-yr yield": {
     "Beta": -0.31,
@@ -6534,8 +6469,8 @@
     "Corr": -0.06
    },
    "Canadian dollar": {
-    "Beta": -0.24,
-    "Corr": -0.1
+    "Beta": -0.25,
+    "Corr": -0.11
    }
   },
   {
@@ -6554,8 +6489,8 @@
     "Corr": 0.03
    },
    "Canadian dollar": {
-    "Beta": 1.14,
-    "Corr": 0.38
+    "Beta": 1.12,
+    "Corr": 0.37
    }
   },
   {
@@ -6574,8 +6509,8 @@
     "Corr": -0.06
    },
    "Canadian dollar": {
-    "Beta": 1.12,
-    "Corr": 0.32
+    "Beta": 1.1,
+    "Corr": 0.31
    }
   },
   {
@@ -6594,7 +6529,7 @@
     "Corr": 0.8
    },
    "Canadian dollar": {
-    "Beta": 1.49,
+    "Beta": 1.47,
     "Corr": 0.39
    }
   }
