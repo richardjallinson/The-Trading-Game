@@ -4,13 +4,15 @@
  "note": "Trash Talk moderation, written by tools/chat.py. The app drops these messages (hidden) and players (muted). Edit by hand to unmute.",
  "state": {
   "day": "2026-12-21",
-  "calls": 0,
+  "calls": 1,
   "replies": 0,
-  "input_tokens": 0,
-  "output_tokens": 0,
+  "input_tokens": 792,
+  "output_tokens": 15,
   "why": {},
-  "checked": [],
-  "saved_checked": 0
+  "checked": [
+   "chat-D8C8A525-7394-426F-B52F-4E4C2CE6DC1F"
+  ],
+  "saved_checked": 1
  },
- "updated": "2026-12-21T09:22:01"
+ "updated": "2026-12-21T11:36:29"
 }
