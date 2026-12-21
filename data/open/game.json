@@ -2,7 +2,7 @@
  "game": "open",
  "test": false,
  "currency": "CAD",
- "updated": "2026-12-18T21:04:03",
+ "updated": "2026-12-21T09:21:58",
  "standings": [
   {
    "Player": "Warren Buffett",
@@ -21,7 +21,7 @@
    "Hidden": false,
    "Today": 0.0,
    "Today %": 0.0,
-   "Today date": "2026-12-18",
+   "Today date": "2026-12-21",
    "Rank": 1
   },
   {
@@ -40,31 +40,102 @@
    "Hidden": false,
    "Today": -6.9,
    "Today %": -0.07,
-   "Today date": "2026-12-18",
+   "Today date": "2026-12-21",
    "Rank": 2,
-   "Share": "off"
+   "Share": "everyone"
   }
  ],
- "positions": [],
- "trades": [],
- "rejected": [],
+ "positions": [
+  {
+   "Player": "Richard test",
+   "Ticker": "HOU",
+   "Name": "BetaPro Crude Oil Daily Bull ETF",
+   "Shares": 230,
+   "Price": 20.97,
+   "Value": 4823.1,
+   "Quote time": "2026-12-18T15:59:53",
+   "Cost": 4830.0,
+   "Gain": -6.9,
+   "Bought (ET)": "2026-12-18T15:35:56"
+  }
+ ],
+ "trades": [
+  {
+   "Player": "Richard test",
+   "Decision time (ET)": "2026-12-18T15:33:59",
+   "Filled (ET)": "2026-12-18T15:35:56",
+   "Company or ETF": "BetaPro Crude Oil Daily Bull ETF",
+   "Ticker": "HOU",
+   "Action": "Buy",
+   "Shares": 10,
+   "Price (C$)": 21.0,
+   "Total (C$)": 210.0,
+   "Cash left (C$)": 9790.0,
+   "Quote time and source": "2026-12-18T15:35:09, Yahoo Finance (referee fill)",
+   "Notes": "",
+   "Order id": "order-EF60160B-DB4E-41DE-8A64-275D36E04E4E"
+  },
+  {
+   "Player": "Richard test",
+   "Decision time (ET)": "2026-12-18T15:34:29",
+   "Filled (ET)": "2026-12-18T15:35:56",
+   "Company or ETF": "BetaPro Crude Oil Daily Bull ETF",
+   "Ticker": "HOU",
+   "Action": "Buy",
+   "Shares": 20,
+   "Price (C$)": 21.0,
+   "Total (C$)": 420.0,
+   "Cash left (C$)": 9370.0,
+   "Quote time and source": "2026-12-18T15:35:09, Yahoo Finance (referee fill)",
+   "Notes": "Testing",
+   "Order id": "order-8161427F-81CC-4BB5-A2E1-514C3A3CDB9C"
+  },
+  {
+   "Player": "Richard test",
+   "Decision time (ET)": "2026-12-18T15:36:43",
+   "Filled (ET)": "2026-12-18T15:48:11",
+   "Company or ETF": "BetaPro Crude Oil Daily Bull ETF",
+   "Ticker": "HOU",
+   "Action": "Buy",
+   "Shares": 200,
+   "Price (C$)": 21.0,
+   "Total (C$)": 4200.0,
+   "Cash left (C$)": 5170.0,
+   "Quote time and source": "2026-12-18T15:47:34, Yahoo Finance (referee fill)",
+   "Notes": "Testing",
+   "Order id": "order-38900856-3AAB-4676-BA41-F9C4E0592E52"
+  }
+ ],
+ "rejected": [
+  {
+   "Order id": "order-F4730E04-8C4F-45BE-9C63-1BF5A27A08EC",
+   "Player": "Richard test",
+   "Player id": "p-c9801afe1428",
+   "Action": "Buy",
+   "Ticker": "RU",
+   "Shares": 50,
+   "Placed (ET)": "2026-12-18T15:35:16",
+   "Reason": "not a TSX or TSX Venture symbol the referee can quote (CSE and other exchanges aren't allowed)",
+   "At (ET)": "2026-12-18T15:35:56"
+  }
+ ],
  "race": [
   {
-   "Date": "2026-12-18",
+   "Date": "2026-12-21",
    "Series": "Warren Buffett",
    "Kind": "Player",
    "Return": 0.0,
    "Point": "Latest"
   },
   {
-   "Date": "2026-12-18",
+   "Date": "2026-12-21",
    "Series": "Richard test",
    "Kind": "Player",
    "Return": -0.0006899999999999684,
    "Point": "Latest"
   },
   {
-   "Date": "2026-12-18",
+   "Date": "2026-12-21",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
    "Return": -0.0031951125210980535,
@@ -148,7 +219,7 @@
   "Start": 34890.79,
   "Start date": "2026-12-18",
   "Latest": 34779.31,
-  "As of (ET)": "2026-12-18T16:20:00",
+  "As of (ET)": "2026-12-18T16:20:01",
   "Return": -0.0031951125210980535,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
@@ -156,14 +227,14 @@
  "lessons": [],
  "picks": [],
  "referee": {
-  "Last run (ET)": "2026-12-18T21:04:03",
+  "Last run (ET)": "2026-12-21T09:21:58",
   "Filled": [],
   "Refused": 0,
-  "Waiting": 0,
+  "Waiting": 6,
   "Missing quotes": []
  },
  "private": {
-  "p-c9801afe1428": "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",
+  "p-c9801afe1428": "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",
   "p-a6df2236207c": "UdPRc4WC5vfT2KIbNB8jTcZUmYcb2Z9t/TCh1ywtGKF3hzU4DuGmQRPgi6ryDGLP4x8O5lrwwFsayzEsMOljBZlADaIeSdSmc8xOUyoTfvqlSXzpMjV3AdC1kjIX8Ms="
  }
 }
