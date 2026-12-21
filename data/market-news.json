@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-21T16:38:18",
+ "updated": "2026-12-21T16:52:25",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7417.75,
+   "Price": 7418.0,
    "Change %": 0.62,
-   "As of (ET)": "2026-12-21T16:28:18"
+   "As of (ET)": "2026-12-21T16:42:19"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28178.5,
-   "Change %": 0.21,
-   "As of (ET)": "2026-12-21T16:28:14"
+   "Price": 28173.5,
+   "Change %": 0.2,
+   "As of (ET)": "2026-12-21T16:42:08"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50238.0,
-   "Change %": 0.47,
-   "As of (ET)": "2026-12-21T16:28:06"
+   "Price": 50235.0,
+   "Change %": 0.46,
+   "As of (ET)": "2026-12-21T16:41:30"
   },
   {
    "Name": "S&P/TSX Composite",
@@ -46,9 +46,9 @@
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6956,
-   "Change %": 0.32,
-   "As of (ET)": "2026-12-21T16:38:19"
+   "Price": 0.6958,
+   "Change %": 0.35,
+   "As of (ET)": "2026-12-21T16:52:27"
   },
   {
    "Name": "Nikkei 225",
@@ -170,11 +170,39 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-21T16:45:14",
+   "Title": "TSX Ends A Volatile Stretch With A Four-Day Run",
+   "Source": "Finimize",
+   "URL": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX2ltbTEyT0RPT0tma0ludFJ6RUJ4M04zUkx3NjRlYWVKbGxDdE9EUC13NHZSSGpuWFRHX2ZadWtxTkNoS3ZJWW92eW16WjFnWEJsUkRWV0d3OUZxejhhSG81eFB2UF9heVJfYmhJQW90SnhQZkR4RTd2azVtNHJlVmVn?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-21T16:45:00",
+   "Title": "GM Stock Surges, Anthropic Falls After Nasdaq-100 Inclusion",
+   "Source": "Barron's",
+   "URL": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50ZUNnU1gyRTgtZGstVjRSRnhJUlBlLUNWZGhOSWVoNlNwdlUtbkx2blI4OXowbFo0VXpKNzlqNmxVakZZMFViSVZRdXNNUHBFV0ZtUkhBelA4YzcyenhHVkU3S2ZrT0tONkUydXBiRUI0Mk9rZnNaTkJnMA?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-21T16:35:27",
    "Title": "November Unemployment Fell in 22 States plus DC, Remained Unchanged in 20, Increased in 8",
    "Source": "U.S. Congress Joint Economic Committee | (.gov)",
    "URL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPczFJMjVFbFg0ZndHOE5sMHBnQXdtbE8yUkR5ZUFFdmxZNHF6MUdkTVVlLU84RGd0RVFHa000UUZyb3ZEYXdRVEE1c2VmNWZyc0s3UlBTNUdNMFB6VWNQZFU3V2VEanIzeDRZVlJMaXFWeW1JYVZrX3U1dVJNRURfLTN0X01Rd25kZ1VrY1JnTFVzZW5iSXlOMXhKUzlkY2ZLNGZlclJWbkd2Sm9fSElJRVF6ZXVFcXZBZHhiX0lpTXJXTmc?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-21T16:33:20",
+   "Title": "TSX Begin Christmas Week with Gains",
+   "Source": "Baystreet.ca",
+   "URL": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZemVHRjhUeGtVbVczUzFZNzFoNlVkT0Y0R1dDR242d3F2Tmx0d3hWT2VCaXByaVdpNDZ5S29fcmtJOFVQREhxVWZBemxwdThvMzNYb1lCU2hnaHR2VFMzaUtsNHZVSXhQLVE0aldOQ3M4OUMzMnRRSdIBfkFVX3lxTE9VTndrTVJCd1VTTXZfbW1nODZNbjVENzRBLXdQcDVZc1BxaWJWY1VzeVBIWmVMSmlGRS1DTGFvWk5OdWdVSG9HSDZ4X2VMdGpMeDFzUWdiOVMtMW51S3NHVjlTcFdkNVpaRjFQQUZDU0dsR19LbTBrYUx1VVZ4QQ?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-21T16:26:17",
+   "Title": "Freight sector outlook for 2027: XPO, CSX, and rail stocks after the cycle turn",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/freight-sector-outlook-2027-xpo-212617160.html?.tsrc=rss",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-21T16:24:46",
@@ -292,7 +320,7 @@
    "Time": "2026-12-21T15:50:04",
    "Title": "The S&P 500 Rose 1% Three Days Straight",
    "Source": "Yahoo Finance",
-   "URL": "https://www.trefis.com/stock/spy/articles/636963/the-s-p-500-rose-1-three-days-straight-after-39-such-runs-since-1950-it-was-up-a-year-late/2026-12-21?.tsrc=rss",
+   "URL": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMTY3WmNZaHVUTzUtRWtQYkJiRVB1WmFhNDhWenZ6Q2xJbV9INnpwZWNwZ1pKUXJYQ1dxWjJfWFdWNVdUSE84Yy1BV3pLSmxQOHQ4cUhLYXJlWDNWLXBzLWFBdFkxU1J3T3dSWm1RZEdXTG5KRllHTTZjMUlQMDJlNmxIekU4cjlzbWFB?oc=5",
    "Tag": "Markets"
   },
   {
@@ -349,34 +377,6 @@
    "Title": "Gov. Kelly declares state of disaster related to cyberattack on unemployment website; personal data perhaps hacked",
    "Source": "Lawrence Journal-World",
    "URL": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPYmU2UnZ2NHN0OW5uaUhUTkNWOGtuMlZfNVNCdmZLVjFNVnl2R3VnLUItRlpMWVdKYTZlTnduY1l4cHVyWklILXBRN1VRQXZWMzB0bFZIaVBKTUM3MVdrQzdkZkNNWUdMNUhXSVFXMmFRQVFzR2pNcjZEREt2dDRIZnFvcDdMa3JLRXdlRk9kYkdGNWRfLVdKSGlVaTJkLWdfQkpfSjdwQnM3dXZoMW5hRTVRWlJyT3RLd2FfcEVCNW9SRzROVFNtc29PdWlpb2N2VTBKbFAycTAzUkp4c0owT1NPbExOVkU5ZmFaZ1NXTGxMdEZyX1gzdVlsMGlXbm5QclE?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-21T15:21:00",
-   "Title": "Treasuries Notably Lower Ahead Of Key Inflation Data",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOellpc25hRXR3V1FEUEFwdDkxWTg1Vy12LV9hYm4tVGxBR0tEYWlaUGFwZDlCSnRGWk4wYklRQzhkLWg0NXlUNTV3TnVPR2lQRFFlUmJsMG94RUExUEhxNWhlNHZJNHY2NWdzamZ5SmQ5T1VrLTJHZGl6bnk1eXRNVnFQOW1TcHZl?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-21T15:15:00",
-   "Title": "Why Passive Doesn’t Mean Static: Inside the 2026 Nasdaq-100 Reconstitution",
-   "Source": "ETF Database",
-   "URL": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeUxMeWN4LW5DNG5hSHphT2Mxdm81TWlyMzZoN1AycmV2emlKQU1qakdfdElBY251YnVZeEllSUZVaWt6LXpabGFETnItaFhyNTdHZDVNbmpQNjFQTGpSNGktVDN6MUU3WGU2LVN0VURTRElzQ2pWdXFWOHdKMUdGbFVwN19PQQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T15:13:53",
-   "Title": "Gold Down As Global Rate Hikes Continue",
-   "Source": "Canadian Mining Report",
-   "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeFZDaEFXT3ROQnBCMmVmSkJMSHdLZXJsUVpUZ1dfZUFYbUF2Q0ZLTTIzQlptb3BsYzN3N3lUOWg1N1luYWpKM21BRjd4UlgyVGpxQ0daQ1FKQnB3V2lxSHBVbjd0aUh3S0V5WDZvVkp3U21xRE5Jblp2OUdkSzU4M3ZuSnZaVlAwb2RLWU1hWHBzZw?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-21T15:10:16",
-   "Title": "A Services Economy Didn't Spare The S&P 500",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.trefis.com/stock/spy/articles/636902/services-held-in-5-of-6-recessions-your-s-p-500-fund-fell-up-to-54/2026-12-21?.tsrc=rss",
    "Tag": "Economy"
   }
  ],
