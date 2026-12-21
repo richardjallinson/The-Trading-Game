@@ -2397,6 +2397,7 @@ struct AskBotsSheet: View {
                 .font(Theme.book(.footnote)).foregroundColor(Theme.muted)
                 .fixedSize(horizontal: false, vertical: true)
             disclaimer
+            whenNote
             composer
             if let note { Text(note).font(Theme.book(.footnote)).foregroundColor(Theme.amber).fixedSize(horizontal: false, vertical: true) }
             if !waiting.isEmpty {
@@ -2426,6 +2427,21 @@ struct AskBotsSheet: View {
                 Button("Cancel", role: .cancel) {}
             }
         }
+    }
+
+    /// When answers appear (referee scans, ET, trading days only).
+    private var whenNote: some View {
+        HStack(alignment: .top, spacing: 8) {
+            Image(systemName: "clock").foregroundColor(Theme.gold)
+            VStack(alignment: .leading, spacing: 2) {
+                Text("When you get your answer").font(Theme.book(.footnote, .semibold)).foregroundColor(Theme.gold)
+                Text("Claude answers on the hourly scans, at about :50 past each hour from 9:50 AM to 3:50 PM Eastern, on trading days. Ask after 3:50 PM, on a weekend or on a market holiday and the answer comes at the next 9:50 AM scan. If many questions are waiting, a few are answered per scan, oldest first.")
+                    .font(Theme.book(.caption)).foregroundColor(Theme.muted)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+        .padding(.vertical, 8).padding(.horizontal, 12)
+        .background(RoundedRectangle(cornerRadius: 10).stroke(Theme.goldTrim.opacity(0.6), lineWidth: 1))
     }
 
     private var disclaimer: some View {
@@ -2466,7 +2482,7 @@ struct AskBotsSheet: View {
                     .accessibilityLabel("Ask")
                 }
                 Text(usedToday >= AskBots.perDay ? "That's your \(AskBots.perDay) for today. New questions tomorrow."
-                     : "\(AskBots.perDay - usedToday) of \(AskBots.perDay) questions left today. Answers usually come within the hour on trading days.")
+                     : "\(AskBots.perDay - usedToday) of \(AskBots.perDay) questions left today.")
                     .font(Theme.book(.caption)).foregroundColor(Theme.muted)
             }
         }
