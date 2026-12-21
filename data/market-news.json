@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-21T10:21:32",
+ "updated": "2026-12-21T10:37:43",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7395.5,
-   "Change %": 0.32,
-   "As of (ET)": "2026-12-21T10:11:33"
+   "Price": 7406.5,
+   "Change %": 0.47,
+   "As of (ET)": "2026-12-21T10:27:45"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28043.0,
-   "Change %": -0.27,
-   "As of (ET)": "2026-12-21T10:11:34"
+   "Price": 28048.5,
+   "Change %": -0.25,
+   "As of (ET)": "2026-12-21T10:27:43"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50105.0,
-   "Change %": 0.2,
-   "As of (ET)": "2026-12-21T10:11:34"
+   "Price": 50149.0,
+   "Change %": 0.29,
+   "As of (ET)": "2026-12-21T10:27:40"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34744.33,
-   "Change %": -0.1,
-   "As of (ET)": "2026-12-21T10:21:31"
+   "Price": 34757.23,
+   "Change %": -0.06,
+   "As of (ET)": "2026-12-21T10:37:31"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.74,
-   "Change %": 2.01,
-   "As of (ET)": "2026-12-21T10:06:31"
+   "Price": 17.31,
+   "Change %": -0.46,
+   "As of (ET)": "2026-12-21T10:22:31"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 5.02,
-   "Change %": 0.82,
-   "As of (ET)": "2026-12-21T10:06:32"
+   "Change %": 0.9,
+   "As of (ET)": "2026-12-21T10:22:42"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6941,
-   "Change %": 0.1,
-   "As of (ET)": "2026-12-21T10:21:34"
+   "Price": 0.6944,
+   "Change %": 0.14,
+   "As of (ET)": "2026-12-21T10:37:45"
   },
   {
    "Name": "Nikkei 225",
@@ -60,9 +60,9 @@
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 6146.2,
-   "Change %": 0.42,
-   "As of (ET)": "2026-12-21T10:06:30"
+   "Price": 6147.44,
+   "Change %": 0.44,
+   "As of (ET)": "2026-12-21T10:22:45"
   }
  ],
  "brief": {
@@ -170,11 +170,60 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-21T10:34:07",
+   "Title": "Pound returns to 1.28 ahead of US inflation data",
+   "Source": "FXStreet",
+   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSlNfMzNnNm9QNUI3NlJtQTFkb3c0RGtWTjFHT0FXX2lsc3FTVzcwNFVBdTRRZVZKNm5VRHMyT1hxZy15T085RDJIU01WSkszenFsNmZKOUJFbWdaSW1lZE5NNnhTNFQwWGtMZXpwZnc5RFlrVUpqVHAxWXIyczJ5Q3p6WVpFR3dIYTYxRGtjcURFMTFX?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-21T10:25:57",
+   "Title": "Market Watch — Dec. 18, 2026",
+   "Source": "rdnewsnow.com",
+   "URL": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81QnFzR2ZaZlE2QlRSY1pxS0ZzMXQxUXBLOFZENnI1MFNnTVZ6aGFGc0xWT0ZSYk50alU0NF9SWUF6LXFqTDFWSDQxSE1obk5vcUdSVWVia1ZPZjRlbzF0QWMzYlBjTXNtdmc?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-21T10:20:03",
+   "Title": "How SCHD Held Up in the 2020 Crash and the 2022 Bear Market, and What That Means for 2027",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.fool.com/investing/2026/12/21/how-schd-held-up-in-the-2020-crash-and-the-2022-bear-market-and-what-that-means-for-2027/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-21T10:20:00",
+   "Title": "Is Nvidia Stock Heading Below $100? Here's My Honest Answer.",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeHh6WUtIMDBGQnM3NTNqOFQweWJfdUFhdzZsa0pVLVd0SDVVSzktdWJJTmpxYWhvd0V5cm5oT1lrb0U3a0IyaEJKWW1hUklFdi1GNVBlNDJXbzVYQ29RTU9kbjEwWDZmN2V4eUN6cURINDhjLTBPSHZhYVVFZGdRbXhLM1hpRnhXV3hXZV93?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-21T10:18:35",
+   "Title": "Wall Street climbs as investors weigh AI, inflation risks",
+   "Source": "TradingView",
+   "URL": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcVJ2d3V6UkZxOVpqbnU2a0RhQUZDUFJmakZUS0pralFEbEVFQk5NYlRtTlRVdGh3R2U4dUZ4dFhBTTB2eFNRWU91aENhV1QwWEdhdHQ2Ykg5MDh4QldQZkY0aERYWUlhVzVITlptXzBYVzlDRVJPUk5wcWtvTnlMUmJENWMybzNKTHhfR2t3d0N5RVNxZFpQWTRCUE9keWJLY0ViTU9hVGZyVU5uQTZUcHFyWmxqZFB6c29qQ2hyak5BTWF6?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-21T10:18:25",
+   "Title": "Market Open: Anthropic Hits Record High Ahead of Nasdaq 100 Debut as AI Leads Again | Dec 21st",
+   "Source": "Stockhouse",
+   "URL": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORXBoOUNrdzVHYTB0clQ4V3Vsc2hnb0ZRbnlGeG1RdkZUQnlGZ3NnXzI5RmlOTnd0SjdYSmMyTUN5RVc5cXcwU09RcFZWNFF3WC14ZU13NUxTNEQ4c1UxQW4tTjBkY1AyLVpNWGdpNTdxUklNN1poVlR4Rm4tQTRGUEJxcnNQTXRVeXNuem1XcTVaa1lqeUVqN05xZ25rbnc3dlY1VnRnajZRcVYxQ2dhbk9uT1QyVHZPRkhnVGtCZmJUaG8yRF8wS2RYMnJidw?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-21T10:16:36",
    "Title": "Gold Down As Global Rate Hikes Continue",
    "Source": "Canadian Mining Report",
    "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeFZDaEFXT3ROQnBCMmVmSkJMSHdLZXJsUVpUZ1dfZUFYbUF2Q0ZLTTIzQlptb3BsYzN3N3lUOWg1N1luYWpKM21BRjd4UlgyVGpxQ0daQ1FKQnB3V2lxSHBVbjd0aUh3S0V5WDZvVkp3U21xRE5Jblp2OUdkSzU4M3ZuSnZaVlAwb2RLWU1hWHBzZw?oc=5",
    "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-21T10:13:45",
+   "Title": "US stocks tick higher as Wall Street heads for a 4th straight gain",
+   "Source": "Yakima Herald-Republic",
+   "URL": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMngxeVdVcnFHRjNYaE1kV1hLY1lONTY5aGt0OUJSb2VjUUJWal9fWGNfdlJXTm5jYTVjU1Rra0pXNG1fc0F1ZWxRckNldzB6QzJuSWxSVDIwc1c1NHZ0clU1TFkydXoyNEFva1JwcnhaUEZxUkF3Z0FhenA2SE5laldycHI0OGpScDFBSHd1Skt4SC1ZbUhtQWM1VkpCNC1FTWwyaFc2Y2hDeFhiMzBqRlZMXy03SHV6YXlxQ3BsS3VpWnhLdndKMGYwQzhxMDRoQkRjZFhyUlBpTEpmMXBBSTNjZjJxNDRqYmpsWmppVGdEM3dCaGd3NjZlamJrRGhVb2tLN1dRRdIBjAJBVV95cUxNM2ZZakZ3aVBxSThKbjJlR3N6RDBxV2p5S0xqUWFERVNBV1dRQXBYNHA0Y2JpdjM4aHFya2pIYnRPNEtvWFA4aXJWLThZSVZkem1FUzRERlk5dUY0UkpQMkUxeWtlZF82YzUyUXVhMmJaSll1dHZ1WDFsaDJmcVQtbzRPd3gtMGc2ZEl6aHVaOGpFVjVwWGpGZVZzR1l6bDdCbWRhUVVsdWtwTk5KT2g0ZVpvbUVRM2NTMk1Lb0JkNTZBSV9nd2ZWRm1aNHgxTW5yeXlTVjN0SXlZQ2NTUU81SzgtRkp3eEJtMFZSd21qQXVJcmUwOWtzS0tjczBHblE5MERrcklzc1dmNDNC?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-21T10:09:00",
@@ -184,10 +233,24 @@
    "Tag": "Markets"
   },
   {
+   "Time": "2026-12-21T10:08:46",
+   "Title": "Why Galiano Gold (TSX:GAU) Bears Were Right Before The Drop",
+   "Source": "Yahoo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSEcwRGVYMmNLaDUyTmhUcE1DcXlEMkQ4V1AxQjYyRHczRzhIOVhpRUV1a0pUOEVoUklfWXBZdllVOFIwTkZUZVNJWXNfRlExOFdxWEZpOV9RR25RLTJHbXhwWTE1SlZUWjhlbUZFNVZYR2dYZGFCX3RqZlNvN1RqT3QzVEY2UF9YQ242dEU1OUkzOFk?oc=5",
+   "Tag": "TSX"
+  },
+  {
    "Time": "2026-12-21T10:01:31",
    "Title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
    "Source": "Bloomberg.com",
    "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-21T09:59:00",
+   "Title": "US Treasury Market Watches Inflation, Issuance and the Federal Reserve",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN2RBV0pYRHAycTZJNmotc3E5eEhSMjctUS1GOWQ1UlNNdl9haHVkcW1fb1NkRHZONkNKTjBEZ1RXbTJOVkdsRzNaOXRENThPREJRenZJTzBYd0JVRWJTbnVFRjQ3UGkzbkhRVTJtZkJzQzdQRXM4aWsxbUVOdWlVdzI0c0tfN0ZxR2RJY1hfbW5IbkZKVmdkSkxrRzdINVZqcGl3dGx2amphQQ?oc=5",
    "Tag": "Central banks"
   },
   {
@@ -240,6 +303,13 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-21T09:51:00",
+   "Title": "Nasdaq Leads the Way as Stocks Extend Winning Streak",
+   "Source": "WSJ",
+   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTBiZ3hwUTQzaE1uYW03NkVpc2hZT19zNzdKOVRBdGJTQ0xPVUl1NVNWWk4ydWxhSy03cE4xMkFuZ3A1eWVWcWlVOU1SM2phMHZFWWdaRk4xVGptd3JXQ2p1dml5VmFxQjVNM2pOS0gweVNKWTIwdTRMY18yWmtLX2x0WDJMTEphWUp2WWFLSjVnUWdRWk5qck9mRFlJeDJiSkZZ?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-21T09:49:31",
    "Title": "Curis faces Nasdaq delisting, launches strategic review By Investing.com",
    "Source": "Investing.com Canada",
@@ -265,6 +335,20 @@
    "Title": "Dollar mixed ahead of US PCE inflation on Wednesday",
    "Source": "marketscreener.com",
    "URL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZHlvdElBcWdZNTBkalFVcHFsVkNYdnBnc0FiSjRJRkxMbU5nSmpjMjlUb003QXZFTENhN2pSOUVlOW5Sc2lKVTUyeW9CV2ZNM2FGVDZKZlZJUXdNTF8wdmRVYUV6aVl3UnVRRnVIR3RBMDRrbHQxMFl1WnNHSWJOcVV6Tk1OcTFoZEs1TnExSkZaamFHWkV0eXF5RWFBUVJzbk10NTdMdw?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-21T09:39:26",
+   "Title": "Wall St opens higher as megacaps boost year-end rally hopes",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-21T09:36:10",
+   "Title": "TSX slips amid gold slump as investors await U.S. inflation data",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/tsx-futures-advance-amid-metals-143610435.html?.tsrc=rss",
    "Tag": "Economy"
   },
   {
@@ -294,90 +378,6 @@
    "Source": "Investing.com Canada",
    "URL": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQmg5T3dpeV9Bak1LRGgzVENDQlRPcHk2MXJyMVRaLXR4NEVSWURpSnRGT19oSkNZN3U0LXM3THZOMlNEaU5laFJyWmZnLVR4dXVOTGU1dFhlV0dRMndaZDBvSnpRakdra3FrOXpJZnFwbTNmdk54LWtra0NXTU5DTkE3X1BxVWFXMTZoeHBtenV4N0o0MktNUXREZWFfdVlYZGpMQndVRHRBUnJpTklFdFZfLUVNVE1valpOM3hKQlh1azU0Y19lcjFqb28?oc=5",
    "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T09:27:22",
-   "Title": "Wall Street confident ahead of inflation data",
-   "Source": "marketscreener.com",
-   "URL": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOW1zMERCY2htamluTjNHdUllNE1KaDlfNWxLOVBrWl9ERTFDZWQ3UnJ4Z3otenA4RGhTNVEwWFJSYlVpNm1jZlhVNFVNZFBBOC03ZUtLSGMxQ0NzS3oxTFZJTUlZaFJzdW9DWHg4dHZ0S1hzT1V3dzRERkRiQjZLcDNScHZleDZKZjBhT09CVjI1N2NXX2p6VmQ0WWp3QnM?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-21T09:25:26",
-   "Title": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZlBURmVzbVJ0aDkzV1o4djdxeF9abE0wWkotSUJyOGRwWW9hZllJMFM2WHhDbHRtV0hiVHlIWkU5aDVIQ0VHdlAyR2RkM2Q5Y1JrLTg3bWl5TWl0al83NjRDd1RzaEJGY2RLN3Y3bFlnZzZDSUpVV1Q2TEsyT05BcW02Tmc1dU1lVGN4QTJSdDg1TVhfVnF4VUtxelNsQXVCaFcxYnNOTm1aMXQ2bV8yelF5ZFJKWUd2TXhRSnNkZy10UXJpdXp1NF93TEtRNmExclhGQTlfLXAtbXVEcUJ0d2tSZnpEZw?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-21T09:24:46",
-   "Title": "Curis to be delisted from Nasdaq as board reviews strategic alternatives",
-   "Source": "Investing.com Canada",
-   "URL": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdDNwZ0VmWVFvNHRHMTliR0tfQ194VkZSVFp6SVd5R24ybjdhMUFDZkhvanhlNDZhWnZEYk1NT1NEX3NYUGZ3VlJrUjdFU3hoOWZzb3Zab2hJdS0xTG1ib0wxZS1sZndKR21RMWZKM1JkQXNwN3VNbWVQUnpDcWdYaW5Vbk50ZjNmelhhZmt3V0FaTU4td2g1U25sLUliS3h1QkxnQ0FCc3VYd2hSdTBBaVRwQ3phQmlObUtYQXk2OUMtbHp0TEtEN3ZtdDN0Zw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T09:21:53",
-   "Title": "Gold falls on hawkish Fed rate outlook ahead of US inflation data",
-   "Source": "Kitco",
-   "URL": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMDJKejAtTkp5MkVqNnJkT1RmTEUyenNSQUlYQlBKb09WN0xSTnZ3MHJocEFPck1CeDdhakQwSzlCcXdVZmlKVUlESmFSZTJ0WkJreHNGd0tPRlBUZ0d5VUNvVm5XMmJMY2lETE1GbXFyN1VFMUMwdzdhVEdocGx3d09JTzc5M2dpcWhrZWgzVFM2U3B3RnF1OHdzamRPVmc5Q3p4RUpSVGh0ZC1PVmZZ?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-21T09:20:48",
-   "Title": "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell",
-   "Source": "Yahoo Finance",
-   "URL": "https://247wallst.com/investing/2026/12/21/dow-jones-today-what-investors-should-watch-ahead-of-the-opening-bell-2/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T09:20:02",
-   "Title": "Nasdaq Composite Today: What Investors Need to Know Before the Opening Bell",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ0ZwTlE1YzBTMDAtcVZJaDZHbW8tNWxtUWRKM0tmb0FvMXhPczBGSVp6RTd2cGRqdkxuVkRKbFNXYnpLLXhOOGxsZ3ZndHhnSmRQRFlBMF9tcUY0V2lxMVkzbXdnbG51dGhkY0NKd000VTI5WW5seG93QWtHTVRQNFAwYmFZYlRDWGpkS1RSN1UtZF9qWWNLZ0ZBNEE3MmE0TDVvWA?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T09:19:23",
-   "Title": "Monday’s Biggest Dividend Stock Calls From Wall Street: Nike, Darden, Dollar General and More",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOck5wWmxsb1BIQkRwT19rQ1ZKVW1MMF9VQXZoeUFRTmtaOUVhVG5BR0pEcU9tcHJ3c3RSUWN1MGMxNEpOWW8taEZHZmhHRUJXaEpwTVNyR1BJYl9HR05qVHVRQ0dsV1d0TUtxd3lsSVJraDhqNDdINk9XVWVGNTZib3BzUDF2TVhFX094SkRlNnVZY2hwUmxhMDREdC1FNm4yUGtrMFA1ZkZjb0pwLU9OMW51aklpSUhUM214Z2tHUVFTNXlJUTY2X25uWl85Y1psNUdWMnp5dG5obGZRWXU4Mm5NR241Y1V6c0g3NGNQaG9ORHhDZHZubVh2LUt0bEZ5MUFv?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T09:15:00",
-   "Title": "Peru sees hydrocarbons GDP rebound in 2027-28",
-   "Source": "BNamericas",
-   "URL": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGN2OVAzS2d3YjZiUWtKWC11V2d4N2pSWEhybWVWRnM1aXd4SWFWV2FINS1YMDJHNER0LUxnd09ucFBXRF9MVndxTEx6MXNBU21sY2FQODhzaUV4SlVlZG9yYktHUkk1U0x4R1VRdV9DR0xYN0FXNWJ0S3NvZU9BcjI0b0JMQVU?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-21T09:15:00",
-   "Title": "Short Week Brings Updates on Inflation, GDP | National News | U.S. News",
-   "Source": "U.S. News & World Report",
-   "URL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVFRaT2FEa2tVTEQteFY0YmI4S1k0NGRvcmNzbGsydUZzX2swZEN6Nk5lazJvNUVjSkVpdDY4bkstRWZUVm1FV2pBMlhxcnhLcDZLSzdRYnI5TDZ3YU9LcmdNdERGanpuYVVQcEtudllyS05LdDIzRXJrbkd4NHJDcF8xMGYwNVc0S1FvV3BLUGhCWlEtLW8td05DQ3ZoNWZWNlcxMlJuaw?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-21T09:14:18",
-   "Title": "TSX futures inch up on strength in base metals",
-   "Source": "Kitco",
-   "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWXpLVnNreGo1TVZOakkyOWhzRzJ2Q2lUS0ZHaWpvWG1QR3ZYdlhhLXFQQV84OThSbnQxVU5XQTNHZWpnMTVxSWN1Qm11SDhDOWFqbnlKYmJiaEJvRVBJQkFXbEhXUmQ2NGZDaWdiNzNoMWNucXJNSXRkS00zVUVucTI5dFp0R3NlTTdLN3M5bWNGdw?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-21T09:14:18",
-   "Title": "Jobs report revisions: why the numbers keep changing",
-   "Source": "Revelio Labs",
-   "URL": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpdHhJdjZPazJ1TGFPaFppZzRCVjlWbjFNWHdOSmNTQVUyTVFrX2VqQnBQbjV3bVRKWmtwem84UlBZLUs0TEZCWlRyMC1OTGdZQ1FBbnpPZWFqVHJGd3pXX1gxSF8?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-21T09:13:02",
-   "Title": "Posthaste: What a U.S. stock meltdown could do to Canada’s economy — and it’s not pretty",
-   "Source": "Financial Post",
-   "URL": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vcW9ocmxZRmJYZC1RTDh1YTBhbTFFUFlocW9IWTdhTWFWT1JCZjM0X3BWbXZPT2JSUUFZR3FoR2lhYjkzNnd5V0EyMExmU29tWXNzNW03ck5wNFAySlhPWUF2aVh6RldLMjJKRnVLU2Z4SnAxTmp3SEVjOEwweWc?oc=5",
-   "Tag": "Economy"
   }
  ],
  "sources": [
