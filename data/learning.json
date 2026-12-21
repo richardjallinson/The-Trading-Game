@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:03:11",
+ "updated": "2026-12-21T09:51:20",
  "date": "2026-12-21",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
@@ -433,6 +433,19 @@
      "3 days later %": null,
      "Since %": 0.18,
      "Verdict": "Sale was about right."
+    },
+    {
+     "Game": "Leveraged",
+     "Time (ET)": "2026-12-21T09:31:00",
+     "Action": "Buy",
+     "Ticker": "SPXU",
+     "Shares": 200.0,
+     "Price": 33.31,
+     "Reason": "Richard placed the order at 9:24 AM ET before the open and chose to fill after the open (relayed from chat)",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
     }
    ],
    "Mistakes": [
@@ -1427,11 +1440,11 @@
  "backtests": {
   "AEM": {
    "Ticker": "AEM",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 3.66,
-   "Daily swing %": 3.18,
-   "Any 5 days %": 0.27,
+   "Year %": -2.7,
+   "Daily swing %": 3.17,
+   "Any 5 days %": 0.28,
    "Any 5 days up": 0.48,
    "Today": [],
    "Setups": [
@@ -1458,10 +1471,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 28,
-     "Avg next day %": 0.15,
-     "Avg 5 days %": -0.38,
-     "Up after 5 days": 0.5
+     "Times": 27,
+     "Avg next day %": 0.22,
+     "Avg 5 days %": -0.45,
+     "Up after 5 days": 0.48
     },
     {
      "Setup": "3 down days in a row",
@@ -1474,12 +1487,12 @@
   },
   "ATD": {
    "Ticker": "ATD",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 15.93,
-   "Daily swing %": 1.64,
+   "Year %": 15.65,
+   "Daily swing %": 1.65,
    "Any 5 days %": 0.35,
-   "Any 5 days up": 0.49,
+   "Any 5 days up": 0.48,
    "Today": [],
    "Setups": [
     {
@@ -1491,10 +1504,10 @@
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 8,
-     "Avg next day %": 0.53,
-     "Avg 5 days %": 0.01,
-     "Up after 5 days": 0.38
+     "Times": 7,
+     "Avg next day %": 0.25,
+     "Avg 5 days %": 0.78,
+     "Up after 5 days": 0.43
     },
     {
      "Setup": "RSI under 30",
@@ -1505,10 +1518,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 26,
-     "Avg next day %": 0.37,
-     "Avg 5 days %": -0.2,
-     "Up after 5 days": 0.46
+     "Times": 25,
+     "Avg next day %": 0.29,
+     "Avg 5 days %": 0.01,
+     "Up after 5 days": 0.48
     },
     {
      "Setup": "3 down days in a row",
@@ -1521,9 +1534,9 @@
   },
   "BAM": {
    "Ticker": "BAM",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 0.89,
+   "Year %": -0.74,
    "Daily swing %": 1.96,
    "Any 5 days %": 0.06,
    "Any 5 days up": 0.51,
@@ -1531,10 +1544,10 @@
    "Setups": [
     {
      "Setup": "Drop day (-3% or worse)",
-     "Times": 14,
-     "Avg next day %": 0.33,
-     "Avg 5 days %": -0.91,
-     "Up after 5 days": 0.36
+     "Times": 13,
+     "Avg next day %": 0.27,
+     "Avg 5 days %": -1.03,
+     "Up after 5 days": 0.31
     },
     {
      "Setup": "Jump day (+3% or more)",
@@ -1568,12 +1581,12 @@
   },
   "BCE": {
    "Ticker": "BCE",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -4.73,
+   "Year %": -4.0,
    "Daily swing %": 1.33,
-   "Any 5 days %": -0.04,
-   "Any 5 days up": 0.53,
+   "Any 5 days %": -0.06,
+   "Any 5 days up": 0.52,
    "Today": [],
    "Setups": [
     {
@@ -1599,10 +1612,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 29,
-     "Avg next day %": -0.19,
-     "Avg 5 days %": 0.07,
-     "Up after 5 days": 0.45
+     "Times": 27,
+     "Avg next day %": -0.24,
+     "Avg 5 days %": -0.08,
+     "Up after 5 days": 0.41
     },
     {
      "Setup": "3 down days in a row",
@@ -1615,10 +1628,10 @@
   },
   "BMO": {
    "Ticker": "BMO",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 18.71,
-   "Daily swing %": 1.31,
+   "Year %": 18.19,
+   "Daily swing %": 1.32,
    "Any 5 days %": 0.37,
    "Any 5 days up": 0.6,
    "Today": [],
@@ -1648,20 +1661,20 @@
   },
   "BN": {
    "Ticker": "BN",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -3.48,
-   "Daily swing %": 1.83,
-   "Any 5 days %": -0.07,
-   "Any 5 days up": 0.47,
+   "Year %": -6.17,
+   "Daily swing %": 1.84,
+   "Any 5 days %": -0.09,
+   "Any 5 days up": 0.46,
    "Today": [],
    "Setups": [
     {
      "Setup": "Drop day (-3% or worse)",
-     "Times": 13,
-     "Avg next day %": 0.87,
-     "Avg 5 days %": 0.46,
-     "Up after 5 days": 0.54
+     "Times": 12,
+     "Avg next day %": 0.76,
+     "Avg 5 days %": 0.26,
+     "Up after 5 days": 0.5
     },
     {
      "Setup": "Jump day (+3% or more)",
@@ -1672,10 +1685,10 @@
     },
     {
      "Setup": "RSI under 30",
-     "Times": 12,
-     "Avg next day %": -0.05,
-     "Avg 5 days %": -0.85,
-     "Up after 5 days": 0.33
+     "Times": 13,
+     "Avg next day %": 0.19,
+     "Avg 5 days %": -0.55,
+     "Up after 5 days": 0.38
     },
     {
      "Setup": "New 20-day high",
@@ -1695,11 +1708,11 @@
   },
   "BNS": {
    "Ticker": "BNS",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 14.41,
-   "Daily swing %": 1.23,
-   "Any 5 days %": 0.27,
+   "Year %": 13.2,
+   "Daily swing %": 1.24,
+   "Any 5 days %": 0.26,
    "Any 5 days up": 0.57,
    "Today": [],
    "Setups": [
@@ -1735,20 +1748,20 @@
   },
   "CAE": {
    "Ticker": "CAE",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 4.7,
-   "Daily swing %": 2.08,
-   "Any 5 days %": 0.06,
+   "Year %": -1.05,
+   "Daily swing %": 2.07,
+   "Any 5 days %": 0.03,
    "Any 5 days up": 0.53,
    "Today": [],
    "Setups": [
     {
      "Setup": "Drop day (-3% or worse)",
-     "Times": 14,
-     "Avg next day %": 0.76,
-     "Avg 5 days %": 0.62,
-     "Up after 5 days": 0.57
+     "Times": 13,
+     "Avg next day %": 0.64,
+     "Avg 5 days %": 0.5,
+     "Up after 5 days": 0.54
     },
     {
      "Setup": "Jump day (+3% or more)",
@@ -1775,11 +1788,11 @@
   },
   "CCL.B": {
    "Ticker": "CCL.B",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 17.49,
-   "Daily swing %": 1.45,
-   "Any 5 days %": 0.41,
+   "Year %": 17.24,
+   "Daily swing %": 1.46,
+   "Any 5 days %": 0.4,
    "Any 5 days up": 0.58,
    "Today": [
     "3 down days in a row"
@@ -1817,12 +1830,12 @@
   },
   "CCO": {
    "Ticker": "CCO",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -18.93,
+   "Year %": -22.42,
    "Daily swing %": 3.18,
-   "Any 5 days %": -0.34,
-   "Any 5 days up": 0.48,
+   "Any 5 days %": -0.37,
+   "Any 5 days up": 0.47,
    "Today": [
     "New 20-day high"
    ],
@@ -1836,10 +1849,10 @@
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 31,
-     "Avg next day %": -0.56,
-     "Avg 5 days %": -2.72,
-     "Up after 5 days": 0.32
+     "Times": 30,
+     "Avg next day %": -0.55,
+     "Avg 5 days %": -3.06,
+     "Up after 5 days": 0.3
     },
     {
      "Setup": "RSI under 30",
@@ -1850,10 +1863,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 17,
-     "Avg next day %": 0.05,
-     "Avg 5 days %": -1.73,
-     "Up after 5 days": 0.41
+     "Times": 16,
+     "Avg next day %": 0.1,
+     "Avg 5 days %": -2.3,
+     "Up after 5 days": 0.38
     },
     {
      "Setup": "3 down days in a row",
@@ -1866,12 +1879,12 @@
   },
   "CM": {
    "Ticker": "CM",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 16.95,
+   "Year %": 17.21,
    "Daily swing %": 1.37,
-   "Any 5 days %": 0.34,
-   "Any 5 days up": 0.57,
+   "Any 5 days %": 0.35,
+   "Any 5 days up": 0.58,
    "Today": [],
    "Setups": [
     {
@@ -1906,11 +1919,11 @@
   },
   "CNQ": {
    "Ticker": "CNQ",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 47.66,
-   "Daily swing %": 2.05,
-   "Any 5 days %": 0.82,
+   "Year %": 44.11,
+   "Daily swing %": 2.06,
+   "Any 5 days %": 0.78,
    "Any 5 days up": 0.62,
    "Today": [],
    "Setups": [
@@ -1923,9 +1936,9 @@
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 17,
-     "Avg next day %": 0.47,
-     "Avg 5 days %": 2.9,
+     "Times": 16,
+     "Avg next day %": 0.6,
+     "Avg 5 days %": 3.02,
      "Up after 5 days": 0.88
     },
     {
@@ -1937,10 +1950,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 45,
-     "Avg next day %": 0.23,
-     "Avg 5 days %": 1.36,
-     "Up after 5 days": 0.71
+     "Times": 44,
+     "Avg next day %": 0.28,
+     "Avg 5 days %": 1.37,
+     "Up after 5 days": 0.7
     },
     {
      "Setup": "3 down days in a row",
@@ -1953,20 +1966,20 @@
   },
   "CNR": {
    "Ticker": "CNR",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 24.92,
-   "Daily swing %": 1.34,
-   "Any 5 days %": 0.51,
+   "Year %": 26.85,
+   "Daily swing %": 1.35,
+   "Any 5 days %": 0.52,
    "Any 5 days up": 0.6,
    "Today": [],
    "Setups": [
     {
      "Setup": "Drop day (-3% or worse)",
-     "Times": 6,
-     "Avg next day %": 0.88,
-     "Avg 5 days %": 1.66,
-     "Up after 5 days": 0.67
+     "Times": 5,
+     "Avg next day %": 0.61,
+     "Avg 5 days %": 1.68,
+     "Up after 5 days": 0.6
     },
     {
      "Setup": "Jump day (+3% or more)",
@@ -1993,20 +2006,20 @@
   },
   "CP": {
    "Ticker": "CP",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 24.76,
-   "Daily swing %": 1.39,
-   "Any 5 days %": 0.48,
+   "Year %": 24.64,
+   "Daily swing %": 1.4,
+   "Any 5 days %": 0.49,
    "Any 5 days up": 0.57,
    "Today": [],
    "Setups": [
     {
      "Setup": "Drop day (-3% or worse)",
-     "Times": 6,
-     "Avg next day %": 1.03,
-     "Avg 5 days %": 1.27,
-     "Up after 5 days": 0.67
+     "Times": 5,
+     "Avg next day %": 0.73,
+     "Avg 5 days %": 1.16,
+     "Up after 5 days": 0.6
     },
     {
      "Setup": "Jump day (+3% or more)",
@@ -2033,20 +2046,20 @@
   },
   "CSU": {
    "Ticker": "CSU",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -13.8,
-   "Daily swing %": 2.79,
+   "Year %": -13.34,
+   "Daily swing %": 2.8,
    "Any 5 days %": -0.11,
    "Any 5 days up": 0.48,
    "Today": [],
    "Setups": [
     {
      "Setup": "Drop day (-3% or worse)",
-     "Times": 31,
-     "Avg next day %": 0.38,
-     "Avg 5 days %": 1.92,
-     "Up after 5 days": 0.61
+     "Times": 30,
+     "Avg next day %": 0.34,
+     "Avg 5 days %": 2.0,
+     "Up after 5 days": 0.63
     },
     {
      "Setup": "Jump day (+3% or more)",
@@ -2057,10 +2070,10 @@
     },
     {
      "Setup": "RSI under 30",
-     "Times": 13,
-     "Avg next day %": 0.46,
+     "Times": 11,
+     "Avg next day %": 0.39,
      "Avg 5 days %": -1.56,
-     "Up after 5 days": 0.38
+     "Up after 5 days": 0.45
     },
     {
      "Setup": "New 20-day high",
@@ -2071,19 +2084,19 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 28,
-     "Avg next day %": -0.27,
-     "Avg 5 days %": 0.91,
-     "Up after 5 days": 0.5
+     "Times": 27,
+     "Avg next day %": -0.33,
+     "Avg 5 days %": 0.97,
+     "Up after 5 days": 0.52
     }
    ]
   },
   "CTC.A": {
    "Ticker": "CTC.A",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 19.58,
-   "Daily swing %": 1.36,
+   "Year %": 19.31,
+   "Daily swing %": 1.37,
    "Any 5 days %": 0.46,
    "Any 5 days up": 0.55,
    "Today": [
@@ -2113,20 +2126,20 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 24,
-     "Avg next day %": -0.21,
-     "Avg 5 days %": 1.1,
-     "Up after 5 days": 0.71
+     "Times": 22,
+     "Avg next day %": -0.25,
+     "Avg 5 days %": 1.2,
+     "Up after 5 days": 0.73
     }
    ]
   },
   "CVE": {
    "Ticker": "CVE",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 64.67,
-   "Daily swing %": 2.36,
-   "Any 5 days %": 1.09,
+   "Year %": 62.23,
+   "Daily swing %": 2.37,
+   "Any 5 days %": 1.08,
    "Any 5 days up": 0.58,
    "Today": [],
    "Setups": [
@@ -2139,10 +2152,10 @@
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 23,
-     "Avg next day %": 0.31,
-     "Avg 5 days %": 0.87,
-     "Up after 5 days": 0.65
+     "Times": 22,
+     "Avg next day %": 0.35,
+     "Avg 5 days %": 0.67,
+     "Up after 5 days": 0.64
     },
     {
      "Setup": "New 20-day high",
@@ -2162,11 +2175,11 @@
   },
   "DOL": {
    "Ticker": "DOL",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 8.87,
-   "Daily swing %": 1.6,
-   "Any 5 days %": 0.23,
+   "Year %": 7.07,
+   "Daily swing %": 1.61,
+   "Any 5 days %": 0.22,
    "Any 5 days up": 0.54,
    "Today": [],
    "Setups": [
@@ -2186,10 +2199,10 @@
     },
     {
      "Setup": "RSI under 30",
-     "Times": 15,
-     "Avg next day %": 0.26,
-     "Avg 5 days %": 2.67,
-     "Up after 5 days": 0.8
+     "Times": 18,
+     "Avg next day %": 0.02,
+     "Avg 5 days %": 1.64,
+     "Up after 5 days": 0.67
     },
     {
      "Setup": "New 20-day high",
@@ -2209,11 +2222,11 @@
   },
   "EMA": {
    "Ticker": "EMA",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 9.21,
+   "Year %": 9.54,
    "Daily swing %": 0.99,
-   "Any 5 days %": 0.23,
+   "Any 5 days %": 0.22,
    "Any 5 days up": 0.56,
    "Today": [
     "3 down days in a row"
@@ -2235,10 +2248,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 36,
-     "Avg next day %": -0.03,
-     "Avg 5 days %": -0.47,
-     "Up after 5 days": 0.44
+     "Times": 35,
+     "Avg next day %": -0.0,
+     "Avg 5 days %": -0.43,
+     "Up after 5 days": 0.46
     },
     {
      "Setup": "3 down days in a row",
@@ -2251,12 +2264,12 @@
   },
   "ENB": {
    "Ticker": "ENB",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 6.36,
-   "Daily swing %": 1.14,
-   "Any 5 days %": 0.1,
-   "Any 5 days up": 0.55,
+   "Year %": 6.41,
+   "Daily swing %": 1.15,
+   "Any 5 days %": 0.09,
+   "Any 5 days up": 0.54,
    "Today": [],
    "Setups": [
     {
@@ -2291,11 +2304,11 @@
   },
   "FM": {
    "Ticker": "FM",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -17.88,
-   "Daily swing %": 3.65,
-   "Any 5 days %": -0.23,
+   "Year %": -22.11,
+   "Daily swing %": 3.66,
+   "Any 5 days %": -0.27,
    "Any 5 days up": 0.5,
    "Today": [],
    "Setups": [
@@ -2338,12 +2351,12 @@
   },
   "FNV": {
    "Ticker": "FNV",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 24.86,
-   "Daily swing %": 2.53,
-   "Any 5 days %": 0.6,
-   "Any 5 days up": 0.49,
+   "Year %": 21.54,
+   "Daily swing %": 2.54,
+   "Any 5 days %": 0.62,
+   "Any 5 days up": 0.5,
    "Today": [],
    "Setups": [
     {
@@ -2362,10 +2375,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 25,
-     "Avg next day %": 0.33,
-     "Avg 5 days %": -2.04,
-     "Up after 5 days": 0.28
+     "Times": 24,
+     "Avg next day %": 0.35,
+     "Avg 5 days %": -2.2,
+     "Up after 5 days": 0.25
     },
     {
      "Setup": "3 down days in a row",
@@ -2378,11 +2391,11 @@
   },
   "FTS": {
    "Ticker": "FTS",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 17.83,
+   "Year %": 18.62,
    "Daily swing %": 0.89,
-   "Any 5 days %": 0.38,
+   "Any 5 days %": 0.37,
    "Any 5 days up": 0.6,
    "Today": [],
    "Setups": [
@@ -2411,9 +2424,9 @@
   },
   "GFL": {
    "Ticker": "GFL",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -5.03,
+   "Year %": -4.12,
    "Daily swing %": 1.97,
    "Any 5 days %": 0.01,
    "Any 5 days up": 0.51,
@@ -2428,10 +2441,10 @@
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 18,
-     "Avg next day %": 0.95,
-     "Avg 5 days %": 1.37,
-     "Up after 5 days": 0.72
+     "Times": 17,
+     "Avg next day %": 0.99,
+     "Avg 5 days %": 1.66,
+     "Up after 5 days": 0.76
     },
     {
      "Setup": "RSI under 30",
@@ -2442,36 +2455,36 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 30,
-     "Avg next day %": -0.06,
-     "Avg 5 days %": -1.6,
-     "Up after 5 days": 0.4
+     "Times": 29,
+     "Avg next day %": -0.08,
+     "Avg 5 days %": -1.53,
+     "Up after 5 days": 0.41
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 26,
-     "Avg next day %": 0.83,
-     "Avg 5 days %": 1.26,
-     "Up after 5 days": 0.5
+     "Times": 25,
+     "Avg next day %": 0.67,
+     "Avg 5 days %": 1.25,
+     "Up after 5 days": 0.48
     }
    ]
   },
   "GIB.A": {
    "Ticker": "GIB.A",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -5.49,
+   "Year %": -6.29,
    "Daily swing %": 2.04,
-   "Any 5 days %": -0.03,
+   "Any 5 days %": -0.04,
    "Any 5 days up": 0.5,
    "Today": [],
    "Setups": [
     {
      "Setup": "Drop day (-3% or worse)",
-     "Times": 13,
-     "Avg next day %": 0.24,
-     "Avg 5 days %": 0.53,
-     "Up after 5 days": 0.69
+     "Times": 12,
+     "Avg next day %": 0.18,
+     "Avg 5 days %": 0.62,
+     "Up after 5 days": 0.75
     },
     {
      "Setup": "Jump day (+3% or more)",
@@ -2482,10 +2495,10 @@
     },
     {
      "Setup": "RSI under 30",
-     "Times": 17,
-     "Avg next day %": 0.28,
-     "Avg 5 days %": 0.49,
-     "Up after 5 days": 0.47
+     "Times": 18,
+     "Avg next day %": 0.34,
+     "Avg 5 days %": 0.28,
+     "Up after 5 days": 0.44
     },
     {
      "Setup": "New 20-day high",
@@ -2496,20 +2509,20 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 15,
-     "Avg next day %": 0.1,
-     "Avg 5 days %": 1.6,
-     "Up after 5 days": 0.53
+     "Times": 14,
+     "Avg next day %": 0.05,
+     "Avg 5 days %": 1.76,
+     "Up after 5 days": 0.57
     }
    ]
   },
   "GIL": {
    "Ticker": "GIL",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -44.23,
-   "Daily swing %": 2.88,
-   "Any 5 days %": -1.07,
+   "Year %": -42.91,
+   "Daily swing %": 2.89,
+   "Any 5 days %": -1.06,
    "Any 5 days up": 0.4,
    "Today": [
     "Jump day (+3% or more)"
@@ -2524,10 +2537,10 @@
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 19,
-     "Avg next day %": -1.24,
-     "Avg 5 days %": -2.88,
-     "Up after 5 days": 0.42
+     "Times": 18,
+     "Avg next day %": -1.35,
+     "Avg 5 days %": -2.89,
+     "Up after 5 days": 0.44
     },
     {
      "Setup": "RSI under 30",
@@ -2538,10 +2551,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 21,
-     "Avg next day %": -1.87,
-     "Avg 5 days %": -3.38,
-     "Up after 5 days": 0.24
+     "Times": 20,
+     "Avg next day %": -2.01,
+     "Avg 5 days %": -3.41,
+     "Up after 5 days": 0.25
     },
     {
      "Setup": "3 down days in a row",
@@ -2554,12 +2567,12 @@
   },
   "H": {
    "Ticker": "H",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 5.95,
-   "Daily swing %": 0.98,
-   "Any 5 days %": 0.17,
-   "Any 5 days up": 0.59,
+   "Year %": 5.85,
+   "Daily swing %": 0.99,
+   "Any 5 days %": 0.16,
+   "Any 5 days up": 0.58,
    "Today": [
     "3 down days in a row"
    ],
@@ -2596,12 +2609,12 @@
   },
   "IFC": {
    "Ticker": "IFC",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -0.12,
-   "Daily swing %": 1.38,
-   "Any 5 days %": 0.02,
-   "Any 5 days up": 0.47,
+   "Year %": -0.26,
+   "Daily swing %": 1.39,
+   "Any 5 days %": 0.01,
+   "Any 5 days up": 0.46,
    "Today": [
     "New 20-day high"
    ],
@@ -2622,10 +2635,10 @@
     },
     {
      "Setup": "RSI under 30",
-     "Times": 16,
-     "Avg next day %": -0.24,
-     "Avg 5 days %": -0.06,
-     "Up after 5 days": 0.5
+     "Times": 14,
+     "Avg next day %": -0.16,
+     "Avg 5 days %": 0.76,
+     "Up after 5 days": 0.57
     },
     {
      "Setup": "New 20-day high",
@@ -2645,12 +2658,12 @@
   },
   "IMO": {
    "Ticker": "IMO",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 44.17,
-   "Daily swing %": 1.92,
-   "Any 5 days %": 0.74,
-   "Any 5 days up": 0.59,
+   "Year %": 41.82,
+   "Daily swing %": 1.93,
+   "Any 5 days %": 0.73,
+   "Any 5 days up": 0.58,
    "Today": [
     "Jump day (+3% or more)"
    ],
@@ -2671,10 +2684,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 43,
-     "Avg next day %": -0.05,
-     "Avg 5 days %": 0.64,
-     "Up after 5 days": 0.53
+     "Times": 42,
+     "Avg next day %": -0.02,
+     "Avg 5 days %": 0.63,
+     "Up after 5 days": 0.52
     },
     {
      "Setup": "3 down days in a row",
@@ -2687,27 +2700,27 @@
   },
   "K": {
    "Ticker": "K",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -31.17,
-   "Daily swing %": 3.41,
+   "Year %": -34.22,
+   "Daily swing %": 3.42,
    "Any 5 days %": -0.51,
    "Any 5 days up": 0.46,
    "Today": [],
    "Setups": [
     {
      "Setup": "Drop day (-3% or worse)",
-     "Times": 43,
-     "Avg next day %": 0.1,
-     "Avg 5 days %": 0.68,
-     "Up after 5 days": 0.51
+     "Times": 42,
+     "Avg next day %": 0.03,
+     "Avg 5 days %": 0.56,
+     "Up after 5 days": 0.5
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 38,
-     "Avg next day %": 0.05,
-     "Avg 5 days %": -0.33,
-     "Up after 5 days": 0.55
+     "Times": 37,
+     "Avg next day %": 0.15,
+     "Avg 5 days %": -0.38,
+     "Up after 5 days": 0.54
     },
     {
      "Setup": "RSI under 30",
@@ -2718,10 +2731,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 15,
-     "Avg next day %": 0.0,
-     "Avg 5 days %": -3.87,
-     "Up after 5 days": 0.4
+     "Times": 14,
+     "Avg next day %": 0.25,
+     "Avg 5 days %": -4.27,
+     "Up after 5 days": 0.36
     },
     {
      "Setup": "3 down days in a row",
@@ -2734,10 +2747,10 @@
   },
   "L": {
    "Ticker": "L",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 10.39,
-   "Daily swing %": 1.36,
+   "Year %": 11.44,
+   "Daily swing %": 1.37,
    "Any 5 days %": 0.28,
    "Any 5 days up": 0.53,
    "Today": [],
@@ -2767,9 +2780,9 @@
   },
   "MFC": {
    "Ticker": "MFC",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 15.16,
+   "Year %": 14.31,
    "Daily swing %": 1.3,
    "Any 5 days %": 0.29,
    "Any 5 days up": 0.55,
@@ -2800,12 +2813,12 @@
   },
   "MG": {
    "Ticker": "MG",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 14.08,
+   "Year %": 14.79,
    "Daily swing %": 2.41,
-   "Any 5 days %": 0.38,
-   "Any 5 days up": 0.52,
+   "Any 5 days %": 0.41,
+   "Any 5 days up": 0.53,
    "Today": [],
    "Setups": [
     {
@@ -2831,18 +2844,18 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 15,
-     "Avg next day %": 1.66,
-     "Avg 5 days %": 0.43,
-     "Up after 5 days": 0.6
+     "Times": 14,
+     "Avg next day %": 1.69,
+     "Avg 5 days %": 0.6,
+     "Up after 5 days": 0.64
     }
    ]
   },
   "MRU": {
    "Ticker": "MRU",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -7.01,
+   "Year %": -5.74,
    "Daily swing %": 1.19,
    "Any 5 days %": -0.07,
    "Any 5 days up": 0.45,
@@ -2887,10 +2900,10 @@
   },
   "NA": {
    "Ticker": "NA",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 18.56,
-   "Daily swing %": 1.3,
+   "Year %": 17.11,
+   "Daily swing %": 1.31,
    "Any 5 days %": 0.35,
    "Any 5 days up": 0.53,
    "Today": [],
@@ -2904,10 +2917,10 @@
     },
     {
      "Setup": "RSI under 30",
-     "Times": 6,
-     "Avg next day %": 0.18,
-     "Avg 5 days %": 1.7,
-     "Up after 5 days": 0.67
+     "Times": 8,
+     "Avg next day %": 0.02,
+     "Avg 5 days %": 1.44,
+     "Up after 5 days": 0.62
     },
     {
      "Setup": "New 20-day high",
@@ -2918,19 +2931,19 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 28,
-     "Avg next day %": -0.01,
-     "Avg 5 days %": -0.29,
-     "Up after 5 days": 0.43
+     "Times": 26,
+     "Avg next day %": 0.01,
+     "Avg 5 days %": -0.09,
+     "Up after 5 days": 0.46
     }
    ]
   },
   "NTR": {
    "Ticker": "NTR",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 11.89,
-   "Daily swing %": 1.99,
+   "Year %": 10.26,
+   "Daily swing %": 2.0,
    "Any 5 days %": 0.25,
    "Any 5 days up": 0.49,
    "Today": [],
@@ -2951,10 +2964,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 26,
-     "Avg next day %": 0.12,
-     "Avg 5 days %": -0.87,
-     "Up after 5 days": 0.38
+     "Times": 25,
+     "Avg next day %": 0.17,
+     "Avg 5 days %": -0.99,
+     "Up after 5 days": 0.36
     },
     {
      "Setup": "3 down days in a row",
@@ -2967,10 +2980,10 @@
   },
   "OTEX": {
    "Ticker": "OTEX",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -33.42,
-   "Daily swing %": 2.44,
+   "Year %": -33.94,
+   "Daily swing %": 2.45,
    "Any 5 days %": -0.7,
    "Any 5 days up": 0.44,
    "Today": [],
@@ -2991,10 +3004,10 @@
     },
     {
      "Setup": "RSI under 30",
-     "Times": 16,
-     "Avg next day %": -0.84,
-     "Avg 5 days %": -4.1,
-     "Up after 5 days": 0.44
+     "Times": 14,
+     "Avg next day %": -0.97,
+     "Avg 5 days %": -4.02,
+     "Up after 5 days": 0.5
     },
     {
      "Setup": "New 20-day high",
@@ -3005,21 +3018,21 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 32,
-     "Avg next day %": -0.18,
-     "Avg 5 days %": -0.3,
-     "Up after 5 days": 0.44
+     "Times": 30,
+     "Avg next day %": -0.2,
+     "Avg 5 days %": -0.01,
+     "Up after 5 days": 0.47
     }
    ]
   },
   "POW": {
    "Ticker": "POW",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 29.4,
+   "Year %": 28.2,
    "Daily swing %": 1.39,
    "Any 5 days %": 0.53,
-   "Any 5 days up": 0.62,
+   "Any 5 days up": 0.61,
    "Today": [],
    "Setups": [
     {
@@ -3038,10 +3051,10 @@
     },
     {
      "Setup": "RSI under 30",
-     "Times": 4,
-     "Avg next day %": 1.26,
-     "Avg 5 days %": 1.24,
-     "Up after 5 days": 0.75
+     "Times": 10,
+     "Avg next day %": -0.42,
+     "Avg 5 days %": -1.16,
+     "Up after 5 days": 0.5
     },
     {
      "Setup": "New 20-day high",
@@ -3052,21 +3065,21 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 19,
-     "Avg next day %": 0.2,
-     "Avg 5 days %": -0.26,
-     "Up after 5 days": 0.47
+     "Times": 18,
+     "Avg next day %": 0.21,
+     "Avg 5 days %": -0.13,
+     "Up after 5 days": 0.5
     }
    ]
   },
   "PPL": {
    "Ticker": "PPL",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 44.44,
+   "Year %": 43.54,
    "Daily swing %": 1.27,
-   "Any 5 days %": 0.72,
-   "Any 5 days up": 0.59,
+   "Any 5 days %": 0.71,
+   "Any 5 days up": 0.58,
    "Today": [],
    "Setups": [
     {
@@ -3094,12 +3107,12 @@
   },
   "QSR": {
    "Ticker": "QSR",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 17.88,
+   "Year %": 17.41,
    "Daily swing %": 1.55,
-   "Any 5 days %": 0.38,
-   "Any 5 days up": 0.47,
+   "Any 5 days %": 0.4,
+   "Any 5 days up": 0.48,
    "Today": [],
    "Setups": [
     {
@@ -3125,21 +3138,21 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 23,
-     "Avg next day %": 0.11,
-     "Avg 5 days %": 0.25,
-     "Up after 5 days": 0.43
+     "Times": 21,
+     "Avg next day %": 0.12,
+     "Avg 5 days %": 0.55,
+     "Up after 5 days": 0.48
     }
    ]
   },
   "RCI.B": {
    "Ticker": "RCI.B",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 6.41,
-   "Daily swing %": 1.86,
-   "Any 5 days %": 0.18,
-   "Any 5 days up": 0.57,
+   "Year %": 6.33,
+   "Daily swing %": 1.87,
+   "Any 5 days %": 0.16,
+   "Any 5 days up": 0.56,
    "Today": [
     "New 20-day high"
    ],
@@ -3183,11 +3196,11 @@
   },
   "RY": {
    "Ticker": "RY",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 12.01,
+   "Year %": 10.48,
    "Daily swing %": 1.04,
-   "Any 5 days %": 0.23,
+   "Any 5 days %": 0.22,
    "Any 5 days up": 0.55,
    "Today": [],
    "Setups": [
@@ -3216,9 +3229,9 @@
   },
   "SAP": {
    "Ticker": "SAP",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 5.51,
+   "Year %": 5.13,
    "Daily swing %": 1.54,
    "Any 5 days %": 0.21,
    "Any 5 days up": 0.55,
@@ -3258,20 +3271,20 @@
   },
   "SHOP": {
    "Ticker": "SHOP",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 3.96,
-   "Daily swing %": 3.74,
-   "Any 5 days %": 0.39,
+   "Year %": 2.41,
+   "Daily swing %": 3.76,
+   "Any 5 days %": 0.41,
    "Any 5 days up": 0.51,
    "Today": [],
    "Setups": [
     {
      "Setup": "Drop day (-3% or worse)",
-     "Times": 43,
-     "Avg next day %": 0.19,
-     "Avg 5 days %": 2.53,
-     "Up after 5 days": 0.53
+     "Times": 41,
+     "Avg next day %": 0.33,
+     "Avg 5 days %": 2.85,
+     "Up after 5 days": 0.56
     },
     {
      "Setup": "Jump day (+3% or more)",
@@ -3282,10 +3295,10 @@
     },
     {
      "Setup": "RSI under 30",
-     "Times": 16,
-     "Avg next day %": 0.34,
-     "Avg 5 days %": -2.3,
-     "Up after 5 days": 0.38
+     "Times": 14,
+     "Avg next day %": 0.77,
+     "Avg 5 days %": -2.05,
+     "Up after 5 days": 0.43
     },
     {
      "Setup": "New 20-day high",
@@ -3296,20 +3309,20 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 25,
-     "Avg next day %": 0.59,
-     "Avg 5 days %": -0.29,
-     "Up after 5 days": 0.44
+     "Times": 23,
+     "Avg next day %": 0.86,
+     "Avg 5 days %": 0.04,
+     "Up after 5 days": 0.48
     }
    ]
   },
   "SLF": {
    "Ticker": "SLF",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 14.88,
+   "Year %": 13.71,
    "Daily swing %": 1.32,
-   "Any 5 days %": 0.29,
+   "Any 5 days %": 0.28,
    "Any 5 days up": 0.58,
    "Today": [],
    "Setups": [
@@ -3338,11 +3351,11 @@
   },
   "SU": {
    "Ticker": "SU",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 62.83,
-   "Daily swing %": 1.89,
-   "Any 5 days %": 1.02,
+   "Year %": 61.18,
+   "Daily swing %": 1.9,
+   "Any 5 days %": 1.0,
    "Any 5 days up": 0.67,
    "Today": [],
    "Setups": [
@@ -3369,10 +3382,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 51,
-     "Avg next day %": -0.16,
-     "Avg 5 days %": 0.76,
-     "Up after 5 days": 0.65
+     "Times": 50,
+     "Avg next day %": -0.13,
+     "Avg 5 days %": 0.72,
+     "Up after 5 days": 0.64
     },
     {
      "Setup": "3 down days in a row",
@@ -3385,12 +3398,12 @@
   },
   "T": {
    "Ticker": "T",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -19.09,
-   "Daily swing %": 2.05,
-   "Any 5 days %": -0.33,
-   "Any 5 days up": 0.43,
+   "Year %": -18.91,
+   "Daily swing %": 2.06,
+   "Any 5 days %": -0.35,
+   "Any 5 days up": 0.42,
    "Today": [],
    "Setups": [
     {
@@ -3423,21 +3436,21 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 34,
-     "Avg next day %": -0.21,
-     "Avg 5 days %": 1.18,
-     "Up after 5 days": 0.47
+     "Times": 33,
+     "Avg next day %": -0.24,
+     "Avg 5 days %": 1.14,
+     "Up after 5 days": 0.45
     }
    ]
   },
   "TECK.B": {
    "Ticker": "TECK.B",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 22.15,
-   "Daily swing %": 3.08,
-   "Any 5 days %": 0.56,
-   "Any 5 days up": 0.55,
+   "Year %": 22.61,
+   "Daily swing %": 3.09,
+   "Any 5 days %": 0.51,
+   "Any 5 days up": 0.54,
    "Today": [],
    "Setups": [
     {
@@ -3449,34 +3462,34 @@
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 35,
-     "Avg next day %": -0.82,
-     "Avg 5 days %": 0.56,
-     "Up after 5 days": 0.63
+     "Times": 34,
+     "Avg next day %": -0.73,
+     "Avg 5 days %": 0.43,
+     "Up after 5 days": 0.62
     },
     {
      "Setup": "New 20-day high",
-     "Times": 30,
-     "Avg next day %": -0.62,
-     "Avg 5 days %": -2.13,
-     "Up after 5 days": 0.33
+     "Times": 29,
+     "Avg next day %": -0.51,
+     "Avg 5 days %": -2.39,
+     "Up after 5 days": 0.31
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 28,
-     "Avg next day %": 0.63,
-     "Avg 5 days %": 2.4,
-     "Up after 5 days": 0.64
+     "Times": 27,
+     "Avg next day %": 0.44,
+     "Avg 5 days %": 2.1,
+     "Up after 5 days": 0.63
     }
    ]
   },
   "TD": {
    "Ticker": "TD",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 21.58,
+   "Year %": 21.11,
    "Daily swing %": 1.17,
-   "Any 5 days %": 0.4,
+   "Any 5 days %": 0.39,
    "Any 5 days up": 0.57,
    "Today": [],
    "Setups": [
@@ -3496,20 +3509,20 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 19,
-     "Avg next day %": 0.11,
-     "Avg 5 days %": 0.32,
-     "Up after 5 days": 0.63
+     "Times": 18,
+     "Avg next day %": 0.08,
+     "Avg 5 days %": 0.26,
+     "Up after 5 days": 0.61
     }
    ]
   },
   "TOU": {
    "Ticker": "TOU",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 3.0,
-   "Daily swing %": 1.6,
-   "Any 5 days %": 0.06,
+   "Year %": 1.6,
+   "Daily swing %": 1.61,
+   "Any 5 days %": 0.04,
    "Any 5 days up": 0.49,
    "Today": [],
    "Setups": [
@@ -3545,10 +3558,10 @@
   },
   "TRI": {
    "Ticker": "TRI",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -20.28,
-   "Daily swing %": 3.34,
+   "Year %": -21.01,
+   "Daily swing %": 3.35,
    "Any 5 days %": -0.21,
    "Any 5 days up": 0.46,
    "Today": [],
@@ -3569,10 +3582,10 @@
     },
     {
      "Setup": "RSI under 30",
-     "Times": 22,
-     "Avg next day %": -0.85,
-     "Avg 5 days %": -2.53,
-     "Up after 5 days": 0.27
+     "Times": 20,
+     "Avg next day %": -0.96,
+     "Avg 5 days %": -2.39,
+     "Up after 5 days": 0.3
     },
     {
      "Setup": "New 20-day high",
@@ -3583,20 +3596,20 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 37,
-     "Avg next day %": -0.73,
-     "Avg 5 days %": 0.15,
-     "Up after 5 days": 0.49
+     "Times": 35,
+     "Avg next day %": -0.78,
+     "Avg 5 days %": 0.39,
+     "Up after 5 days": 0.51
     }
    ]
   },
   "TRP": {
    "Ticker": "TRP",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 28.93,
+   "Year %": 27.29,
    "Daily swing %": 1.23,
-   "Any 5 days %": 0.47,
+   "Any 5 days %": 0.45,
    "Any 5 days up": 0.6,
    "Today": [
     "Jump day (+3% or more)",
@@ -3626,20 +3639,20 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 29,
-     "Avg next day %": 0.18,
-     "Avg 5 days %": 1.87,
-     "Up after 5 days": 0.76
+     "Times": 28,
+     "Avg next day %": 0.13,
+     "Avg 5 days %": 1.74,
+     "Up after 5 days": 0.75
     }
    ]
   },
   "WCN": {
    "Ticker": "WCN",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 1.28,
-   "Daily swing %": 1.68,
-   "Any 5 days %": 0.09,
+   "Year %": 0.7,
+   "Daily swing %": 1.69,
+   "Any 5 days %": 0.08,
    "Any 5 days up": 0.46,
    "Today": [],
    "Setups": [
@@ -3666,21 +3679,21 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 28,
-     "Avg next day %": 0.14,
-     "Avg 5 days %": 1.1,
-     "Up after 5 days": 0.61
+     "Times": 27,
+     "Avg next day %": 0.1,
+     "Avg 5 days %": 1.09,
+     "Up after 5 days": 0.59
     }
    ]
   },
   "WN": {
    "Ticker": "WN",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 22.23,
-   "Daily swing %": 1.31,
-   "Any 5 days %": 0.47,
-   "Any 5 days up": 0.55,
+   "Year %": 23.06,
+   "Daily swing %": 1.32,
+   "Any 5 days %": 0.48,
+   "Any 5 days up": 0.56,
    "Today": [],
    "Setups": [
     {
@@ -3715,9 +3728,9 @@
   },
   "WPM": {
    "Ticker": "WPM",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 21.01,
+   "Year %": 14.53,
    "Daily swing %": 3.36,
    "Any 5 days %": 0.62,
    "Any 5 days up": 0.52,
@@ -3739,10 +3752,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 26,
-     "Avg next day %": -0.35,
-     "Avg 5 days %": -2.09,
-     "Up after 5 days": 0.38
+     "Times": 25,
+     "Avg next day %": -0.25,
+     "Avg 5 days %": -2.32,
+     "Up after 5 days": 0.36
     },
     {
      "Setup": "3 down days in a row",
@@ -3755,12 +3768,12 @@
   },
   "WSP": {
    "Ticker": "WSP",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -15.7,
+   "Year %": -16.87,
    "Daily swing %": 2.23,
-   "Any 5 days %": -0.26,
-   "Any 5 days up": 0.47,
+   "Any 5 days %": -0.27,
+   "Any 5 days up": 0.46,
    "Today": [
     "New 20-day high"
    ],
@@ -3804,10 +3817,10 @@
   },
   "X": {
    "Ticker": "X",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 23.65,
-   "Daily swing %": 1.52,
+   "Year %": 21.97,
+   "Daily swing %": 1.53,
    "Any 5 days %": 0.45,
    "Any 5 days up": 0.58,
    "Today": [],
@@ -3828,10 +3841,10 @@
     },
     {
      "Setup": "RSI under 30",
-     "Times": 8,
-     "Avg next day %": 1.02,
-     "Avg 5 days %": 3.05,
-     "Up after 5 days": 0.75
+     "Times": 10,
+     "Avg next day %": 0.64,
+     "Avg 5 days %": 2.0,
+     "Up after 5 days": 0.6
     },
     {
      "Setup": "New 20-day high",
@@ -3851,12 +3864,12 @@
   },
   "CLS": {
    "Ticker": "CLS",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -5.61,
-   "Daily swing %": 5.14,
-   "Any 5 days %": 0.05,
-   "Any 5 days up": 0.51,
+   "Year %": -16.51,
+   "Daily swing %": 5.12,
+   "Any 5 days %": -0.0,
+   "Any 5 days up": 0.5,
    "Today": [
     "New 20-day high"
    ],
@@ -3891,36 +3904,36 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 22,
-     "Avg next day %": 0.99,
-     "Avg 5 days %": -1.47,
-     "Up after 5 days": 0.5
+     "Times": 21,
+     "Avg next day %": 1.35,
+     "Avg 5 days %": -1.97,
+     "Up after 5 days": 0.48
     }
    ]
   },
   "AC": {
    "Ticker": "AC",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 23.99,
-   "Daily swing %": 2.61,
-   "Any 5 days %": 0.61,
+   "Year %": 20.3,
+   "Daily swing %": 2.62,
+   "Any 5 days %": 0.62,
    "Any 5 days up": 0.5,
    "Today": [],
    "Setups": [
     {
      "Setup": "Drop day (-3% or worse)",
-     "Times": 27,
-     "Avg next day %": 0.51,
-     "Avg 5 days %": -0.77,
-     "Up after 5 days": 0.44
+     "Times": 26,
+     "Avg next day %": 0.38,
+     "Avg 5 days %": -0.88,
+     "Up after 5 days": 0.42
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 32,
-     "Avg next day %": 0.18,
-     "Avg 5 days %": 1.27,
-     "Up after 5 days": 0.56
+     "Times": 31,
+     "Avg next day %": 0.19,
+     "Avg 5 days %": 1.37,
+     "Up after 5 days": 0.58
     },
     {
      "Setup": "RSI under 30",
@@ -3947,9 +3960,9 @@
   },
   "XIU": {
    "Ticker": "XIU",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 11.42,
+   "Year %": 9.96,
    "Daily swing %": 0.85,
    "Any 5 days %": 0.19,
    "Any 5 days up": 0.59,
@@ -3973,12 +3986,12 @@
   },
   "XIC": {
    "Ticker": "XIC",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 10.62,
+   "Year %": 8.74,
    "Daily swing %": 0.93,
-   "Any 5 days %": 0.18,
-   "Any 5 days up": 0.55,
+   "Any 5 days %": 0.17,
+   "Any 5 days up": 0.56,
    "Today": [],
    "Setups": [
     {
@@ -3999,12 +4012,12 @@
   },
   "ZEB": {
    "Ticker": "ZEB",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 17.32,
+   "Year %": 16.48,
    "Daily swing %": 1.11,
    "Any 5 days %": 0.32,
-   "Any 5 days up": 0.59,
+   "Any 5 days up": 0.58,
    "Today": [],
    "Setups": [
     {
@@ -4032,12 +4045,12 @@
   },
   "XFN": {
    "Ticker": "XFN",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 13.89,
+   "Year %": 12.78,
    "Daily swing %": 1.01,
-   "Any 5 days %": 0.25,
-   "Any 5 days up": 0.59,
+   "Any 5 days %": 0.24,
+   "Any 5 days up": 0.58,
    "Today": [],
    "Setups": [
     {
@@ -4049,21 +4062,21 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 23,
-     "Avg next day %": 0.06,
-     "Avg 5 days %": -0.43,
-     "Up after 5 days": 0.48
+     "Times": 22,
+     "Avg next day %": 0.03,
+     "Avg 5 days %": -0.44,
+     "Up after 5 days": 0.5
     }
    ]
   },
   "XEG": {
    "Ticker": "XEG",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 45.26,
-   "Daily swing %": 1.76,
-   "Any 5 days %": 0.76,
-   "Any 5 days up": 0.63,
+   "Year %": 42.96,
+   "Daily swing %": 1.77,
+   "Any 5 days %": 0.75,
+   "Any 5 days up": 0.62,
    "Today": [],
    "Setups": [
     {
@@ -4075,17 +4088,17 @@
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 9,
-     "Avg next day %": -0.25,
-     "Avg 5 days %": 0.51,
-     "Up after 5 days": 0.67
+     "Times": 8,
+     "Avg next day %": -0.12,
+     "Avg 5 days %": 0.27,
+     "Up after 5 days": 0.62
     },
     {
      "Setup": "New 20-day high",
-     "Times": 49,
-     "Avg next day %": -0.08,
-     "Avg 5 days %": 0.54,
-     "Up after 5 days": 0.63
+     "Times": 48,
+     "Avg next day %": -0.06,
+     "Avg 5 days %": 0.5,
+     "Up after 5 days": 0.62
     },
     {
      "Setup": "3 down days in a row",
@@ -4098,9 +4111,9 @@
   },
   "XGD": {
    "Ticker": "XGD",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -1.68,
+   "Year %": -6.71,
    "Daily swing %": 3.09,
    "Any 5 days %": 0.15,
    "Any 5 days up": 0.47,
@@ -4122,10 +4135,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 24,
-     "Avg next day %": 0.11,
-     "Avg 5 days %": -2.63,
-     "Up after 5 days": 0.42
+     "Times": 23,
+     "Avg next day %": 0.19,
+     "Avg 5 days %": -2.91,
+     "Up after 5 days": 0.39
     },
     {
      "Setup": "3 down days in a row",
@@ -4138,9 +4151,9 @@
   },
   "ZGD": {
    "Ticker": "ZGD",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -3.65,
+   "Year %": -9.14,
    "Daily swing %": 3.34,
    "Any 5 days %": 0.15,
    "Any 5 days up": 0.47,
@@ -4155,10 +4168,10 @@
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 43,
-     "Avg next day %": 0.34,
-     "Avg 5 days %": 0.97,
-     "Up after 5 days": 0.51
+     "Times": 42,
+     "Avg next day %": 0.38,
+     "Avg 5 days %": 0.87,
+     "Up after 5 days": 0.5
     },
     {
      "Setup": "RSI under 30",
@@ -4169,10 +4182,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 28,
-     "Avg next day %": -0.07,
-     "Avg 5 days %": -2.86,
-     "Up after 5 days": 0.39
+     "Times": 27,
+     "Avg next day %": -0.02,
+     "Avg 5 days %": -3.17,
+     "Up after 5 days": 0.37
     },
     {
      "Setup": "3 down days in a row",
@@ -4185,9 +4198,9 @@
   },
   "XMA": {
    "Ticker": "XMA",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -2.64,
+   "Year %": -7.13,
    "Daily swing %": 2.81,
    "Any 5 days %": 0.08,
    "Any 5 days up": 0.49,
@@ -4216,10 +4229,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 24,
-     "Avg next day %": 0.24,
-     "Avg 5 days %": -1.88,
-     "Up after 5 days": 0.46
+     "Times": 23,
+     "Avg next day %": 0.3,
+     "Avg 5 days %": -2.13,
+     "Up after 5 days": 0.43
     },
     {
      "Setup": "3 down days in a row",
@@ -4232,11 +4245,11 @@
   },
   "XIT": {
    "Ticker": "XIT",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 3.97,
+   "Year %": 0.94,
    "Daily swing %": 2.13,
-   "Any 5 days %": 0.1,
+   "Any 5 days %": 0.09,
    "Any 5 days up": 0.5,
    "Today": [
     "New 20-day high"
@@ -4244,10 +4257,10 @@
    "Setups": [
     {
      "Setup": "Drop day (-3% or worse)",
-     "Times": 20,
-     "Avg next day %": -0.42,
-     "Avg 5 days %": -0.17,
-     "Up after 5 days": 0.5
+     "Times": 19,
+     "Avg next day %": -0.39,
+     "Avg 5 days %": -0.13,
+     "Up after 5 days": 0.53
     },
     {
      "Setup": "Jump day (+3% or more)",
@@ -4258,10 +4271,10 @@
     },
     {
      "Setup": "RSI under 30",
-     "Times": 15,
-     "Avg next day %": -0.02,
-     "Avg 5 days %": -0.19,
-     "Up after 5 days": 0.47
+     "Times": 19,
+     "Avg next day %": -0.33,
+     "Avg 5 days %": -2.81,
+     "Up after 5 days": 0.32
     },
     {
      "Setup": "New 20-day high",
@@ -4272,21 +4285,21 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 27,
-     "Avg next day %": 0.85,
-     "Avg 5 days %": 0.83,
+     "Times": 25,
+     "Avg next day %": 1.03,
+     "Avg 5 days %": 0.93,
      "Up after 5 days": 0.52
     }
    ]
   },
   "XRE": {
    "Ticker": "XRE",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 3.99,
+   "Year %": 4.53,
    "Daily swing %": 0.79,
    "Any 5 days %": 0.1,
-   "Any 5 days up": 0.47,
+   "Any 5 days up": 0.48,
    "Today": [],
    "Setups": [
     {
@@ -4305,29 +4318,29 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 22,
-     "Avg next day %": 0.24,
-     "Avg 5 days %": 0.59,
-     "Up after 5 days": 0.64
+     "Times": 21,
+     "Avg next day %": 0.23,
+     "Avg 5 days %": 0.68,
+     "Up after 5 days": 0.67
     }
    ]
   },
   "ZRE": {
    "Ticker": "ZRE",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 2.08,
-   "Daily swing %": 0.77,
+   "Year %": 2.17,
+   "Daily swing %": 0.78,
    "Any 5 days %": 0.05,
    "Any 5 days up": 0.49,
    "Today": [],
    "Setups": [
     {
      "Setup": "RSI under 30",
-     "Times": 15,
-     "Avg next day %": 0.01,
-     "Avg 5 days %": -0.6,
-     "Up after 5 days": 0.27
+     "Times": 14,
+     "Avg next day %": 0.0,
+     "Avg 5 days %": -0.59,
+     "Up after 5 days": 0.29
     },
     {
      "Setup": "New 20-day high",
@@ -4347,10 +4360,10 @@
   },
   "ZUT": {
    "Ticker": "ZUT",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 31.8,
-   "Daily swing %": 0.77,
+   "Year %": 31.96,
+   "Daily swing %": 0.78,
    "Any 5 days %": 0.57,
    "Any 5 days up": 0.67,
    "Today": [],
@@ -4364,10 +4377,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 63,
-     "Avg next day %": 0.19,
+     "Times": 62,
+     "Avg next day %": 0.21,
      "Avg 5 days %": 1.1,
-     "Up after 5 days": 0.75
+     "Up after 5 days": 0.74
     },
     {
      "Setup": "3 down days in a row",
@@ -4380,9 +4393,9 @@
   },
   "XUT": {
    "Ticker": "XUT",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 25.53,
+   "Year %": 25.73,
    "Daily swing %": 0.68,
    "Any 5 days %": 0.47,
    "Any 5 days up": 0.67,
@@ -4397,10 +4410,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 61,
-     "Avg next day %": 0.17,
+     "Times": 60,
+     "Avg next day %": 0.18,
      "Avg 5 days %": 0.57,
-     "Up after 5 days": 0.69
+     "Up after 5 days": 0.68
     },
     {
      "Setup": "3 down days in a row",
@@ -4413,11 +4426,11 @@
   },
   "XHC": {
    "Ticker": "XHC",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 12.45,
+   "Year %": 11.12,
    "Daily swing %": 1.06,
-   "Any 5 days %": 0.24,
+   "Any 5 days %": 0.23,
    "Any 5 days up": 0.55,
    "Today": [],
    "Setups": [
@@ -4437,21 +4450,21 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 35,
-     "Avg next day %": 0.14,
-     "Avg 5 days %": 1.26,
+     "Times": 34,
+     "Avg next day %": 0.1,
+     "Avg 5 days %": 1.28,
      "Up after 5 days": 0.71
     }
    ]
   },
   "ZIN": {
    "Ticker": "ZIN",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 26.21,
-   "Daily swing %": 1.15,
-   "Any 5 days %": 0.43,
-   "Any 5 days up": 0.61,
+   "Year %": 24.27,
+   "Daily swing %": 1.16,
+   "Any 5 days %": 0.42,
+   "Any 5 days up": 0.6,
    "Today": [],
    "Setups": [
     {
@@ -4479,11 +4492,11 @@
   },
   "VFV": {
    "Ticker": "VFV",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 12.85,
-   "Daily swing %": 0.99,
-   "Any 5 days %": 0.18,
+   "Year %": 11.43,
+   "Daily swing %": 1.0,
+   "Any 5 days %": 0.17,
    "Any 5 days up": 0.5,
    "Today": [],
    "Setups": [
@@ -4505,11 +4518,11 @@
   },
   "ZSP": {
    "Ticker": "ZSP",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 12.92,
-   "Daily swing %": 0.99,
-   "Any 5 days %": 0.18,
+   "Year %": 11.44,
+   "Daily swing %": 1.0,
+   "Any 5 days %": 0.17,
    "Any 5 days up": 0.51,
    "Today": [],
    "Setups": [
@@ -4531,9 +4544,9 @@
   },
   "XUS": {
    "Ticker": "XUS",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 12.47,
+   "Year %": 11.0,
    "Daily swing %": 1.0,
    "Any 5 days %": 0.17,
    "Any 5 days up": 0.51,
@@ -4557,11 +4570,11 @@
   },
   "XQQ": {
    "Ticker": "XQQ",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 8.93,
+   "Year %": 7.08,
    "Daily swing %": 1.54,
-   "Any 5 days %": 0.1,
+   "Any 5 days %": 0.09,
    "Any 5 days up": 0.48,
    "Today": [
     "New 20-day high"
@@ -4597,20 +4610,20 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 20,
-     "Avg next day %": 0.51,
-     "Avg 5 days %": 1.2,
-     "Up after 5 days": 0.55
+     "Times": 19,
+     "Avg next day %": 0.47,
+     "Avg 5 days %": 1.07,
+     "Up after 5 days": 0.53
     }
    ]
   },
   "ZQQ": {
    "Ticker": "ZQQ",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 8.88,
+   "Year %": 7.0,
    "Daily swing %": 1.55,
-   "Any 5 days %": 0.1,
+   "Any 5 days %": 0.09,
    "Any 5 days up": 0.48,
    "Today": [
     "New 20-day high"
@@ -4655,9 +4668,9 @@
   },
   "ZNQ": {
    "Ticker": "ZNQ",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 16.27,
+   "Year %": 14.52,
    "Daily swing %": 1.55,
    "Any 5 days %": 0.24,
    "Any 5 days up": 0.51,
@@ -4697,11 +4710,11 @@
   },
   "XEF": {
    "Ticker": "XEF",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 7.5,
-   "Daily swing %": 1.02,
-   "Any 5 days %": 0.14,
+   "Year %": 6.71,
+   "Daily swing %": 1.03,
+   "Any 5 days %": 0.13,
    "Any 5 days up": 0.51,
    "Today": [],
    "Setups": [
@@ -4730,11 +4743,11 @@
   },
   "XEC": {
    "Ticker": "XEC",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 12.15,
+   "Year %": 10.63,
    "Daily swing %": 1.75,
-   "Any 5 days %": 0.24,
+   "Any 5 days %": 0.23,
    "Any 5 days up": 0.55,
    "Today": [],
    "Setups": [
@@ -4777,9 +4790,9 @@
   },
   "ZEA": {
    "Ticker": "ZEA",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 7.7,
+   "Year %": 6.75,
    "Daily swing %": 1.02,
    "Any 5 days %": 0.14,
    "Any 5 days up": 0.51,
@@ -4810,10 +4823,10 @@
   },
   "CGL.C": {
    "Ticker": "CGL.C",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -12.26,
-   "Daily swing %": 1.78,
+   "Year %": -14.25,
+   "Daily swing %": 1.79,
    "Any 5 days %": -0.21,
    "Any 5 days up": 0.47,
    "Today": [],
@@ -4841,10 +4854,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 18,
-     "Avg next day %": 0.48,
-     "Avg 5 days %": -0.32,
-     "Up after 5 days": 0.56
+     "Times": 16,
+     "Avg next day %": 0.36,
+     "Avg 5 days %": -1.37,
+     "Up after 5 days": 0.5
     },
     {
      "Setup": "3 down days in a row",
@@ -4857,12 +4870,12 @@
   },
   "ZJG": {
    "Ticker": "ZJG",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -8.96,
+   "Year %": -14.65,
    "Daily swing %": 3.42,
-   "Any 5 days %": 0.05,
-   "Any 5 days up": 0.45,
+   "Any 5 days %": 0.04,
+   "Any 5 days up": 0.44,
    "Today": [],
    "Setups": [
     {
@@ -4874,10 +4887,10 @@
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 40,
-     "Avg next day %": 0.54,
-     "Avg 5 days %": 0.55,
-     "Up after 5 days": 0.5
+     "Times": 39,
+     "Avg next day %": 0.57,
+     "Avg 5 days %": 0.38,
+     "Up after 5 days": 0.49
     },
     {
      "Setup": "RSI under 30",
@@ -4888,10 +4901,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 24,
-     "Avg next day %": -0.22,
-     "Avg 5 days %": -2.48,
-     "Up after 5 days": 0.38
+     "Times": 23,
+     "Avg next day %": -0.21,
+     "Avg 5 days %": -2.9,
+     "Up after 5 days": 0.35
     },
     {
      "Setup": "3 down days in a row",
@@ -4904,11 +4917,11 @@
   },
   "HUC": {
    "Ticker": "HUC",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 33.53,
+   "Year %": 30.14,
    "Daily swing %": 1.68,
-   "Any 5 days %": 0.6,
+   "Any 5 days %": 0.59,
    "Any 5 days up": 0.6,
    "Today": [],
    "Setups": [
@@ -4928,10 +4941,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 57,
-     "Avg next day %": 0.06,
-     "Avg 5 days %": 1.66,
-     "Up after 5 days": 0.67
+     "Times": 56,
+     "Avg next day %": 0.09,
+     "Avg 5 days %": 1.65,
+     "Up after 5 days": 0.66
     },
     {
      "Setup": "3 down days in a row",
@@ -4944,12 +4957,12 @@
   },
   "XBB": {
    "Ticker": "XBB",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -1.88,
+   "Year %": -1.74,
    "Daily swing %": 0.31,
    "Any 5 days %": -0.03,
-   "Any 5 days up": 0.48,
+   "Any 5 days up": 0.47,
    "Today": [
     "3 down days in a row"
    ],
@@ -4970,20 +4983,20 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 12,
+     "Times": 11,
      "Avg next day %": 0.05,
-     "Avg 5 days %": 0.09,
-     "Up after 5 days": 0.5
+     "Avg 5 days %": 0.1,
+     "Up after 5 days": 0.55
     }
    ]
   },
   "ZAG": {
    "Ticker": "ZAG",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -1.74,
+   "Year %": -1.67,
    "Daily swing %": 0.31,
-   "Any 5 days %": -0.02,
+   "Any 5 days %": -0.03,
    "Any 5 days up": 0.51,
    "Today": [
     "3 down days in a row"
@@ -5005,18 +5018,18 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 13,
-     "Avg next day %": 0.04,
-     "Avg 5 days %": -0.06,
-     "Up after 5 days": 0.54
+     "Times": 12,
+     "Avg next day %": 0.03,
+     "Avg 5 days %": -0.09,
+     "Up after 5 days": 0.5
     }
    ]
   },
   "CASH": {
    "Ticker": "CASH",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 0.1,
+   "Year %": 0.06,
    "Daily swing %": 0.04,
    "Any 5 days %": 0.0,
    "Any 5 days up": 0.76,
@@ -5033,9 +5046,9 @@
   },
   "ZMMK": {
    "Ticker": "ZMMK",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 0.0,
+   "Year %": -0.02,
    "Daily swing %": 0.04,
    "Any 5 days %": -0.0,
    "Any 5 days up": 0.76,
@@ -5052,11 +5065,11 @@
   },
   "HOU": {
    "Ticker": "HOU",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 152.04,
-   "Daily swing %": 6.32,
-   "Any 5 days %": 2.58,
+   "Year %": 134.3,
+   "Daily swing %": 6.34,
+   "Any 5 days %": 2.55,
    "Any 5 days up": 0.53,
    "Today": [],
    "Setups": [
@@ -5069,10 +5082,10 @@
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 78,
-     "Avg next day %": 0.81,
-     "Avg 5 days %": 3.87,
-     "Up after 5 days": 0.54
+     "Times": 77,
+     "Avg next day %": 0.88,
+     "Avg 5 days %": 3.81,
+     "Up after 5 days": 0.53
     },
     {
      "Setup": "New 20-day high",
@@ -5092,11 +5105,11 @@
   },
   "HOD": {
    "Ticker": "HOD",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -89.79,
-   "Daily swing %": 6.22,
-   "Any 5 days %": -3.41,
+   "Year %": -88.98,
+   "Daily swing %": 6.24,
+   "Any 5 days %": -3.39,
    "Any 5 days up": 0.4,
    "Today": [
     "3 down days in a row"
@@ -5104,10 +5117,10 @@
    "Setups": [
     {
      "Setup": "Drop day (-3% or worse)",
-     "Times": 79,
-     "Avg next day %": -1.0,
-     "Avg 5 days %": -4.99,
-     "Up after 5 days": 0.35
+     "Times": 78,
+     "Avg next day %": -1.06,
+     "Avg 5 days %": -4.94,
+     "Up after 5 days": 0.36
     },
     {
      "Setup": "Jump day (+3% or more)",
@@ -5118,10 +5131,10 @@
     },
     {
      "Setup": "RSI under 30",
-     "Times": 36,
-     "Avg next day %": -1.4,
-     "Avg 5 days %": -6.05,
-     "Up after 5 days": 0.42
+     "Times": 34,
+     "Avg next day %": -1.23,
+     "Avg 5 days %": -6.11,
+     "Up after 5 days": 0.44
     },
     {
      "Setup": "New 20-day high",
@@ -5141,11 +5154,11 @@
   },
   "HNU": {
    "Ticker": "HNU",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -12.4,
-   "Daily swing %": 6.02,
-   "Any 5 days %": 0.76,
+   "Year %": -9.93,
+   "Daily swing %": 6.03,
+   "Any 5 days %": 0.64,
    "Any 5 days up": 0.47,
    "Today": [
     "3 down days in a row"
@@ -5160,10 +5173,10 @@
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 58,
-     "Avg next day %": 0.49,
-     "Avg 5 days %": 0.69,
-     "Up after 5 days": 0.45
+     "Times": 56,
+     "Avg next day %": 0.2,
+     "Avg 5 days %": -0.2,
+     "Up after 5 days": 0.43
     },
     {
      "Setup": "RSI under 30",
@@ -5174,10 +5187,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 22,
-     "Avg next day %": 0.67,
-     "Avg 5 days %": -1.26,
-     "Up after 5 days": 0.32
+     "Times": 21,
+     "Avg next day %": 0.85,
+     "Avg 5 days %": -1.92,
+     "Up after 5 days": 0.29
     },
     {
      "Setup": "3 down days in a row",
@@ -5190,20 +5203,20 @@
   },
   "HND": {
    "Ticker": "HND",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -44.23,
-   "Daily swing %": 6.9,
-   "Any 5 days %": -0.27,
+   "Year %": -45.67,
+   "Daily swing %": 6.91,
+   "Any 5 days %": -0.13,
    "Any 5 days up": 0.52,
    "Today": [],
    "Setups": [
     {
      "Setup": "Drop day (-3% or worse)",
-     "Times": 57,
-     "Avg next day %": 0.37,
-     "Avg 5 days %": 1.03,
-     "Up after 5 days": 0.54
+     "Times": 55,
+     "Avg next day %": 0.69,
+     "Avg 5 days %": 1.91,
+     "Up after 5 days": 0.56
     },
     {
      "Setup": "Jump day (+3% or more)",
@@ -5221,20 +5234,20 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 27,
-     "Avg next day %": 1.51,
-     "Avg 5 days %": 2.81,
-     "Up after 5 days": 0.59
+     "Times": 25,
+     "Avg next day %": 2.31,
+     "Avg 5 days %": 4.88,
+     "Up after 5 days": 0.64
     }
    ]
   },
   "CNDU": {
    "Ticker": "CNDU",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 21.19,
+   "Year %": 18.19,
    "Daily swing %": 1.72,
-   "Any 5 days %": 0.37,
+   "Any 5 days %": 0.36,
    "Any 5 days up": 0.56,
    "Today": [],
    "Setups": [
@@ -5261,21 +5274,21 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 23,
-     "Avg next day %": 0.15,
-     "Avg 5 days %": 0.23,
-     "Up after 5 days": 0.65
+     "Times": 22,
+     "Avg next day %": 0.13,
+     "Avg 5 days %": 0.2,
+     "Up after 5 days": 0.64
     }
    ]
   },
   "CNDD": {
    "Ticker": "CNDD",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -23.69,
+   "Year %": -23.0,
    "Daily swing %": 1.71,
-   "Any 5 days %": -0.41,
-   "Any 5 days up": 0.39,
+   "Any 5 days %": -0.4,
+   "Any 5 days up": 0.4,
    "Today": [
     "3 down days in a row"
    ],
@@ -5312,11 +5325,11 @@
   },
   "SPXU": {
    "Ticker": "SPXU",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 6.46,
-   "Daily swing %": 2.02,
-   "Any 5 days %": 0.03,
+   "Year %": 3.28,
+   "Daily swing %": 2.03,
+   "Any 5 days %": 0.01,
    "Any 5 days up": 0.47,
    "Today": [],
    "Setups": [
@@ -5350,20 +5363,20 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 27,
-     "Avg next day %": 0.77,
-     "Avg 5 days %": 0.54,
-     "Up after 5 days": 0.44
+     "Times": 26,
+     "Avg next day %": 0.71,
+     "Avg 5 days %": 0.35,
+     "Up after 5 days": 0.42
     }
    ]
   },
   "SPXD": {
    "Ticker": "SPXD",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -15.44,
-   "Daily swing %": 2.01,
-   "Any 5 days %": -0.07,
+   "Year %": -12.84,
+   "Daily swing %": 2.02,
+   "Any 5 days %": -0.05,
    "Any 5 days up": 0.5,
    "Today": [
     "3 down days in a row"
@@ -5408,12 +5421,12 @@
   },
   "TOI.V": {
    "Ticker": "TOI:V",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -27.85,
-   "Daily swing %": 2.59,
-   "Any 5 days %": -0.53,
-   "Any 5 days up": 0.46,
+   "Year %": -28.31,
+   "Daily swing %": 2.6,
+   "Any 5 days %": -0.54,
+   "Any 5 days up": 0.45,
    "Today": [],
    "Setups": [
     {
@@ -5432,10 +5445,10 @@
     },
     {
      "Setup": "RSI under 30",
-     "Times": 13,
-     "Avg next day %": -0.4,
-     "Avg 5 days %": -2.76,
-     "Up after 5 days": 0.31
+     "Times": 14,
+     "Avg next day %": -0.65,
+     "Avg 5 days %": -2.96,
+     "Up after 5 days": 0.29
     },
     {
      "Setup": "New 20-day high",
@@ -5455,11 +5468,11 @@
   },
   "LMN.V": {
    "Ticker": "LMN:V",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 3.04,
+   "Year %": 0.74,
    "Daily swing %": 3.09,
-   "Any 5 days %": 0.18,
+   "Any 5 days %": 0.15,
    "Any 5 days up": 0.43,
    "Today": [],
    "Setups": [
@@ -5480,8 +5493,8 @@
     {
      "Setup": "RSI under 30",
      "Times": 19,
-     "Avg next day %": -0.83,
-     "Avg 5 days %": -3.05,
+     "Avg next day %": -1.0,
+     "Avg 5 days %": -3.54,
      "Up after 5 days": 0.26
     },
     {
@@ -5502,11 +5515,11 @@
   },
   "MKO.V": {
    "Ticker": "MKO:V",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": 34.13,
-   "Daily swing %": 3.43,
-   "Any 5 days %": 0.9,
+   "Year %": 28.95,
+   "Daily swing %": 3.44,
+   "Any 5 days %": 0.91,
    "Any 5 days up": 0.54,
    "Today": [],
    "Setups": [
@@ -5519,10 +5532,10 @@
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 49,
-     "Avg next day %": 0.79,
-     "Avg 5 days %": 1.94,
-     "Up after 5 days": 0.61
+     "Times": 48,
+     "Avg next day %": 0.76,
+     "Avg 5 days %": 1.81,
+     "Up after 5 days": 0.6
     },
     {
      "Setup": "RSI under 30",
@@ -5533,10 +5546,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 30,
-     "Avg next day %": 0.94,
-     "Avg 5 days %": 0.0,
-     "Up after 5 days": 0.47
+     "Times": 28,
+     "Avg next day %": 0.85,
+     "Avg 5 days %": -0.64,
+     "Up after 5 days": 0.43
     },
     {
      "Setup": "3 down days in a row",
@@ -5549,12 +5562,12 @@
   },
   "LUCA.V": {
    "Ticker": "LUCA:V",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -44.12,
+   "Year %": -47.22,
    "Daily swing %": 4.01,
-   "Any 5 days %": -0.89,
-   "Any 5 days up": 0.43,
+   "Any 5 days %": -0.94,
+   "Any 5 days up": 0.42,
    "Today": [
     "Drop day (-3% or worse)"
    ],
@@ -5568,10 +5581,10 @@
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 43,
-     "Avg next day %": -0.19,
-     "Avg 5 days %": -1.95,
-     "Up after 5 days": 0.44
+     "Times": 42,
+     "Avg next day %": -0.22,
+     "Avg 5 days %": -2.06,
+     "Up after 5 days": 0.43
     },
     {
      "Setup": "RSI under 30",
@@ -5582,10 +5595,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 12,
-     "Avg next day %": -0.32,
-     "Avg 5 days %": -0.72,
-     "Up after 5 days": 0.42
+     "Times": 10,
+     "Avg next day %": -1.05,
+     "Avg 5 days %": -1.18,
+     "Up after 5 days": 0.3
     },
     {
      "Setup": "3 down days in a row",
@@ -5598,11 +5611,11 @@
   },
   "AMX.V": {
    "Ticker": "AMX:V",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -8.57,
+   "Year %": -15.99,
    "Daily swing %": 4.06,
-   "Any 5 days %": 0.16,
+   "Any 5 days %": 0.14,
    "Any 5 days up": 0.42,
    "Today": [],
    "Setups": [
@@ -5615,10 +5628,10 @@
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 53,
-     "Avg next day %": 0.43,
-     "Avg 5 days %": 1.49,
-     "Up after 5 days": 0.53
+     "Times": 52,
+     "Avg next day %": 0.49,
+     "Avg 5 days %": 1.53,
+     "Up after 5 days": 0.54
     },
     {
      "Setup": "RSI under 30",
@@ -5645,27 +5658,27 @@
   },
   "SGML.V": {
    "Ticker": "SGML:V",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -64.73,
-   "Daily swing %": 6.67,
-   "Any 5 days %": -1.38,
+   "Year %": -69.58,
+   "Daily swing %": 6.66,
+   "Any 5 days %": -1.5,
    "Any 5 days up": 0.44,
    "Today": [],
    "Setups": [
     {
      "Setup": "Drop day (-3% or worse)",
-     "Times": 75,
-     "Avg next day %": 0.08,
-     "Avg 5 days %": -1.2,
-     "Up after 5 days": 0.44
+     "Times": 74,
+     "Avg next day %": 0.09,
+     "Avg 5 days %": -1.24,
+     "Up after 5 days": 0.43
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 55,
-     "Avg next day %": -0.27,
-     "Avg 5 days %": -3.1,
-     "Up after 5 days": 0.44
+     "Times": 54,
+     "Avg next day %": -0.16,
+     "Avg 5 days %": -3.19,
+     "Up after 5 days": 0.43
     },
     {
      "Setup": "RSI under 30",
@@ -5692,11 +5705,11 @@
   },
   "SLI.V": {
    "Ticker": "SLI:V",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -78.35,
-   "Daily swing %": 4.48,
-   "Any 5 days %": -2.6,
+   "Year %": -78.16,
+   "Daily swing %": 4.49,
+   "Any 5 days %": -2.54,
    "Any 5 days up": 0.4,
    "Today": [],
    "Setups": [
@@ -5730,29 +5743,29 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 40,
-     "Avg next day %": -0.51,
-     "Avg 5 days %": -3.09,
-     "Up after 5 days": 0.45
+     "Times": 39,
+     "Avg next day %": -0.58,
+     "Avg 5 days %": -3.51,
+     "Up after 5 days": 0.44
     }
    ]
   },
   "GOT.V": {
    "Ticker": "GOT:V",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -56.44,
+   "Year %": -59.88,
    "Daily swing %": 4.11,
-   "Any 5 days %": -1.43,
+   "Any 5 days %": -1.5,
    "Any 5 days up": 0.42,
    "Today": [],
    "Setups": [
     {
      "Setup": "Drop day (-3% or worse)",
-     "Times": 62,
-     "Avg next day %": 0.32,
-     "Avg 5 days %": -1.22,
-     "Up after 5 days": 0.4
+     "Times": 61,
+     "Avg next day %": 0.16,
+     "Avg 5 days %": -1.28,
+     "Up after 5 days": 0.39
     },
     {
      "Setup": "Jump day (+3% or more)",
@@ -5786,11 +5799,11 @@
   },
   "ALDE.V": {
    "Ticker": "ALDE.V",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -3.79,
-   "Daily swing %": 4.85,
-   "Any 5 days %": 0.31,
+   "Year %": -18.67,
+   "Daily swing %": 4.75,
+   "Any 5 days %": 0.17,
    "Any 5 days up": 0.49,
    "Today": [],
    "Setups": [
@@ -5824,20 +5837,20 @@
     },
     {
      "Setup": "3 down days in a row",
-     "Times": 21,
-     "Avg next day %": 0.77,
-     "Avg 5 days %": -0.37,
-     "Up after 5 days": 0.43
+     "Times": 20,
+     "Avg next day %": 0.78,
+     "Avg 5 days %": -0.05,
+     "Up after 5 days": 0.45
     }
    ]
   },
   "AAG.V": {
    "Ticker": "AAG:V",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -56.74,
-   "Daily swing %": 5.79,
-   "Any 5 days %": -1.12,
+   "Year %": -61.11,
+   "Daily swing %": 5.76,
+   "Any 5 days %": -1.3,
    "Any 5 days up": 0.43,
    "Today": [
     "Drop day (-3% or worse)"
@@ -5882,22 +5895,22 @@
   },
   "CNC.V": {
    "Ticker": "CNC:V",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -27.59,
-   "Daily swing %": 4.05,
-   "Any 5 days %": -0.46,
-   "Any 5 days up": 0.37,
+   "Year %": -29.41,
+   "Daily swing %": 4.06,
+   "Any 5 days %": -0.6,
+   "Any 5 days up": 0.36,
    "Today": [
     "Jump day (+3% or more)"
    ],
    "Setups": [
     {
      "Setup": "Drop day (-3% or worse)",
-     "Times": 47,
-     "Avg next day %": 0.29,
-     "Avg 5 days %": -0.62,
-     "Up after 5 days": 0.4
+     "Times": 46,
+     "Avg next day %": 0.28,
+     "Avg 5 days %": -0.56,
+     "Up after 5 days": 0.41
     },
     {
      "Setup": "Jump day (+3% or more)",
@@ -5931,11 +5944,11 @@
   },
   "PNPN.V": {
    "Ticker": "PNPN:V",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -32.18,
-   "Daily swing %": 4.46,
-   "Any 5 days %": -0.61,
+   "Year %": -39.8,
+   "Daily swing %": 4.42,
+   "Any 5 days %": -0.92,
    "Any 5 days up": 0.44,
    "Today": [
     "Jump day (+3% or more)"
@@ -5950,9 +5963,9 @@
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 48,
-     "Avg next day %": 0.32,
-     "Avg 5 days %": -1.19,
+     "Times": 47,
+     "Avg next day %": 0.34,
+     "Avg 5 days %": -1.05,
      "Up after 5 days": 0.4
     },
     {
@@ -5964,10 +5977,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 20,
-     "Avg next day %": -0.92,
-     "Avg 5 days %": -3.69,
-     "Up after 5 days": 0.4
+     "Times": 19,
+     "Avg next day %": -0.93,
+     "Avg 5 days %": -3.47,
+     "Up after 5 days": 0.42
     },
     {
      "Setup": "3 down days in a row",
@@ -5980,11 +5993,11 @@
   },
   "APGO.V": {
    "Ticker": "APGO:V",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -72.97,
-   "Daily swing %": 5.64,
-   "Any 5 days %": -2.01,
+   "Year %": -76.15,
+   "Daily swing %": 5.63,
+   "Any 5 days %": -2.12,
    "Any 5 days up": 0.42,
    "Today": [
     "Drop day (-3% or worse)"
@@ -5999,24 +6012,24 @@
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 53,
-     "Avg next day %": -0.97,
-     "Avg 5 days %": -4.23,
-     "Up after 5 days": 0.32
+     "Times": 52,
+     "Avg next day %": -0.98,
+     "Avg 5 days %": -4.27,
+     "Up after 5 days": 0.33
     },
     {
      "Setup": "RSI under 30",
-     "Times": 9,
-     "Avg next day %": 0.29,
-     "Avg 5 days %": 5.74,
-     "Up after 5 days": 0.67
+     "Times": 10,
+     "Avg next day %": 0.88,
+     "Avg 5 days %": 4.88,
+     "Up after 5 days": 0.6
     },
     {
      "Setup": "New 20-day high",
-     "Times": 13,
-     "Avg next day %": -3.7,
-     "Avg 5 days %": -8.1,
-     "Up after 5 days": 0.15
+     "Times": 12,
+     "Avg next day %": -3.95,
+     "Avg 5 days %": -8.61,
+     "Up after 5 days": 0.17
     },
     {
      "Setup": "3 down days in a row",
@@ -6029,34 +6042,34 @@
   },
   "EU.V": {
    "Ticker": "EU:V",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -80.3,
-   "Daily swing %": 6.25,
-   "Any 5 days %": -2.65,
+   "Year %": -81.49,
+   "Daily swing %": 6.06,
+   "Any 5 days %": -2.61,
    "Any 5 days up": 0.38,
    "Today": [],
    "Setups": [
     {
      "Setup": "Drop day (-3% or worse)",
-     "Times": 76,
-     "Avg next day %": -0.02,
-     "Avg 5 days %": -0.68,
+     "Times": 75,
+     "Avg next day %": -0.09,
+     "Avg 5 days %": -0.75,
      "Up after 5 days": 0.39
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 55,
-     "Avg next day %": -0.32,
-     "Avg 5 days %": -4.85,
-     "Up after 5 days": 0.35
+     "Times": 54,
+     "Avg next day %": -0.33,
+     "Avg 5 days %": -5.08,
+     "Up after 5 days": 0.33
     },
     {
      "Setup": "RSI under 30",
-     "Times": 7,
-     "Avg next day %": 2.12,
-     "Avg 5 days %": 6.44,
-     "Up after 5 days": 1.0
+     "Times": 8,
+     "Avg next day %": 1.29,
+     "Avg 5 days %": 4.9,
+     "Up after 5 days": 0.88
     },
     {
      "Setup": "New 20-day high",
@@ -6076,12 +6089,12 @@
   },
   "BRVO.V": {
    "Ticker": "BRVO:V",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -59.67,
+   "Year %": -61.56,
    "Daily swing %": 4.69,
-   "Any 5 days %": -1.53,
-   "Any 5 days up": 0.43,
+   "Any 5 days %": -1.63,
+   "Any 5 days up": 0.42,
    "Today": [
     "Jump day (+3% or more)"
    ],
@@ -6125,10 +6138,10 @@
   },
   "SKP.V": {
    "Ticker": "SKP:V",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -8.74,
-   "Daily swing %": 5.43,
+   "Year %": -14.83,
+   "Daily swing %": 5.44,
    "Any 5 days %": 0.53,
    "Any 5 days up": 0.32,
    "Today": [
@@ -6145,8 +6158,8 @@
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 52,
-     "Avg next day %": -0.71,
+     "Times": 51,
+     "Avg next day %": -0.82,
      "Avg 5 days %": -0.18,
      "Up after 5 days": 0.35
     },
@@ -6159,10 +6172,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 15,
-     "Avg next day %": -0.65,
-     "Avg 5 days %": -6.47,
-     "Up after 5 days": 0.13
+     "Times": 14,
+     "Avg next day %": -1.04,
+     "Avg 5 days %": -6.93,
+     "Up after 5 days": 0.14
     },
     {
      "Setup": "3 down days in a row",
@@ -6175,11 +6188,11 @@
   },
   "GRSL.V": {
    "Ticker": "GRSL:V",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -45.59,
-   "Daily swing %": 6.71,
-   "Any 5 days %": -0.54,
+   "Year %": -55.95,
+   "Daily swing %": 6.64,
+   "Any 5 days %": -0.71,
    "Any 5 days up": 0.4,
    "Today": [
     "Drop day (-3% or worse)"
@@ -6187,24 +6200,24 @@
    "Setups": [
     {
      "Setup": "Drop day (-3% or worse)",
-     "Times": 74,
-     "Avg next day %": 0.9,
-     "Avg 5 days %": 2.03,
-     "Up after 5 days": 0.45
+     "Times": 73,
+     "Avg next day %": 0.66,
+     "Avg 5 days %": 1.88,
+     "Up after 5 days": 0.44
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 58,
-     "Avg next day %": -1.82,
-     "Avg 5 days %": -5.97,
-     "Up after 5 days": 0.28
+     "Times": 57,
+     "Avg next day %": -1.76,
+     "Avg 5 days %": -6.14,
+     "Up after 5 days": 0.26
     },
     {
      "Setup": "New 20-day high",
-     "Times": 15,
-     "Avg next day %": -2.46,
-     "Avg 5 days %": -5.33,
-     "Up after 5 days": 0.4
+     "Times": 14,
+     "Avg next day %": -2.26,
+     "Avg 5 days %": -5.96,
+     "Up after 5 days": 0.36
     },
     {
      "Setup": "3 down days in a row",
@@ -6217,11 +6230,11 @@
   },
   "KTN.V": {
    "Ticker": "KTN:V",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -69.8,
-   "Daily swing %": 5.59,
-   "Any 5 days %": -1.92,
+   "Year %": -72.52,
+   "Daily swing %": 5.48,
+   "Any 5 days %": -1.96,
    "Any 5 days up": 0.38,
    "Today": [
     "Drop day (-3% or worse)"
@@ -6236,10 +6249,10 @@
     },
     {
      "Setup": "Jump day (+3% or more)",
-     "Times": 48,
-     "Avg next day %": -1.42,
-     "Avg 5 days %": -5.23,
-     "Up after 5 days": 0.25
+     "Times": 47,
+     "Avg next day %": -1.44,
+     "Avg 5 days %": -5.24,
+     "Up after 5 days": 0.26
     },
     {
      "Setup": "RSI under 30",
@@ -6250,10 +6263,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 10,
-     "Avg next day %": -1.48,
-     "Avg 5 days %": -8.27,
-     "Up after 5 days": 0.1
+     "Times": 9,
+     "Avg next day %": -1.6,
+     "Avg 5 days %": -8.67,
+     "Up after 5 days": 0.11
     },
     {
      "Setup": "3 down days in a row",
@@ -6266,12 +6279,12 @@
   },
   "HSTR": {
    "Ticker": "HSTR",
-   "Days": 252,
+   "Days": 250,
    "As of": "2026-12-18",
-   "Year %": -8.46,
+   "Year %": -9.45,
    "Daily swing %": 4.43,
-   "Any 5 days %": 0.25,
-   "Any 5 days up": 0.48,
+   "Any 5 days %": 0.3,
+   "Any 5 days up": 0.49,
    "Today": [],
    "Setups": [
     {
