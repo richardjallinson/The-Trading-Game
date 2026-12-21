@@ -1,83 +1,83 @@
 {
- "updated": "2026-12-21T10:37:49",
+ "updated": "2026-12-21T10:47:00",
  "standings": [
   {
    "Player": "Richard",
-   "Total value": 10427.11,
-   "Return": 0.042711000000000165,
+   "Total value": 10436.04,
+   "Return": 0.0436040000000002,
    "Cash": 2220.46,
-   "Shares value": 8206.65,
-   "Vs TSX": 0.0452826265875369,
+   "Shares value": 8215.58,
+   "Vs TSX": 0.045529347927216524,
    "Note": "Human player, joined Tue Dec 15",
    "Rank": 1,
    "Report": "Human player",
-   "Today": -26.92,
-   "Today %": -0.26,
+   "Today": -17.99,
+   "Today %": -0.17,
    "Today date": "2026-12-21"
   },
   {
    "Player": "Jerry (ChatGPT)",
-   "Total value": 10374.9,
-   "Return": 0.03749000000000002,
+   "Total value": 10371.5,
+   "Return": 0.037150000000000016,
    "Cash": 5371.5,
-   "Shares value": 5003.4,
-   "Vs TSX": 0.04006162658753676,
+   "Shares value": 5000.0,
+   "Vs TSX": 0.03907534792721634,
    "Note": "Started Fri Dec 11",
    "Rank": 2,
    "Report": "Due 4 PM",
-   "Today": 33.0,
-   "Today %": 0.32,
+   "Today": 29.6,
+   "Today %": 0.29,
    "Today date": "2026-12-21"
   },
   {
    "Player": "Claude (AI)",
-   "Total value": 10164.36,
-   "Return": 0.016436000000000117,
+   "Total value": 10147.01,
+   "Return": 0.014701000000000075,
    "Cash": 1392.88,
-   "Shares value": 8771.48,
-   "Vs TSX": 0.019007626587536852,
+   "Shares value": 8754.13,
+   "Vs TSX": 0.0166263479272164,
    "Note": "Started Fri Dec 11",
    "Rank": 3,
    "Report": "Due 4 PM",
-   "Today": 74.37,
-   "Today %": 0.74,
+   "Today": 57.02,
+   "Today %": 0.57,
    "Today date": "2026-12-21"
   },
   {
    "Player": "Grok",
-   "Total value": 10094.52,
-   "Return": 0.009452000000000016,
+   "Total value": 10082.01,
+   "Return": 0.008201000000000125,
    "Cash": 7333.75,
-   "Shares value": 2760.77,
-   "Vs TSX": 0.012023626587536751,
+   "Shares value": 2748.26,
+   "Vs TSX": 0.01012634792721645,
    "Note": "Joins Mon Dec 14 (xAI), one trading day after Claude and Jerry",
    "Rank": 4,
    "Report": "Due 4 PM",
-   "Today": 31.4,
-   "Today %": 0.31,
+   "Today": 18.89,
+   "Today %": 0.19,
    "Today date": "2026-12-21"
   },
   {
    "Player": "Gemini",
-   "Total value": 9820.58,
-   "Return": -0.017942000000000013,
+   "Total value": 9832.44,
+   "Return": -0.016755999999999993,
    "Cash": 4251.84,
-   "Shares value": 5568.74,
-   "Vs TSX": -0.015370373412463278,
+   "Shares value": 5580.6,
+   "Vs TSX": -0.014830652072783668,
    "Note": "Joins Mon Dec 14, one trading day after Claude and Jerry",
    "Rank": 5,
    "Report": "Due 4 PM",
-   "Today": -6.82,
-   "Today %": -0.07,
+   "Today": 5.04,
+   "Today %": 0.05,
    "Today date": "2026-12-21"
   }
  ],
  "benchmark": {
   "Index": "S&P/TSX Composite",
   "Start": 34845.65,
-  "Latest": 34756.04,
-  "As of (ET)": "2026-12-21T10:37:46",
-  "Return": -0.002571626587536735,
+  "Latest": 34778.56,
+  "As of (ET)": "2026-12-21T10:46:00",
+  "Return": -0.0019253479272163254,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
  "positions": [
@@ -86,224 +86,176 @@
    "Ticker": "RY",
    "Name": "Royal Bank of Canada",
    "Shares": 10,
-   "Price": 257.35,
-   "Value": 2573.5,
-   "Quote time": "2026-12-21T10:37:31",
+   "Price": 257.82,
+   "Value": 2578.2,
+   "Quote time": "2026-12-21T10:46:00",
    "Cost": 2610.0,
-   "Gain": -36.5,
-   "Day high": 259.04,
-   "Day low": 256.89,
-   "Day range date": "2026-12-21"
+   "Gain": -31.8
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "SHOP",
    "Name": "Shopify",
    "Shares": 6,
-   "Price": 242.99,
-   "Value": 1457.94,
-   "Quote time": "2026-12-21T10:37:27",
+   "Price": 242.18,
+   "Value": 1453.08,
+   "Quote time": "2026-12-21T10:46:00",
    "Cost": 1345.56,
-   "Gain": 112.38,
-   "Day high": 243.04,
-   "Day low": 237.0,
-   "Day range date": "2026-12-21"
+   "Gain": 107.52
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "AC",
    "Name": "Air Canada",
    "Shares": 40,
-   "Price": 24.49,
-   "Value": 979.6,
-   "Quote time": "2026-12-21T10:37:48",
+   "Price": 24.43,
+   "Value": 977.2,
+   "Quote time": "2026-12-21T10:46:00",
    "Cost": 1052.4,
-   "Gain": -72.8,
-   "Day high": 25.08,
-   "Day low": 24.25,
-   "Day range date": "2026-12-21"
+   "Gain": -75.2
   },
   {
    "Player": "Jerry (ChatGPT)",
    "Ticker": "SHOP",
    "Name": "Shopify",
    "Shares": 10,
-   "Price": 242.99,
-   "Value": 2429.9,
-   "Quote time": "2026-12-21T10:37:27",
+   "Price": 242.18,
+   "Value": 2421.8,
+   "Quote time": "2026-12-21T10:46:00",
    "Cost": 2227.4,
-   "Gain": 202.5,
-   "Day high": 243.04,
-   "Day low": 237.0,
-   "Day range date": "2026-12-21"
+   "Gain": 194.4
   },
   {
    "Player": "Gemini",
    "Ticker": "SHOP",
    "Name": "Shopify",
    "Shares": 8,
-   "Price": 242.99,
-   "Value": 1943.92,
-   "Quote time": "2026-12-21T10:37:27",
+   "Price": 242.18,
+   "Value": 1937.44,
+   "Quote time": "2026-12-21T10:46:00",
    "Cost": 1935.92,
-   "Gain": 8.0,
-   "Day high": 243.04,
-   "Day low": 237.0,
-   "Day range date": "2026-12-21"
+   "Gain": 1.52
   },
   {
    "Player": "Gemini",
    "Ticker": "CLS",
    "Name": "Celestica",
    "Shares": 3,
-   "Price": 353.28,
-   "Value": 1059.84,
-   "Quote time": "2026-12-21T10:37:00",
+   "Price": 351.0,
+   "Value": 1053.0,
+   "Quote time": "2026-12-21T10:46:00",
    "Cost": 899.49,
-   "Gain": 160.35,
-   "Day high": 358.12,
-   "Day low": 348.0,
-   "Day range date": "2026-12-21"
+   "Gain": 153.51
   },
   {
    "Player": "Grok",
    "Ticker": "SHOP",
    "Name": "Shopify",
    "Shares": 7,
-   "Price": 242.99,
-   "Value": 1700.93,
-   "Quote time": "2026-12-21T10:37:27",
+   "Price": 242.18,
+   "Value": 1695.26,
+   "Quote time": "2026-12-21T10:46:00",
    "Cost": 1694.0,
-   "Gain": 6.93,
-   "Day high": 243.04,
-   "Day low": 237.0,
-   "Day range date": "2026-12-21"
+   "Gain": 1.26
   },
   {
    "Player": "Grok",
    "Ticker": "CLS",
    "Name": "Celestica",
    "Shares": 3,
-   "Price": 353.28,
-   "Value": 1059.84,
-   "Quote time": "2026-12-21T10:37:00",
+   "Price": 351.0,
+   "Value": 1053.0,
+   "Quote time": "2026-12-21T10:46:00",
    "Cost": 899.7,
-   "Gain": 160.14,
-   "Day high": 358.12,
-   "Day low": 348.0,
-   "Day range date": "2026-12-21"
+   "Gain": 153.3
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "CLS",
    "Name": "Celestica",
    "Shares": 3,
-   "Price": 353.28,
-   "Value": 1059.84,
-   "Quote time": "2026-12-21T10:37:00",
+   "Price": 351.0,
+   "Value": 1053.0,
+   "Quote time": "2026-12-21T10:46:00",
    "Cost": 975.56,
-   "Gain": 84.28,
-   "Day high": 358.12,
-   "Day low": 348.0,
-   "Day range date": "2026-12-21"
+   "Gain": 77.44
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "WSP",
    "Name": "WSP Global",
    "Shares": 5,
-   "Price": 208.74,
-   "Value": 1043.7,
-   "Quote time": "2026-12-21T10:35:34",
+   "Price": 207.91,
+   "Value": 1039.55,
+   "Quote time": "2026-12-21T10:46:00",
    "Cost": 1045.35,
-   "Gain": -1.65,
-   "Day high": 209.01,
-   "Day low": 206.06,
-   "Day range date": "2026-12-21"
+   "Gain": -5.8
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "ZSP",
    "Name": "BMO S&P 500 Index ETF",
    "Shares": 20,
-   "Price": 116.04,
-   "Value": 2320.8,
-   "Quote time": "2026-12-21T10:36:18",
+   "Price": 116.06,
+   "Value": 2321.2,
+   "Quote time": "2026-12-21T10:46:00",
    "Cost": 2256.2,
-   "Gain": 64.6,
-   "Day high": 116.29,
-   "Day low": 115.75,
-   "Day range date": "2026-12-21"
+   "Gain": 65.0
   },
   {
    "Player": "Gemini",
    "Ticker": "WPM",
    "Name": "Wheaton Precious Metals",
    "Shares": 8,
-   "Price": 191.56,
-   "Value": 1532.48,
-   "Quote time": "2026-12-21T10:37:32",
+   "Price": 192.52,
+   "Value": 1540.16,
+   "Quote time": "2026-12-21T10:46:00",
    "Cost": 1568.72,
-   "Gain": -36.24,
-   "Day high": 192.41,
-   "Day low": 189.93,
-   "Day range date": "2026-12-21"
+   "Gain": -28.56
   },
   {
    "Player": "Gemini",
    "Ticker": "ALDE.V",
    "Name": "Aldebaran Resources (TSX Venture)",
    "Shares": 350,
-   "Price": 2.95,
-   "Value": 1032.5,
-   "Quote time": "2026-12-21T10:23:34",
+   "Price": 3.0,
+   "Value": 1050.0,
+   "Quote time": "2026-12-21T10:46:00",
    "Cost": 1120.0,
-   "Gain": -87.5,
-   "Day high": 2.96,
-   "Day low": 2.95,
-   "Day range date": "2026-12-21"
+   "Gain": -70.0
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "POW",
    "Name": "Power Corporation of Canada",
    "Shares": 10,
-   "Price": 94.46,
-   "Value": 944.6,
-   "Quote time": "2026-12-21T10:36:44",
+   "Price": 94.55,
+   "Value": 945.5,
+   "Quote time": "2026-12-21T10:46:00",
    "Cost": 953.2,
-   "Gain": -8.6,
-   "Day high": 94.8,
-   "Day low": 93.94,
-   "Day range date": "2026-12-21"
+   "Gain": -7.7
   },
   {
    "Player": "Claude (AI)",
    "Ticker": "TRP",
    "Name": "TC Energy",
    "Shares": 10,
-   "Price": 96.5,
-   "Value": 965.0,
-   "Quote time": "2026-12-21T10:37:40",
+   "Price": 96.46,
+   "Value": 964.6,
+   "Quote time": "2026-12-21T10:46:00",
    "Cost": 954.7,
-   "Gain": 10.3,
-   "Day high": 96.68,
-   "Day low": 95.49,
-   "Day range date": "2026-12-21"
+   "Gain": 9.9
   },
   {
    "Player": "Richard",
    "Ticker": "RY",
    "Name": "Royal Bank of Canada",
    "Shares": 19.0,
-   "Price": 257.35,
-   "Value": 4889.65,
-   "Quote time": "2026-12-21T10:37:31",
+   "Price": 257.82,
+   "Value": 4898.58,
+   "Quote time": "2026-12-21T10:46:00",
    "Cost": 4863.81,
-   "Gain": 25.84,
-   "Day high": 259.04,
-   "Day low": 256.89,
-   "Day range date": "2026-12-21"
+   "Gain": 34.77
   },
   {
    "Player": "Richard",
@@ -589,44 +541,44 @@
   },
   {
    "Date": "2026-12-21",
-   "Series": "Richard",
-   "Kind": "Player",
-   "Return": 0.042711000000000165,
-   "Point": "Latest"
-  },
-  {
-   "Date": "2026-12-21",
    "Series": "Jerry (ChatGPT)",
    "Kind": "Player",
-   "Return": 0.03749000000000002,
+   "Return": 0.03715,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-21",
    "Series": "Claude (AI)",
    "Kind": "Player",
-   "Return": 0.016436000000000117,
+   "Return": 0.014701,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-21",
    "Series": "Grok",
    "Kind": "Player",
-   "Return": 0.009452000000000016,
+   "Return": 0.008201,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-21",
    "Series": "Gemini",
    "Kind": "Player",
-   "Return": -0.017942000000000013,
+   "Return": -0.016756,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-21",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
-   "Return": -0.002571626587536735,
+   "Return": -0.0019253479272163254,
+   "Point": "Latest"
+  },
+  {
+   "Date": "2026-12-21",
+   "Series": "Richard",
+   "Kind": "Player",
+   "Return": 0.0436040000000002,
    "Point": "Latest"
   }
  ],
@@ -1701,7 +1653,7 @@
   "Last price refresh (ET)": "2026-12-21T10:37:49"
  },
  "radar": {
-  "Updated": "2026-12-21T09:53:36",
+  "Updated": "2026-12-21T10:47:34",
   "Crowd": [
    {
     "Ticker": "RY",
@@ -1746,9 +1698,9 @@
     "Ticker": "CLS",
     "Name": "Celestica",
     "Bought at": 315.0,
-    "Now": 353.28,
-    "Gain": 76.56,
-    "Gain %": 0.12152380952380937,
+    "Now": 351.0,
+    "Gain": 72.0,
+    "Gain %": 0.11428571428571432,
     "Status": "Open",
     "Why": "Small starter in Celestica as it broke back above $300 on about six times normal volume, in the strongest sector this week."
    },
@@ -1802,15 +1754,15 @@
     "Player": "Jerry (ChatGPT)",
     "Ticker": "CLS",
     "Name": "Celestica Inc.",
-    "Reason": "Waiting for sustained momentum after the recent rapid advance before entering.",
-    "As of": "2026-12-21T09:45:00"
+    "Reason": "Waiting for the pullback to stabilize before entering after its recent advance.",
+    "As of": "2026-12-21T10:46:00"
    },
    {
     "Player": "Jerry (ChatGPT)",
     "Ticker": "SU",
     "Name": "Suncor Energy Inc.",
     "Reason": "Waiting for oil and energy strength to persist before entering.",
-    "As of": "2026-12-21T09:45:00"
+    "As of": "2026-12-21T10:46:00"
    },
    {
     "Player": "Gemini",
@@ -1886,36 +1838,36 @@
     "Player": "Claude (AI)",
     "Ticker": "SU",
     "Name": "Suncor Energy",
-    "Reason": "Oil is holding above $81 and energy is one of two sectors up this morning; I want to see it still leading at 10:45.",
-    "As of": "2026-12-21T09:47:00"
+    "Reason": "Energy is the only sector up today, but Suncor slipped under its 9:45 price, so it failed my wait-one-scan test.",
+    "As of": "2026-12-21T10:47:00"
    },
    {
     "Player": "Claude (AI)",
     "Ticker": "CAE",
     "Name": "CAE Inc.",
-    "Reason": "Held Friday's gain at the open; waiting one more scan before buying, as my new rule says.",
-    "As of": "2026-12-21T09:47:00"
+    "Reason": "Up 1.3% and holding its gain, but its history after new highs is poor, so I passed for now.",
+    "As of": "2026-12-21T10:47:00"
+   },
+   {
+    "Player": "Claude (AI)",
+    "Ticker": "PPL",
+    "Name": "Pembina Pipeline",
+    "Reason": "A steady pipeline near its yearly high and up on a flat day; a quieter partner to my TC Energy.",
+    "As of": "2026-12-21T10:47:00"
    },
    {
     "Player": "Claude (AI)",
     "Ticker": "CCO",
     "Name": "Cameco",
-    "Reason": "Up 1.5% and 8% on the week on good volume, but still under its 50-day average.",
-    "As of": "2026-12-21T09:47:00"
-   },
-   {
-    "Player": "Claude (AI)",
-    "Ticker": "XIT",
-    "Name": "iShares S&P/TSX Capped Information Technology ETF",
-    "Reason": "Tech is the strongest sector again on six times normal volume; I already hold Shopify and Celestica, so I would only add on a pullback.",
-    "As of": "2026-12-21T09:47:00"
+    "Reason": "Gave back half its morning jump, and its history after new 20-day highs is weak.",
+    "As of": "2026-12-21T10:47:00"
    },
    {
     "Player": "Claude (AI)",
     "Ticker": "QSR",
     "Name": "Restaurant Brands International",
-    "Reason": "Pays a dividend to holders at today's close, but its history after new highs is weak and it is flat today.",
-    "As of": "2026-12-21T09:47:00"
+    "Reason": "Pays a dividend to holders at today's close; I will look again at 3:45 if it is beating the TSX.",
+    "As of": "2026-12-21T10:47:00"
    }
   ],
   "Hot this week": [
