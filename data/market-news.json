@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-21T16:26:24",
+ "updated": "2026-12-21T16:38:18",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7420.0,
-   "Change %": 0.65,
-   "As of (ET)": "2026-12-21T16:16:25"
+   "Price": 7417.75,
+   "Change %": 0.62,
+   "As of (ET)": "2026-12-21T16:28:18"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
    "Price": 28178.5,
    "Change %": 0.21,
-   "As of (ET)": "2026-12-21T16:16:25"
+   "As of (ET)": "2026-12-21T16:28:14"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50247.0,
-   "Change %": 0.49,
-   "As of (ET)": "2026-12-21T16:16:23"
+   "Price": 50238.0,
+   "Change %": 0.47,
+   "As of (ET)": "2026-12-21T16:28:06"
   },
   {
    "Name": "S&P/TSX Composite",
@@ -32,9 +32,9 @@
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 16.98,
-   "Change %": -2.36,
-   "As of (ET)": "2026-12-21T16:11:16"
+   "Price": 17.0,
+   "Change %": -2.24,
+   "As of (ET)": "2026-12-21T16:15:01"
   },
   {
    "Name": "U.S. 10-year yield",
@@ -46,9 +46,9 @@
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6955,
-   "Change %": 0.3,
-   "As of (ET)": "2026-12-21T16:26:25"
+   "Price": 0.6956,
+   "Change %": 0.32,
+   "As of (ET)": "2026-12-21T16:38:19"
   },
   {
    "Name": "Nikkei 225",
@@ -170,6 +170,34 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-21T16:35:27",
+   "Title": "November Unemployment Fell in 22 States plus DC, Remained Unchanged in 20, Increased in 8",
+   "Source": "U.S. Congress Joint Economic Committee | (.gov)",
+   "URL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPczFJMjVFbFg0ZndHOE5sMHBnQXdtbE8yUkR5ZUFFdmxZNHF6MUdkTVVlLU84RGd0RVFHa000UUZyb3ZEYXdRVEE1c2VmNWZyc0s3UlBTNUdNMFB6VWNQZFU3V2VEanIzeDRZVlJMaXFWeW1JYVZrX3U1dVJNRURfLTN0X01Rd25kZ1VrY1JnTFVzZW5iSXlOMXhKUzlkY2ZLNGZlclJWbkd2Sm9fSElJRVF6ZXVFcXZBZHhiX0lpTXJXTmc?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-21T16:24:46",
+   "Title": "Tech stocks lift S&P/TSX composite higher, U.S. stock markets also rise",
+   "Source": "Yahoo! Finance Canada",
+   "URL": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM3Q2amJSV09kWEhMSGVORW9uMUJZaVBneDllRGJrbkJCZlltRWFEeS1vTG03RFY3VWZxN1g5OGFibzd1ZGZwcjhhZm5GaVI3ZUthVHU0WXdXTnNyZTRHamtnWDVXNXpkUDNiYTFNOXhqOE1ydVhUUjlUcXVDWVVfWE5IVUpxUQ?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-21T16:24:11",
+   "Title": "U.S. stocks roll to another gain and Wall Street’s longest winning streak since October",
+   "Source": "BNN Bloomberg",
+   "URL": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObmlUTmI2V1l4QVRtOEpJUk56SXo2Zll0bFZ2VUVxaWRTN2xEeS1zZG1nOXNuRHVRcDdyNXp6VHpwaVVlNzlTelFvRGoxajhLRjFiM1VKSU00TVRDTndwV2JGUmNZamRCMi1YczdrOGF5N29CVkZlZjNkQ1d4YWVoLTFQVjYyNGwyT3hIMHdGTDlQTWhJN21aUldQcnFQWmNLb3BJeGVUM3NNTWszVnJVWDFydTF3d1lkYnJnb1c3ZnZjdTBoMTN0Y2JxS04?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-21T16:22:28",
+   "Title": "TSX Closer: The Index Climbs 0.5% as Energy and Industrials Lead Gains",
+   "Source": "www.marketscreener.com",
+   "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNnI3ckFzZEdYdmFCeU5BX1hSMjViWDJVemp3LTZIRmgxeGxPUVVKb2g0NzdWcEthRWFXRWNOaDJpcjgxWE1HZUlKSTJtdUZSckNjYlhOcGIybmlwSXlTVWFLUGJ4NVhxVFFwbklIUmJJVEg5WVpPY0pDMzhfYU1OcldEdEdtTGxydXNMbl9GcVRuLVB5TUIwTmtNaTV4cHVsOE9BQTFJdXpwczZfaE1LeU9IU2UwQkRWTmpPUE13?oc=5",
+   "Tag": "TSX"
+  },
+  {
    "Time": "2026-12-21T16:22:24",
    "Title": "Trump says GDP growth would be double its current rate if the Fed would cut rates",
    "Source": "Seeking Alpha",
@@ -198,11 +226,11 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-21T16:10:48",
-   "Title": "US stocks roll to another gain and Wall Street’s longest winning streak since October",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOQVRGdTJ0TkFVTXJHVHJyNnUtazAzaTVHUTN1eTM0U3pYS2syNk9vXzZGNmJXTVR4ZTlYOGNnUmg2VFllejNlVThSRzhFMkJtTFU0ZUZqaVFfbmVHUFl0R2l0TDkyalZmVURHd3ZNdFVFY0pHSHE0OG9obmQ5XzJSdDNXTmhlbEVWSEM3YnlKZGZqbjFsUmR4dTduazVEemVUejFCOUFLTXpPMWVKNlE3RmZGUkgtT216SnA5YWtBWEE2NFZwcW11X3ZyUzhzVGVrT2lDM1puTjNwUU1rR2NVTEtjWDBucmdBVHJmOWlnSlJOQVoyREtOcXlMUW9xeFppdlgxVjJR?oc=5",
-   "Tag": "Markets"
+   "Time": "2026-12-21T16:10:08",
+   "Title": "Australian Stock Market Today: ASX Futures Edge Up On Hawkish Fed Rate Expectations",
+   "Source": "Yahoo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORk9DMjZFZlNlbDhBbzl3bVVSTGl1Nm9abDU5WlhCdlJXQmpGSkRRVHhHNXpabW1wS0Zqdlc2cjd5MnV5VmRSQWxEQ2JzdkVPVFVwX3VlcE1VTDJudllPZkJZelR5MEhySzkyVEpaYWNONU14UzJ6WGVUVXozdXVNWVI5Skk5YnYyOFlUMFJPZVV4MnBNNElidGNSWVBfdTQ?oc=5",
+   "Tag": "Central banks"
   },
   {
    "Time": "2026-12-21T16:05:01",
@@ -350,34 +378,6 @@
    "Source": "Yahoo Finance",
    "URL": "https://www.trefis.com/stock/spy/articles/636902/services-held-in-5-of-6-recessions-your-s-p-500-fund-fell-up-to-54/2026-12-21?.tsrc=rss",
    "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-21T15:05:01",
-   "Title": "3 Market Risks That Could Define 2027, and an ETF for Each",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.fool.com/investing/2026/12/21/market-risks-could-define-2027-and-etf-for-each-voo-vxus-schd/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T15:00:10",
-   "Title": "Anthropic shares plunge 11% after stock joins Nasdaq 100 index",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZlVPSm1TU3laOVhrb1VOMDVtTmRpYUVqV3JhUERoWjA2QjBuMnB3MmhoR1pTM281eTBWZENZWGZUaTZqWWhvUEUyRzRNVUpzbHYzeW80ZDNlRTkxMW1NVEVENE8tU0VER1BmbDNYQTJLTTdjWFYwUU9Rb0d3UVp1UjNHempka0ZhSG9aQnBhSE9MUlJQeGdxU2djLVdfUQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T15:00:06",
-   "Title": "VXUS Vs VTI: Foreign Stocks Led, Then Lagged",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.trefis.com/stock/vxus/articles/636990/vxus-or-vti-foreign-stocks-led-by-584-000-to-842-000-then-lagged/2026-12-21?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-21T15:00:00",
-   "Title": "Which Four High-Yield Names Go Ex-Dividend December 21? Gladstone Investment (NASDAQ:GAIN), Gladstone Capital (NASDAQ:GLAD), WhiteHorse Finance (NASDAQ:WHF) and Adamas Trust (NASDAQ:ADAM)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPanVDLWtKeTNLTWQ5NUFRWmx2OHFCRUhtUFJtMXZjSVEyc0VKbjlTdzlBeFJfWHo2M0xxU21CLUtDQzJuOGVldG5LZGFXbVp0ODdSQ21DYUxDbmQ5NC0xTU5SNlZrcEhrenZud2dxWGdWVUtoUUFRM1lKeHNjc09YZHU5RnlVckhYcVg1cTN5U1VvcVRCYlJ5b2NNbGhTeENETzFHTkNBYkxIbEpCTWlXNUU2RkZJWkJMcXRNMHFZSFRiM3RXVWpxaWNrRE9FN1dBVG1QeU1adXlKUl9sQ25LMVcyWUM0cm02TlZ5b3FQNnFBZ3RsSWJyaHJGVGpXaE51NTJFUWZMUXJOM3QteFB3YW04Wm1fSFJGRjMwYkdkTzVCNUNKNkU5d3gwaHZUQ2d0bWJj?oc=5",
-   "Tag": "Markets"
   }
  ],
  "sources": [
