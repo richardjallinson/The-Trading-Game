@@ -71,11 +71,23 @@ struct StandingsWidgetView: View {
             .minimumScaleFactor(0.7)
     }
 
+    /// As many players as fit: all five with the TSX line, then five without it, then the top four.
+    /// (Five play now: four bots and the human player. The fifth used to be cut off.)
     private var small: some View {
-        VStack(alignment: .leading, spacing: 5) {
+        ViewThatFits(in: .vertical) {
+            smallBody(count: 5, showIndex: true)
+            smallBody(count: 5, showIndex: false)
+            smallBody(count: 4, showIndex: true)
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+        .widgetBackground()
+    }
+
+    private func smallBody(count: Int, showIndex: Bool) -> some View {
+        VStack(alignment: .leading, spacing: min(rows.count, count) > 4 ? 3 : 5) {
             title
             if rows.isEmpty { emptyText }
-            ForEach(rows.prefix(4)) { s in
+            ForEach(rows.prefix(count)) { s in
                 HStack(spacing: 5) {
                     PlayerDot(name: s.player, size: 7)
                     Text(s.player.shortPlayerName)
@@ -90,17 +102,28 @@ struct StandingsWidgetView: View {
                 }
             }
             Spacer(minLength: 0)
-            if let b = entry.game.benchmark {
+            if showIndex, let b = entry.game.benchmark {
                 Text("TSX " + Fmt.pct(b.returnPct))
                     .font(Theme.book(.caption2))
                     .foregroundColor(Theme.muted)
             }
         }
+    }
+
+    /// All five players when they fit (in smaller text if needed), otherwise the top four as before.
+    private var medium: some View {
+        ViewThatFits(in: .vertical) {
+            mediumBody(count: 5, compact: false)
+            mediumBody(count: 5, compact: true)
+            mediumBody(count: 4, compact: false)
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
         .widgetBackground()
     }
 
-    private var medium: some View {
-        VStack(alignment: .leading, spacing: 6) {
+    private func mediumBody(count: Int, compact: Bool) -> some View {
+        let rowStyle: Font.TextStyle = compact ? .footnote : .subheadline
+        return VStack(alignment: .leading, spacing: compact ? 3 : 6) {
             HStack {
                 title
                 Spacer()
@@ -110,7 +133,7 @@ struct StandingsWidgetView: View {
                     .lineLimit(1)
             }
             if rows.isEmpty { emptyText }
-            ForEach(rows.prefix(4)) { s in
+            ForEach(rows.prefix(count)) { s in
                 HStack(spacing: 6) {
                     Text("#\(s.rank)")
                         .font(Theme.serif(12))
@@ -118,16 +141,16 @@ struct StandingsWidgetView: View {
                         .frame(width: 22, alignment: .leading)
                     PlayerDot(name: s.player, size: 8)
                     Text(s.player)
-                        .font(Theme.book(.subheadline, .semibold))
+                        .font(Theme.book(rowStyle, .semibold))
                         .foregroundColor(Theme.cream)
                         .lineLimit(1)
                     Spacer(minLength: 4)
                     Text(Fmt.money(s.totalValue))
-                        .font(Theme.book(.subheadline))
+                        .font(Theme.book(rowStyle))
                         .foregroundColor(Theme.text)
                         .lineLimit(1)
                     Text(Fmt.pct(s.returnPct))
-                        .font(Theme.book(.subheadline, .bold))
+                        .font(Theme.book(rowStyle, .bold))
                         .foregroundColor(PlayerStyle.tone(s.returnPct))
                         .frame(width: 62, alignment: .trailing)
                         .lineLimit(1)
@@ -146,7 +169,6 @@ struct StandingsWidgetView: View {
             .font(Theme.book(.caption2))
             .foregroundColor(Theme.muted)
         }
-        .widgetBackground()
     }
 
     private var rectangular: some View {

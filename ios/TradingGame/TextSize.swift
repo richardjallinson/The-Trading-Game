@@ -58,7 +58,7 @@ struct TextSizeCard: View {
                 .font(Theme.book(.footnote))
                 .foregroundColor(Theme.muted)
                 .fixedSize(horizontal: false, vertical: true)
-            Text("The app always opens on the Scoreboard in the Regular game.")
+            Text("The app always opens on the Scoreboard in the Bay Street game.")
                 .font(Theme.book(.footnote))
                 .foregroundColor(Theme.muted)
                 .fixedSize(horizontal: false, vertical: true)

@@ -186,7 +186,7 @@ struct PlayerCard: View {
             .font(Theme.book(.subheadline))
             if let t = standing.today {
                 (Text((t > 0.004 ? "+" : "") + Fmt.money(t)).bold().foregroundColor(PlayerStyle.tone(t))
-                    + Text(" today").foregroundColor(Theme.muted))
+                    + Text(todayLabel).foregroundColor(Theme.muted))
                     .font(Theme.book(.subheadline))
             }
             if let h = standing.vsHold {
@@ -212,6 +212,12 @@ struct PlayerCard: View {
         }
         .card(border: (highlight ?? isLeader) ? Theme.gold : Theme.goldDark, lineWidth: (highlight ?? isLeader) ? 2.5 : 1.5)
         .accessibilityElement(children: .combine)
+    }
+
+    /// " today", or the day the change belongs to (" on Mon Dec 21") once that day is over.
+    private var todayLabel: String {
+        let d = standing.todayDate
+        return d.isEmpty || d == Fmt.todayET() ? " today" : " on " + Fmt.weekdayDate(d)
     }
 
     /// Dollar gain or loss since the start.
@@ -809,13 +815,24 @@ struct PriceStatus: View {
 }
 
 enum QuoteKind {
+    // The game showing decides the calendar: NYSE days on Wall Street, TSX days otherwise.
+    private static func isEarlyClose(_ day: String) -> Bool {
+        League.current.isUS ? USCalendar.earlyCloses.contains(day) : TSXCalendar.earlyCloses.contains(day)
+    }
+    private static func isTradingDay(_ day: String) -> Bool {
+        League.current.isUS ? USCalendar.isTradingDay(day) : TSXCalendar.isTradingDay(day)
+    }
+    private static func previousTradingDay(_ day: String) -> String {
+        League.current.isUS ? USCalendar.previousTradingDay(day) : TSXCalendar.previousTradingDay(day)
+    }
+
     /// A quote stamped at or after the 4 PM close (1 PM on early-close days) is the official close.
     static func isClose(_ t: String) -> Bool {
         let parts = t.split(whereSeparator: { $0 == "T" || $0 == " " })
         guard parts.count > 1 else { return false }
         let hm = parts[1].prefix(5)
         let day = String(t.prefix(10))
-        let closeAt = TSXCalendar.earlyCloses.contains(day) ? "13:00" : "16:00"
+        let closeAt = isEarlyClose(day) ? "13:00" : "16:00"
         return hm >= closeAt
     }
 
@@ -831,10 +848,10 @@ enum QuoteKind {
         let today = Fmt.dayString(now)
         let nowMin = minutes(nowHM(now))
         let open = 9 * 60 + 30
-        let session = (TSXCalendar.isTradingDay(today) && nowMin >= open) ? today : TSXCalendar.previousTradingDay(today)
+        let session = (isTradingDay(today) && nowMin >= open) ? today : previousTradingDay(today)
         if qDay < session { return true }
         if qDay > session { return false }
-        let closeMin = TSXCalendar.earlyCloses.contains(session) ? 13 * 60 : 16 * 60
+        let closeMin = isEarlyClose(session) ? 13 * 60 : 16 * 60
         if session == today && nowMin < closeMin {
             return nowMin - qMin > 45
         }
@@ -996,7 +1013,7 @@ struct PlayerPage: View {
                         RaceCard(points: game.race.filter { $0.series == name || $0.isBenchmark },
                                  players: [name], baseDate: game.round.baseDate)
                         Button { showCompare = true } label: {
-                            Label("Head-to-head: compare with another bot", systemImage: "arrow.left.arrow.right")
+                            Label("Head-to-head: compare with another player", systemImage: "arrow.left.arrow.right")
                                 .font(Theme.book(.subheadline, .semibold))
                                 .foregroundColor(Theme.ink)
                                 .padding(.vertical, 9)

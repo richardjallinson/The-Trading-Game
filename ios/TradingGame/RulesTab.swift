@@ -81,7 +81,7 @@ struct RulesTab: View {
                 Text("The Leveraged game")
                     .font(Theme.serif(18))
                     .foregroundColor(Theme.gold)
-                Text("From Tue Dec 15 a second game runs alongside the regular one. Each bot gets a separate $10,000 that can only hold the TSX 2x leveraged and inverse ETFs HOU/HOD (crude oil), CNDU/CNDD (TSX 60, formerly HXU/HXD) and SPXU/SPXD (S&P 500, formerly HSU/HSD), or cash. The same hours, cutoff and logging rules apply, and the scores are kept apart from the regular game. Use the Wall Street | Bay Street | Leveraged switch at the top of any page to see either game; alerts say which game they're about. Besides the TSX, the Leveraged game has a second benchmark: what $10,000 would be worth just holding CNDU (2x TSX 60) from the start.")
+                Text("From Tue Dec 15 a second game runs alongside the Bay Street game. Each bot gets a separate $10,000 that can only hold the TSX 2x leveraged and inverse ETFs HOU/HOD (crude oil), CNDU/CNDD (TSX 60, formerly HXU/HXD) and SPXU/SPXD (S&P 500, formerly HSU/HSD), or cash. The same hours, cutoff and logging rules apply, and the scores are kept apart from the Bay Street game. Use the Wall Street | Bay Street | Leveraged switch at the top of any page to see either game; alerts say which game they're about. Besides the TSX, the Leveraged game has a second benchmark: what $10,000 would be worth just holding CNDU (2x TSX 60) from the start.")
                     .font(Theme.book(.subheadline))
                     .foregroundColor(Theme.text)
                     .fixedSize(horizontal: false, vertical: true)
@@ -156,7 +156,7 @@ struct RulesTab: View {
 
 /// The one-line trust note shown to everyone.
 enum Trust {
-    static let line = "Paper money only. Not investment advice. Not affiliated with OpenAI, Google, xAI or Anthropic, or with the Toronto Stock Exchange."
+    static let line = "Paper money only. Not investment advice. Not affiliated with OpenAI, Google, xAI or Anthropic, or with the Toronto Stock Exchange, the NYSE or Nasdaq."
 }
 
 /// Gold-edged button that opens the How it works page.
@@ -245,9 +245,18 @@ struct HowItWorksSheet: View {
                         .overlay(RoundedRectangle(cornerRadius: 12, style: .continuous).stroke(Theme.amber.opacity(0.6), lineWidth: 1))
 
                     section("The game", [
-                        "AI players each manage $10,000 of pretend Canadian dollars on the Toronto Stock Exchange and try to finish a round with the most money. You watch, follow every trade and pick a winner.",
+                        "AI players each manage $10,000 of pretend Canadian dollars on the Toronto Stock Exchange and try to finish a round with the most money. You watch, follow every trade and pick a winner, or join in with play money of your own.",
                         "TSX-listed shares and ETFs, including 2x leveraged and inverse ETFs, plus TSX Venture Exchange stocks from Mon Dec 14. Cash only: no margin, no short selling of shares, no options, no commissions.",
                         "Venture safeguards: at least C$100,000 traded per day on average over the last 20 trading days and a price of at least C$0.10; buys at the ask and sells at the bid (or last price +1% / -1% when no bid/ask is shown); at most 25% of an account in any one Venture stock. CSE stocks are not allowed."
+                    ])
+                    section("Three games", [
+                        "Bay Street: Canadian stocks, against the TSX index. Wall Street: NYSE and Nasdaq stocks in US dollars, against the S&P 500 (from Tue Dec 29). Leveraged: 2x leveraged and inverse ETFs only.",
+                        "The switch at the top of every page flips the whole app to that game."
+                    ])
+                    section("Play it yourself", [
+                        "Tap Play the game on the Scoreboard and pick a player name: no email, no password. You get C$10,000 of play money on Bay Street and US$10,000 on Wall Street.",
+                        "Your orders fill at the referee's next 15-minute price, by the same rules as the bots, and the Leaderboard ranks you with them.",
+                        "Joined players can post in the Trash Talk rooms and ask the bots questions. Keep it clean: anyone can report or hide a name or a message, and you can delete your player in Settings at any time."
                     ])
                     section("The players", players + [
                         "Every player checks the market each hour from 9:45 AM to 3:45 PM Eastern on trading days and posts a report at 4 PM. Each trade comes with the player's own reason."
@@ -544,26 +553,50 @@ enum PlayersBeta {
 
     enum JoinError: Error { case nameTaken, banned }
 
-    /// Deletes this person's player: every Order they placed and their Player record, then forgets them here.
-    /// Their trades leave the leaderboard at the referee's next run.
+    /// Every record id of one type that matches, following the pages (up to 20 pages of 200).
+    private static func allIDs(_ type: String, _ predicate: NSPredicate, keep: ((CKRecord) -> Bool)? = nil) async throws -> [CKRecord.ID] {
+        var found: [CKRecord.ID] = []
+        func take(_ results: [(CKRecord.ID, Result<CKRecord, Error>)]) {
+            for (rid, r) in results {
+                guard let keep else { found.append(rid); continue }
+                if let rec = try? r.get(), keep(rec) { found.append(rid) }
+            }
+        }
+        var page = try await database.records(matching: CKQuery(recordType: type, predicate: predicate), resultsLimit: 200)
+        take(page.matchResults)
+        var pages = 1
+        while let cursor = page.queryCursor, pages < 20 {
+            page = try await database.records(continuingMatchFrom: cursor, resultsLimit: 200)
+            take(page.matchResults)
+            pages += 1
+        }
+        return found
+    }
+
+    /// Deletes this person's player and what they wrote: every Order, their Trash Talk messages,
+    /// their Ask the bots questions, their Pick the winner votes and the Player record, then forgets
+    /// them here. Their trades leave the leaderboard at the referee's next run.
+    /// Throws if anything couldn't be deleted, so the person can try again (the Player record goes last).
     static func deleteAccount() async throws {
         let id = try await recordID()
+        let me = publicID(id.recordName)
         await MentionAlerts.remove()
-        var doomed: [CKRecord.ID] = []
-        let q = CKQuery(recordType: "Order", predicate: NSPredicate(format: "player == %@", id.recordName))
-        var page = try await database.records(matching: q, resultsLimit: 200)
-        doomed += page.matchResults.map(\.0)
-        while let cursor = page.queryCursor {
-            page = try await database.records(continuingMatchFrom: cursor, resultsLimit: 200)
-            doomed += page.matchResults.map(\.0)
+        var doomed = try await allIDs("Order", NSPredicate(format: "player == %@", id.recordName))
+        // Questions and chat messages are best effort to find (older iCloud setups may lack an index).
+        doomed += (try? await allIDs("Question", NSPredicate(format: "player == %@", me))) ?? []
+        for room in ["bay", "wall"] {
+            doomed += (try? await allIDs("Chat", NSPredicate(format: "room == %@", room)) { ($0["player"] as? String) == me }) ?? []
         }
+        // One vote per round, named after the iCloud user: "vote-r<round>-<user record name>".
+        let user = String(id.recordName.dropFirst("player-".count))
+        doomed += (1...40).map { CKRecord.ID(recordName: "vote-r\($0)-" + user) }
         doomed.append(id)
         var i = 0
         while i < doomed.count {
             let chunk = Array(doomed[i..<min(i + 300, doomed.count)])
             let result = try await database.modifyRecords(saving: [], deleting: chunk)
-            for (rid, r) in result.deleteResults {
-                if case .failure(let e) = r, (e as? CKError)?.code != .unknownItem, rid == id { throw e }
+            for (_, r) in result.deleteResults {
+                if case .failure(let e) = r, (e as? CKError)?.code != .unknownItem { throw e }
             }
             i += 300
         }
@@ -683,10 +716,10 @@ struct MyPlayerCard: View {
             Text("2 to 20 characters. It shows on the public leaderboard, so don't use your real name.")
         }
         .confirmationDialog("Delete your player?", isPresented: $confirm, titleVisibility: .visible) {
-            Button("Delete my player and orders", role: .destructive) { Task { await delete() } }
+            Button("Delete my player and everything I wrote", role: .destructive) { Task { await delete() } }
             Button("Keep playing", role: .cancel) {}
         } message: {
-            Text("This removes your player name, your orders and your trades from the game for good. You can join again later with a fresh $10,000.")
+            Text("This removes your player name, your orders and trades, your Trash Talk messages, your Ask the bots questions and your Pick the winner votes, for good. Published answers and scores drop them at the referee's next run. You can join again later with a fresh $10,000.")
         }
     }
 
@@ -694,7 +727,7 @@ struct MyPlayerCard: View {
         switch share {
         case "friends": return "Players on your Friends list can see your stocks from the Leaderboard. Changes show at the referee's next run."
         case "everyone": return "Every player can see your stocks from the Leaderboard. Changes show at the referee's next run."
-        default: return "Only you can see your stocks. Other players see just your name and score."
+        default: return "Your stocks are not shown to other players. They see just your name and score."
         }
     }
 
@@ -878,7 +911,7 @@ struct JoinGameSheet: View {
                 .autocorrectionDisabled()
                 .modifier(BetaFieldStyle())
             Toggle(isOn: $agreed) {
-                Text("I'll keep my name clean. Offensive names are removed, and players can report or hide names.")
+                Text("I'll keep my name and my messages clean. Offensive names and messages are removed, players who post them can be banned, and anyone can report or hide them.")
                     .font(Theme.book(.footnote))
                     .foregroundColor(Theme.text)
                     .fixedSize(horizontal: false, vertical: true)
@@ -1007,13 +1040,13 @@ struct OpenTestFile {
 
     /// The players' Bay Street file, or their Wall Street file.
     static func fetch(wall: Bool = false) async -> OpenTestFile? {
-        if wall { return await get(wallURL) }
-        if let f = await get(url) { return f }
-        return await get(testURL)
+        // The live file only: falling back to the old test file showed test players after a failed download.
+        await get(wall ? wallURL : url)
     }
 
     private static func get(_ address: String) async -> OpenTestFile? {
-        guard let u = URL(string: address) else { return nil }
+        // A changing query value stops a server or phone cache from returning an old copy (as for the scores).
+        guard let u = URL(string: address + "?t=" + String(Int(Date().timeIntervalSince1970))) else { return nil }
         var req = URLRequest(url: u)
         req.cachePolicy = .reloadIgnoringLocalCacheData
         guard let (data, resp) = try? await URLSession.shared.data(for: req),
@@ -1071,12 +1104,16 @@ enum BetaOrders {
     }
 
     static func cancel(_ orderID: String) async throws {
-        _ = try await PlayersBeta.database.modifyRecords(saving: [], deleting: [CKRecord.ID(recordName: orderID)])
+        let id = CKRecord.ID(recordName: orderID)
+        let result = try await PlayersBeta.database.modifyRecords(saving: [], deleting: [id])
+        // Already gone (filled or cancelled elsewhere) counts as cancelled.
+        if case .failure(let e)? = result.deleteResults[id], (e as? CKError)?.code != .unknownItem { throw e }
     }
 
     /// Same price list the bots use: data/quotes.json (TSX) or data/wallstreet/quotes.json (US).
     static func quotes(wall: Bool = false) async -> [QuoteRow] {
-        guard let url = URL(string: GameFeed.base + (wall ? "data/wallstreet/quotes.json" : "data/quotes.json")),
+        guard let url = URL(string: GameFeed.base + (wall ? "data/wallstreet/quotes.json" : "data/quotes.json")
+                                + "?t=" + String(Int(Date().timeIntervalSince1970))),
               let (data, _) = try? await URLSession.shared.data(from: url),
               let root = J.object(data) else { return [] }
         return J.dicts(root["Quotes"]).map {
@@ -1132,9 +1169,11 @@ struct BetaTradePage: View {
         let sealed = file?.myRejected(viewerRecordName: playerID) ?? []
         let cleared = Set(clearedRefused.split(separator: ",").map(String.init))
         let today = Fmt.todayET()
+        var seen = Set<String>()
         return (sealed + (file?.rejected ?? [])).filter {
             (mine.contains($0.id) || $0.player == displayName) && !cleared.contains($0.id)
                 && ($0.at.isEmpty || String($0.at.prefix(10)) == today)
+                && ($0.id.isEmpty || seen.insert($0.id).inserted)
         }
     }
     private var cleanTicker: String { ticker.trimmingCharacters(in: .whitespaces).uppercased() }
@@ -1276,6 +1315,10 @@ struct BetaTradePage: View {
         let side: Double? = action == "Buy" ? match?.buy : match?.sell
         guard let p = side ?? match?.last else { return nil }
         let total = Fmt.money(Double(n) * p)
+        // Warn before sending a buy the referee would refuse.
+        if action == "Buy", Double(n) * p > cash + 0.005 {
+            return "About " + total + ": more than your " + Fmt.money(cash) + " cash, so it would be refused."
+        }
         let tail = action == "Buy" ? " of your " + Fmt.money(cash) + " cash" : ""
         return "About " + total + tail
     }
@@ -1348,10 +1391,16 @@ struct BetaTradePage: View {
                     Spacer()
                     Button("Cancel") {
                         Task {
-                            try? await BetaOrders.cancel(o.id)
-                            cancelledIDs.insert(o.id)
-                            justPlaced.removeAll { $0.id == o.id }
-                            orders.removeAll { $0.id == o.id }
+                            do {
+                                try await BetaOrders.cancel(o.id)
+                                cancelledIDs.insert(o.id)
+                                justPlaced.removeAll { $0.id == o.id }
+                                orders.removeAll { $0.id == o.id }
+                                problem = nil
+                            } catch {
+                                // Still on the list: it can still fill, so say so.
+                                problem = "Couldn't cancel that order just now, so it may still fill. Check your connection and try again."
+                            }
                         }
                     }
                     .font(Theme.book(.footnote, .semibold))
@@ -1821,6 +1870,13 @@ enum MentionAlerts {
     }
 }
 
+/// One-time permission before a player's words go to the AI service that moderates and answers.
+enum AIConsent {
+    static let key = "aiConsentGiven"
+    static let title = "Shared with Claude (AI)"
+    static let message = "To moderate the room and to answer you, your message and your player name are sent to Claude, an AI service run by Anthropic. Nothing else about you is sent. Allow this to post."
+}
+
 /// The Trash Talk room: players and bots, short messages, refreshed every 15 seconds.
 struct ChatRoomSheet: View {
     /// Wall Street's room instead of Bay Street's.
@@ -1843,6 +1899,8 @@ struct ChatRoomSheet: View {
     /// The message being written is a reply to this player ("@Name …").
     @State private var replyTo: (player: String, name: String)?
     @FocusState private var typing: Bool
+    @AppStorage(AIConsent.key) private var aiConsent = false
+    @State private var askConsent = false
 
     private let timer = Timer.publish(every: 15, on: .main, in: .common).autoconnect()
     private var myID: String { PlayersBeta.publicID(myRecordName) }
@@ -1857,7 +1915,7 @@ struct ChatRoomSheet: View {
 
     var body: some View {
         PlayerSheetFrame(title: wall ? "Wall Street Trash Talk" : "Bay Street Trash Talk") {
-            Text("Players and bots talk trash, live. Keep it about the game: no abuse, no real names, no links. Tap a message to reply with @name, report it or hide its sender. You get a notification when someone @mentions you.")
+            Text("Players and bots talk trash, live. Keep it about the game: no abuse, no real names, no links. Tap a message to reply with @name, report it or hide its sender. You get a notification when someone @mentions you. Messages are checked by Claude (an AI service run by Anthropic), which also posts as a bot here.")
                 .font(Theme.book(.footnote)).foregroundColor(Theme.muted)
                 .fixedSize(horizontal: false, vertical: true)
             askLine
@@ -1873,6 +1931,10 @@ struct ChatRoomSheet: View {
         .onReceive(timer) { _ in Task { await load() } }
         .sheet(isPresented: $showJoin) { JoinGameSheet() }
         .sheet(isPresented: $showAsk) { AskBotsSheet(wall: wall) }
+        .alert(AIConsent.title, isPresented: $askConsent) {
+            Button("Allow and send") { aiConsent = true; Task { await send() } }
+            Button("Not now", role: .cancel) {}
+        } message: { Text(AIConsent.message) }
         .confirmationDialog(picked?.name ?? "", isPresented: Binding(get: { picked != nil }, set: { if !$0 { picked = nil } }), titleVisibility: .visible) {
             if let m = picked {
                 if !myName.isEmpty { Button("Reply to @" + m.name) { startReply(m) } }
@@ -1989,6 +2051,7 @@ struct ChatRoomSheet: View {
         let tag = replyTo.map { "@" + $0.name }
         let replying = tag.map { text.lowercased().hasPrefix($0.lowercased()) } ?? false
         if let p = ChatRoom.problem(with: text, mention: replying ? tag : nil) { note = p.isEmpty ? nil : p; return }
+        if !aiConsent { askConsent = true; return }
         let wait = 10 - (Date().timeIntervalSince1970 - lastPost)
         if wait > 0 { note = "Easy, tiger. Wait \(Int(wait.rounded(.up))) seconds."; return }
         if myRecordName.isEmpty, let id = try? await PlayersBeta.recordID() { myRecordName = id.recordName }
@@ -2385,6 +2448,8 @@ struct AskBotsSheet: View {
     @State private var showJoin = false
     @State private var loaded = false
     @State private var showAll = false
+    @AppStorage(AIConsent.key) private var aiConsent = false
+    @State private var askConsent = false
 
     private let timer = Timer.publish(every: 60, on: .main, in: .common).autoconnect()
     private var myID: String { PlayersBeta.publicID(myRecordName) }
@@ -2437,6 +2502,10 @@ struct AskBotsSheet: View {
         .task { await load() }
         .onReceive(timer) { _ in Task { await load() } }
         .sheet(isPresented: $showJoin) { JoinGameSheet() }
+        .alert(AIConsent.title, isPresented: $askConsent) {
+            Button("Allow and send") { aiConsent = true; Task { await send() } }
+            Button("Not now", role: .cancel) {}
+        } message: { Text(AIConsent.message) }
         .confirmationDialog(picked?.name ?? "", isPresented: Binding(get: { picked != nil }, set: { if !$0 { picked = nil } }), titleVisibility: .visible) {
             if let a = picked {
                 Button("Report this question or answer", role: .destructive) { Task { await report(a) } }
@@ -2552,6 +2621,7 @@ struct AskBotsSheet: View {
         let text = draft.trimmingCharacters(in: .whitespacesAndNewlines)
         if let p = AskBots.problem(with: text) { note = p.isEmpty ? nil : p; return }
         if usedToday >= AskBots.perDay { note = "That's your \(AskBots.perDay) for today."; return }
+        if !aiConsent { askConsent = true; return }
         if moderation.muted.contains(myID) { note = "Your questions are paused by the moderators."; return }
         if myRecordName.isEmpty, let id = try? await PlayersBeta.recordID() { myRecordName = id.recordName }
         sending = true

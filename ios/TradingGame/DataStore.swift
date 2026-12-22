@@ -11,7 +11,7 @@ enum Site {
     static let support = "https://richardjallinson.github.io/The-Trading-Game/support.html"
     static let supportEmail = "richardjallinson@gmail.com"
     /// The name of this build, shown in the Rules tab.
-    static let buildName = "v4G"
+    static let buildName = "v4I"
 }
 
 /// Downloads data/game.json, keeps the last good copy for offline use,
@@ -56,9 +56,13 @@ final class DataStore: ObservableObject {
         defer { isLoading = false; hasLoadedOnce = true; lastChecked = Date() }
         if let r = await GameFeed.fetchRounds() { rounds = r }
         Task { await IndexFeed.shared.load() }
-        let wanted = league
-        let result = await GameFeed.fetch(wanted)
-        guard wanted == league else { return }   // switched games while loading
+        var wanted = league
+        var result = await GameFeed.fetch(wanted)
+        // Switched games while loading: load the game that's showing now instead of leaving it empty.
+        while wanted != league {
+            wanted = league
+            result = await GameFeed.fetch(wanted)
+        }
         switch result {
         case .success(let g):
             game = g

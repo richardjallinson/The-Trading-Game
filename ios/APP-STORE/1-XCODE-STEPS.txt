@@ -1,21 +1,7 @@
-BOTS VS. BAY STREET — iPHONE APP v1F (version 1.0, build 5)
-============================================================
+BOTS VS. BAY STREET — XCODE STEPS (v4I: version 1.0, build 89)
+==============================================================
 
-NEW IN v1F: a professional book-style look (Times New Roman, the same font the
-web page shows on iPhone) with smaller numbers, and a Settings tab at the end
-(text size iPhone/Small/Normal/Large/XL, which tab the app opens on, trade
-alerts, then the rules and about).
-
-NEW IN v1E: "Pick the winner" buttons now fit (two per row), and a solid
-navy band behind the clock so text never shows under it.
-
-NEW IN v1D: a Text size setting (Rules tab: Small, Standard, Large or iPhone).
-The app now uses Standard size even if your iPhone is set to bigger text.
-
-NEW IN v1C: rounds with a Hall of Fame (Records tab), a "Share the standings"
-picture, records (best and worst trade, days in the lead, biggest one-day jump),
-any number of bots, Lessons moved under Trades, and instant alerts through iCloud
-(see 4-INSTANT-ALERTS-SETUP.txt; the app works fine before you do that setup).
+What changed in each build is in READ-THIS-FIRST.txt.
 
 This is a real native SwiftUI app (not a web wrapper). It has two parts:
   - TradingGame            the app
@@ -27,20 +13,17 @@ Already set for you in the project:
     (widget: com.richardallinson.botsvsbaystreet.widget)
     This matches your other apps' prefix. Never change it after the first upload.
   - Home Screen name: Bots vs. Bay Street
-  - iPhone only (no iPad screenshots needed). iOS 16 or later.
+  - iPhone and iPad. iOS 16 or later.
   - App icon (1024 x 1024, no transparency), privacy manifest,
     "no encryption" export answer, background refresh for trade alerts,
-    Push Notifications and iCloud (CloudKit) for instant alerts.
-  - Each GitHub change to ios/ is compiled on a Mac build server
-    (GitHub Actions, "iOS app build"). v1B built with no errors.
+    Push Notifications and iCloud (CloudKit) for alerts, players, chat and votes.
+  - Version 1.0, build 89. Each upload needs a higher build number than the last.
 
 
-A. GET THE PROJECT ON YOUR MAC
-------------------------------
-1. Go to https://github.com/richardjallinson/The-Trading-Game
-2. Green "Code" button -> Download ZIP. Unzip it.
-   (Or, with GitHub Desktop: Clone, then Fetch to update later.)
-3. Open the folder ios and double-click TradingGame.xcodeproj.
+A. OPEN THE PROJECT
+-------------------
+1. Unzip this package.
+2. Open the folder 1-XCODE-PROJECT and double-click TradingGame.xcodeproj.
 
 
 B. CHECK SIGNING (one minute)
@@ -61,13 +44,16 @@ C. TRY IT ON YOUR iPHONE (recommended)
 1. Plug in your iPhone (or pick it from the device menu at the top).
 2. Press Run (the play button).
 3. Check:
-   - The Scoreboard shows Jerry, Claude and Gemini with today's numbers.
+   - The Scoreboard shows Richard, Jerry, Claude, Grok and Gemini with the latest numbers.
+   - The switch at the top flips between Bay Street, Wall Street and Leveraged.
+     Flip it quickly a few times: each game should load its own numbers.
+     (Wall Street says it starts Dec 29 until then.)
    - Tap the bell at the top right: iOS asks to allow notifications.
      Allow it. The bell turns gold. (Also on the Settings tab: "Trade alerts".)
    - Scoreboard -> "Share the standings" makes a picture to text or post.
    - Records tab: best and worst trade, days in the lead, Hall of Fame.
    - Long-press the Home Screen -> Edit -> Add Widget -> Bots vs. Bay Street.
-     Small and medium widgets show the standings. Lock Screen widgets too.
+     Small and medium widgets show all five players. Lock Screen widgets too.
 
 
 D. UPLOAD
@@ -93,8 +79,8 @@ E. APP STORE CONNECT
    "Public Link" and text the link to your brothers. They install TestFlight
    from the App Store and tap the link.
 3. App Store: paste the listing from 2-APP-STORE-LISTING.txt, upload the
-   screenshots, answer the privacy questions (Data Not Collected), add the
-   review notes, and submit.
+   screenshots, answer the privacy questions (User ID and Other User Content:
+   see "App Privacy" in 2-APP-STORE-LISTING.txt), add the review notes, and submit.
 
 
 HOW TRADE ALERTS WORK (no server)
