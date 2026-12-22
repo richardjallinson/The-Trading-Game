@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-22T11:22:13",
+ "updated": "2026-12-22T11:36:11",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7367.25,
-   "Change %": -0.64,
-   "As of (ET)": "2026-12-22T11:12:13"
+   "Price": 7358.75,
+   "Change %": -0.76,
+   "As of (ET)": "2026-12-22T11:26:11"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27685.0,
-   "Change %": -1.75,
-   "As of (ET)": "2026-12-22T11:12:13"
+   "Price": 27652.0,
+   "Change %": -1.86,
+   "As of (ET)": "2026-12-22T11:26:11"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50137.0,
-   "Change %": -0.14,
-   "As of (ET)": "2026-12-22T11:12:13"
+   "Price": 50071.0,
+   "Change %": -0.27,
+   "As of (ET)": "2026-12-22T11:26:10"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34927.11,
-   "Change %": 0.42,
-   "As of (ET)": "2026-12-22T11:22:01"
+   "Price": 34928.49,
+   "Change %": 0.43,
+   "As of (ET)": "2026-12-22T11:36:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.51,
-   "Change %": 0.69,
-   "As of (ET)": "2026-12-22T11:07:01"
+   "Price": 17.8,
+   "Change %": 2.36,
+   "As of (ET)": "2026-12-22T11:21:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 5.02,
-   "Change %": 0.2,
-   "As of (ET)": "2026-12-22T11:07:14"
+   "Change %": 0.12,
+   "As of (ET)": "2026-12-22T11:21:04"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
    "Price": 0.6968,
    "Change %": 0.09,
-   "As of (ET)": "2026-12-22T11:22:13"
+   "As of (ET)": "2026-12-22T11:36:13"
   },
   {
    "Name": "Nikkei 225",
@@ -60,9 +60,9 @@
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 6183.56,
-   "Change %": 0.38,
-   "As of (ET)": "2026-12-22T11:07:15"
+   "Price": 6177.32,
+   "Change %": 0.28,
+   "As of (ET)": "2026-12-22T11:21:00"
   }
  ],
  "brief": {
@@ -170,6 +170,20 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-22T11:31:48",
+   "Title": "Lithuania raises defense spending to 5% of GDP in 2027",
+   "Source": "Latest news from Azerbaijan",
+   "URL": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVTG1fUE1CaG5PcHVpZk40Mk14a1g2WWtHUWhmTEtJVUx6aGh2TUk4UWJIUHIzWWNPbGF5U1h2NXpNempZY09ySGhaak03QnY5MFhGTVFqYWVXSzlhb0NsTEhYT3NmTmxVallXdnc2WFk5d2JJZjV2QkpEMk5udmM?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-22T11:30:01",
+   "Title": "Federal Reserve to deliver more tightening in first half of 2027",
+   "Source": "Financial Times",
+   "URL": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yZURTT1hmbzFibEFDeGlGdjVhQ0x4cDhxV2JSYzlWM0dHSDFtc0p6Sl9aNG40QzE5N29QLVJocGdZaTZYRHA2UnBMREV2dXFESENzaWpMa0tVUHBVYTJJMy1hLXhhQUFXSzNIdE9vSGE?oc=5",
+   "Tag": "Central banks"
+  },
+  {
    "Time": "2026-12-22T11:19:14",
    "Title": "TSX Today: Canadian Stocks Hit 35,000 Even as Celestica and Bombardier Plunge Nearly 8%",
    "Source": "The Globe and Mail",
@@ -255,17 +269,24 @@
   },
   {
    "Time": "2026-12-22T10:42:00",
+   "Title": "US Inflation Keeps Federal Reserve Rate Expectations in Focus",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPazBWVXlUa1l1ZFBoNkxPNGdtRjl4VDZSR1BhMDk4djdMUC1HUUc3bm93ZzJKRlk5YWNnUHdGUEFlVU9Cay1TcmRja0JSY2RZdkcyM1JsazR4VU12ZlFOaHNqQ3RRNUJZaWpLMG9Xc0s1cFdCZmVyXy0xb05sVFdJVm9JRlRfZk8zV01CZW54RklvUzVxODkzV1ZNQUVnUXlv?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-22T10:42:00",
    "Title": "Global Energy Shock Tests the World Economy's Inflation Resilience",
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSWJ3R3B1c08xR0pXSy15a3lKaWh3Z09xNFJnNHVaQ1c5Rk9rUjE0RjZWenZxbjFEbTBjb3htZk54ekg0REw3aE1sZFdXWS1xbVVsOXNzSnFxdlh0UWtSQmMwaEVEVElvS000RjNOanN2VGNWcHZfaVlPTWxmNmxPOHpnNHBUYzR0eWZIeVJFZDlHcmRkQUNvcjhoX2JjU1ptNlg3VzZR?oc=5",
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-22T10:42:00",
-   "Title": "US Inflation Keeps Federal Reserve Rate Expectations in Focus",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPazBWVXlUa1l1ZFBoNkxPNGdtRjl4VDZSR1BhMDk4djdMUC1HUUc3bm93ZzJKRlk5YWNnUHdGUEFlVU9Cay1TcmRja0JSY2RZdkcyM1JsazR4VU12ZlFOaHNqQ3RRNUJZaWpLMG9Xc0s1cFdCZmVyXy0xb05sVFdJVm9JRlRfZk8zV01CZW54RklvUzVxODkzV1ZNQUVnUXlv?oc=5",
-   "Tag": "Central banks"
+   "Time": "2026-12-22T10:41:00",
+   "Title": "Despite inflation concerns, Americans still went all out for Christmas this year",
+   "Source": "The Independent",
+   "URL": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnF0b2NCSHFXWm5hU0xXaXpsWmd0LVlfaENyU2xNd3Q4MWdOOUZEQUpOMUpIbTJURTdhNkNUU29DZ0FUZHFlYUlBLVQ0UzlmejJMUklUb21TbW1CVFgtcXlUWGpVN21aZDN2SlBvVkJaV2JOZllIY3JGbGtxaWt2UU9ZWU1ONHZTbEFqVzIyT1dPUkE?oc=5",
+   "Tag": "Economy"
   },
   {
    "Time": "2026-12-22T10:41:00",
@@ -356,27 +377,6 @@
    "Title": "Magellan Aerospace Corporation in Focus: S&P/TSX Composite and TSX Venture Outlook [TSX:MAL]",
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSUN4eVU1N0RPTXQ1WWdFaHB6LVBmRW1FcnRHc0xPS29iaXcxNEs0R1pWbXFrYTlOc3JuTjFreEVidllGM0N2UGZtYlVFcnBORVBHc09tb1d5U0JXQTlWYlBpTjRVS0p2d0Y5N0xQanNBN0xNMUd6Zl9QWHVGSkNwMnF1NzJFYm5lSk5mTmtYczNQMnhkM28tYmtqMTQyVkIwc1ZCcUJ4eFF2UjBVUkIzb2ZyTXJudlZESFk1U2tUaw?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-22T10:22:00",
-   "Title": "SPARC AI in Focus: S&P/TSX Composite and TSX Venture Outlook [CN:SPAI]",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0cxZUMwY0ZyM0xTVzk3TDZaWk1nVWVUcUltNmdsOHFZZUN2Rlp0R1o5TjQxOGFWMHNCMWt5ZHRFdVZBUFYtSWRQU090Q3JzTmRBNHU3OElwNV8wMWxxazJuRzZaSkRLQ2wyRndfQ2dwMWdfRXpiVWpBQkdhWDlEeWt4RnRrOW41cENuUmowQ0FXcmxmZEc0dU5adGVKcVlCZjhBcWZwWTdweVAxNnBHVGRB?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-22T10:22:00",
-   "Title": "Enbridge in Focus: S&P/TSX Composite and TSX Venture Outlook [TSX:ENB]",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbUhkSjJXZXlYTS1ZQ3RTTVBFY0g4a09QbXZudjVNM3lId0QwZkNZejRxRzJ5aFlEUEo3bVlPN21pRU54S1JoaFVKQi1aSmd0VTZSdHpLVTZfelF0MndVTi0yQ1BQZ3p1c0ltbWpZQWhhNVhrZkRBZDNFQjBaU2lxRGk2TFVNbkdpMWpVUzNVMWN5c24tbUJxSTdKY0FKNjg?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-22T10:22:00",
-   "Title": "Taiga Building Products Ltd. in Focus: S&P/TSX Composite and TSX Venture Outlook [TSX:TBL]",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLWpBek1iU0FvZXY5ZDJsdy1SMGVaYUlLeS1nOGp5MEhVTGpqRXJQeHBEZVRxNTRsUEVGenBCQkxGNmFVVWN6T2EwandrTG5iUmVaZHljQlRweXEySGhicm1EV1pVSHdmZ3JTWGNnbGh5eVFvOEZZZ1haellPLTh1Wk1CdEg5T2NHV3RDR3JXdEpHWTZCNVdKU2NjMkU0OFRQQXdyal9PM3FsZ0RpYnpJZjgwQUJiS0w4ZnBv?oc=5",
    "Tag": "TSX"
   }
  ],
