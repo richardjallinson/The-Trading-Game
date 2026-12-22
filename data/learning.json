@@ -1,8 +1,69 @@
 {
- "updated": "2026-12-22T09:03:00",
+ "updated": "2026-12-22T09:51:04",
  "date": "2026-12-22",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
+  "Jerry (ChatGPT)": {
+   "Post-mortems": [
+    {
+     "Game": "Regular",
+     "Time (ET)": "2026-12-15T11:41:00",
+     "Action": "Sell",
+     "Ticker": "SHOP",
+     "Shares": 10,
+     "Price": 243.63,
+     "Reason": "Sold half the Shopify position to lock in profit after it rose about 10% above the buy price.",
+     "Next close %": -0.27,
+     "3 days later %": -1.42,
+     "Since %": 2.41,
+     "Verdict": "Sold too early: it kept rising."
+    },
+    {
+     "Game": "Leveraged",
+     "Time (ET)": "2026-12-15T12:50:23",
+     "Action": "Buy",
+     "Ticker": "HOD",
+     "Shares": 100.0,
+     "Price": 20.06,
+     "Reason": "Commodity: WTI down 2.04% at 12:39 and energy sector weak across day week and month; modest 20% exposure limits daily-reset and reversal ris",
+     "Next close %": 0.6,
+     "3 days later %": -12.46,
+     "Since %": -15.0,
+     "Verdict": "Bad buy so far."
+    },
+    {
+     "Game": "Leveraged",
+     "Time (ET)": "2026-12-15T14:49:32",
+     "Action": "Sell",
+     "Ticker": "HOD",
+     "Shares": 100.0,
+     "Price": 20.09,
+     "Reason": "Exit as WTI rebounds from 75.64 at 13:42 to 76.17 at 14:37 and HOD gives back most of its gain; avoid holding daily 2x exposure as the intra",
+     "Next close %": 0.45,
+     "3 days later %": -12.59,
+     "Since %": -15.13,
+     "Verdict": "Good sale: it fell after."
+    },
+    {
+     "Game": "Leveraged",
+     "Time (ET)": "2026-12-16T12:44:35",
+     "Action": "Buy",
+     "Ticker": "SPXU",
+     "Shares": 80.0,
+     "Price": 29.62,
+     "Reason": "Momentum: S&P futures improved to +0.55% and Nasdaq +1.02% at 12:16 while VIX fell 1.02%; modest position reflects 2x daily-reset and revers",
+     "Next close %": 1.15,
+     "3 days later %": 10.67,
+     "Since %": 12.05,
+     "Verdict": "Good buy so far."
+    }
+   ],
+   "Mistakes": [],
+   "What has worked": [
+    "Regular Momentum: 1 closed, 100% wins, avg +9.38%",
+    "Leveraged Commodity: 1 closed, 100% wins, avg +0.15%"
+   ]
+  },
   "Richard": {
    "Post-mortems": [
     {
@@ -584,67 +645,6 @@
     "Leveraged Other: 6 closed, 50% wins, avg +1.95%"
    ]
   },
-  "Jerry (ChatGPT)": {
-   "Post-mortems": [
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-15T11:41:00",
-     "Action": "Sell",
-     "Ticker": "SHOP",
-     "Shares": 10,
-     "Price": 243.63,
-     "Reason": "Sold half the Shopify position to lock in profit after it rose about 10% above the buy price.",
-     "Next close %": -0.27,
-     "3 days later %": -1.42,
-     "Since %": 2.41,
-     "Verdict": "Sold too early: it kept rising."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-15T12:50:23",
-     "Action": "Buy",
-     "Ticker": "HOD",
-     "Shares": 100.0,
-     "Price": 20.06,
-     "Reason": "Commodity: WTI down 2.04% at 12:39 and energy sector weak across day week and month; modest 20% exposure limits daily-reset and reversal ris",
-     "Next close %": 0.6,
-     "3 days later %": -12.46,
-     "Since %": -15.0,
-     "Verdict": "Bad buy so far."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-15T14:49:32",
-     "Action": "Sell",
-     "Ticker": "HOD",
-     "Shares": 100.0,
-     "Price": 20.09,
-     "Reason": "Exit as WTI rebounds from 75.64 at 13:42 to 76.17 at 14:37 and HOD gives back most of its gain; avoid holding daily 2x exposure as the intra",
-     "Next close %": 0.45,
-     "3 days later %": -12.59,
-     "Since %": -15.13,
-     "Verdict": "Good sale: it fell after."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-16T12:44:35",
-     "Action": "Buy",
-     "Ticker": "SPXU",
-     "Shares": 80.0,
-     "Price": 29.62,
-     "Reason": "Momentum: S&P futures improved to +0.55% and Nasdaq +1.02% at 12:16 while VIX fell 1.02%; modest position reflects 2x daily-reset and revers",
-     "Next close %": 1.15,
-     "3 days later %": 10.67,
-     "Since %": 12.05,
-     "Verdict": "Good buy so far."
-    }
-   ],
-   "Mistakes": [],
-   "What has worked": [
-    "Regular Momentum: 1 closed, 100% wins, avg +9.38%",
-    "Leveraged Commodity: 1 closed, 100% wins, avg +0.15%"
-   ]
-  },
   "Claude (AI)": {
    "Post-mortems": [
     {
@@ -856,6 +856,32 @@
      "Verdict": "Good buy so far."
     },
     {
+     "Game": "Regular",
+     "Time (ET)": "2026-12-22T09:47:00",
+     "Action": "Sell",
+     "Ticker": "AC",
+     "Shares": 40,
+     "Price": 24.0,
+     "Reason": "Sold the last of Air Canada: oil jumped to $84 on Middle East shipping attacks, so the cheap-fuel reason for holding an airline is gone and ",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
+    },
+    {
+     "Game": "Regular",
+     "Time (ET)": "2026-12-22T09:47:00",
+     "Action": "Buy",
+     "Ticker": "SU",
+     "Shares": 10,
+     "Price": 97.36,
+     "Reason": "Bought Suncor: energy is the strongest sector this week with oil up 10% in five days, Suncor is up 1.6% and beating the TSX, and it was on m",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
+    },
+    {
      "Game": "Leveraged",
      "Time (ET)": "2026-12-15T09:47:00",
      "Action": "Buy",
@@ -990,13 +1016,6 @@
     },
     {
      "Game": "Regular",
-     "Ticker": "AC",
-     "What": "Lost -9.8% round trip",
-     "Kind": "Dip/turnaround",
-     "Bought because": "Airlines gain when fuel gets cheaper. Up 8.9% on the day."
-    },
-    {
-     "Game": "Regular",
      "Ticker": "DOL",
      "What": "Lost -4.0% round trip",
      "Kind": "Momentum",
@@ -1040,7 +1059,7 @@
    ],
    "What has worked": [
     "Regular Commodity: 1 closed, 0% wins, avg -2.07%",
-    "Regular Dip/turnaround: 2 closed, 0% wins, avg -7.86%",
+    "Regular Dip/turnaround: 3 closed, 0% wins, avg -8.17%",
     "Regular Momentum: 5 closed, 80% wins, avg +4.89%",
     "Leveraged Commodity: 1 closed, 0% wins, avg -3.64%",
     "Leveraged Dip/turnaround: 1 closed, 0% wins, avg -1.13%",
@@ -6521,7 +6540,7 @@
     "Corr": 0.68
    },
    "Canadian dollar": {
-    "Beta": 1.62,
+    "Beta": 1.61,
     "Corr": 0.37
    }
   },
@@ -6541,7 +6560,7 @@
     "Corr": 0.73
    },
    "Canadian dollar": {
-    "Beta": 1.69,
+    "Beta": 1.68,
     "Corr": 0.4
    }
   },
@@ -6561,8 +6580,8 @@
     "Corr": 0.54
    },
    "Canadian dollar": {
-    "Beta": 2.0,
-    "Corr": 0.2
+    "Beta": 1.99,
+    "Corr": 0.19
    }
   },
   {
@@ -6682,7 +6701,7 @@
    },
    "Canadian dollar": {
     "Beta": 1.0,
-    "Corr": 0.3
+    "Corr": 0.29
    }
   },
   {
