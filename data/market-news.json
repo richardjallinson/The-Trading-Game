@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-22T15:51:07",
+ "updated": "2026-12-22T16:05:52",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7378.75,
-   "Change %": -0.49,
-   "As of (ET)": "2026-12-22T15:41:05"
+   "Price": 7387.25,
+   "Change %": -0.37,
+   "As of (ET)": "2026-12-22T15:55:54"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27771.75,
-   "Change %": -1.44,
-   "As of (ET)": "2026-12-22T15:41:07"
+   "Price": 27830.5,
+   "Change %": -1.23,
+   "As of (ET)": "2026-12-22T15:55:54"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50178.0,
-   "Change %": -0.06,
-   "As of (ET)": "2026-12-22T15:41:06"
+   "Price": 50211.0,
+   "Change %": 0.01,
+   "As of (ET)": "2026-12-22T15:55:52"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34963.32,
-   "Change %": 0.53,
-   "As of (ET)": "2026-12-22T15:51:01"
+   "Price": 34952.24,
+   "Change %": 0.5,
+   "As of (ET)": "2026-12-22T16:05:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.43,
-   "Change %": 0.23,
-   "As of (ET)": "2026-12-22T15:36:01"
+   "Price": 17.3,
+   "Change %": -0.52,
+   "As of (ET)": "2026-12-22T15:50:46"
   },
   {
    "Name": "U.S. 10-year yield",
@@ -48,7 +48,7 @@
    "Symbol": "CADUSD=X",
    "Price": 0.6971,
    "Change %": 0.13,
-   "As of (ET)": "2026-12-22T15:51:09"
+   "As of (ET)": "2026-12-22T16:05:51"
   },
   {
    "Name": "Nikkei 225",
@@ -170,10 +170,31 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-22T15:57:01",
+   "Title": "Update: US Equity Indexes Fall as Chips Export Control Legislation Knocks Out Semiconductors",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-chips-205701012.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-22T15:50:00",
+   "Title": "2 Beaten-Down Stocks That Could Bounce Back in 2027",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ3p0dEJSMm5SVmlBZFFzZm0xT1g0STd3dy1jbUtzZHIxNHBYVXFrWDBnMDZDQ3IzQ3ZYV2RQNWw5cG5OSDFxU3MtRExvNVc0MWl4RnQtdHRxZVZsRUFlMDlHQWVybURuSm1iaFE5VTdpSGlUbGlHWkl2Wll5d1ltUA?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-22T15:47:08",
    "Title": "News | US consumer confidence drops sharply amid inflation, interest rate fears",
    "Source": "CoStar",
    "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY1dubnFfMndzWVIxRmY3NnN4X0NSZ0tySjBwbkU4OC1YWlhUbDVmNXhFV0ZxN29XQ3ozbldPUXNWdG5zZ29KY2t0Q3BJc20wVnh3ampSNDVaQUduVXp5YzFydUJ4Q0Z4Z1pZMjF5YjI5R2JHR2tHRThQdUFZVlRlWmVhNV9qX05oZDczTTg1T055cVphM3ZXTjZjQXdnZEFLd2ZlRGcxZ3h4eWl2aWFWaVhTRQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-22T15:41:22",
+   "Title": "30-year mortgage rates at 7.47% as AI inflation risks rise",
+   "Source": "HousingWire",
+   "URL": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXY0NuZEt4R0FkNnVRRmsxemxMMHRQS0VHYXhpSWk3TWFFQy1QTElnR0J2RS02Z3MwejlZeU5PeDU2VE9SSVV4UnluRFc3blBLLVNNMUIwNXhIV3h1NHBtbkxiRW9nQUpRT2NxNVhBelduU2c?oc=5",
    "Tag": "Economy"
   },
   {
@@ -184,10 +205,10 @@
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-22T15:40:53",
-   "Title": "30-year mortgage rates at 7.47% as AI inflation risks rise",
-   "Source": "HousingWire",
-   "URL": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXY0NuZEt4R0FkNnVRRmsxemxMMHRQS0VHYXhpSWk3TWFFQy1QTElnR0J2RS02Z3MwejlZeU5PeDU2VE9SSVV4UnluRFc3blBLLVNNMUIwNXhIV3h1NHBtbkxiRW9nQUpRT2NxNVhBelduU2c?oc=5",
+   "Time": "2026-12-22T15:37:34",
+   "Title": "KDOL restarts unemployment benefit payments after cyberattack",
+   "Source": "KSNT 27 News",
+   "URL": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY1FOT0xidllFU2xhMWJ5cGJRRV8zaXk1R09MYXdKb0E5QXpPM195a2RLMVFuN3RRUkVOby14Y0MzZG1QeGJNaDlNaFdkWml5US1Xcnp0X21sYkE5alpob3hURTFKOGlLUU56Uk55TlhONnJDMW9GMXVMR1ZMcHBXNGoxanVtZV9CZlRqUzFFUHVIbTIwM0RDN0o5d9IBoAFBVV95cUxNVkJfWG5HRlhIODBNdVN2S0J6OTRrd0tTWllBcTFIUFYyeGQwcVRjZGd2RnBwNm9lN3JXLUNGWldEVU1LSjlPN1RjZ3NEUjBXeFhSSlVrMzVrTUNmQkJJbnhPUjlEQ2JvTkxjSnlySFdmWEliSW9DZF9zRDI1dzNvNnpMS1NIQm1jbmJ4YmphMXV6czJXSXRDMDlWSTNsVG9m?oc=5",
    "Tag": "Economy"
   },
   {
@@ -216,6 +237,13 @@
    "Title": "Kansas issues nearly $2.6 million in unemployment benefits as system recovery continues",
    "Source": "KWCH",
    "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcmVnYnZBX0JJZ05lV2llWjdZbVZaMnJacmtSNW5KTXRVMVRWS1lsVk5SeDhXVE9Ea1pkbmR2azFoZWdUZHVEbkFyUGUyVW1wWUhhNzJIaXJNX1VoTEZKV2E0Wmg1S3Ywdko0d1pKYWNCNkRaR1pBM0NiUHdfR1hTNnFnbkM5WnJzbHdmd00wbW9WSG82NzFTdllTNzhCQjloSXVOMHluRm1hOVZvbXVQX293?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-22T15:20:00",
+   "Title": "Treasuries Little Changed As Closely Watched Inflation Data Looms",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3JTOUhqYUdNbnRDbS1xVC1SUUFIc2o1ajJFbHJUNHpZckVvYldGSW9oRFRYNlZxVDNHcG5uWFY5MnU0MFRjRUJGVmJfYTFHNUl2SkdVUU56TnJrdS02ZDJ0OExlTWd2Y3lEUW0zd2xxTl9rMVlYM2ZaS3RrQ2ZzVTRhRWtYYkdpYWFERWhwUzluQVpsYzJmV29n?oc=5",
    "Tag": "Economy"
   },
   {
@@ -349,34 +377,6 @@
    "Title": "2027 Tax Inflation Adjustments Relevant to Not-for-Profit Organizations",
    "Source": "Clark Nuber PS",
    "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbV92U1RpZ0hZYjQxclg2WDBkMDl2bS1CZ2ZSWlBqclc4Nmc4Sk1yRFdudjJvaXpfdWZSSDdZVEZMNmp2ZjZEQUc3ZG9OLUw0Tkc0WXFnRU1IMWNTcmdpR3RlLVVSTGVpejFqQnFoOXF3NzcyY3hBMFc4UnpQTmRqU2k3TlczNTJrbzlGc2xpNHJZUQ?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T14:34:00",
-   "Title": "Form 4 iShares S&P 500 Growth ETF For: 22 December By Investing.com",
-   "Source": "Investing.com Canada",
-   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbVNJVDV1Q3F4Y3A4THlBVTVDTnlnaHFNSl9EM2hoc0lFTFNoNWgtdjNiVC1TNWlYT2tJS21EMUV3RVF0a2tob1N5SkhtaGVyUHA3RklVMmI3ME1LX09BaVVSbld5ZFVlS2VueW5QNmxFbk9fX3ZwMWNJNGhjbmNpNHNDU0xRNTQtZ1I3aHVXZUdUY0tjZjhWMW1sVEM4enVkS296ZkY2WFM2SDN1TXc?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T14:32:27",
-   "Title": "Kansas unemployment filers since 2018 may have had data exposed",
-   "Source": "Axios",
-   "URL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQWlDaXp2N2gtdWQxTkFGZzhUcnpWMXFhVF9kT1JwNi1PVmhWZy1UU0o5bUk1ckxuR0NpMDZfYU1OeWlFVWZPRzJIalBuaFNMRGNxOWNWZFkyS05KVkpuN0ZBOTZveUYzLXhvdVRLRzhmSnFWMHVyVUpMYS1lYTVhYm80VnBkMDdMVDRiQ21qNmJ4cU1GMm81cnlR?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T14:26:40",
-   "Title": "Fed raises rates again under Warsh after cuts, war and inflation",
-   "Source": "qz.com",
-   "URL": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbU9HTThZZjVZZkxMMlYxek4xXzI5bk5oVndIWkdoTENyWmhXVHVPcFRfNFBjREhzQnlWNkRtZldFNmNFS1RGbmhrWEF3UmN5eUhVakcwWjZsSU5zUmVkUzlNRFB4X0NSdkZITHhiZHBieU1UN3NvVXIwWmYzWXRoa3gza0F0QWVRSWo3Rg?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-22T14:23:54",
-   "Title": "FTSE 100: Stocks close up despite mining drag; GDP revised down",
-   "Source": "Investing.com",
-   "URL": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOUx4a1JhUGlBRk1kb1ZSM3UtN1BxcEFSWWlFVHNtX3R0UlVYeXc1YzAxQjB6X0xqMmRaTFJKUXR5MV8wR2ZhaFFpTW0zLWZhaExBM1JNSVlDYWZoSFY5dmdNc1BDSkhyREdQSjZQcXU2aXo0MDhQazZaQlBxYWFlR3p1U3RNNzdGNUtwd2g4WXBGWHJlSzJlU1g5V281VnZHdFBZZTNIOXZRVVVHT0xnT19KQ2hNTXNWcUp3OG1xUF9JYXdEZkxHUzB3?oc=5",
    "Tag": "Economy"
   }
  ],
