@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-22T14:06:09",
+ "updated": "2026-12-22T14:21:02",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7383.25,
-   "Change %": -0.42,
-   "As of (ET)": "2026-12-22T13:56:09"
+   "Price": 7376.0,
+   "Change %": -0.52,
+   "As of (ET)": "2026-12-22T14:11:03"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27776.5,
-   "Change %": -1.42,
-   "As of (ET)": "2026-12-22T13:56:08"
+   "Price": 27764.0,
+   "Change %": -1.47,
+   "As of (ET)": "2026-12-22T14:10:57"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50192.0,
-   "Change %": -0.03,
-   "As of (ET)": "2026-12-22T13:56:07"
+   "Price": 50128.0,
+   "Change %": -0.16,
+   "As of (ET)": "2026-12-22T14:11:01"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34935.05,
-   "Change %": 0.45,
-   "As of (ET)": "2026-12-22T14:06:01"
+   "Price": 34926.27,
+   "Change %": 0.42,
+   "As of (ET)": "2026-12-22T14:21:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.13,
-   "Change %": -1.5,
-   "As of (ET)": "2026-12-22T13:51:01"
+   "Price": 17.28,
+   "Change %": -0.63,
+   "As of (ET)": "2026-12-22T14:06:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.01,
-   "Change %": 0.02,
-   "As of (ET)": "2026-12-22T13:51:04"
+   "Price": 5.0,
+   "Change %": -0.1,
+   "As of (ET)": "2026-12-22T14:05:54"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6969,
-   "Change %": 0.1,
-   "As of (ET)": "2026-12-22T14:06:11"
+   "Price": 0.6967,
+   "Change %": 0.07,
+   "As of (ET)": "2026-12-22T14:21:03"
   },
   {
    "Name": "Nikkei 225",
@@ -170,6 +170,41 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-22T14:10:40",
+   "Title": "News | LA County payrolls add 27,800 jobs in November",
+   "Source": "CoStar",
+   "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZzdOcDFRc0VTWEIzNEMyM1VhdEZRMU9PNDQ1cVh2eXRnY1g0VkVUcmdGNGpCczhWU2tkdExrOEhXWEI3Y0ZSb3N0TzQ1RVp4U19hRmNCM01LZDNUWE90UE8zTkwxTFJHYlN2bGlkSVhFRlNtekEtWEkxaHNkMmFlOU1hTGdqaFFNc1Bzbmhxakp4Zw?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-22T14:07:12",
+   "Title": "GDP, jobless claims, and PCE among key data due Wednesday By Investing.com",
+   "Source": "Investing.com Canada",
+   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHA5VG11eFloaHR5YXRGcDVzZlotcnNTMzZ2dGJvRUNmZXFYc2d4Y2pjS2w0X0RtZkFXS2dROUxJV1AwMTdWSnZGTHZoSTBoN1ZKOXlVTEJIVkl2QTBMeTVRdXFzMG9lVWFCS2QyaVJSSVEwVlhueHJmajZxUlRCQTAxZmFjOWd4RlZFWlU2SXJTcTlCeXVZOHFSdXl6Z0lqODdfVHFlQ2dwTnV6c1N3UXYwZS1yNkU?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-22T14:04:46",
+   "Title": "JPMorgan Cuts S&P 500 Target, but Says These 2 Stocks Are Top Picks for 2027",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-p-500-target-190446557.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-22T14:04:01",
+   "Title": "Why Anthropic Stock Just Dropped Again",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.fool.com/investing/2026/12/22/why-anthropic-stock-just-dropped-again/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-22T14:03:00",
+   "Title": "Morgan Stanley sees 4 bottom signals for stocks, 3-month Fed turn",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.thestreet.com/investing/stocks/morgan-stanley-4-bottom-signals-stocks-3-month-fed-turn?.tsrc=rss",
+   "Tag": "Central banks"
+  },
+  {
    "Time": "2026-12-22T14:02:41",
    "Title": "Bank of Canada Governor Advises Keeping Emergency Cash on Hand Amid AI Cyberattack and Outage Concerns",
    "Source": "Crowdfund Insider",
@@ -177,11 +212,32 @@
    "Tag": "Central banks"
   },
   {
+   "Time": "2026-12-22T13:56:40",
+   "Title": "Nasdaq 100: Chip Sell-Off Puts Four-Day Stock Market Rally to the Test",
+   "Source": "FXEmpire",
+   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS0FFYWxEQzVtTDZ2UC1JYXlZNTB1MHdyVlpHUmxtbDdzaWNrSW5lbGJqYnpEdUdWM3QtVUxsSkZwWHFkcGFqTC1JeldLeUxoVGNaYXFZeVQ0ajJPSmZ1Z3pSaUcyYXA4MWNSNHJPS2hicXBrN0drbEZqMFF4cUFGRXZ5Uy1PS1VqUVB5ZkN3ZGphMUxGVWRNOGd0M1ZFVnNVN0pYd3pvYU9ZZDFtektJMnpFeHc2QQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-22T13:56:31",
+   "Title": "The Best Stock in the S&P 500 This Year Is Up 733%, and It Isn’t an AI Stock",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMHNla09BaTk1NEJjLXRjWk81WHJORjdWV2pYRWRjUW5JcUJWa2RDMnJPZHBSTjNVTTNscEltR0Z1TkZDTDl6UUVrTjQ0WnV2RFNPV2tpdE0zRHhrNWJzLVZUeExGVE8zNFc5ZHhiM29fSTBIQ3JwRXVuOHozVlZlZ3JGNVduS0lkRzhmTi1yXzFWcmpDQzhzUGNobkEyTUZRUnNQLTMyQzVqQlpmZXRqX1BRWkdjZC1aRm9ZZ0RLS2gxVmVhR0RlNUg4c2dRR056VVl3X1hXSWRPUlpCOFhBZ1otNXFFM3QtSF82TA?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-22T13:56:23",
    "Title": "Loonie remains below 70¢ as Canada, U.S. interest rate outlooks continue to weigh",
    "Source": "BNN Bloomberg",
    "URL": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlVRVDdyS2paUFhsRWNDZWtHMHpmMmtEV0hTczB1THhlRVZ4SFJSMDVoWW1OOFl4S2FtV2tFU0hIYVk0dWZ5LUtkbndiSFk3akR0aEZOMEVmSXlVVXBORktlTW56UVp5RlJ3aHBaTkwxeGdySy1oejBLR3RfakVyVzJTaGszdkw1ckd2Z3VlSExZdVVQSTNscnF0NEg5Q29oWW45ZE1TLTRkRE4wV3ZQOXVjMFhFY2Z4NW8xallRUXNBdkpEdFhtRmRRd19SUEVnMXc?oc=5",
    "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-22T13:52:25",
+   "Title": "Trump urges Federal Reserve to lower interest rates to boost economy",
+   "Source": "Fox Business",
+   "URL": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aN1ZkMTRvQS1fNXh4b0c1SkNCT0ZhZUxFdUtySkI0ejZCUEZkTW5abGJ5OTBqOXVNczdvZ0RsMmg0a2tSQWE2ZHhZZWdaMmpyUEZWQ2Q5RkFYRDA?oc=5",
+   "Tag": "Central banks"
   },
   {
    "Time": "2026-12-22T13:50:02",
@@ -226,17 +282,17 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-22T13:25:34",
-   "Title": "The Best Stock in the S&P 500 This Year Is Up 733%, and It Isn’t an AI Stock",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNzU5R3FkN2dtamFTQ1FfWFVLYVEtWlh4elVXZjFZRFdtQWVibXJBMWV6UjRzWnA0QkMwOGxYSDRvSF9peTVqNVlrRElrWm45VXQzX2NfX0t0TFlBQ0JYSUJ2SkhVTnRNOVhtdTBkMm5EWGxXdnRPN2JaT2RqVGlKMGJLU0tWVmdTRXFzLWlEc0tTT25RVkU4YUpzNGVtR3RMOGZmMDJJZkFEcUgxM1dWWWh2MUNJMnBIdlRSVUhUZjFvWFNlQW5yazNlQ1o3cV84UFVvYVhkOWptU216dy1VZ1BGNF9NZV9RMGtDTU1R?oc=5",
-   "Tag": "Markets"
-  },
-  {
    "Time": "2026-12-22T13:24:03",
    "Title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street",
    "Source": "Yahoo Finance",
    "URL": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-22T13:22:52",
+   "Title": "Wall St retreats on chip-export curbs, Nvidia extends losses on S&P move",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
    "Tag": "Markets"
   },
   {
@@ -321,62 +377,6 @@
    "Title": "CBOT soybeans, grains fall as traders await US inflation report",
    "Source": "TradingView",
    "URL": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ3d3RnJUTzdjWFNQbGJ6d213b0ZDWDBUazZINEdxUHhrcHN3NVlUY3hqVlZWX1hYaGd5aVlQYUdVQ0RGaTIzVXdVam54Y056bldTNmNVaXBSbHRkbEdHT3F5ZGhMS0x1cm02UW9RbWZHMTVjN21aeUhqbEU0R0NreHNNQWdJUGtCalNKeG5yV195QnVNXzk3SUtobmVVUjV5RXgwbUljcnBmaUhIdHJaTFc1QnVqQ2dhSGlBcVIxVzhhMWJDVVZibXU5U1g?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T12:25:47",
-   "Title": "Swampland consistency of ACT-era inflation in scalar-coupled",
-   "Source": "Nature",
-   "URL": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LWTJrRGtYWVUwaFBISEd2WkVQV0NRZzRmNkFZMUlWa09oaF9BWFNvcV9ON0Rudk9nWDE5YnNVUU9pMlByeEQzTVhuRzh6V21hbWRmcUZ2M3ozVHFJcGpn?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T12:23:00",
-   "Title": "TSX Retreats As Tech Losses Override Energy Strength",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZXRYblYtek9HNTlJdkhGMk1RSTYya3VNSnN2Y1Z4UG8tYTBhZVVOYjk4U3dmaXVxXzBWZVkxMnJ6OGxiRlRrbmNZS1MwZGk1bU92MnhHaXk3Q09QbTd4WTNkdVVWeUxNYklkYk8yTmtKamJHd2ZxcHJ4VHFsUFNmczE2eHZkNkhU?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-22T12:22:00",
-   "Title": "Preview: Due January 13 - U.S. December CPI - Core rate may provide some relief",
-   "Source": "Continuum Economics",
-   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVnZvUkUwbHdJVEExSUJROHdZdldPWk9KaERVREZneF9PLVV6YmwxNWZSNUpaMDVSaFd0MmpDTmN5QXF0OXdORXM1Qkp5U3lVZjBzdHpRbUxZcTJOVUdaY0ZFQzBkMFcwbUp0TjBIMzdLTC1EUVRPbmhwODl0cWVNbExyZjhUbXMzdWQ3QVNuUDZQTmdWcnVWb2hSaUFYZ2xoMjBpS1IwU3NpN3R0dTA0OEJ2NGE?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T12:20:36",
-   "Title": "Nasdaq 100: Chip Sell-Off Puts Four-Day Stock Market Rally to the Test",
-   "Source": "FXEmpire",
-   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS0FFYWxEQzVtTDZ2UC1JYXlZNTB1MHdyVlpHUmxtbDdzaWNrSW5lbGJqYnpEdUdWM3QtVUxsSkZwWHFkcGFqTC1JeldLeUxoVGNaYXFZeVQ0ajJPSmZ1Z3pSaUcyYXA4MWNSNHJPS2hicXBrN0drbEZqMFF4cUFGRXZ5Uy1PS1VqUVB5ZkN3ZGphMUxGVWRNOGd0M1ZFVnNVN0pYd3pvYU9ZZDFtektJMnpFeHc2QQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T12:16:18",
-   "Title": "Wall St retreats as chip export curbs halt AI rally",
-   "Source": "Reuters",
-   "URL": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T12:15:35",
-   "Title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-   "Source": "TradingView",
-   "URL": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTEE1d092ZzNmVUpvakZLbm5vWUY3bjlRMUpsZzViLWhtdmlsWXZxY0VGQ0ZWRmZRZlJ1Mzh6d0FuY2gyNDI3MmN5SmF1enFmcm9HQlljN1BRTEJVVjFrTDhyLXU5elh0clpJTkxaTDItd0ZUNS1hMk9XdkZ0bnYzM2FtYnFieTl5V2tvX2tScXJfYy1MT2g1a21Kc3ZuQkE4ODl4MnFMQ2w2TE9PRUc5YkpJaEdqTG1qMU5xZXUwaWdTT2dVWTByUzhaWGpXVFpYd281Y3M0Yw?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T12:07:21",
-   "Title": "Higher natural gas prices could prolong food inflation in Greece",
-   "Source": "Anadolu Ajansı",
-   "URL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYTN2MkFLVEV2bFotNUN3Sk16WkhKMkhVenpXUzlPT3hRNlhmQXFuRzhKYXVzb2NZSDRNYUozbFFvLTFWMUV1ZjJmcTlnb0RhYmVrVlFBZzVTbzhqVUJ6d3BLRjNXQ0RwLWJ1OHEzQllTWURqTU5FR3Z6VVZtTGRzR2lCSXRfSnViWlFlcGhMa0lXZDd6Z2owNENMMzhKXzRIZmRlcjJEdw?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T12:02:47",
-   "Title": "Gold hits more than 3-week low as oil-driven inflation fears lift yields",
-   "Source": "TradingView",
-   "URL": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQmFOQmxGOVdscUhTV28xVUpIZUNaSkVfZ0kwbFNoMFYxVDI0VkM5YnFJcEpqaVJlb3lMdXZ0aU5FR3h3ckZLZllQU1hCbF93bGdYa3JtcmFVYlZNNC1jaU02UFhqMHpGVkRqX2k1MXFhSUs5dnBJWEt6WWFHczdHcEdheUNJV1AzWVlOZEVhUnVmd1VDUmd6TTA3eUJJOVhqUTVXNVlRemNCZk04b0VkdEVzQ1dQdjhXSDMtLUppY1EzTG1vOExpV0tMS1E5cUJYcGlnRG1vQlRpQQ?oc=5",
    "Tag": "Economy"
   }
  ],
