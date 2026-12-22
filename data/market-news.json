@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-22T15:36:02",
+ "updated": "2026-12-22T15:47:23",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7373.5,
-   "Change %": -0.56,
-   "As of (ET)": "2026-12-22T15:26:02"
+   "Price": 7379.5,
+   "Change %": -0.48,
+   "As of (ET)": "2026-12-22T15:37:23"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27745.25,
-   "Change %": -1.53,
-   "As of (ET)": "2026-12-22T15:26:01"
+   "Price": 27769.5,
+   "Change %": -1.45,
+   "As of (ET)": "2026-12-22T15:37:23"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50150.0,
-   "Change %": -0.11,
-   "As of (ET)": "2026-12-22T15:26:02"
+   "Price": 50182.0,
+   "Change %": -0.05,
+   "As of (ET)": "2026-12-22T15:37:21"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34922.74,
+   "Price": 34920.29,
    "Change %": 0.41,
-   "As of (ET)": "2026-12-22T15:36:01"
+   "As of (ET)": "2026-12-22T15:47:16"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.61,
-   "Change %": 1.27,
-   "As of (ET)": "2026-12-22T15:21:01"
+   "Price": 17.43,
+   "Change %": 0.23,
+   "As of (ET)": "2026-12-22T15:32:16"
   },
   {
    "Name": "U.S. 10-year yield",
@@ -46,9 +46,9 @@
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.697,
-   "Change %": 0.11,
-   "As of (ET)": "2026-12-22T15:36:04"
+   "Price": 0.6969,
+   "Change %": 0.1,
+   "As of (ET)": "2026-12-22T15:47:25"
   },
   {
    "Name": "Nikkei 225",
@@ -170,6 +170,27 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-22T15:45:47",
+   "Title": "News | US consumer confidence drops sharply amid inflation, interest rate fears",
+   "Source": "CoStar",
+   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY1dubnFfMndzWVIxRmY3NnN4X0NSZ0tySjBwbkU4OC1YWlhUbDVmNXhFV0ZxN29XQ3ozbldPUXNWdG5zZ29KY2t0Q3BJc20wVnh3ampSNDVaQUduVXp5YzFydUJ4Q0Z4Z1pZMjF5YjI5R2JHR2tHRThQdUFZVlRlWmVhNV9qX05oZDczTTg1T055cVphM3ZXTjZjQXdnZEFLd2ZlRGcxZ3h4eWl2aWFWaVhTRQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-22T15:41:09",
+   "Title": "Iran inflation soars as U.S. squeezes economy",
+   "Source": "The Foundation for Defense of Democracies",
+   "URL": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSV83MEg0bTJzd2J0Ync0M2NZT05PZXdZSW1YTmlRWV9PRFhuTmhkZUpwX0E0TnRpcll0MDlmYjl4SVlDZHd3cDRWNV9odUNmTEVYLUFjel9lbTdQdVJ3ekxuR045ZVVYejNPSHh6SnVLVTJoTmd3aUphM1FRcGtlZkJqNA?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-22T15:40:53",
+   "Title": "30-year mortgage rates at 7.47% as AI inflation risks rise",
+   "Source": "HousingWire",
+   "URL": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXY0NuZEt4R0FkNnVRRmsxemxMMHRQS0VHYXhpSWk3TWFFQy1QTElnR0J2RS02Z3MwejlZeU5PeDU2VE9SSVV4UnluRFc3blBLLVNNMUIwNXhIV3h1NHBtbkxiRW9nQUpRT2NxNVhBelduU2c?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-22T15:30:30",
    "Title": "Demand skyrockets for Chesterfield food bank amid spiking inflation, fuel prices",
    "Source": "VPM",
@@ -189,6 +210,13 @@
    "Source": "The Motley Fool Canada",
    "URL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRTI4ekV5SDhSaUY4dnVlaW9SOV9DbHlFUGF4RUl3Y2NFQ3hvWkJLYV8ySzJaeWIyMmJiSkktUlJwaEVjMUdTSFQxb1hpMDJlTnY5SGZraHA3TVdvMXg4RW9ZRmFWSW1yekhWU2tnejVjX1NJVUpwbGxXXzdsOVBhaFNXcXJYOUZ2d1VXV0JXaTM?oc=5",
    "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-22T15:27:00",
+   "Title": "Kansas issues nearly $2.6 million in unemployment benefits as system recovery continues",
+   "Source": "KWCH",
+   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcmVnYnZBX0JJZ05lV2llWjdZbVZaMnJacmtSNW5KTXRVMVRWS1lsVk5SeDhXVE9Ea1pkbmR2azFoZWdUZHVEbkFyUGUyVW1wWUhhNzJIaXJNX1VoTEZKV2E0Wmg1S3Ywdko0d1pKYWNCNkRaR1pBM0NiUHdfR1hTNnFnbkM5WnJzbHdmd00wbW9WSG82NzFTdllTNzhCQjloSXVOMHluRm1hOVZvbXVQX293?oc=5",
+   "Tag": "Economy"
   },
   {
    "Time": "2026-12-22T15:13:16",
@@ -223,6 +251,13 @@
    "Title": "Nvidia (NASDAQ:NVDA) Credit Rating Cut to AA- by S&P Over Export Control Risks",
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZFBhYmdCbUphZFhLd0dXb2NMcmNJR2M0dGNFTWp2empwcGF2dzhuTjNFVDJRZWVEVVdaXzl4YWs3NnBPU0FpNVVXV0JiaTJSZXVodHV0a29XTUN2bnFaS3dXMXpLNHU4a3hSLU1qbjNKSUhySm1CY1FlX01SWi1yM2xmR21lelYyRWtfZVpFU0RyUXE0eTRoN2FJeEg0R21pN3IzbmlwWkJRdFdRbjdR?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-22T15:02:00",
+   "Title": "SpaceX (NASDAQ:SPCX) Starship Flight 16 Aims for First Full Recovery of a Rocket",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPem02bG1mRjdSR1M0WU9ja3QzUUJIYkZEQi1RQmM3b3FjR0NOY2duT2dvRUhZaU5XaVBmQUQ3RjhxZ2d1Y0dEblhGaHhzZmxzWEc5QmFpMHEtR3FPUVlIdGVfTWVwbjBTRG5ITHhmcDNuUVdaUGl3MFBGc1hZRjRsdHdEbkR2aFBEb0p3NVpocFNicm5nOXQzaGJBbW9lSnRMVHdGaDVpQ2YwaTZZdG52RTMtc1g?oc=5",
    "Tag": "Markets"
   },
   {
@@ -324,6 +359,13 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-22T14:26:40",
+   "Title": "Fed raises rates again under Warsh after cuts, war and inflation",
+   "Source": "qz.com",
+   "URL": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbU9HTThZZjVZZkxMMlYxek4xXzI5bk5oVndIWkdoTENyWmhXVHVPcFRfNFBjREhzQnlWNkRtZldFNmNFS1RGbmhrWEF3UmN5eUhVakcwWjZsSU5zUmVkUzlNRFB4X0NSdkZITHhiZHBieU1UN3NvVXIwWmYzWXRoa3gza0F0QWVRSWo3Rg?oc=5",
+   "Tag": "Central banks"
+  },
+  {
    "Time": "2026-12-22T14:23:54",
    "Title": "FTSE 100: Stocks close up despite mining drag; GDP revised down",
    "Source": "Investing.com",
@@ -336,48 +378,6 @@
    "Source": "CoStar",
    "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZzdOcDFRc0VTWEIzNEMyM1VhdEZRMU9PNDQ1cVh2eXRnY1g0VkVUcmdGNGpCczhWU2tkdExrOEhXWEI3Y0ZSb3N0TzQ1RVp4U19hRmNCM01LZDNUWE90UE8zTkwxTFJHYlN2bGlkSVhFRlNtekEtWEkxaHNkMmFlOU1hTGdqaFFNc1Bzbmhxakp4Zw?oc=5",
    "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T14:09:57",
-   "Title": "Carlton Precious Inc Market Cap – TSXV:CPI",
-   "Source": "TradingView",
-   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sNUhMMGNhei1GQ3ktdlJldWcwMHktU1l0Skl6Nmx4WUM1RHE3azY1Qk9HeGg5ekhIV0N1b1Q1YWswa08ydUx6SkVaV2tITy0tS2Frc282bWRXendBdUh3MzJoNjJjcDdrWGU4Tjc2QmgwUkpYNUE?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T14:07:12",
-   "Title": "GDP, jobless claims, and PCE among key data due Wednesday By Investing.com",
-   "Source": "Investing.com Canada",
-   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHA5VG11eFloaHR5YXRGcDVzZlotcnNTMzZ2dGJvRUNmZXFYc2d4Y2pjS2w0X0RtZkFXS2dROUxJV1AwMTdWSnZGTHZoSTBoN1ZKOXlVTEJIVkl2QTBMeTVRdXFzMG9lVWFCS2QyaVJSSVEwVlhueHJmajZxUlRCQTAxZmFjOWd4RlZFWlU2SXJTcTlCeXVZOHFSdXl6Z0lqODdfVHFlQ2dwTnV6c1N3UXYwZS1yNkU?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T14:04:46",
-   "Title": "JPMorgan Cuts S&P 500 Target, but Says These 2 Stocks Are Top Picks for 2027",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWmZSM2RGNHRRdnJ0VFVnQ1lQY1ZpXzgxYjBPdkdoR1NrWGNDQXNuTzdKdUJUNjZJN19ZTktTNHVXRHFWdVdUZ2plRzFUZ0JoZjAtdXFTeWw4QjN5UkpLa3FZWE92a0ZuSDJNRUR3SGEyTnZueFFTTWhfcUlmSUMtZGstdFItU1NNeGZvNTVYaXBVdU1FNUE?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T14:04:01",
-   "Title": "Why Anthropic Stock Just Dropped Again",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.fool.com/investing/2026/12/22/why-anthropic-stock-just-dropped-again/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T14:03:00",
-   "Title": "Morgan Stanley sees 4 bottom signals for stocks, 3-month Fed turn",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.thestreet.com/investing/stocks/morgan-stanley-4-bottom-signals-stocks-3-month-fed-turn?.tsrc=rss",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-22T14:02:41",
-   "Title": "Bank of Canada Governor Advises Keeping Emergency Cash on Hand Amid AI Cyberattack and Outage Concerns",
-   "Source": "Crowdfund Insider",
-   "URL": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONk9SZTIyMHZDenJsMGpQYkZzZHdtVk9uQnE0SWVuSW1haDVrWG1rSGt5ZWEtWXMweTZPRzJjT3FSbDg5eU9xUmlCbkFETzZLYmhNMTF0Zmczc3NHZTRwZUM4dmVNaHdrUGxsYXNreXVtOGU2WjBSRjVYWEhRX2Y3QmRBajB0TU5pR01BUW9NM19XRUQ0RDJvSzlpUjJqQ2JvX2ltYzRlVEM1RmNpNU1YSzdCcWdVbUlrdGJVaDhzOU1oRVdaQzBQclJkbU9BNHJKRTl5cjFOVkRvNFlTMFlEbDVuOGR5dw?oc=5",
-   "Tag": "Central banks"
   }
  ],
  "sources": [
