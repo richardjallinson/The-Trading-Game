@@ -183,6 +183,8 @@ def main():
                 for a in f["answers"] if a.get("id")}
     live = {r.get("recordName") for r in recs}
     waiting, declined, per_day = [], {}, {}
+    for qid in [i for i in answered if i not in live]:   # question deleted (player deleted their account): answer leaves the feed
+        del answered[qid]
     for rec in sorted(recs, key=chat.at_of):
         qid = rec.get("recordName", "")
         pid = chat.field(rec, "player") or ""
