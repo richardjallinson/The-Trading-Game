@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:11:18",
+ "updated": "2026-12-22T16:46:41",
  "indices": [
   {
    "Name": "S&P/TSX",
@@ -11,7 +11,7 @@
    "Change": 172.94,
    "Change %": 0.5,
    "Previous close": 34779.3,
-   "As of (ET)": "2026-12-22T16:11:01",
+   "As of (ET)": "2026-12-22T16:20:01",
    "Market": "Closed"
   },
   {
@@ -24,7 +24,7 @@
    "Change": 3.34,
    "Change %": 0.16,
    "Previous close": 2070.82,
-   "As of (ET)": "2026-12-22T16:11:01",
+   "As of (ET)": "2026-12-22T16:20:01",
    "Market": "Closed"
   },
   {
@@ -37,7 +37,7 @@
    "Change": -18.6,
    "Change %": -0.04,
    "Previous close": 49799.83,
-   "As of (ET)": "2026-12-22T16:11:15",
+   "As of (ET)": "2026-12-22T16:37:05",
    "Market": "Closed"
   },
   {
@@ -50,59 +50,59 @@
    "Change": -31.09,
    "Change %": -0.42,
    "Previous close": 7349.16,
-   "As of (ET)": "2026-12-22T16:11:15",
+   "As of (ET)": "2026-12-22T16:36:55",
    "Market": "Closed"
   },
   {
    "Name": "WTI",
    "Short": "WTI",
    "Symbol": "CL=F",
-   "Price": 84.47,
-   "Level": 84.47,
+   "Price": 84.52,
+   "Level": 84.52,
    "Chart": "$WTIC",
-   "Change": 2.8,
-   "Change %": 3.43,
+   "Change": 2.85,
+   "Change %": 3.49,
    "Previous close": 81.67,
-   "As of (ET)": "2026-12-22T16:01:13",
+   "As of (ET)": "2026-12-22T16:36:31",
    "Market": "Open"
   },
   {
    "Name": "USD/CAD",
    "Short": "USD/CAD",
    "Symbol": "CAD=X",
-   "Price": 1.4344,
-   "Level": 1.4344,
+   "Price": 1.4343,
+   "Level": 1.4343,
    "Chart": "$USDCAD",
-   "Change": -0.0021,
+   "Change": -0.0022,
    "Change %": -0.15,
    "Previous close": 1.4365,
-   "As of (ET)": "2026-12-22T16:11:14",
+   "As of (ET)": "2026-12-22T16:46:39",
    "Market": "Open"
   },
   {
    "Name": "Gold",
    "Short": "Gold",
    "Symbol": "GC=F",
-   "Price": 3616.1,
-   "Level": 3616.1,
+   "Price": 3613.3,
+   "Level": 3613.3,
    "Chart": "$GOLD",
-   "Change": -19.8,
-   "Change %": -0.54,
+   "Change": -22.6,
+   "Change %": -0.62,
    "Previous close": 3635.9,
-   "As of (ET)": "2026-12-22T16:01:11",
+   "As of (ET)": "2026-12-22T16:36:27",
    "Market": "Open"
   },
   {
    "Name": "Silver",
    "Short": "Silver",
    "Symbol": "SI=F",
-   "Price": 41.62,
-   "Level": 41.62,
+   "Price": 41.66,
+   "Level": 41.66,
    "Chart": "$SILVER",
-   "Change": -0.69,
-   "Change %": -1.62,
+   "Change": -0.65,
+   "Change %": -1.53,
    "Previous close": 42.31,
-   "As of (ET)": "2026-12-22T16:00:59",
+   "As of (ET)": "2026-12-22T16:36:27",
    "Market": "Open"
   }
  ],
@@ -117,7 +117,7 @@
    "Change": -31.09,
    "Change %": -0.42,
    "Previous close": 7349.16,
-   "As of (ET)": "2026-12-22T16:11:15",
+   "As of (ET)": "2026-12-22T16:36:55",
    "Market": "Closed"
   },
   {
@@ -130,7 +130,7 @@
    "Change": -18.6,
    "Change %": -0.04,
    "Previous close": 49799.83,
-   "As of (ET)": "2026-12-22T16:11:15",
+   "As of (ET)": "2026-12-22T16:37:05",
    "Market": "Closed"
   },
   {
@@ -143,34 +143,34 @@
    "Change": -271.3,
    "Change %": -1.08,
    "Previous close": 25017.28,
-   "As of (ET)": "2026-12-22T16:11:14",
+   "As of (ET)": "2026-12-22T16:46:37",
    "Market": "Closed"
   },
   {
    "Name": "Russell 2000",
    "Short": "Russell 2000",
    "Symbol": "^RUT",
-   "Price": 2677.17,
-   "Level": 2677.17,
+   "Price": 2676.87,
+   "Level": 2676.87,
    "Chart": "$RUT",
-   "Change": -10.0,
-   "Change %": -0.37,
+   "Change": -10.3,
+   "Change %": -0.38,
    "Previous close": 2687.17,
-   "As of (ET)": "2026-12-22T15:56:15",
+   "As of (ET)": "2026-12-22T16:30:08",
    "Market": "Closed"
   },
   {
    "Name": "VIX",
    "Short": "VIX",
    "Symbol": "^VIX",
-   "Price": 17.19,
-   "Level": 17.19,
+   "Price": 17.35,
+   "Level": 17.35,
    "Chart": "$VIX",
-   "Change": -0.2,
-   "Change %": -1.15,
+   "Change": -0.04,
+   "Change %": -0.23,
    "Previous close": 17.39,
-   "As of (ET)": "2026-12-22T15:56:16",
-   "Market": "Open"
+   "As of (ET)": "2026-12-22T16:15:01",
+   "Market": "Closed"
   },
   {
    "Name": "US 10-year yield",
@@ -189,26 +189,26 @@
    "Name": "WTI",
    "Short": "WTI",
    "Symbol": "CL=F",
-   "Price": 84.47,
-   "Level": 84.47,
+   "Price": 84.52,
+   "Level": 84.52,
    "Chart": "$WTIC",
-   "Change": 2.8,
-   "Change %": 3.43,
+   "Change": 2.85,
+   "Change %": 3.49,
    "Previous close": 81.67,
-   "As of (ET)": "2026-12-22T16:01:13",
+   "As of (ET)": "2026-12-22T16:36:31",
    "Market": "Open"
   },
   {
    "Name": "Gold",
    "Short": "Gold",
    "Symbol": "GC=F",
-   "Price": 3616.1,
-   "Level": 3616.1,
+   "Price": 3613.3,
+   "Level": 3613.3,
    "Chart": "$GOLD",
-   "Change": -19.8,
-   "Change %": -0.54,
+   "Change": -22.6,
+   "Change %": -0.62,
    "Previous close": 3635.9,
-   "As of (ET)": "2026-12-22T16:01:11",
+   "As of (ET)": "2026-12-22T16:36:27",
    "Market": "Open"
   }
  ],
