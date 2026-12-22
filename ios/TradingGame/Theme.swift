@@ -202,6 +202,8 @@ extension View {
 
 /// One colour per player, the same as on the web page. The TSX is silver and dashed.
 enum PlayerStyle {
+    /// Guards the values below: the scores file is read off the main thread while the screens read them.
+    private static let lock = NSLock()
     private static var known: [String: UInt32] = [
         "Jerry (ChatGPT)": 0xFF9F43,
         "Claude (AI)": 0x6EA8FF,
@@ -212,26 +214,38 @@ enum PlayerStyle {
     ]
 
     /// Human (non-bot) players, found from the data (standings Note mentions "human"), so a rename needs no new build.
-    static var humans: Set<String> = []
+    private static var humanNames: Set<String> = []
+    static func markHuman(_ name: String) {
+        lock.lock(); humanNames.insert(name); lock.unlock()
+    }
     /// Richard's lemon yellow (#FFE135): brighter and greener than the gold accents (#F5C542) and
     /// Jerry's orange. On the white Daylight look it's darkened to #B89B00 so it stays readable.
     static var humanColor: UInt32 { Palette.current.id == "daylight" ? 0xB89B00 : 0xFFE135 }
 
     static func isHuman(_ name: String) -> Bool {
-        humans.contains(name) || name.lowercased().hasPrefix("human")
+        lock.lock()
+        let listed = humanNames.contains(name)
+        lock.unlock()
+        return listed || name.lowercased().hasPrefix("human")
     }
 
     /// A colour sent in the data for a new player ("#RRGGBB").
     static func register(_ name: String, hex: String) {
         let clean = hex.trimmingCharacters(in: .whitespaces).replacingOccurrences(of: "#", with: "")
-        if clean.count == 6, let v = UInt32(clean, radix: 16) { known[name] = v }
+        if clean.count == 6, let v = UInt32(clean, radix: 16) {
+            lock.lock(); known[name] = v; lock.unlock()
+        }
     }
     private static let palette: [UInt32] = [0x7ED957, 0xFF5FA8, 0x3EE0E0, 0xB7E34A, 0xE5875A, 0xF5C542, 0x2FD4B0, 0xFFD166]
     static let benchmark = Color(hex: 0xB3B9C2)
     /// The leveraged game's second benchmark, "Hold CNDU (2x TSX 60)": steel blue.
     static let holdBenchmark = Color(hex: 0x8FB8DE)
     /// The fund the shown game's second benchmark holds (CNDU in Leveraged, HOU in Oil); set from the data.
-    static var holdTicker = "CNDU"
+    private static var holdTickerValue = "CNDU"
+    static var holdTicker: String {
+        get { lock.lock(); defer { lock.unlock() }; return holdTickerValue }
+        set { lock.lock(); holdTickerValue = newValue; lock.unlock() }
+    }
 
     /// Short legend name for a benchmark line: "TSX", or "Hold CNDU" for the second one.
     static func benchLabel(_ name: String) -> String {
@@ -241,7 +255,10 @@ enum PlayerStyle {
 
     static func color(_ name: String, isBenchmark: Bool = false) -> Color {
         if isBenchmark { return name.hasPrefix("Hold") ? holdBenchmark : benchmark }
-        if let hex = known[name] { return Color(hex: hex) }
+        lock.lock()
+        let hex = known[name]
+        lock.unlock()
+        if let hex { return Color(hex: hex) }
         if isHuman(name) { return Color(hex: humanColor) }
         var sum = 0
         for u in name.unicodeScalars { sum += Int(u.value) }

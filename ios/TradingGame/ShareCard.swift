@@ -9,11 +9,11 @@ struct ShareCardView: View {
         VStack(spacing: 14) {
             Color.clear
                 .aspectRatio(900.0 / 298.0, contentMode: .fit)
-                .overlay(Image("Banner").resizable().scaledToFill())
+                .overlay(Image(Art.banner(League.current)).resizable().scaledToFill())
                 .clipped()
                 .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
                 .overlay(RoundedRectangle(cornerRadius: 12, style: .continuous).stroke(Theme.goldDark, lineWidth: 1.5))
-            Text("Bots vs. Bay Street")
+            Text(League.current.appTitle)
                 .font(Theme.serif(30))
                 .foregroundColor(Theme.gold)
             Text(game.round.name.uppercased() + " · " + game.round.dayLine.uppercased())
@@ -97,7 +97,7 @@ struct ShareStandingsButton: View {
         .disabled(game.standings.isEmpty)
         .sheet(isPresented: Binding(get: { image != nil }, set: { if !$0 { image = nil } })) {
             if let image {
-                ActivitySheet(items: [image, "Who's winning Bots vs. Bay Street? " + Site.web])
+                ActivitySheet(items: [image, "Who's winning " + League.current.appTitle + "? " + Site.web])
                     .presentationDetents([.medium, .large])
             }
         }

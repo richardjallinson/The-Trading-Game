@@ -42,9 +42,12 @@ struct Standing: Identifiable, Hashable {
     let color: String
     /// C$ change in total value since the previous trading day's close ("Today"; else worked out from the race).
     var today: Double?
+    /// The day "Today" belongs to ("Today date", yyyy-MM-dd; empty when the data doesn't say).
+    let todayDate: String
 
     init(_ d: JSONDict) {
         today = J.double(d["Today"])
+        todayDate = String(J.text(d["Today date"]).prefix(10))
         rank = Int(J.double(d["Rank"]) ?? 0)
         player = J.text(d["Player"])
         totalValue = J.double(d["Total value"])
@@ -330,7 +333,7 @@ struct GameData {
         updated = J.text(root["updated"])
         standings = J.dicts(root["standings"]).map(Standing.init).filter { !$0.player.isEmpty }
         for s in standings where !s.color.isEmpty { PlayerStyle.register(s.player, hex: s.color) }
-        for s in standings where s.note.lowercased().contains("human") { PlayerStyle.humans.insert(s.player) }
+        for s in standings where s.note.lowercased().contains("human") { PlayerStyle.markHuman(s.player) }
         isWallStreet = J.text(root["game"]) == "wallstreet" || J.text(root["currency"]) == "USD"
         if isWallStreet {
             round = RoundInfo.wallStreet(json: root["round"])

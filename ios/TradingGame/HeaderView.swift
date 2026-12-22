@@ -12,7 +12,10 @@ struct HeaderView: View {
 
     /// Small note under the Updated line so people know when numbers change.
     private var scheduleLine: String {
-        let lastScan = Fmt.todayET() == "2026-12-24" ? "12:45 PM" : "3:45 PM"
+        // Early-close days (1 PM close) end at 12:45 PM, on this game's own calendar.
+        let today = Fmt.todayET()
+        let early = store.league.isUS ? USCalendar.earlyCloses.contains(today) : TSXCalendar.earlyCloses.contains(today)
+        let lastScan = early ? "12:45 PM" : "3:45 PM"
         return "Prices refresh every 15 min in market hours (quotes about 15 min delayed). Bots scan and trade at :45 each hour, 9:45 AM to " + lastScan + " ET."
     }
 
@@ -149,7 +152,9 @@ struct PosterSheet: View {
                 Image(Art.poster(League.current))
                     .resizable()
                     .aspectRatio(contentMode: .fit)
-                    .accessibilityLabel("Bots vs. Bay Street poster: Jerry, Gemini, Grok and Claude in suits in a Bay Street trading office, with the CN Tower at sunset behind them.")
+                    .accessibilityLabel(Art.poster(League.current) == "PosterWall"
+                        ? "Bots vs. Wall Street poster: Jerry, Gemini, Grok and Claude in suits over the New York skyline."
+                        : "Bots vs. Bay Street poster: Jerry, Gemini, Grok and Claude in suits in a Bay Street trading office, with the CN Tower at sunset behind them.")
                     .padding(.top, 48)
                     .readable(600)
             }
@@ -317,7 +322,7 @@ struct OilNewsSheet: View {
             }
             if !n.brief.isEmpty {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text(section == .oil ? "Morning oil brief" : "Morning market brief" + (n.briefTime.isEmpty ? "" : " · " + Fmt.when(n.briefTime)))
+                    Text((section == .oil ? "Morning oil brief" : "Morning market brief") + (n.briefTime.isEmpty ? "" : " · " + Fmt.when(n.briefTime)))
                         .font(Theme.serif(18)).foregroundColor(Theme.gold)
                     Text(n.brief)
                         .font(Theme.book(.subheadline)).foregroundColor(Theme.text)

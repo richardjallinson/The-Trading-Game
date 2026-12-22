@@ -21,7 +21,13 @@ enum TSXCalendar {
         "2028-09-04", "2028-10-09", "2028-12-25", "2028-12-26"
     ]
 
-    static var extraHolidays: Set<String> = []
+    /// Extra closed days from data/rounds.json. That file is read off the main thread, so a lock guards them.
+    private static let lock = NSLock()
+    private static var extraHolidayDays: Set<String> = []
+    static var extraHolidays: Set<String> {
+        get { lock.lock(); defer { lock.unlock() }; return extraHolidayDays }
+        set { lock.lock(); extraHolidayDays = newValue; lock.unlock() }
+    }
 
     /// Days the market closes early (1 PM ET).
     static let earlyCloses: Set<String> = ["2026-12-24", "2027-12-24"]
@@ -231,6 +237,17 @@ enum USCalendar {
     static func nextTradingDay(after day: String) -> String {
         guard let d = Fmt.day(day), let n = cal.date(byAdding: .day, value: 1, to: d) else { return day }
         return tradingDays(from: Fmt.dayString(n), count: 1).first ?? day
+    }
+
+    /// The US trading day before `day`.
+    static func previousTradingDay(_ day: String) -> String {
+        guard var d = Fmt.day(day) else { return day }
+        for _ in 0..<15 {
+            d = cal.date(byAdding: .day, value: -1, to: d) ?? d
+            let s = Fmt.dayString(d)
+            if isTradingDay(s) { return s }
+        }
+        return day
     }
 }
 

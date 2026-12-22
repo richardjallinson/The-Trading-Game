@@ -96,7 +96,9 @@ enum StockCharts {
 
     static func url(_ ticker: String) -> URL? {
         // Wall Street game: US tickers as they are (no .TO).
-        let us = League.current.isUS ? ticker.trimmingCharacters(in: .whitespaces).uppercased() : nil
+        // Class shares use a slash on StockCharts (BRK.B -> BRK/B).
+        let us = League.current.isUS
+            ? ticker.trimmingCharacters(in: .whitespaces).uppercased().replacingOccurrences(of: ".", with: "/") : nil
         guard let s = us ?? symbol(ticker),
               let q = s.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) else { return nil }
         // Daily bars over 3 months (p=D, yr=0, mn=3, dy=0, as in StockCharts' own links).
@@ -162,7 +164,7 @@ struct QuoteLink: View {
                     .contentShape(Rectangle())
             }
             .buttonStyle(.plain)
-            .accessibilityLabel("Live quote for " + ticker + " on TMX Money")
+            .accessibilityLabel("Live quote for " + ticker + (League.current.isUS ? " on Yahoo Finance" : " on TMX Money"))
         }
     }
 }

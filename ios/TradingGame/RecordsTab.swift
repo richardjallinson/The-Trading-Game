@@ -356,7 +356,7 @@ struct RadarTab: View {
                         Text(c.name).font(Theme.book(.subheadline)).foregroundColor(Theme.muted).lineLimit(1)
                         if c.isNew { Tag(text: "NEW", color: Theme.amber) }
                         Spacer(minLength: 4)
-                        Text("\(c.holders.count) bots").font(Theme.book(.footnote, .semibold)).foregroundColor(Theme.goldTrim)
+                        Text("\(c.holders.count) " + (c.holders.contains(where: { PlayerStyle.isHuman($0) }) ? "players" : "bots")).font(Theme.book(.footnote, .semibold)).foregroundColor(Theme.goldTrim)
                     }
                     HStack(spacing: 6) {
                         ForEach(c.holders, id: \.self) { h in
