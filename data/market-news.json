@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-22T13:36:43",
+ "updated": "2026-12-22T13:50:51",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7368.25,
-   "Change %": -0.63,
-   "As of (ET)": "2026-12-22T13:26:42"
+   "Price": 7378.0,
+   "Change %": -0.5,
+   "As of (ET)": "2026-12-22T13:40:51"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27701.0,
-   "Change %": -1.69,
-   "As of (ET)": "2026-12-22T13:26:44"
+   "Price": 27759.0,
+   "Change %": -1.49,
+   "As of (ET)": "2026-12-22T13:40:51"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50106.0,
-   "Change %": -0.2,
-   "As of (ET)": "2026-12-22T13:26:34"
+   "Price": 50162.0,
+   "Change %": -0.09,
+   "As of (ET)": "2026-12-22T13:40:48"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34895.79,
-   "Change %": 0.33,
-   "As of (ET)": "2026-12-22T13:36:31"
+   "Price": 34934.59,
+   "Change %": 0.45,
+   "As of (ET)": "2026-12-22T13:50:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.54,
-   "Change %": 0.86,
-   "As of (ET)": "2026-12-22T13:21:31"
+   "Price": 17.32,
+   "Change %": -0.4,
+   "As of (ET)": "2026-12-22T13:35:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 5.01,
    "Change %": 0.02,
-   "As of (ET)": "2026-12-22T13:21:44"
+   "As of (ET)": "2026-12-22T13:35:44"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
    "Price": 0.6969,
    "Change %": 0.1,
-   "As of (ET)": "2026-12-22T13:36:44"
+   "As of (ET)": "2026-12-22T13:50:52"
   },
   {
    "Name": "Nikkei 225",
@@ -170,10 +170,17 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-22T13:48:31",
+   "Title": "Gold News: Oil-Driven Inflation Fears Keep Spot Gold Under Pressure Ahead of PCE",
+   "Source": "FXEmpire",
+   "URL": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUhRZEtncE44aEtBU054V0RCakU5UDdfdW9lRXBIaTNWcUpocjZxUTkwM2ZQRmZNWWpUX0ZQLUpxNkV1Nzl0RjRMVVRram1xNUhkN3NjdE5HLTBsMXV4T0dSQ1NKOVBVekU3MGpZNmU0WmVDYUNRTFhxQVJsVGtEZWlnOEYtS010YmxNVmwtQ2llVXl3Um1rYzk4aGc0cWluLVJBSk14TEJTVGhaSFFaME02VmVaMVhndWprV3FyMHR3bGdneUJBeVB3?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-22T13:32:43",
    "Title": "November PCE preview: Services inflation expected to be sticking point",
    "Source": "Seeking Alpha",
-   "URL": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc0JYdFEzeXR3YUVwbUFpd0lMakpoejlfbVgtTzR2SmpPVm0tdFBRSVNyenN6bWhGaGxiT29QWjNhRTIzdnNxY3doTkI4WkRnT003QkdQbzdfdzhHRm9hSXBrd3VHZUczazhOaTdrZ3RPd3p4YnFQbFRpbTVUV3ZNVU9helZmenktejRockZQTGxFMFJYS21YRklIZ0pIV3JGNzRNYUtTNS1zcjBZTFdpT0dkT20tamVkakNSbFpsb3ZOTndaNXJ4dWVJYktQQUhtT3RGU0VsSy1Ec2VRcm1hZQ?oc=5",
+   "URL": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaFlDWHlqWEtsTlVrbGdRcmNWbGRQX3B1MnEwMmFRV25wMXFqekZLb2lKOFUzMVhMUzZweFd6empPNDZ6NkVQVU1WbDVDb0UyQkVtSWtzOVoyR2JRRURHMVlRTy1BbzlYcm9oekotZTRHSnpSR3VmdDE3cTNvQl9PQ3gzX3NvSnM5QVE?oc=5",
    "Tag": "Economy"
   },
   {
@@ -184,17 +191,38 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-22T13:24:03",
-   "Title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM01ZZHpmWUJEd3psOUZqNXlLWFR4VmRjUHcxTGRTTG9JWjhfSlJfYTBtM01IZG1VdWdZWHIxRTBRdDNZZU9WTmkxdXZIMFcxRzhFWEs2Uk1YNVBoT2s4Uy1FWDJUVTlHZHNLRDJDUjRuWm1HUXROOXJSd1VWcm9ESnB1d2RCRkJ1eXAzTExyeExHUTNwa1E?oc=5",
+   "Time": "2026-12-22T13:25:34",
+   "Title": "The Best Stock in the S&P 500 This Year Is Up 733%, and It Isn’t an AI Stock",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNzU5R3FkN2dtamFTQ1FfWFVLYVEtWlh4elVXZjFZRFdtQWVibXJBMWV6UjRzWnA0QkMwOGxYSDRvSF9peTVqNVlrRElrWm45VXQzX2NfX0t0TFlBQ0JYSUJ2SkhVTnRNOVhtdTBkMm5EWGxXdnRPN2JaT2RqVGlKMGJLU0tWVmdTRXFzLWlEc0tTT25RVkU4YUpzNGVtR3RMOGZmMDJJZkFEcUgxM1dWWWh2MUNJMnBIdlRSVUhUZjFvWFNlQW5yazNlQ1o3cV84UFVvYVhkOWptU216dy1VZ1BGNF9NZV9RMGtDTU1R?oc=5",
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-22T13:02:55",
-   "Title": "The Best Stock in the S&P 500 This Year Is Up 733%, and It Isn’t an AI Stock",
+   "Time": "2026-12-22T13:24:03",
+   "Title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street",
    "Source": "Yahoo Finance",
-   "URL": "https://247wallst.com/investing/2026/12/22/the-best-stock-in-the-sp-500-this-year-is-up-733-and-it-isnt-an-ai-stock/?.tsrc=rss",
+   "URL": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-22T13:20:00",
+   "Title": "3 Biotech Stocks That Could Be the Next Vertex Pharmaceuticals",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWUJycHdQeV9STUVVWmdNRnN3bGpLY3FsRGF0VjA2MzZlMlRpdjdZNmR6aExLdlh6dWpRNks3OXRwdTVYLUNVM1A4Ui1rYlFnNGhMR2NCdC05bGhYYzM0ZlhudnZmSFlJYUFqSUE4NWJlQnZFc0FBWWpDMGJwSTYwS2p3cm1wbVJnc29jTVh3?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-22T13:08:17",
+   "Title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
+   "Source": "Bloomberg.com",
+   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlV1VHdpeGF1ZWhxR2hvRUVpRG8zMTNDTWgxQlEyN2pBM0NxSDEzMFdSUnlzQkM1SjlzLXlkV3hiUmJUZW4welczR3NvTkVwVEFJV2thVFNaWEJSZ2dNMkR4LUVrY2tXcTZUakh6VmJNSG1SelZGdmctX2NDYlBIUklyUlhyZTlMSWVzZXpDOERGNjBpNlZqTl9IbnFfOG55dFlMVlpLaktQcm1PbWkwaE9R?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-22T13:07:00",
+   "Title": "Chip-Trade Restrictions, S&P Downgrade of Nvidia Push Tech Stocks Lower",
+   "Source": "WSJ",
+   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW1McVhOQTR4ZFJBWmVMeXJTNWxyanZlLUtYSEZpZm1oc1g4WF9ESFZ3SmpPMWEwMk9lUXo1QTVpZXEzNmFnY2FNU0ZfdUhYTFpJY096NlplU21xWDh0ODhrR3p4Wm9VZWczaXhCbG1haU1YdTdXRWdmRXhwdERiRGpweXFEejg1U3B2X0U2T3ptbEFodGhyeVdRbkF2SzlybFVqY0taZXVLdw?oc=5",
    "Tag": "Markets"
   },
   {
@@ -338,13 +366,6 @@
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-22T11:57:44",
-   "Title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlV1VHdpeGF1ZWhxR2hvRUVpRG8zMTNDTWgxQlEyN2pBM0NxSDEzMFdSUnlzQkM1SjlzLXlkV3hiUmJUZW4welczR3NvTkVwVEFJV2thVFNaWEJSZ2dNMkR4LUVrY2tXcTZUakh6VmJNSG1SelZGdmctX2NDYlBIUklyUlhyZTlMSWVzZXpDOERGNjBpNlZqTl9IbnFfOG55dFlMVlpLaktQcm1PbWkwaE9R?oc=5",
-   "Tag": "Markets"
-  },
-  {
    "Time": "2026-12-22T11:57:43",
    "Title": "Hasbro Was the S&P 500’s Worst Stock Monday, Days Before Christmas",
    "Source": "Yahoo Finance",
@@ -356,27 +377,6 @@
    "Title": "U.S. consumer confidence slumps this month as anxiety over inflation, job market persist",
    "Source": "Castanet",
    "URL": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT0pxbENUajFDWktGbzFGdGFjazFIdGJSdFFvckRUVk1nV3FjS2p5UzIwVVRidlpRT29xenZ3clJ2N09ITVFWaEJPekZzUmhROXFNRzViR3NHa20yel90SXpIRUhyb2lnWmEzT0FxYjBqUlVqNVFlbTFJa1NBZkROMzBKSXZlNDZPR2dsS2lzTmRTTFlIOW1VaVNjZGJGZVBJaHRnQUFndVQ2Q0oxUWpXeG5hanc5RnR1N3FOYWRzMURqR1FWajZHYWpNQTg?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T11:54:10",
-   "Title": "US consumer confidence slumps after post-election bump with anxiety over jobs, inflation persistent",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOY3dhbWRvNUNPVld6bDBDYlBfYjBrWUFaalZZb05NLXBOVHFMcGtoM1pNMWJnRm1hVnJPdzlwbkJUeFpPNGZwdkVQaldIMmhHd3VGdExLUnpqWHRpWGZfMWdCZVVCOHVxQnp3WUh5MXl6UmNKTU1HQXlXUjljWUY1VTBiOGVoa2dPa2lUTFhJRmJOV0xhcFVmV2w0V0JQUWdNRVpiRm9QcWtwMnhKV3JqYVFKUjlhTUJkdTBDcEFudzNPd0xjSWJ0MTFpN2VQVkV4RXZhODA3WEFTUG95ZVVKcjFXX2NpMGFfVkVzcUIxQjBnaVdhRHJ0UnR5TkJMRFNTOW1xZDhpS2trSDBDdk5wS2ZB?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T11:51:22",
-   "Title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T11:49:24",
-   "Title": "Australian Dollar holds 0.6500 as RBA warns on sticky inflation",
-   "Source": "FXStreet",
-   "URL": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOE1FM01PTTFoeVZTNU43MG5tRHFSSjNkTWZWbFFTenZaSWdkZEl2a2paNlFhdzNpUWxRZVBGd1pIbnJOMVRzbkhoOElhR0dzdXpiTm1HamVyakh4cnROamFvcWhPVkZwaGtFUHBMb1ptbGtBeXYtcXoweXVhYXpoR0lwaTEzYTBMQmdYVHczeTJJM19Jd0pISVktZ2ZxU0ZVWTlEbFVGM0JKWnRXcXB0UEF1QWlkWGZwOG9YazI0U29OTGhV?oc=5",
    "Tag": "Economy"
   }
  ],
