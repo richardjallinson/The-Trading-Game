@@ -1050,6 +1050,18 @@ def main():
         if not force and not ((9, 30) <= (now.hour, now.minute) and now.hour * 60 + now.minute <= close_hour(today) * 60 + 15):
             print("Market closed; price refresh skipped."); return 0
         # Stop-loss / take-profit orders are checked on every refresh too (person's ask, Dec 15).
+        if not dry:      # the human player's relayed trades don't wait for the next hourly scan (bots' trades do)
+            global BOT_FILES
+            all_files = BOT_FILES
+            BOT_FILES = {pl: v for pl, v in all_files.items() if pl in JOINERS}
+            try:
+                for x in ingest(game, log, today):
+                    print(f"  HUMAN TRADE {x}")
+            finally:
+                BOT_FILES = all_files
+            if len(log["rejected"]) != nrej:
+                with open(LOG, "w", encoding="utf-8") as f:
+                    json.dump(log, f, indent=1, ensure_ascii=False); f.write("\n")
         fired = run_orders(game, now) if not dry else []
         if fired:
             added = ingest(game, log, today)
