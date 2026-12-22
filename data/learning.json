@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:47:28",
+ "updated": "2026-12-22T15:51:10",
  "date": "2026-12-22",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
@@ -392,6 +392,19 @@
      "Verdict": "Too early to judge (no close since)."
     },
     {
+     "Game": "Regular",
+     "Time (ET)": "2026-12-22T15:37:00",
+     "Action": "Sell",
+     "Ticker": "HOU",
+     "Shares": 452.0,
+     "Price": 22.84,
+     "Reason": "Richard sold all HOU at 3:37 PM ET (relayed from chat)",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
+    },
+    {
      "Game": "Leveraged",
      "Time (ET)": "2026-12-15T13:00:00",
      "Action": "Buy",
@@ -663,6 +676,19 @@
      "3 days later %": null,
      "Since %": null,
      "Verdict": "Too early to judge (no close since)."
+    },
+    {
+     "Game": "Leveraged",
+     "Time (ET)": "2026-12-22T15:37:00",
+     "Action": "Sell",
+     "Ticker": "HOU",
+     "Shares": 459.0,
+     "Price": 22.84,
+     "Reason": "Richard sold all HOU at 3:37 PM ET (relayed from chat)",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
     }
    ],
    "Mistakes": [
@@ -724,9 +750,9 @@
     }
    ],
    "What has worked": [
-    "Regular Commodity: 2 closed, 0% wins, avg -0.93%",
+    "Regular Commodity: 3 closed, 33% wins, avg -0.38%",
     "Regular Other: 10 closed, 60% wins, avg +1.03%",
-    "Leveraged Commodity: 4 closed, 25% wins, avg -0.64%",
+    "Leveraged Commodity: 5 closed, 40% wins, avg -0.32%",
     "Leveraged Other: 6 closed, 50% wins, avg +1.95%"
    ]
   },
@@ -4664,12 +4690,12 @@
   },
   "XUT": {
    "Ticker": "XUT",
-   "Days": 245,
+   "Days": 251,
    "As of": "2026-12-21",
-   "Year %": 24.72,
+   "Year %": 25.98,
    "Daily swing %": 0.68,
-   "Any 5 days %": 0.48,
-   "Any 5 days up": 0.67,
+   "Any 5 days %": 0.47,
+   "Any 5 days up": 0.66,
    "Today": [],
    "Setups": [
     {
@@ -4681,10 +4707,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 59,
+     "Times": 61,
      "Avg next day %": 0.17,
      "Avg 5 days %": 0.55,
-     "Up after 5 days": 0.66
+     "Up after 5 days": 0.67
     },
     {
      "Setup": "3 down days in a row",
@@ -6710,7 +6736,7 @@
     "Corr": 0.77
    },
    "Canadian dollar": {
-    "Beta": 0.8,
+    "Beta": 0.81,
     "Corr": 0.14
    }
   },
