@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:51:13",
+ "updated": "2026-12-22T11:51:14",
  "date": "2026-12-22",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
@@ -353,6 +353,45 @@
      "Verdict": "Too early to judge (no close since)."
     },
     {
+     "Game": "Regular",
+     "Time (ET)": "2026-12-22T11:27:00",
+     "Action": "Sell",
+     "Ticker": "SHOP",
+     "Shares": 16.0,
+     "Price": 250.51,
+     "Reason": "Richard sold all SHOP at 11:27 AM ET; Regular only (relayed from chat)",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
+    },
+    {
+     "Game": "Regular",
+     "Time (ET)": "2026-12-22T11:27:00",
+     "Action": "Sell",
+     "Ticker": "SU",
+     "Shares": 64.0,
+     "Price": 97.59,
+     "Reason": "Richard sold all SU at 11:27 AM ET; Regular only (relayed from chat)",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
+    },
+    {
+     "Game": "Regular",
+     "Time (ET)": "2026-12-22T11:30:00",
+     "Action": "Buy",
+     "Ticker": "HOU",
+     "Shares": 452.0,
+     "Price": 22.68,
+     "Reason": "Richard put all his Regular cash into HOU at 11:30 AM ET (relayed from chat); Leveraged cash C$20.83 can't buy a share",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
+    },
+    {
      "Game": "Leveraged",
      "Time (ET)": "2026-12-15T13:00:00",
      "Action": "Buy",
@@ -686,7 +725,7 @@
    ],
    "What has worked": [
     "Regular Commodity: 2 closed, 0% wins, avg -0.93%",
-    "Regular Other: 8 closed, 50% wins, avg +1.08%",
+    "Regular Other: 10 closed, 60% wins, avg +1.03%",
     "Leveraged Commodity: 4 closed, 25% wins, avg -0.64%",
     "Leveraged Other: 6 closed, 50% wins, avg +1.95%"
    ]
@@ -1449,12 +1488,38 @@
     },
     {
      "Game": "Regular",
-     "Time (ET)": "2026-12-22T10:05:52",
+     "Time (ET)": "2026-12-22T10:05:00",
      "Action": "Sell",
      "Ticker": "CLS",
-     "Shares": 3.0,
+     "Shares": 3,
      "Price": 325.63,
-     "Reason": "Stop-loss order hit: last 325.63 at or below 328.0 (order set 2026-12-21 14:51 ET, filled by the referee)",
+     "Reason": "Stop-loss order filled by the referee: Celestica fell to $325.63, under her $328.00 stop set on Dec 21.",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
+    },
+    {
+     "Game": "Regular",
+     "Time (ET)": "2026-12-22T10:51:00",
+     "Action": "Buy",
+     "Ticker": "CNQ",
+     "Shares": 25,
+     "Price": 66.18,
+     "Reason": "Bought Canadian Natural as it broke higher with oil jumping past US$84.60, putting freed-up cash into the day's strongest sector.",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
+    },
+    {
+     "Game": "Regular",
+     "Time (ET)": "2026-12-22T10:51:00",
+     "Action": "Buy",
+     "Ticker": "TRP",
+     "Shares": 18,
+     "Price": 97.97,
+     "Reason": "Bought TC Energy for its strong momentum near a yearly high, with natural gas prices rising.",
      "Next close %": null,
      "3 days later %": null,
      "Since %": null,
@@ -1550,6 +1615,19 @@
      "3 days later %": null,
      "Since %": 2.0,
      "Verdict": "Sold too early: it kept rising."
+    },
+    {
+     "Game": "Leveraged",
+     "Time (ET)": "2026-12-22T10:51:00",
+     "Action": "Buy",
+     "Ticker": "CNDU",
+     "Shares": 65.0,
+     "Price": 51.06,
+     "Reason": "With the TSX Composite green (+0.19%) on surging oil and energy heavyweights, buying CNDU at C$51.06 (referee quote, 10:29 AM ET) puts idle ",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
     }
    ],
    "Mistakes": [
@@ -6552,7 +6630,7 @@
     "Corr": 0.68
    },
    "Canadian dollar": {
-    "Beta": 1.64,
+    "Beta": 1.65,
     "Corr": 0.38
    }
   },
@@ -6572,7 +6650,7 @@
     "Corr": 0.73
    },
    "Canadian dollar": {
-    "Beta": 1.71,
+    "Beta": 1.72,
     "Corr": 0.41
    }
   },
@@ -6592,7 +6670,7 @@
     "Corr": 0.54
    },
    "Canadian dollar": {
-    "Beta": 2.02,
+    "Beta": 2.04,
     "Corr": 0.2
    }
   },
@@ -6612,8 +6690,8 @@
     "Corr": 0.61
    },
    "Canadian dollar": {
-    "Beta": 1.85,
-    "Corr": 0.19
+    "Beta": 1.87,
+    "Corr": 0.2
    }
   },
   {
@@ -6632,7 +6710,7 @@
     "Corr": 0.77
    },
    "Canadian dollar": {
-    "Beta": 0.8,
+    "Beta": 0.81,
     "Corr": 0.14
    }
   },
@@ -6652,7 +6730,7 @@
     "Corr": 0.65
    },
    "Canadian dollar": {
-    "Beta": 0.79,
+    "Beta": 0.8,
     "Corr": 0.19
    }
   },
@@ -6692,7 +6770,7 @@
     "Corr": 0.02
    },
    "Canadian dollar": {
-    "Beta": 1.04,
+    "Beta": 1.05,
     "Corr": 0.36
    }
   },
@@ -6712,7 +6790,7 @@
     "Corr": -0.06
    },
    "Canadian dollar": {
-    "Beta": 1.01,
+    "Beta": 1.03,
     "Corr": 0.3
    }
   },
@@ -6732,7 +6810,7 @@
     "Corr": 0.8
    },
    "Canadian dollar": {
-    "Beta": 1.41,
+    "Beta": 1.42,
     "Corr": 0.39
    }
   }
