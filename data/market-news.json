@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-22T15:06:28",
+ "updated": "2026-12-22T15:21:27",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7372.25,
-   "Change %": -0.57,
-   "As of (ET)": "2026-12-22T14:56:26"
+   "Price": 7370.5,
+   "Change %": -0.6,
+   "As of (ET)": "2026-12-22T15:11:24"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27738.75,
-   "Change %": -1.56,
-   "As of (ET)": "2026-12-22T14:56:27"
+   "Price": 27728.0,
+   "Change %": -1.6,
+   "As of (ET)": "2026-12-22T15:11:28"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50136.0,
-   "Change %": -0.14,
-   "As of (ET)": "2026-12-22T14:56:14"
+   "Price": 50118.0,
+   "Change %": -0.18,
+   "As of (ET)": "2026-12-22T15:11:23"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34916.07,
+   "Price": 34914.87,
    "Change %": 0.39,
-   "As of (ET)": "2026-12-22T15:06:16"
+   "As of (ET)": "2026-12-22T15:21:16"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.62,
-   "Change %": 1.32,
-   "As of (ET)": "2026-12-22T14:51:16"
+   "Price": 17.61,
+   "Change %": 1.27,
+   "As of (ET)": "2026-12-22T15:06:16"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.02,
-   "Change %": 0.12,
-   "As of (ET)": "2026-12-22T14:51:24"
+   "Price": 5.01,
+   "Change %": 0.02,
+   "As of (ET)": "2026-12-22T14:59:54"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.697,
-   "Change %": 0.11,
-   "As of (ET)": "2026-12-22T15:06:29"
+   "Price": 0.6968,
+   "Change %": 0.09,
+   "As of (ET)": "2026-12-22T15:21:27"
   },
   {
    "Name": "Nikkei 225",
@@ -170,6 +170,13 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-22T15:07:09",
+   "Title": "Kansas resumes unemployment benefit payments after AI-driven cyberattack",
+   "Source": "KSHB 41 Kansas City",
+   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdldlSmljZ0VOWXF4eFNoWDI0T3U2X0ZJNzdzM0stbWRMMUdnUDNFS242NXVoenVSWkoxa1BwTzZMdFoxOUxBeUl3YXhvNG1PdXZRVFpxVy1sT3FVa0lWNGJQUFIwNG9DTU1IcnJHOEp0NXJnWTJPa2N5TW80OFVWSW9zOVhoMEpUY2FKN3pHR0I4aFpmcnFORkpCOTFzYmNXQWc5ckZOTFk4bXAyWlE?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-22T15:00:00",
    "Title": "Quantum Computing’s Next Investment Boom and an Overlooked Inflation Hedge",
    "Source": "MarketWise",
@@ -195,6 +202,13 @@
    "Title": "Nevada unemployment rate dips to 4.6% in November, DETR report shows",
    "Source": "KSNV",
    "URL": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSkpiclJrWmJLZm9fUFB1VUhUNzhMeXI2RGwxanhTVW0zUDdpMnItSG51MFo0ZV9oRjFxRk51MnZ2cEdIcUltNjE0blhuUzM1R1Q1a2lBcmlKMDhncDZTUU5tQnZSSEdFR3JmTDJqcDN2MmxIQmRJNklsNlpMWHNtcmVWMjBvQlhlTXJ5Rk5FdEZhUWFRb2xSa3kza0g?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-22T14:50:10",
+   "Title": "Dollar slips ahead of PCE inflation data",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
    "Tag": "Economy"
   },
   {
@@ -271,7 +285,7 @@
    "Time": "2026-12-22T14:04:46",
    "Title": "JPMorgan Cuts S&P 500 Target, but Says These 2 Stocks Are Top Picks for 2027",
    "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWmZSM2RGNHRRdnJ0VFVnQ1lQY1ZpXzgxYjBPdkdoR1NrWGNDQXNuTzdKdUJUNjZJN19ZTktTNHVXRHFWdVdUZ2plRzFUZ0JoZjAtdXFTeWw4QjN5UkpLa3FZWE92a0ZuSDJNRUR3SGEyTnZueFFTTWhfcUlmSUMtZGstdFItU1NNeGZvNTVYaXBVdU1FNUE?oc=5",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-p-500-target-190446557.html?.tsrc=rss",
    "Tag": "Markets"
   },
   {
@@ -364,20 +378,6 @@
    "Source": "Seeking Alpha",
    "URL": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaFlDWHlqWEtsTlVrbGdRcmNWbGRQX3B1MnEwMmFRV25wMXFqekZLb2lKOFUzMVhMUzZweFd6empPNDZ6NkVQVU1WbDVDb0UyQkVtSWtzOVoyR2JRRURHMVlRTy1BbzlYcm9oekotZTRHSnpSR3VmdDE3cTNvQl9PQ3gzX3NvSnM5QVE?oc=5",
    "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T13:27:25",
-   "Title": "Anthropic’s Nasdaq-Inclusion Rout Worsens as AI Trade Gets Hit",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUI0eEpEQUltU0R1VlNyNWM4TjJ4UzMxemMxZmtZWjMzVDRNaGdDQzN0YXFGTVZNOFd3VFA3bXMydHpyMmY4anBOUEthbmtDS0ppRFpuX2diVjBaUDgza1JTMlRNUWxzWjI1UURPZWxEUDdaNnpDNW44OVQ5X0Q0aDhsOFJvZ2V1MFZtX2djY0lsUlJJbFM1UHV4MWJmaDgyMlFVbXd6SHFXTTBKeDdsc0JRVQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T13:24:03",
-   "Title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/?.tsrc=rss",
-   "Tag": "Markets"
   }
  ],
  "sources": [
