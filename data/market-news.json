@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-22T10:05:49",
+ "updated": "2026-12-22T10:20:52",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7366.0,
-   "Change %": -0.66,
-   "As of (ET)": "2026-12-22T09:55:42"
+   "Price": 7360.0,
+   "Change %": -0.74,
+   "As of (ET)": "2026-12-22T10:10:48"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27710.75,
-   "Change %": -1.66,
-   "As of (ET)": "2026-12-22T09:55:50"
+   "Price": 27687.25,
+   "Change %": -1.74,
+   "As of (ET)": "2026-12-22T10:10:54"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50184.0,
-   "Change %": -0.05,
-   "As of (ET)": "2026-12-22T09:55:50"
+   "Price": 50149.0,
+   "Change %": -0.12,
+   "As of (ET)": "2026-12-22T10:10:53"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34923.72,
-   "Change %": -0.09,
-   "As of (ET)": "2026-12-22T10:05:46"
+   "Price": 35016.47,
+   "Change %": 0.17,
+   "As of (ET)": "2026-12-22T10:20:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.57,
-   "Change %": 1.04,
-   "As of (ET)": "2026-12-22T09:50:46"
+   "Price": 17.99,
+   "Change %": 3.45,
+   "As of (ET)": "2026-12-22T10:05:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 5.01,
    "Change %": -0.06,
-   "As of (ET)": "2026-12-22T09:50:44"
+   "As of (ET)": "2026-12-22T10:05:44"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6976,
-   "Change %": 0.2,
-   "As of (ET)": "2026-12-22T10:05:50"
+   "Price": 0.6974,
+   "Change %": 0.17,
+   "As of (ET)": "2026-12-22T10:20:53"
   },
   {
    "Name": "Nikkei 225",
@@ -60,9 +60,9 @@
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 6175.47,
-   "Change %": 0.25,
-   "As of (ET)": "2026-12-22T09:50:30"
+   "Price": 6171.78,
+   "Change %": 0.19,
+   "As of (ET)": "2026-12-22T10:05:45"
   }
  ],
  "brief": {
@@ -170,6 +170,83 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-22T10:15:18",
+   "Title": "GDP Revision and PCE Prices on Tap -- Data Week Ahead",
+   "Source": "marketscreener.com",
+   "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObzF6SV9PZzI3OGpVamp0aTg3NF9wVnhTMG95YlRfbXdVTjZuajFUN2lhY1BTY2lXUjRiZEl4ZUNmSXVKdGNEZFJhdS0yemt3UXUzMmNMN0lsb0VNeFYxNVBBVnQ5S3JoMGJiTnVweHpsWEJsRko4WFRDZnhPUW9TSnpySTlERnVXb3lGeGxkeFBSbEhWWTZyWnhSTlpIck1xSmxtOTJn?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-22T10:06:42",
+   "Title": "US consumer confidence slumps this month as inflation remains elevated and uncertainty about jobs persists",
+   "Source": "Ottumwa Courier",
+   "URL": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNbGtDbHBwUktfMldwcFdZcXR5dVh2YkkzNGVXbHZ4VmNfMzdxalBqamdaX1pJbUNVV0tyODUxS2NfeXJRME5mS1BZeGVSbHRhU01KMVdkN09mQzdFUndPSXN0OGgwQXdxUEExNTR5cXd2Mk91QnVHU19lUkx0TVhaUkpsR2wtZ1Z4WVhHWUxEX1FscWcwdEt6dTI4LTdDSHloaGhsNWQ2UFNXMTBnbHNmSk8wT0I3RWtwcnhYYklSR3BTNE9ScFVLcmt2QUJkNEY4QmxUYmRJRWpLX0RTZ0ZnaGFYVzhTWklJS0JxZXEyVUFBZWdXbm4xa0psWF9iTFlneGxaSTZaUU5zdjZtS1p2cXA0cHJManp3bjBsQmU0UF9iNGdrbTlzR3JWaDZuVWM?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-22T09:59:40",
+   "Title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOM1FPQ3V6V0RxQU5fWFNzaDRXMTV3cHRCUHU4Q2E5WHZjejA3MTZHOWo0RHFMcTdYTmtjT3BaMGJ6c1JHT01MMDZsS1luM2hESjBOVm9LSVRaZmVhclpLSjRxM09QbjFBUkJzZks0VlBOMGd5WlUtOTFOS0R1Y0xVdDRzZkpKMTJQUS1LMDVrNElReG1NaE1rek9rN0hMblRUdk0wVnBfMkxvNUtSNzQzQ21saW9hTHM5TnoyOWtlOXVYTnc3YWN1NG1MTHFBczUyaGx1emQ4RS05OG9IUFhvYVM1cWJsakE4Vmc?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-22T09:53:00",
+   "Title": "Consumer Expansion Story Puts Aegis Brands Inc. (TSX:AEG) in Focus as S&P/TSX Composite Advances",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdm9ZOGpnY2NfRzluX0pyMURfT01ITVJDRUtyY0JObzhEV1JtVWVPVGdXay1SUEZ4R19jVzVWS1gzajFLTUViMDJEdkF5cDZCWW4yTHZUejBTOUpfa3lzd3FFRFdPVUlaTU5xWjE2ME5MZEp5ZWl0Mk4zellEcjJsUWpCa1VUVTY2eUdvdXA1ZVl3WkVDTmNxMi1RZ1NQbU1tNlFvX0xHal9CWE9MWnpSSGluREVoSm5OMTBKZldrSzE?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-22T09:53:00",
+   "Title": "Industrial Execution Story Puts Exco Technologies Limited (TSX:XTC) in Focus as S&P/TSX Composite Advances",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVjJqSlByeFdlSlR2Rl93c3RiaHNPWjZnT3JQTEYweU5pTVpzTGhmRERpTm5LQ1BhSUdfUnVIMTdmXzlkdFkzT093ZEtRVGFNZ2Z6ak9MVUZwMXJ2UGktdHdiUmk3czVQZFZpWExLR0pZVXgzUWd0dGt1OGpwS1JlbldmVkQtMXp6VGw1Z1F4ZlNBdjZPTThOSXBOc1V5MGgyRXNDX0gwaFF6cEM5am1INEp2cURtZHhNU1NWeS00cUxfdEd0amhIYzRnSmNzLWJsSk9N?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-22T09:53:00",
+   "Title": "Property Income Update Puts Boardwalk Real Estate Investment Trust (TSX:BEI.UN) in Focus as S&P/TSX Composite Advances",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPc0Y4TUVwb09oYUh4aTFQQWJzTmlaTnoxX0ZuSHRHMlU5LUNVaG9USDBRbHdBcXM1Z1pNU2N3ZzRhVmpXbzZLMmdrRFMxVkdVWlhXa205Sk8xTUYxTlBsZ253RENSTkFWYnVFY21oTVlMUEVENERaRG9qWUpQeHZjWU5vYjUtVlFfTk1xUnJMVUdFd2x4Z3dLemktdXFwenFvdXZuMWYzNkNTOUZCdHlnYnI0V1JBNUV2ZWJrSFBGcVNEVDNTcmxJd2FxVEpWNkpxZ0s5alFOQjFhT0QzUjdPeDFB?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-22T09:53:00",
+   "Title": "Digital Growth Story Puts Blue Ant Media Corporation (TSX:BAMI) in Focus as S&P/TSX Composite Advances",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUFM3ekw2UTFzZU1rUUVhc3ZCRy1ZUE4zR3VZNllPNElGd3VnYnlOZFEtODh2NWwzZUNqMVlIaVl2UE5kNC12MWJvak4xNGRxVXdwZHpxamdBOW9JbkR6Yk0xQTJCcEFiX01CcmM1c3hpNDhuX09kU3d0c0VWLXBIb0p0LWIzb3d5YjRhdUw5ZmVweFdIakpSYjhHTlE2WktKOHMxc09lWkE4QnVKRWRfalJzdUxiN3VLMS1zZ1dZODdKQzhYMUpHWGdmOEw?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-22T09:53:00",
+   "Title": "Digital Growth Story Puts HIVE Digital Technologies Ltd. (TSX:HIVE) in Focus as S&P/TSX Composite Advances",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObFU0WkhtYkZnQkxScjI0VFhnT29PTXZJWUhlM0owWFdsbjEzbi0wdWJZYm5LRDNSRUh5YWUyeDA3R25qRnlBWGkxdlZocjV0ci05cHlvOGJHbGhXU0JvRGhzR0dGYlg4VUdUaTA4UnMzOGw0WHEwU09rUTU2d1hEazFVRjZ3UGZMamdDS0lkWG9PWGtpbk9JZEp0MWZmWEpidG5QV2gteHdtM19lUmRTYmlBUWp1SFROaG5BQVBudmlGeGUwYUg0WU14TmVOeFFj?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-22T09:53:00",
+   "Title": "Capital and Governance Shift Puts IGM Financial Inc. (TSX:IGM) in Focus as S&P/TSX Composite Advances",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZlFTc1MzdWpLTWhMOHgydVIwV3V6R3RnbG9NRm1TVFk1R3N0aGZDXzVoOXBvM1hMaFp0U2NrOWlHWnVBeE9icTRLd3BKRVQ0cXY2T0w5aUtVUkEtTDJRbDl3VHV3QmlrNURTTTB2aTlYQ2xka2xBWjV2SjItcEZwWjJrQWh4OVJ1WEJPNXV1eS1MSktxWU1VWXVsbkF4TmhXX2R4bFFYand6d0N3ZUxFU0JGcXptNnpZRkVlSkNUejVUVzdIV2I1Wg?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-22T09:53:00",
+   "Title": "Energy Transition and Cash Flow Put AltaGas Ltd. (TSX:ALA) in Focus as S&P/TSX Composite Advances",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb2pkZjlicXBiS1hqdnJPNHpUTk1LNnpmcW43eFFmc3MxVzY2d2gtbXFUVWduMmlQall2Qk5mQTZzc0xTU0lSRzl6V3daQzl3dXBsT1RNRWxyMlRSVmhNRlBDQ01JMC1VU2lQTVRyVWJONHQ0M1hoSFNJNlByREM1djJTUGtpVGVJeW93RXBHakl2NDN0a3BKRmppLTVGWk40RjRUSWdES0JsZWdxcW9faE51Z0U5ZVhrVTNJNURuQQ?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-22T09:53:00",
+   "Title": "Capital and Governance Shift Puts Royal Bank of Canada (TSX:RY) in Focus as S&P/TSX Composite Advances",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNVJrQ01QWW5lM20tM0xqQjR4NmhkdDU0RW4wSU9SdFFpVkF0TzROUXk0MEpybXZQeWNlM29ZWjhnUkt6NWpDd3lXRGF0UGJxUmV6N2FOckxUX1FkZVhJSDB4eDBlWWpDNU45bUY0eDRUSDZmajg2UjZ4VXJkMWVYOWtlUk9xc0d2dzBLaHJkVDhCek9PdGw0eXExVzhTbXRFUmNneDNKZXl3N0VYbm4wOXVIcWR0RlhudXhaNXZYT1pyQlB6eEVmb2F3OA?oc=5",
+   "Tag": "Central banks"
+  },
+  {
    "Time": "2026-12-22T09:44:35",
    "Title": "British Pound firms despite weaker UK GDP, hawkish Fed outlook",
    "Source": "FXStreet",
@@ -191,17 +268,17 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-22T09:41:09",
-   "Title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPT0tfMkx0eUJteksxZDFQUFducmxZNlhBRTM1SHUwVkVsYXltR1NLOUhrbnB6ZDJCRi1sdmhWMkV5SXZmaFdFQXVhNWlKWndUQXBFNmY5SVZtSnpvdU1FMjY3ZC16V1VfbmRmT3N3R2lBOWxfZFREZGllZ1VaR3hrQVFUM1lsUnB3LVd1UGhwaXFjV2NHc1lyLUdzc3lWSGhiTWFyZFZlQjNadV9YYk0wTGcyVUpQSEttTEU5alZmQ3BHQUczLUFxT281Z3Z6S3V2TFZoZ0dMazdPcWtSTFNiRDNVY29HNGc?oc=5",
-   "Tag": "Markets"
+   "Time": "2026-12-22T09:42:13",
+   "Title": "TSX futures edge down amid mixed commodity prices",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/commodities/articles/tsx-futures-edge-down-amid-144213102.html?.tsrc=rss",
+   "Tag": "TSX"
   },
   {
-   "Time": "2026-12-22T09:40:39",
+   "Time": "2026-12-22T09:41:05",
    "Title": "The Next Stop for Uber Stock Could Surprise Wall Street",
    "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa1M3aHkxR0VFZTRfZ2hhSWFUVE9YQlhsUUNmdE5HTDFzU3U2Z2pJc1llRFIzMkJKOVc4eU4td3NSRm43TzhiRk1oUnhWOXFVUlJfQmNRN25JOWNGS250eTZfQmh4MnZKd3BvME5PNDQ2MDQ1QnNwanJhVXNlYUhUOXZMdWk4V3BlVmlnY3FuZmNPMS1pUlctTGFJVGpKeF8wNURkWDA3MF92dTZzbUhhYTdaYzhJOTIzanJOLUd2OU5GOEdtZ25fb3kyVWVRNXdQc3lJUG1XRQ?oc=5",
+   "URL": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNazljeEp2Z01vbGJFX1o4cjZaUDdveGVfR085UVd5UUEzYVJUazR0MHZzT3g5eW1nMEhmZjZKaGdCX0NGNFJFNVI2dW03UE8xLWVqWGlzbkRVM09Kb0dJNVJ0SFBJcmIwd251TTFTUUpFTnNhUFJtRUZFSnIyNTBWV1RaLXdGUDdhZE1uMWZvcVlVaEFxYUw3OWh1Z1lfak4xM0c3ZDh6SklrVjVsU3puVVZ1R3dkRlQyZzJULUFnUzdvSkZUR0xuLUxsNlFqNHBHNEUwbTVrdw?oc=5",
    "Tag": "Markets"
   },
   {
@@ -233,11 +310,11 @@
    "Tag": "Central banks"
   },
   {
-   "Time": "2026-12-22T09:26:15",
-   "Title": "TSX futures edge down amid mixed commodity prices",
-   "Source": "Investing.com",
-   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHZVUTBwbEstY3h6SWl6Yy1jMmQ1RlkwUjNITkhJcFNtUGtxV0lodjNMQ2UtRVA1THZjcno0bXFwZ2xTRmpCbzZBTVoxTDlCMF9zZkVnZE8tdFdtRk0xZU5tOGxxZVlCY2NRRmt5YmZnTjZsVmFGZWwtSU5iTkdpSmNrZm84dUFEZ19EZWQwVFlJdlBSVEVsZzlUZFhZOUtzVjNWTU96ZURNZw?oc=5",
-   "Tag": "TSX"
+   "Time": "2026-12-22T09:33:35",
+   "Title": "Tuesday’s Biggest Dividend Stock Calls from Wall Street: Accenture, Johnson & Johnson, Verizon and More",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQMlFMZ1k3XzlJc2NsYXZFZVVYd2YzRmVadl9nMkRLV2pPbElaRFpZeHctTGhlVm52UC13Qkh5WjJiOVlCOW9lTGdUVm9jUFBWU09ZNmxGODNLOFNIcEMzRWxXQ2hlNDhvRXVRbDMtXzVtRUpjMlJkeHpueF9UN1JzZGpjTXd5eWk1YWljYnBQSF9zengwZm9rckw1QU5STGJIcmlLNW9VczRDWUFmODZNM09WSFpRcm04YlU3T1FkVWxKeElHanFKSEdvMlJjUUVhajNoQlNOSGZNRHJFaG1OenlkaTU1ZTd1TWp0S1l0eGRiSi1KTnJzdzIzVkRSa0EwTDU0RXg1ZTFrN3hx?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-22T09:26:15",
@@ -282,6 +359,13 @@
    "Tag": "Markets"
   },
   {
+   "Time": "2026-12-22T09:13:03",
+   "Title": "ZenaTech (Nasdaq: ZENA) Highlights ZenaDrone Defense Opportunities Under Pentagon’s $11.7 Billion Plan",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQVkNxRDBFRVpscE13TUNKMnlmSnZlamRZckZlSjJqR3JxbXlsSE80Vk5pT1BnRWs3TnhDUmtPY3p0THJTZjUzbnZBZmpVajA0MzlEWkNYbjQ2dE1PUUhTY0FEaFVZQ1N4WWY2cXQtQll6a0hTdjhzQ00wTWlTR21rVlpkUnFoYXVtcjdQWWwyQU9PX2pScFpiY3UyVE1fSlVvS194TXZ5Zko0aDlDTW5Wd0NLTXZESS01d0VadXkwd2htYzBTeU5BZHl5RVdUVkl0N0lvRXJHWFk2Z2xvOWxremM5MXV2VGU5UEM5TE4wSFZ6ZjVuMUM0a012M251NmUzVkZGUDFCMFE3dHgxT0E?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-22T09:10:44",
    "Title": "International Petroleum (TSX:IPCO) Stock Looks Expensive At Today’s Earnings Price",
    "Source": "Yahoo Finance",
@@ -294,90 +378,6 @@
    "Source": "Barron's",
    "URL": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yMlZhOFhEdEc2MnAtaEdYTk85VUZTaWlYbDRrZWtTbjA0RHZTWmM1SlJreDBtY0U2dk00czdmOEk2QkY0TzNXck1mR3hqLU5jSEN3TEFmelI2LUxFYnZVTlZWTlBTVDVqNnl6aHZmLUxRUFlS?oc=5",
    "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T09:09:32",
-   "Title": "Euro remains subdued as traders await US inflation data",
-   "Source": "FXStreet",
-   "URL": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVmhKTlhsVGE0XzRncXFwS2RhSlFKdFA2WjJYQmpLM0dkdUFNSjBvbkMxdlhlZDJqNHpkcU41eURfOFJ5bERnb2RqMEZnd3QzMXRYN09ubEM4Z1VuVDdYRDRCUlV6bDNVQ0w2V2toWU04NjZnNVJnWnRWdTVfUzlWRVNjSUwtRVFGd2RjM1AtNEdRQVdjUFdxVk1IcDM4R2s?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T09:09:11",
-   "Title": "Retirees Can Lock In 2.8% Above Inflation With TIPS. Here’s How That Compares With Dividend Growers Like Home Depot",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPQV9rajRFay1mOUZLenV6amhmX3lpeUhYMk1OOWhVRXBFZGlhRkRFRFpaQzhiZlZEVTk5eGNHdVU0dGk2WEhOLThFX0J3SG9VbmlOLWNBUm5sTndxaTN1aktPZXRXbWQxb0RxSUxtTzNNekZ0dHJDYi1QUldMQ2VMM2xRZGEyLUdHZ2cxVjlncFhESmpQNUo5aXpPdEJTbXU5bzJGblNoc2o5cGNuWjRQZTlVRDI3b2NkdzRlYXhFSVNIMXIwRWZSQ3RRdHhnRGZaY3AyVTY0MUl3YXZMeEpSZllGNFFtVmJDeGF2RlVmWHBXQlhpUXp2MHRQYnk2dHQ0VEdjMVBFSlBzcnhkSy1ZU1B0UzQxczd2MUZEbmNDM0k?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T09:08:47",
-   "Title": "Wall Street Is Piling Into Alphabet Stock: Up 10.5% in 4 Days on Gemini Helium",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWkI5REFLZG12NHNLNzF2Wi1Wa1lUb3FlQmJDaDh3TjUwM1BsMGZId1pRVkFwbFRkZWF0V0RxRHJVN2NTUkNWY01PMjAybFdaWXBsZHVnTUZmbHh0WkY3Nk5zSFM2c1RMUGNJSnRXTllXdFdZTmd3M0FCejA2bTlWRTJBeWVwTUVQVmRyUl9FU3EzWTdyVE1SbGlGNEh0Zmt4MVdxVU45THNZNF9yakRMeDVEWlRhQkhuLXp2enc0eHJWUnJEbWVrTXZkdTVhUk1EV2JDdkNaeXJXc2FLcjJ5aWJGRGdQb1p6d1piZ3dLSFc4WlE?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T09:08:47",
-   "Title": "Baltics Press EU on Defense Costs, Saying They Spend 7% of GDP",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaHViTUx6OXhSQ3ZYUHpVVko0SmZYaV9oQ2VsSGRBbHVBako2YU9pcFdyVzZPQkk2b19oVXJLNnBodUZuYTZETW83NzVmUFBySjQ4ay1yUjFPRXdaaXYwZkhOVzBsdnpSRlhNLWozZ1FpVjd0UUJ2MU5VMWJpRmpDLWlKMzNUaDg4dkRMbjR5azdBS29XcnZ6T0xtTmtzQ0xlenZKbGU5Mk81QURWeWNMMw?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T09:06:24",
-   "Title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
-   "Source": "CNBC",
-   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQmhpNXQyZzZHaXBMU1c5OHkwMnRKWnhpX1FBR1ZpMTFFRS1BY0lxWTREYzhOVmhvMHNjSm1LdDZualNUTUxWSkhFR25IV3g5OFc3UmNEV3I0cFc1Mk5QMnV1dGNWakJhQmVIVk5KRVFQT0o3eXlLcTVCY2I2d1k5RHJQbFgwSmJXWHZBYWNwTElkeWNzd3VSUF9OOUZsVzh6Wk9GMmZxRTVqdmtIQlJCZTV6MA?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T09:05:00",
-   "Title": "Warsh's Fed Faces a Credibility Test as Inflation Stays Stuck Near 3.8% and the 2% Target Comes Under Scrutiny",
-   "Source": "BigGo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EVU9BQjF3dkswTms5UFBlczg3TVRja2RGTk9IeHAtX085TTRKalRpb3VIOTh4dlA3Y21seS1kNzhMSzlsdll1LTVOb09BSVdoTG5udDc0NEZXVlREN3hMSXVrcEJKUDlNWkVwQ2E1T2Q2ZjU0V2c?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-22T09:03:44",
-   "Title": "Inflation, AI and debt set to test central bankers in 2027",
-   "Source": "PrimeXBT",
-   "URL": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdFluajZHSGRMaFk4WnhKdFp2ZVh3ZW5GdEFtVUNuZ09JWEpEZ1VoZ1RvWmoyMHFTYzFVcmxNUEtORDZHY0VuT2JzQzhBTHdMSlRXeUdnalJlOG9tQWlGdXdKSnJKaTlmSUh6UnowX1pEdHJrMGI4Y21ueFZXZWdNR25TdmowZ281M2dBeA?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T09:02:16",
-   "Title": "Update: US Equity Futures Mostly Lower on Looming China Chip Woes",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-140216989.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T09:01:00",
-   "Title": "National Bank of Canada – Trading Activity and Canadian Banking and Markets",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzB0TkFaYnNvSWlZaHYyWU45UFBraUJISE5val9KR1hkcERGN3dkZ0dHenZ5bWxaWWpYLUw4WHlwR2lDV29fMGpxcENQZG4ycTV5Q1ZYLXpwRjlDRjNZd2szeGhNTVdzemd3bFJGYTdPM3lxQjI2SE5hWVlPem1GYm1yWlpoTDZYOHhVclBBcUdrUmdEZzl5aG5xVHJyTFhDYVU0TTBsdUpHYzA?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-22T09:00:33",
-   "Title": "Anthropic stock extends losses after Nasdaq-100 debut despite flurry of product announcements",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONFdwSG1ld05ueXhQX1RyVDFKQVo3RFIwY1hzZDBpSXp2akhsYThFNUxDaVBxd0pUam85UmRaRFlaZzhFZnN3MXhPaWRENUVYZ2V1eTN5OG95UjZyb3J4MWhVM3d1Wk5JdDBSMndZa3JwQlZZdmFzdXgteU02LS1EbGJPVXQ1LVFPMEdfTWlSQ2htTXlQSFE0NHdGSUxObzF6bTU4NHoxQjRkSktqWUxJU1VkakozRm8yLXdjRmxSSF9qeWZPcThPU2oxR1VnQzhaTVlZVnl0VzA3RS1mZWNhUDBSbDZ5Ymdr?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T09:00:08",
-   "Title": "ZenaTech (Nasdaq: ZENA) Highlights ZenaDrone Defense Opportunities Under Pentagon’s $11.7 Billion Plan",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZGZWWEdRYWVaTUNxTGR4Wmk2RHhnWk9nc0ZjM0RhZ0hrWmgzeHFQa3ZBcTE2STVNenBvcF85cUU1Um5waE0tbDlFSzQxMVRqN0VVY3dDRlpEeFQyRzhOTmFFdlo0VE9wVk1NS3Y1M3c3d094bm54Z3ViN0FtTVB2ekpJc3Y4X2ozM3owejBQYV9pVHRJWF9rZ3FRdVhRQVhObkZJcVVidEhxNjMxaFB5c29jbWJIa3lDSE5kU19STEROSFNlX0xNSkhBOGR3bDVPdzFwWmtsMzM4a0d6SkVCNmlUbU9mSzVraWZjeTJMWjRWYU4xcU9qZUl3cm5oOGJJdGJ0VE5TM2UzdEhsdWJSNA?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T09:00:00",
-   "Title": "TSX Today: What to Watch for in Stocks on Tuesday, December 22",
-   "Source": "The Motley Fool Canada",
-   "URL": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ2ZralE3SjREYWw4djlKdy1HeVFSQVlEU2lHSnNBSG1EeEZfQXlTVDF6Z1VKUnNXSExyenF2WnRQYUQwaDZUZDVMYXU0azRpWFBsTC0tQXJqekpXcDY3ZkxfNFN2dzBKQUNHTF82aTM2QzBORnVRWDdqOXlFM0VHVzNsMEs4VG5uYk1LTEJOVGJ4R0w4QnZv?oc=5",
-   "Tag": "TSX"
   }
  ],
  "sources": [
