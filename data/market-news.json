@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-22T15:21:27",
+ "updated": "2026-12-22T15:36:02",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7370.5,
-   "Change %": -0.6,
-   "As of (ET)": "2026-12-22T15:11:24"
+   "Price": 7373.5,
+   "Change %": -0.56,
+   "As of (ET)": "2026-12-22T15:26:02"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27728.0,
-   "Change %": -1.6,
-   "As of (ET)": "2026-12-22T15:11:28"
+   "Price": 27745.25,
+   "Change %": -1.53,
+   "As of (ET)": "2026-12-22T15:26:01"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50118.0,
-   "Change %": -0.18,
-   "As of (ET)": "2026-12-22T15:11:23"
+   "Price": 50150.0,
+   "Change %": -0.11,
+   "As of (ET)": "2026-12-22T15:26:02"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34914.87,
-   "Change %": 0.39,
-   "As of (ET)": "2026-12-22T15:21:16"
+   "Price": 34922.74,
+   "Change %": 0.41,
+   "As of (ET)": "2026-12-22T15:36:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
    "Price": 17.61,
    "Change %": 1.27,
-   "As of (ET)": "2026-12-22T15:06:16"
+   "As of (ET)": "2026-12-22T15:21:01"
   },
   {
    "Name": "U.S. 10-year yield",
@@ -46,9 +46,9 @@
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6968,
-   "Change %": 0.09,
-   "As of (ET)": "2026-12-22T15:21:27"
+   "Price": 0.697,
+   "Change %": 0.11,
+   "As of (ET)": "2026-12-22T15:36:04"
   },
   {
    "Name": "Nikkei 225",
@@ -170,11 +170,60 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-22T15:30:30",
+   "Title": "Demand skyrockets for Chesterfield food bank amid spiking inflation, fuel prices",
+   "Source": "VPM",
+   "URL": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdDJIZnF2X1ZlWFVmbV9GWklZMFZ5VGVCRC1mMFMyZkZoX3JrdGFYMGQ4aGtHZWNsQkEzbUVuU3JJZ3F1ckJia09jQ0NvbUNjOHlqUTBDNkF6elctQ1BaUFFZaG9Sby1ra2FjS2NBcHZHSFBxNEE5d1VaQnBIbkNBNzcwek1MaUdDT2RVLU8wZzJab1RCcDFudFBRTWg?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-22T15:30:00",
+   "Title": "TSX Today: Why Canadian Stocks Are Falling Despite a 3% Surge in Oil Prices",
+   "Source": "The Motley Fool Canada",
+   "URL": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUFd3b2ZNZHJ6Qno3QnY0VkNmeDJGZHE2ZEVKa0dYYU9vckRpRWhlVWVjcjlqR3h1MkJzNTFTVm9kSU1VU3pKRlBHTGdzbmhnS1NleUt5OFZXUWViczRPQk1fUENURXFlQzFwcFB0TnFIQndtQlVhNXZqa0l4ZjhUZkJEQXd5b2EwelowdkJwY1hjdWtiZHBkTk0wRm84U0FZVEdMSXRwZFI?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-22T15:30:00",
+   "Title": "2 Superior TSX Stocks That Could Grow 2-Fold in 5 Years",
+   "Source": "The Motley Fool Canada",
+   "URL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRTI4ekV5SDhSaUY4dnVlaW9SOV9DbHlFUGF4RUl3Y2NFQ3hvWkJLYV8ySzJaeWIyMmJiSkktUlJwaEVjMUdTSFQxb1hpMDJlTnY5SGZraHA3TVdvMXg4RW9ZRmFWSW1yekhWU2tnejVjX1NJVUpwbGxXXzdsOVBhaFNXcXJYOUZ2d1VXV0JXaTM?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-22T15:13:16",
+   "Title": "Micron Just Delivered Another Record Quarter. But Wall Street Is Looking Beyond the Numbers.",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbXJoUUZzRElxbHdjakl6Vk90MlhIXzFYaGdjcktTUGdLUnItbW9WNnFwbFFYMEZtT1dHQXVHaUE4WkVQcjV6MTFWN3pWWHdVZ2pqRHI0RXNfZjFfWmt0clhvRjZfY09OdlI4bmVlemN2dVltUHFKdWU2ZDVibnBWRDZFU1JpT2prYVQ3S3lfNEFrejFNS0w2b3kwWWxQS2NKeEs3V0dBZlFQVTBnUHJORnN1b0hCZDNfWVIzWjUzQTE0RTFMRHB6R3JoSnhWU0g1a0RNakFYUjVmUm5Pc09YWnY0OHo2YTRrS28xQ2l1ZDJWMGZuZXhYYnJGbl9BQQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-22T15:08:27",
+   "Title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
+   "Source": "Bloomberg.com",
+   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlV1VHdpeGF1ZWhxR2hvRUVpRG8zMTNDTWgxQlEyN2pBM0NxSDEzMFdSUnlzQkM1SjlzLXlkV3hiUmJUZW4welczR3NvTkVwVEFJV2thVFNaWEJSZ2dNMkR4LUVrY2tXcTZUakh6VmJNSG1SelZGdmctX2NDYlBIUklyUlhyZTlMSWVzZXpDOERGNjBpNlZqTl9IbnFfOG55dFlMVlpLaktQcm1PbWkwaE9R?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-22T15:07:09",
    "Title": "Kansas resumes unemployment benefit payments after AI-driven cyberattack",
    "Source": "KSHB 41 Kansas City",
    "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdldlSmljZ0VOWXF4eFNoWDI0T3U2X0ZJNzdzM0stbWRMMUdnUDNFS242NXVoenVSWkoxa1BwTzZMdFoxOUxBeUl3YXhvNG1PdXZRVFpxVy1sT3FVa0lWNGJQUFIwNG9DTU1IcnJHOEp0NXJnWTJPa2N5TW80OFVWSW9zOVhoMEpUY2FKN3pHR0I4aFpmcnFORkpCOTFzYmNXQWc5ckZOTFk4bXAyWlE?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-22T15:02:00",
+   "Title": "Anthropic (NASDAQ:ANT) Tightens Claude Rules to Curb Unauthorized AI Actions",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSGtaRTR1dXRZRHZ6VmRHUDBBR0h3NHg0Q3BmVUpBUVpGZlNTakpVWFpXV2pIZjdfZE9OZkpXcnNqdG9SRFo3S0c2T1pha3VnYmRWX0FMN3laUHpKaGhfRldZd1dsbDBHQlRsYnl6elF5ei1iRTlDMzJ6c2ttY2RrYURtQ3h5dXQySnZXV3hFS1R2MHRXOTZaQk9pckgxRU44NkwzcXRPVjVfSllzQjBF?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-22T15:02:00",
+   "Title": "Nvidia (NASDAQ:NVDA) Credit Rating Cut to AA- by S&P Over Export Control Risks",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZFBhYmdCbUphZFhLd0dXb2NMcmNJR2M0dGNFTWp2empwcGF2dzhuTjNFVDJRZWVEVVdaXzl4YWs3NnBPU0FpNVVXV0JiaTJSZXVodHV0a29XTUN2bnFaS3dXMXpLNHU4a3hSLU1qbjNKSUhySm1CY1FlX01SWi1yM2xmR21lelYyRWtfZVpFU0RyUXE0eTRoN2FJeEg0R21pN3IzbmlwWkJRdFdRbjdR?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-22T15:00:00",
@@ -184,10 +233,17 @@
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-22T14:59:17",
-   "Title": "Micron Just Delivered Another Record Quarter. But Wall Street Is Looking Beyond the Numbers.",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQMmdrc2dCT25iaXN5VEt5di05aUJSRnVzYm1LMllZQU9mX0JjbXYweWxtM1Z6Szc2RmNoWjZCMWtRcm9sWktFLWlZa2NWdUhLY2NVbWNKcDRsTzRUdFRuR01zaWhuRmZOMHB2QTZxQ1NNVDJHQnVJb2ZpaDdHMktRX0RQMlJXdVlxRW9YRVNmX2FGN0xoajF3SnYyd2U5Y3E1WXl1RUVRYVJoUm4wYnR0OERvRVVKOUU3aVdJLV9CcE0xRkhQN3l0bU5HT1lLZEFIUGJZYWFJVGJ4RFRvYV9kQzNJbDc1NXVWTDAxNG9FbUhNSWtUVlk3dEllZ2gwZElGcmNB?oc=5",
+   "Time": "2026-12-22T14:59:08",
+   "Title": "Maine tells unemployment benefit seekers to call a number. It often doesn’t work.",
+   "Source": "The Portland Press Herald",
+   "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbVpwX0pHWExaMVYxckRxaGk1Qk9kLUdkZnFmdjZpZEF6WHVseWtCRWZjZkI3T2tHeWNERFg4OXBHN1JMZDdLZTBLN0RDelc5TzVSZ21iWWxjUFp4VWNJYWtjVmpnU0tyZDVydnBkeFlWNmgtbmdxcVNCMk1VTWYyMVpFbm5zZXJJaW9PM3F4eTVaTGx4b0FzdEZuN0p6V19rZEt4UUsxMnc2WVlQRERaSndqVmlLQU95Z3c?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-22T14:58:08",
+   "Title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+   "Source": "CNBC",
+   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRVBIeXltMGNqYTRYanRIVU4wNEZyMThBMElNaGNkRl9qRDQyYVo3UUJ0eFlDNDZfQUhXWnhTM0NJblZjaHk1TkNIbmhyU3dNd2tDNzBsN05CX2tYQUpkR3VPS0RRcnNSaVZyRDY1Rm1Ta1lPMDhQc0owbTNFVFRfNEh3TnN0dkxoTldIb2RYVFhHT2tsZjdESDRyZWM2bW9GTjlKYmpHbUMzQjNZNFJZdmhycks0QdIBuwFBVV95cUxNMTdMWTJRelRCSkJRX0lxMVdhRlE3YVowT2JkY3NDNDZCeE9EWnh1LXZ4a3daTmJDMG9GZEYtU2ZMemZRQXdOTHBsX2ZZaUJIUkluaV8xU21NTndOR09EMW03b1U5X0VONUFLNS1LRGlfNENsUFVsU0xiS1VXSm1NOG5OeTM0TVRHWDVfVURYQWl0ckRBR0prOXF6ek1Gd0UtUENlcFBKdENnTGFEWUhyZWNDc1BxcUZmTWhZ?oc=5",
    "Tag": "Markets"
   },
   {
@@ -217,6 +273,13 @@
    "Source": "International Business Times",
    "URL": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92dzU4dTB2UVpYUG1NcTgxMzd5YzJKempQTUNrdmZlM3VfVV9TZ0xfQWg4ZlM3Nk1WLUhPUjZzaWMyNkM4QkpndFhOcjNITHpFXzAxbnpldEp6ckdBVzFUdFdwbENPS01BaUFGMGczQVZ0UWc?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-22T14:45:00",
+   "Title": "Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks",
+   "Source": "WSJ",
+   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW1McVhOQTR4ZFJBWmVMeXJTNWxyanZlLUtYSEZpZm1oc1g4WF9ESFZ3SmpPMWEwMk9lUXo1QTVpZXEzNmFnY2FNU0ZfdUhYTFpJY096NlplU21xWDh0ODhrR3p4Wm9VZWczaXhCbG1haU1YdTdXRWdmRXhwdERiRGpweXFEejg1U3B2X0U2T3ptbEFodGhyeVdRbkF2SzlybFVqY0taZXVLdw?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-22T14:42:44",
@@ -261,6 +324,13 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-22T14:23:54",
+   "Title": "FTSE 100: Stocks close up despite mining drag; GDP revised down",
+   "Source": "Investing.com",
+   "URL": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOUx4a1JhUGlBRk1kb1ZSM3UtN1BxcEFSWWlFVHNtX3R0UlVYeXc1YzAxQjB6X0xqMmRaTFJKUXR5MV8wR2ZhaFFpTW0zLWZhaExBM1JNSVlDYWZoSFY5dmdNc1BDSkhyREdQSjZQcXU2aXo0MDhQazZaQlBxYWFlR3p1U3RNNzdGNUtwd2g4WXBGWHJlSzJlU1g5V281VnZHdFBZZTNIOXZRVVVHT0xnT19KQ2hNTXNWcUp3OG1xUF9JYXdEZkxHUzB3?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-22T14:11:44",
    "Title": "News | LA County payrolls add 27,800 jobs in November",
    "Source": "CoStar",
@@ -285,7 +355,7 @@
    "Time": "2026-12-22T14:04:46",
    "Title": "JPMorgan Cuts S&P 500 Target, but Says These 2 Stocks Are Top Picks for 2027",
    "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-p-500-target-190446557.html?.tsrc=rss",
+   "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWmZSM2RGNHRRdnJ0VFVnQ1lQY1ZpXzgxYjBPdkdoR1NrWGNDQXNuTzdKdUJUNjZJN19ZTktTNHVXRHFWdVdUZ2plRzFUZ0JoZjAtdXFTeWw4QjN5UkpLa3FZWE92a0ZuSDJNRUR3SGEyTnZueFFTTWhfcUlmSUMtZGstdFItU1NNeGZvNTVYaXBVdU1FNUE?oc=5",
    "Tag": "Markets"
   },
   {
@@ -308,76 +378,6 @@
    "Source": "Crowdfund Insider",
    "URL": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONk9SZTIyMHZDenJsMGpQYkZzZHdtVk9uQnE0SWVuSW1haDVrWG1rSGt5ZWEtWXMweTZPRzJjT3FSbDg5eU9xUmlCbkFETzZLYmhNMTF0Zmczc3NHZTRwZUM4dmVNaHdrUGxsYXNreXVtOGU2WjBSRjVYWEhRX2Y3QmRBajB0TU5pR01BUW9NM19XRUQ0RDJvSzlpUjJqQ2JvX2ltYzRlVEM1RmNpNU1YSzdCcWdVbUlrdGJVaDhzOU1oRVdaQzBQclJkbU9BNHJKRTl5cjFOVkRvNFlTMFlEbDVuOGR5dw?oc=5",
    "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-22T13:56:40",
-   "Title": "Nasdaq 100: Chip Sell-Off Puts Four-Day Stock Market Rally to the Test",
-   "Source": "FXEmpire",
-   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS0FFYWxEQzVtTDZ2UC1JYXlZNTB1MHdyVlpHUmxtbDdzaWNrSW5lbGJqYnpEdUdWM3QtVUxsSkZwWHFkcGFqTC1JeldLeUxoVGNaYXFZeVQ0ajJPSmZ1Z3pSaUcyYXA4MWNSNHJPS2hicXBrN0drbEZqMFF4cUFGRXZ5Uy1PS1VqUVB5ZkN3ZGphMUxGVWRNOGd0M1ZFVnNVN0pYd3pvYU9ZZDFtektJMnpFeHc2QQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T13:56:31",
-   "Title": "The Best Stock in the S&P 500 This Year Is Up 733%, and It Isn’t an AI Stock",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMHNla09BaTk1NEJjLXRjWk81WHJORjdWV2pYRWRjUW5JcUJWa2RDMnJPZHBSTjNVTTNscEltR0Z1TkZDTDl6UUVrTjQ0WnV2RFNPV2tpdE0zRHhrNWJzLVZUeExGVE8zNFc5ZHhiM29fSTBIQ3JwRXVuOHozVlZlZ3JGNVduS0lkRzhmTi1yXzFWcmpDQzhzUGNobkEyTUZRUnNQLTMyQzVqQlpmZXRqX1BRWkdjZC1aRm9ZZ0RLS2gxVmVhR0RlNUg4c2dRR056VVl3X1hXSWRPUlpCOFhBZ1otNXFFM3QtSF82TA?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T13:56:23",
-   "Title": "Loonie remains below 70¢ as Canada, U.S. interest rate outlooks continue to weigh",
-   "Source": "BNN Bloomberg",
-   "URL": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlVRVDdyS2paUFhsRWNDZWtHMHpmMmtEV0hTczB1THhlRVZ4SFJSMDVoWW1OOFl4S2FtV2tFU0hIYVk0dWZ5LUtkbndiSFk3akR0aEZOMEVmSXlVVXBORktlTW56UVp5RlJ3aHBaTkwxeGdySy1oejBLR3RfakVyVzJTaGszdkw1ckd2Z3VlSExZdVVQSTNscnF0NEg5Q29oWW45ZE1TLTRkRE4wV3ZQOXVjMFhFY2Z4NW8xallRUXNBdkpEdFhtRmRRd19SUEVnMXc?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-22T13:52:25",
-   "Title": "Trump urges Federal Reserve to lower interest rates to boost economy",
-   "Source": "Fox Business",
-   "URL": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aN1ZkMTRvQS1fNXh4b0c1SkNCT0ZhZUxFdUtySkI0ejZCUEZkTW5abGJ5OTBqOXVNczdvZ0RsMmg0a2tSQWE2ZHhZZWdaMmpyUEZWQ2Q5RkFYRDA?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-22T13:50:02",
-   "Title": "Prediction: Investors Who View Bear Markets as Opportunities Will Flourish in 2027",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.fool.com/investing/2026/12/22/prediction-investors-who-view-bear-markets-as-opportunities-will-flourish-in-2027/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T13:49:52",
-   "Title": "Forex Today: Focus is back to US inflation",
-   "Source": "FXStreet",
-   "URL": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRC1CNjJaeks0MnFYcUhfUFpISTBYSFNWak8xODM4T25pajNNd1BpWTI3NmlQTzdIY3ZDWFFUOHNyTFhMRjNTaVRkd1d5M21iY1dEbjVpa0gydGJCcFAzRFZBX3pRczdUdGlQZlU3enFTN05vN2JuQnZpbEdFeUY3XzRFR3oyV1NZZXhqaA?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T13:48:31",
-   "Title": "Gold News: Oil-Driven Inflation Fears Keep Spot Gold Under Pressure Ahead of PCE",
-   "Source": "FXEmpire",
-   "URL": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUhRZEtncE44aEtBU054V0RCakU5UDdfdW9lRXBIaTNWcUpocjZxUTkwM2ZQRmZNWWpUX0ZQLUpxNkV1Nzl0RjRMVVRram1xNUhkN3NjdE5HLTBsMXV4T0dSQ1NKOVBVekU3MGpZNmU0WmVDYUNRTFhxQVJsVGtEZWlnOEYtS010YmxNVmwtQ2llVXl3Um1rYzk4aGc0cWluLVJBSk14TEJTVGhaSFFaME02VmVaMVhndWprV3FyMHR3bGdneUJBeVB3?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T13:42:47",
-   "Title": "Update: Equities Fall Intraday as Nvidia, Other Chip Makers Drive Tech Sell-Off",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-nvidia-other-184247992.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T13:35:46",
-   "Title": "Cerebras Systems Inc (CBRS: NASDAQ) Stock Price & News",
-   "Source": "Google",
-   "URL": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yd3N5NlRYX0FWcnBEcHlFaFd1RVZDWU15cnBBck0wZndtNTg2bTIzYWtVSVoyRF81ODRSczlTaUc4UUs4MVFwZW5kNUptRzNtT2EtWWN2N3pnWWpC?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T13:32:43",
-   "Title": "November PCE preview: Services inflation expected to be sticking point",
-   "Source": "Seeking Alpha",
-   "URL": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaFlDWHlqWEtsTlVrbGdRcmNWbGRQX3B1MnEwMmFRV25wMXFqekZLb2lKOFUzMVhMUzZweFd6empPNDZ6NkVQVU1WbDVDb0UyQkVtSWtzOVoyR2JRRURHMVlRTy1BbzlYcm9oekotZTRHSnpSR3VmdDE3cTNvQl9PQ3gzX3NvSnM5QVE?oc=5",
-   "Tag": "Economy"
   }
  ],
  "sources": [
