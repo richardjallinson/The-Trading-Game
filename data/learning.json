@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:11:18",
+ "updated": "2026-12-22T17:30:24",
  "date": "2026-12-22",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
@@ -4706,12 +4706,12 @@
   },
   "XUT": {
    "Ticker": "XUT",
-   "Days": 252,
+   "Days": 246,
    "As of": "2026-12-22",
-   "Year %": 26.73,
+   "Year %": 25.47,
    "Daily swing %": 0.68,
-   "Any 5 days %": 0.47,
-   "Any 5 days up": 0.66,
+   "Any 5 days %": 0.48,
+   "Any 5 days up": 0.67,
    "Today": [],
    "Setups": [
     {
@@ -4723,10 +4723,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 61,
+     "Times": 59,
      "Avg next day %": 0.17,
      "Avg 5 days %": 0.55,
-     "Up after 5 days": 0.67
+     "Up after 5 days": 0.66
     },
     {
      "Setup": "3 down days in a row",
@@ -6641,7 +6641,7 @@
     "Corr": 0.1
    },
    "Canadian dollar": {
-    "Beta": 1.1,
+    "Beta": 1.11,
     "Corr": 0.18
    }
   },
@@ -6661,7 +6661,7 @@
     "Corr": 0.68
    },
    "Canadian dollar": {
-    "Beta": 1.63,
+    "Beta": 1.64,
     "Corr": 0.38
    }
   },
@@ -6681,7 +6681,7 @@
     "Corr": 0.73
    },
    "Canadian dollar": {
-    "Beta": 1.7,
+    "Beta": 1.71,
     "Corr": 0.41
    }
   },
@@ -6701,7 +6701,7 @@
     "Corr": 0.54
    },
    "Canadian dollar": {
-    "Beta": 2.01,
+    "Beta": 2.02,
     "Corr": 0.2
    }
   },
@@ -6721,7 +6721,7 @@
     "Corr": 0.61
    },
    "Canadian dollar": {
-    "Beta": 1.85,
+    "Beta": 1.86,
     "Corr": 0.19
    }
   },
@@ -6761,8 +6761,8 @@
     "Corr": 0.65
    },
    "Canadian dollar": {
-    "Beta": 0.79,
-    "Corr": 0.18
+    "Beta": 0.8,
+    "Corr": 0.19
    }
   },
   {
@@ -6821,7 +6821,7 @@
     "Corr": -0.07
    },
    "Canadian dollar": {
-    "Beta": 1.01,
+    "Beta": 1.02,
     "Corr": 0.3
    }
   },
