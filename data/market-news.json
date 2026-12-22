@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-22T13:50:51",
+ "updated": "2026-12-22T14:06:09",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7378.0,
-   "Change %": -0.5,
-   "As of (ET)": "2026-12-22T13:40:51"
+   "Price": 7383.25,
+   "Change %": -0.42,
+   "As of (ET)": "2026-12-22T13:56:09"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27759.0,
-   "Change %": -1.49,
-   "As of (ET)": "2026-12-22T13:40:51"
+   "Price": 27776.5,
+   "Change %": -1.42,
+   "As of (ET)": "2026-12-22T13:56:08"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50162.0,
-   "Change %": -0.09,
-   "As of (ET)": "2026-12-22T13:40:48"
+   "Price": 50192.0,
+   "Change %": -0.03,
+   "As of (ET)": "2026-12-22T13:56:07"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34934.59,
+   "Price": 34935.05,
    "Change %": 0.45,
-   "As of (ET)": "2026-12-22T13:50:46"
+   "As of (ET)": "2026-12-22T14:06:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.32,
-   "Change %": -0.4,
-   "As of (ET)": "2026-12-22T13:35:46"
+   "Price": 17.13,
+   "Change %": -1.5,
+   "As of (ET)": "2026-12-22T13:51:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 5.01,
    "Change %": 0.02,
-   "As of (ET)": "2026-12-22T13:35:44"
+   "As of (ET)": "2026-12-22T13:51:04"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
    "Price": 0.6969,
    "Change %": 0.1,
-   "As of (ET)": "2026-12-22T13:50:52"
+   "As of (ET)": "2026-12-22T14:06:11"
   },
   {
    "Name": "Nikkei 225",
@@ -170,11 +170,46 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-22T14:02:41",
+   "Title": "Bank of Canada Governor Advises Keeping Emergency Cash on Hand Amid AI Cyberattack and Outage Concerns",
+   "Source": "Crowdfund Insider",
+   "URL": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONk9SZTIyMHZDenJsMGpQYkZzZHdtVk9uQnE0SWVuSW1haDVrWG1rSGt5ZWEtWXMweTZPRzJjT3FSbDg5eU9xUmlCbkFETzZLYmhNMTF0Zmczc3NHZTRwZUM4dmVNaHdrUGxsYXNreXVtOGU2WjBSRjVYWEhRX2Y3QmRBajB0TU5pR01BUW9NM19XRUQ0RDJvSzlpUjJqQ2JvX2ltYzRlVEM1RmNpNU1YSzdCcWdVbUlrdGJVaDhzOU1oRVdaQzBQclJkbU9BNHJKRTl5cjFOVkRvNFlTMFlEbDVuOGR5dw?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-22T13:56:23",
+   "Title": "Loonie remains below 70¢ as Canada, U.S. interest rate outlooks continue to weigh",
+   "Source": "BNN Bloomberg",
+   "URL": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlVRVDdyS2paUFhsRWNDZWtHMHpmMmtEV0hTczB1THhlRVZ4SFJSMDVoWW1OOFl4S2FtV2tFU0hIYVk0dWZ5LUtkbndiSFk3akR0aEZOMEVmSXlVVXBORktlTW56UVp5RlJ3aHBaTkwxeGdySy1oejBLR3RfakVyVzJTaGszdkw1ckd2Z3VlSExZdVVQSTNscnF0NEg5Q29oWW45ZE1TLTRkRE4wV3ZQOXVjMFhFY2Z4NW8xallRUXNBdkpEdFhtRmRRd19SUEVnMXc?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-22T13:50:02",
+   "Title": "Prediction: Investors Who View Bear Markets as Opportunities Will Flourish in 2027",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.fool.com/investing/2026/12/22/prediction-investors-who-view-bear-markets-as-opportunities-will-flourish-in-2027/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-22T13:49:52",
+   "Title": "Forex Today: Focus is back to US inflation",
+   "Source": "FXStreet",
+   "URL": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRC1CNjJaeks0MnFYcUhfUFpISTBYSFNWak8xODM4T25pajNNd1BpWTI3NmlQTzdIY3ZDWFFUOHNyTFhMRjNTaVRkd1d5M21iY1dEbjVpa0gydGJCcFAzRFZBX3pRczdUdGlQZlU3enFTN05vN2JuQnZpbEdFeUY3XzRFR3oyV1NZZXhqaA?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-22T13:48:31",
    "Title": "Gold News: Oil-Driven Inflation Fears Keep Spot Gold Under Pressure Ahead of PCE",
    "Source": "FXEmpire",
    "URL": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUhRZEtncE44aEtBU054V0RCakU5UDdfdW9lRXBIaTNWcUpocjZxUTkwM2ZQRmZNWWpUX0ZQLUpxNkV1Nzl0RjRMVVRram1xNUhkN3NjdE5HLTBsMXV4T0dSQ1NKOVBVekU3MGpZNmU0WmVDYUNRTFhxQVJsVGtEZWlnOEYtS010YmxNVmwtQ2llVXl3Um1rYzk4aGc0cWluLVJBSk14TEJTVGhaSFFaME02VmVaMVhndWprV3FyMHR3bGdneUJBeVB3?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-22T13:42:47",
+   "Title": "Update: Equities Fall Intraday as Nvidia, Other Chip Makers Drive Tech Sell-Off",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-nvidia-other-184247992.html?.tsrc=rss",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-22T13:32:43",
@@ -342,41 +377,6 @@
    "Title": "Gold hits more than 3-week low as oil-driven inflation fears lift yields",
    "Source": "TradingView",
    "URL": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQmFOQmxGOVdscUhTV28xVUpIZUNaSkVfZ0kwbFNoMFYxVDI0VkM5YnFJcEpqaVJlb3lMdXZ0aU5FR3h3ckZLZllQU1hCbF93bGdYa3JtcmFVYlZNNC1jaU02UFhqMHpGVkRqX2k1MXFhSUs5dnBJWEt6WWFHczdHcEdheUNJV1AzWVlOZEVhUnVmd1VDUmd6TTA3eUJJOVhqUTVXNVlRemNCZk04b0VkdEVzQ1dQdjhXSDMtLUppY1EzTG1vOExpV0tMS1E5cUJYcGlnRG1vQlRpQQ?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T12:00:00",
-   "Title": "Mobile money in Africa: Ghana’s transactions reach 316.5% of GDP",
-   "Source": "DNE Africa",
-   "URL": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zVm9wX2J4dDJqdzd2OGFPYmhCOFQ1ejJPX1JUeWIzVFlGaVJsMzE5clZ0MFoyLVZrdkJuMF9GWG9kZlRRSllCRDlmaE1TSDZkdUR4d1pmUUpvbjVSZXYzZVFzT3l3MjNG?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T11:59:09",
-   "Title": "Warren Buffett Is Gone and Berkshire Hathaway Is Crushing the S&P 500 — These 4 Dividend Stocks Are Must-Own Gems for 2027",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQS0hhY3QyOEJwYTlQM3k5R3JHYVctSURKVkdKbXlWR1ozTVJrZEIyaGloWFJPLVNoSTBmTXB1YVJSdFB2V2pxZzZVQjB3bmY5elR5NTNKRndtU1JTWWotTXc4eE54RzNXNW05OWVOUVpBUFZudEdheHdaZ1M0c3VjUmxBbWJnMzRPdXpGX1hmUVl1UF9jRElTWWl4SjNzZkVKQjhDZHBVSTNERVVHZkdIQ0tZU2VNQmV5TTFWSmU0UHF3dVFNMHhZTDRFa3RGMzhlZ1dTM2IxMklKcHVjV1dhSVVxTTJicjZhRHpnb2pUdGgtV0hySG1xaUxxRXNaOTMzQnlHY0VxYUJmbWtnZEhYdkRhQXQtaWhza2dTbDVoQUhwSUJHRGNtemZoUQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T11:57:56",
-   "Title": "How AI's jobs toll is unfolding",
-   "Source": "Axios",
-   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tV0ZhOGxvaTk4cTVjd1hONUNkSklmY0hYR2xLd2JXU2tnNUl4X0J1SlBpM01fMjhqcVFFeUV5bmxRRWhsRzRUZ0JFNmNORmoxRklaQkZXcDR1Y0pwTFY0WVZzbzVqNGdLYXlOVjk2TkJfRURfdkE?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T11:57:43",
-   "Title": "Hasbro Was the S&P 500’s Worst Stock Monday, Days Before Christmas",
-   "Source": "Yahoo Finance",
-   "URL": "https://247wallst.com/investing/2026/12/22/hasbro-was-the-sp-500s-worst-stock-monday-days-before-christmas/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T11:55:00",
-   "Title": "U.S. consumer confidence slumps this month as anxiety over inflation, job market persist",
-   "Source": "Castanet",
-   "URL": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT0pxbENUajFDWktGbzFGdGFjazFIdGJSdFFvckRUVk1nV3FjS2p5UzIwVVRidlpRT29xenZ3clJ2N09ITVFWaEJPekZzUmhROXFNRzViR3NHa20yel90SXpIRUhyb2lnWmEzT0FxYjBqUlVqNVFlbTFJa1NBZkROMzBKSXZlNDZPR2dsS2lzTmRTTFlIOW1VaVNjZGJGZVBJaHRnQUFndVQ2Q0oxUWpXeG5hanc5RnR1N3FOYWRzMURqR1FWajZHYWpNQTg?oc=5",
    "Tag": "Economy"
   }
  ],
