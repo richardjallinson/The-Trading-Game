@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T22:53:21",
- "date": "2026-12-21",
+ "updated": "2026-12-22T09:03:00",
+ "date": "2026-12-22",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
   "Richard": {
@@ -878,7 +878,7 @@
      "Reason": "US stock futures have turned negative, the fear index is rising and this fund is breaking out, so I took a small position that gains when th",
      "Next close %": 1.79,
      "3 days later %": -6.77,
-     "Since %": -10.57,
+     "Since %": -10.53,
      "Verdict": "Bad buy so far."
     },
     {
@@ -917,7 +917,7 @@
      "Reason": "Sold all my SPXD at about what I paid because US stocks have been climbing since midday and the fear index is falling, so the reason for the",
      "Next close %": -0.19,
      "3 days later %": -9.31,
-     "Since %": -10.49,
+     "Since %": -10.44,
      "Verdict": "Good sale: it fell after."
     },
     {
@@ -1405,7 +1405,7 @@
      "Reason": "S&P 500 futures reversed down 0.83% on sticky core producer inflation and elevated Fed rate-hike odds, driving SPXD higher with strong 20-da",
      "Next close %": 0.74,
      "3 days later %": -7.72,
-     "Since %": -11.49,
+     "Since %": -11.44,
      "Verdict": "Bad buy so far."
     },
     {
@@ -1431,7 +1431,7 @@
      "Reason": "Exiting our 2x inverse S&P 500 position (quoted at C$10.60 at 14:46 ET on Yahoo Finance, delayed ~15 min) because S&P 500 and Nasdaq futures",
      "Next close %": 0.09,
      "3 days later %": -9.06,
-     "Since %": -10.24,
+     "Since %": -10.19,
      "Verdict": "Good sale: it fell after."
     },
     {
@@ -5107,7 +5107,7 @@
    "Ticker": "ZAG",
    "Days": 251,
    "As of": "2026-12-21",
-   "Year %": -1.92,
+   "Year %": -1.89,
    "Daily swing %": 0.31,
    "Any 5 days %": -0.03,
    "Any 5 days up": 0.51,
@@ -5485,7 +5485,7 @@
    "Ticker": "SPXD",
    "Days": 251,
    "As of": "2026-12-21",
-   "Year %": -13.97,
+   "Year %": -13.92,
    "Daily swing %": 2.01,
    "Any 5 days %": -0.09,
    "Any 5 days up": 0.5,
@@ -6501,7 +6501,7 @@
     "Corr": 0.1
    },
    "Canadian dollar": {
-    "Beta": 1.12,
+    "Beta": 1.1,
     "Corr": 0.18
    }
   },
@@ -6521,8 +6521,8 @@
     "Corr": 0.68
    },
    "Canadian dollar": {
-    "Beta": 1.7,
-    "Corr": 0.38
+    "Beta": 1.62,
+    "Corr": 0.37
    }
   },
   {
@@ -6541,15 +6541,15 @@
     "Corr": 0.73
    },
    "Canadian dollar": {
-    "Beta": 1.77,
-    "Corr": 0.41
+    "Beta": 1.69,
+    "Corr": 0.4
    }
   },
   {
    "Sector": "Gold miners",
    "Symbol": "XGD",
    "Oil": {
-    "Beta": -0.35,
+    "Beta": -0.36,
     "Corr": -0.32
    },
    "US 10-yr yield": {
@@ -6561,7 +6561,7 @@
     "Corr": 0.54
    },
    "Canadian dollar": {
-    "Beta": 2.1,
+    "Beta": 2.0,
     "Corr": 0.2
    }
   },
@@ -6570,7 +6570,7 @@
    "Symbol": "XMA",
    "Oil": {
     "Beta": -0.32,
-    "Corr": -0.32
+    "Corr": -0.31
    },
    "US 10-yr yield": {
     "Beta": 0.64,
@@ -6581,16 +6581,16 @@
     "Corr": 0.61
    },
    "Canadian dollar": {
-    "Beta": 1.92,
-    "Corr": 0.2
+    "Beta": 1.83,
+    "Corr": 0.19
    }
   },
   {
    "Sector": "Tech",
    "Symbol": "XIT",
    "Oil": {
-    "Beta": -0.14,
-    "Corr": -0.19
+    "Beta": -0.13,
+    "Corr": -0.18
    },
    "US 10-yr yield": {
     "Beta": 1.24,
@@ -6601,7 +6601,7 @@
     "Corr": 0.77
    },
    "Canadian dollar": {
-    "Beta": 0.82,
+    "Beta": 0.8,
     "Corr": 0.14
    }
   },
@@ -6621,8 +6621,8 @@
     "Corr": 0.65
    },
    "Canadian dollar": {
-    "Beta": 0.83,
-    "Corr": 0.19
+    "Beta": 0.78,
+    "Corr": 0.18
    }
   },
   {
@@ -6641,7 +6641,7 @@
     "Corr": -0.05
    },
    "Canadian dollar": {
-    "Beta": -0.25,
+    "Beta": -0.24,
     "Corr": -0.1
    }
   },
@@ -6661,8 +6661,8 @@
     "Corr": 0.02
    },
    "Canadian dollar": {
-    "Beta": 1.09,
-    "Corr": 0.37
+    "Beta": 1.03,
+    "Corr": 0.36
    }
   },
   {
@@ -6681,7 +6681,7 @@
     "Corr": -0.06
    },
    "Canadian dollar": {
-    "Beta": 1.06,
+    "Beta": 1.0,
     "Corr": 0.3
    }
   },
@@ -6701,7 +6701,7 @@
     "Corr": 0.8
    },
    "Canadian dollar": {
-    "Beta": 1.45,
+    "Beta": 1.4,
     "Corr": 0.39
    }
   }

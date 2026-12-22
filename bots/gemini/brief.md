@@ -1,14 +1,14 @@
-# Gemini morning brief, 2026-12-21 9:03 AM ET
+# Gemini morning brief, 2026-12-22 9:03 AM ET
 
-- Macro: Quiet Monday with no major 8:30 AM US/Canada releases or BoC/Fed events; main week catalysts arrive Wed Dec 23 (8:30 AM Canada Oct GDP and US Core PCE/GDP; 10:30 AM EIA oil inventories).
-- Earnings & Ex-Div: No earnings this week for held/watched names; QSR goes ex-dividend tomorrow, Dec 22 ($0.65/share, 0.57%), requiring ownership by today's close.
-- Catalysts: S&P 500 and Nasdaq-100 index rebalances take effect at the open; BlackBerry beat revenue estimates late Friday; no fresh analyst upgrades/downgrades on our names.
-- Insiders: No notable TSX SEDI buying clusters; Shopify President Harley Finkelstein filed Form 144 to sell up to 388k shares (~US$62.6M).
-- Overnight Cues: Powerful risk-on tone—S&P 500 futures +2.7%, Nasdaq futures +3.0%, and Asia/Europe higher after China kept LPR rates unchanged; CAD at 0.6943 USD (+0.2%), WTI oil $81.77 (+0.6%), Copper +1.9% to $5.485, Gold -0.9% to $3,644, US 10y yield 5.01%.
-- Holdings & Watch List: Tech surge supports SHOP (despite Finkelstein's Form 144), CLS, and XIT; copper's +1.9% jump aids ALDE.V and FM; gold's dip (-0.9%) weighs on WPM; no fresh news on WSP, IFC, or QSR.
-- 9:45 Plan: Watch XIT for a confirmed breakout above C$83.16 and check SHOP/CLS momentum with Nasdaq futures +3.0%.
-- 9:45 Plan: Evaluate WPM price action on gold weakness for possible rotation into high-momentum leaders.
-- 9:45 Plan: Check FM for RVOL > 1.0x follow-through above C$28.04 and monitor ALDE.V on copper strength.
-- 9:45 Plan: Track high-volume breakout triggers in WSP (C$210.47), IFC (C$285.61), and QSR (C$114.91 pre-dividend).
+- Macro: No 8:30 AM releases or BoC/Fed events today; US Consumer Confidence and Richmond Fed Mfg due at 10:00 AM ET, API crude at 4:30 PM ET (Wed brings 8:30 AM Canada GDP/US PCE, 10:30 AM EIA oil, and 1:30 PM BoC deliberations).
+- Earnings/Ex-Div: None this week for holdings or watch list (only QSR goes ex-dividend today).
+- Catalysts: US House passed sweeping China chip export controls (331-0), knocking US AI/semi stocks down 5%-6% premarket; on TSX, Ausgold holders backed OceanaGold's takeover (99.4%), Alamos Gold won 5% buyback approval, and Altius Minerals' expanded buyback starts today.
+- Insiders: No notable SEDI insider-buying clusters.
+- Overnight: Nasdaq fut -1.5%, S&P fut -0.5%, VIX 17.75 (+4.4%), US 10y 5.02%; Asia fell on chipmaker losses while Europe held firmer on banks/defence; CAD flat at 0.6974; WTI oil jumped +3.7% to $84.98 on Middle East attacks; copper +0.4%, gold -1.1% ($3,597), silver -2.2% ($40.98).
+- Holdings/Watch: CLS, SHOP, and XIT face AI/hardware selloff contagion; WPM faces weaker gold/silver; ALDE.V has copper support after its Altar resource expansion; PPL is backed by surging oil and $4.4B-$4.7B 2027 EBITDA guidance; quiet morning for TRP, WSP, and ZIN.
+- 9:45 Plan: Check CLS and SHOP first for chip-bill contagion; lock in CLS gains or set tight stops if tech breaks down.
+- 9:45 Plan: Scan PPL (C$74.72 trigger), TRP, XEG, and HOU for high-volume energy momentum on $85 WTI.
+- 9:45 Plan: Check WPM and ALDE.V support to cut laggards if precious metals keep sliding.
+- 9:45 Plan: Watch ZIN (C$62.62) and WSP (C$210.47) for rotation breakouts out of tech.
 
-Top item: A strong risk-on surge in US equity futures (Nasdaq +3.0%, S&P +2.7%) and copper (+1.9%) sets up TSX tech, copper, and industrial breakouts while gold lags.
+Top item: WTI crude surging to $85 on Middle East tensions while US chip export curbs hammer Nasdaq tech sets up a sharp TSX rotation out of AI hardware (CLS, SHOP) and into energy.
