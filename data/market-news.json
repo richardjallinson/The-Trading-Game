@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-22T11:06:12",
+ "updated": "2026-12-22T11:22:13",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7373.25,
-   "Change %": -0.56,
-   "As of (ET)": "2026-12-22T10:56:12"
+   "Price": 7367.25,
+   "Change %": -0.64,
+   "As of (ET)": "2026-12-22T11:12:13"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27721.75,
-   "Change %": -1.62,
-   "As of (ET)": "2026-12-22T10:56:03"
+   "Price": 27685.0,
+   "Change %": -1.75,
+   "As of (ET)": "2026-12-22T11:12:13"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50180.0,
-   "Change %": -0.05,
-   "As of (ET)": "2026-12-22T10:56:11"
+   "Price": 50137.0,
+   "Change %": -0.14,
+   "As of (ET)": "2026-12-22T11:12:13"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 34988.54,
-   "Change %": 0.09,
-   "As of (ET)": "2026-12-22T11:06:01"
+   "Price": 34927.11,
+   "Change %": 0.42,
+   "As of (ET)": "2026-12-22T11:22:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.5,
-   "Change %": 0.63,
-   "As of (ET)": "2026-12-22T10:51:01"
+   "Price": 17.51,
+   "Change %": 0.69,
+   "As of (ET)": "2026-12-22T11:07:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 5.02,
-   "Change %": 0.24,
-   "As of (ET)": "2026-12-22T10:51:04"
+   "Change %": 0.2,
+   "As of (ET)": "2026-12-22T11:07:14"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.697,
-   "Change %": 0.11,
-   "As of (ET)": "2026-12-22T11:06:14"
+   "Price": 0.6968,
+   "Change %": 0.09,
+   "As of (ET)": "2026-12-22T11:22:13"
   },
   {
    "Name": "Nikkei 225",
@@ -60,9 +60,9 @@
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 6183.94,
+   "Price": 6183.56,
    "Change %": 0.38,
-   "As of (ET)": "2026-12-22T10:51:15"
+   "As of (ET)": "2026-12-22T11:07:15"
   }
  ],
  "brief": {
@@ -170,25 +170,32 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-22T11:19:14",
+   "Title": "TSX Today: Canadian Stocks Hit 35,000 Even as Celestica and Bombardier Plunge Nearly 8%",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQREdXQWRfTGZ1WDZteGJ0RHFqSzBwcUVmQkdQc3hCZndfRzJXaGJ3RXJfdWNWamRHenFFTWU0MEkzTHBUdDNHS2x3NmpRd1hzZ1RHTllmV2ZzdnNfVHRUWjBWOG96WDRMVkVDWDdvbWhrYUZ3blNacjd2S0p0Z3I4WmRZSWg3RkZHR2xNUGc3R1k5czNLWi1mUkxXellOMXZLYUZ6Wjl2ejhDb3RXbWp4clh5X0cteEgydUdKc0hWbE53cXcxLWNpc3BzQ0F5ZmFBZ3R1MlYzTVZWYmlnVEJJTzJMZU5ZclBWNTRwUmpBZmNDanpSSUZz?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-22T11:19:14",
+   "Title": "Prediction: This Vanguard ETF Will Beat the S&P 500 in 2027",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTFlScnVQRzJyc1RTU0QtcnpJdGpPX2hfS2tYeURaR3pCYXkwdERiR0t5RlhHVEFGLWM1TGJWQUU0UF9yT3lrVWNKQVp6TTFKNDFpNzZqYjdzOUpaNUxuVm80bTNDY2IxLTk1TjdsMUpaTXVYSGxJMGx0M0NvNXROSXVLamFUNzBmMDVnellkNlVZcWtSYXhWNFBYM2ZRYlpVdUtKTEpOXzhxM3BveDdNZDN0T09qUmJza1RUTzRCNWdsZ1loakl3Rm82UFpBNHdxblE?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-22T11:01:42",
+   "Title": "Chileans brace for a lean Christmas as unemployment rises and recession fears mount",
+   "Source": "Toronto Star",
+   "URL": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOeWswMFRrZXBSV1FhY1ViSVVBcklfZ1hhOFIzS1FlM0J1R1dVcXJuRnp1cXR5dWF0a3ctU2txamY1QWtGZjI2SDRFel9HMEVlcFpUVjBjaHdtRElNeWZvQXFYVE0zSFhTeGg5YWZheXhJc1JibE13dm5iSnhuQ3g0SkRRWjBucVVGbWYzX0ppdFVBWkxUQ0ZSbU1OZ2dFal9TWWhsWGpQM01odGZPU2doZlB3OGV6MlVJZkxFYXFYS0hqa0J0QW14UGxYYjB1YUVEMnk3UmREQVhZUlFScGtpZlk2SUk1SzVqMXdZLVZFeEQ0c1NNNldBSUo3bmYySHJoRmtLVzhJaDU?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-22T11:01:01",
    "Title": "Here’s the S&P 500’s Bull Case for 2027",
    "Source": "Bloomberg.com",
    "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY2pEU1ZVUFh1TWFjUHpYRVBrb0J6bUZIUDQycmxISmxXcEhhRVJZRm1WaURXQnBvazA4NDJVbFBVVmRrUDVmS000a3BxT3dyOEVvVFJmNmdKaXZtOEw3TlBVYnNYWHd4WHhJNVRvMGpjSTcxVG5MblZ2VkYwZENEUFQya0o5R09lbWFBQ0xSbHZYbVNlMjdjblFzWUpmcGxVQnd3?oc=5",
    "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T11:00:25",
-   "Title": "Chileans brace for a lean Christmas as unemployment rises and recession fears mount",
-   "Source": "Newsday",
-   "URL": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMHpxdllGR0VQVnlQb2VETVR4UFVrb1Y1RVNqV0k2RG1SU3IzUkNjTUdUNXdBTklHQzUwdEVIRHkzajR5UEZCY3dvU2NxaS1aeDhvdmJpYWY5T0Q4bHVYM2NxY3RwWGZrMjNsdkRXTGl2blYxSC1xN0dWdDJEcmJEWW51LWRaM1VReUE1SFlyTkk4em8?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T11:00:00",
-   "Title": "TSX Today: Canadian Stocks Hit 35,000 Even as Celestica and Bombardier Plunge Nearly 8%",
-   "Source": "The Motley Fool Canada",
-   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX0pQaXZVZ2w0UmlTYm9mem1Mc3lCZkMzeWhmOXFYR1p2ZXJWRjBPZDdIS01RdkEwOWY5TUM0R3VlbU1kTmlfdWFuRkhDTHlnVFdnTHVVSW1RY3NJQndUYUR4bVp0Rkh3MDdBb3c2dll1VU1JLU45U0ZYc3ZSVFVRZU9GYWhWcm5qLU1XQ2RSc1lTcE53S0x3b2xFR1lXdDlhQVQwbVEyVzcwUDdtalR6YldMWGltbEk?oc=5",
-   "Tag": "TSX"
   },
   {
    "Time": "2026-12-22T11:00:00",
@@ -240,6 +247,20 @@
    "Tag": "Markets"
   },
   {
+   "Time": "2026-12-22T10:44:33",
+   "Title": "US consumer confidence falls in December amid stock market selloff",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FDNmw4X3o1dkozdkt3ZWczZDA0QzVUQ1FEX2dVLVVuaDVrZzdHSmZfQThkRFBFaGY3dXA3RUZwcFVzVnN0OFlxaWFJWlFPRjdKeXNSYU1zTENwTWtpRHdwN1FkbE1FMHloYVkxVFdCY3JJRmlSLWp3UF8yUjZ3aGdqZkV0V191c3IzbmpkaE9pUTNJQzV3NXpEczVsQzNOSG9ieUJTZ3RGXzR1QWw3c1FEODg?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-22T10:42:00",
+   "Title": "Global Energy Shock Tests the World Economy's Inflation Resilience",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSWJ3R3B1c08xR0pXSy15a3lKaWh3Z09xNFJnNHVaQ1c5Rk9rUjE0RjZWenZxbjFEbTBjb3htZk54ekg0REw3aE1sZFdXWS1xbVVsOXNzSnFxdlh0UWtSQmMwaEVEVElvS000RjNOanN2VGNWcHZfaVlPTWxmNmxPOHpnNHBUYzR0eWZIeVJFZDlHcmRkQUNvcjhoX2JjU1ptNlg3VzZR?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-22T10:42:00",
    "Title": "US Inflation Keeps Federal Reserve Rate Expectations in Focus",
    "Source": "kalkine.ca",
@@ -251,6 +272,13 @@
    "Title": "Industrial Stock Spotlight: What Investors Should Watch at Mattr Corp. (TSX:MATR)",
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONnppeWJ6aWc4RVFBRm5rNTg4b3R4LTRVQTZOcUtteTY1X0JSWU5zV3Fhams1RGtGOWp4TmxZVWVKVUY3dXAwekRaNE0tTFBWd2NDQnhuSkJrdDlHNkNaVV91elZKRldBWnUxTUdfX3RVYnQtenN0ZFlVdnpqNHl3aGRGckZPRmdfamVqdlk4eEp6RjBDakR3Zy11WmF5V0h5LUR5LXhVaGswUldKcUhYWmF3?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-22T10:41:00",
+   "Title": "Dynacor Group Inc. in Focus: What the TSX/TSXV Market Is Watching Next (TSX:DNG)",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWnNGMjN1RjlSOHFUM0RreHJxSlZkVlMyRVRjeEZhOWI4V1daZVh1VW1WVjA5cEJiQVpYc041TGZxQmYtbU8waTF1bmJCQUU1cGhOT1VOOG5HMXcxUV94T0hkMzN2dkhSR28zN3J1d1h6clJSZDVaVUlNZjBkNzNRS004ZU5WeEJnQTN1TTZRbXpUOXZWQ0dVSlJpaUludloxMlpDQV9pVXo?oc=5",
    "Tag": "TSX"
   },
   {
@@ -282,6 +310,13 @@
    "Tag": "Markets"
   },
   {
+   "Time": "2026-12-22T10:31:04",
+   "Title": "Cerebras Systems Inc (CBRS: NASDAQ) Stock Price & News",
+   "Source": "Google",
+   "URL": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yd3N5NlRYX0FWcnBEcHlFaFd1RVZDWU15cnBBck0wZndtNTg2bTIzYWtVSVoyRF81ODRSczlTaUc4UUs4MVFwZW5kNUptRzNtT2EtWWN2N3pnWWpC?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-22T10:30:02",
    "Title": "Warren Buffett's $280,000 Farm Explains How to Handle a Shaky Stock Market in 2027",
    "Source": "The Motley Fool",
@@ -301,13 +336,6 @@
    "Source": "Winnipeg Free Press",
    "URL": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOEFNTnd6d0NSRU03a0V3WkRKb1FfOFpleFBVNkxEMlBjd3JTUnhnMmZrc0JLdUE5RHM1eEhObVp6NXVveFRaS1VWb1RHa0lLREcybUJWX3ROTTkwS244STROSVVMcWM0TFhJMUhwTnJPZUV2NmpxUW9MLTJXZ1RCRUlMN05FSVFaTm8ydzJoaW5zbllVc1VxN0ttenEtZEZocldNRGhOY2pOdVdRZGNvVkc5RUtoMWpTc3VER3JiMlRRdGRER1hDajZ6Q0VoaXBEdVVjNXdoNA?oc=5",
    "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T10:25:28",
-   "Title": "US consumer confidence falls in December amid stock market selloff",
-   "Source": "Reuters",
-   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FDNmw4X3o1dkozdkt3ZWczZDA0QzVUQ1FEX2dVLVVuaDVrZzdHSmZfQThkRFBFaGY3dXA3RUZwcFVzVnN0OFlxaWFJWlFPRjdKeXNSYU1zTENwTWtpRHdwN1FkbE1FMHloYVkxVFdCY3JJRmlSLWp3UF8yUjZ3aGdqZkV0V191c3IzbmpkaE9pUTNJQzV3NXpEczVsQzNOSG9ieUJTZ3RGXzR1QWw3c1FEODg?oc=5",
-   "Tag": "Markets"
   },
   {
    "Time": "2026-12-22T10:24:03",
@@ -332,51 +360,23 @@
   },
   {
    "Time": "2026-12-22T10:22:00",
+   "Title": "SPARC AI in Focus: S&P/TSX Composite and TSX Venture Outlook [CN:SPAI]",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0cxZUMwY0ZyM0xTVzk3TDZaWk1nVWVUcUltNmdsOHFZZUN2Rlp0R1o5TjQxOGFWMHNCMWt5ZHRFdVZBUFYtSWRQU090Q3JzTmRBNHU3OElwNV8wMWxxazJuRzZaSkRLQ2wyRndfQ2dwMWdfRXpiVWpBQkdhWDlEeWt4RnRrOW41cENuUmowQ0FXcmxmZEc0dU5adGVKcVlCZjhBcWZwWTdweVAxNnBHVGRB?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-22T10:22:00",
+   "Title": "Enbridge in Focus: S&P/TSX Composite and TSX Venture Outlook [TSX:ENB]",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbUhkSjJXZXlYTS1ZQ3RTTVBFY0g4a09QbXZudjVNM3lId0QwZkNZejRxRzJ5aFlEUEo3bVlPN21pRU54S1JoaFVKQi1aSmd0VTZSdHpLVTZfelF0MndVTi0yQ1BQZ3p1c0ltbWpZQWhhNVhrZkRBZDNFQjBaU2lxRGk2TFVNbkdpMWpVUzNVMWN5c24tbUJxSTdKY0FKNjg?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-22T10:22:00",
    "Title": "Taiga Building Products Ltd. in Focus: S&P/TSX Composite and TSX Venture Outlook [TSX:TBL]",
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLWpBek1iU0FvZXY5ZDJsdy1SMGVaYUlLeS1nOGp5MEhVTGpqRXJQeHBEZVRxNTRsUEVGenBCQkxGNmFVVWN6T2EwandrTG5iUmVaZHljQlRweXEySGhicm1EV1pVSHdmZ3JTWGNnbGh5eVFvOEZZZ1haellPLTh1Wk1CdEg5T2NHV3RDR3JXdEpHWTZCNVdKU2NjMkU0OFRQQXdyal9PM3FsZ0RpYnpJZjgwQUJiS0w4ZnBv?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-22T10:22:00",
-   "Title": "Cleantek Industries in Focus: S&P/TSX Composite and TSX Venture Outlook [TSXV:CTEK]",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQmlyZmo3a211SlQ1RUpRTFVka2FUdy16bF80ZXZRNG5sQWI2QVpvc0JjYVNnRzR1MmEtc2REMW5CenNlT0U0YjdPRjBZamtoYk5CUDdVOW9wMW5GUElzaXA4WkNTRTBfNExLQ0V2eXBSMmdZeExQbERRUmw2azRJclZQNzZVNlF3ZWZQalF4Y3NBSks3dF8xMklNbHJqMjE0T2podDBfSGM0eW5RN1QwbU8xVQ?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-22T10:22:00",
-   "Title": "AltaGas Ltd. in Focus: S&P/TSX Composite and TSX Venture Outlook [TSX:ALA]",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWTVPRW5DUFdiRFhJOXktOEVva2RWRlNuMFB6NmcwSG1VWVZNMlVzX2hzLXI1S3lvRFhNZWJOMkxHZTFKcC1sRGRneXRPeWtWUS1fM084NUtnVnpWOVZuOFg0d1BkeVNRN1V6TUpMam96M2hIdjVlckQyYjVpZ1dsR19DcTJXOWRxZlNfMVFBRy1pSnJnM3I3cnRIMVZRSlRmT1l3?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-22T10:22:00",
-   "Title": "RioCan Real Estate Investment Trust in Focus: S&P/TSX Composite and TSX Venture Outlook [TSX:REI.UN]",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRXNXdi0wc3NzNVNQbl96UDVMWm5MYTNzS0NvY2REdTVFeUN6blZ3RTJmdnV1NGtaTDV6aXRoZ2M4eEdXbXZ4R05qbWlkWHdpZThjTUthOTAxWU1VTVptbnhfSkFfbUZ1eHBuNnU2VUw2VGlSU0RZNlM5am9RSnRoaVMwaDkzcERfZndHQWcwMDNULUh4ZEZYRXpmWVNRRVZ4bEFLVzgySllFQ3hSbTcxZy1Jdkx4VFV1c1pZNjl0dTNaUFNnaFRwRA?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-22T10:22:00",
-   "Title": "Flow Capital in Focus: S&P/TSX Composite and TSX Venture Outlook [TSXV:FLOW]",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcFlEQ0F6TGJZYWcweWNsaF9FTFZhNXFOQWtjeGUxall5WEJPWWpnUGFMY0RqVllmRnZSRjhvZXlFbnJvUVpVNlRmSV9vTnBqS0I0ejRJYmsxbklUdDRPak9YZVF5ZEQ4QUJrYjNONGMyd2F6NG9VSDYyRnlsT1VjOTAxM0Rxd0N0dEVnX29DN1B2cmdid2JsN21nb2l4VDc3RmV6QncxZw?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-22T10:22:00",
-   "Title": "E-L Financial Corporation in Focus: S&P/TSX Composite and TSX Venture Outlook [TSX:ELF]",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMTZWdV94cWhqVlV2T3prdjlSRXdTV2w3SnRNSHJwelpEOXE3R1NlLWhCTE1OWHYxZ0lMVVF4YWNnVHU5ZzZfdUhYNk5Gd2o4RjVNeHA3VlhnVVlsQzdZNUtLTDlEWnBIY3pxbFA1NGJMWkZ2cjFsbXZ5VHVmams1cldzaXNFd2lOQWF4YjI4TkFXSFlPYkZPWXJLcG00WW9DWU0yY2FVcHREOXpndE5MT2RYV196UQ?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-22T10:22:00",
-   "Title": "Builders Capital Mortgage in Focus: S&P/TSX Composite and TSX Venture Outlook [TSXV:BCF]",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWXZPd3hFUWVYc2hKLVdRUHVzUC1EUzBBb3RkQW11RjVUb2dvQzRJQXM1YkM2MVRCY1pYWVphRk1ZVmZfQUlpM3BQYnphTHJERm1RTHNjYk92NGVLd1FwcnJqb2VuQjEteXQ1UzFyT1pnQTdRVExrQjlkblJ2b1QyTDNHeGYwcEhEeDZuQTNnaEsyYmQ1WjNaMC10WU9tcGFpVkVrTlg3djExOGJMVEZuWU12T2RRYms?oc=5",
    "Tag": "TSX"
   }
  ],
