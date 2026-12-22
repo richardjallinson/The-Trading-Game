@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:51:04",
+ "updated": "2026-12-22T10:51:13",
  "date": "2026-12-22",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
@@ -327,6 +327,32 @@
      "Verdict": "Good buy so far."
     },
     {
+     "Game": "Regular",
+     "Time (ET)": "2026-12-22T09:56:00",
+     "Action": "Sell",
+     "Ticker": "NVDA",
+     "Shares": 200.0,
+     "Price": 30.04,
+     "Reason": "Richard sold all NVDA.TO at 9:56 AM ET; Regular only (relayed from chat)",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
+    },
+    {
+     "Game": "Regular",
+     "Time (ET)": "2026-12-22T09:59:00",
+     "Action": "Buy",
+     "Ticker": "SU",
+     "Shares": 64.0,
+     "Price": 97.3,
+     "Reason": "Richard put his remaining Regular cash into SU at 9:59 AM ET; Regular only (relayed from chat)",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
+    },
+    {
      "Game": "Leveraged",
      "Time (ET)": "2026-12-15T13:00:00",
      "Action": "Buy",
@@ -585,6 +611,19 @@
      "3 days later %": null,
      "Since %": 0.03,
      "Verdict": "Sale was about right."
+    },
+    {
+     "Game": "Leveraged",
+     "Time (ET)": "2026-12-22T10:04:00",
+     "Action": "Buy",
+     "Ticker": "HOU",
+     "Shares": 459.0,
+     "Price": 22.62,
+     "Reason": "Richard put all his Leveraged cash into HOU at 10:04 AM ET; Leveraged only (relayed from chat)",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
     }
    ],
    "Mistakes": [
@@ -594,6 +633,13 @@
      "What": "Lost -1.2% round trip",
      "Kind": "Commodity",
      "Bought because": "Richard put the rest of his cash into HOD at 12:23 PM ET (relayed from chat)"
+    },
+    {
+     "Game": "Regular",
+     "Ticker": "NVDA",
+     "What": "Lost -4.1% round trip",
+     "Kind": "Other",
+     "Bought because": "Richard bought 200 NVDA.TO at 11:39 AM ET; Regular only (relayed from chat)"
     },
     {
      "Game": "Regular",
@@ -640,7 +686,7 @@
    ],
    "What has worked": [
     "Regular Commodity: 2 closed, 0% wins, avg -0.93%",
-    "Regular Other: 7 closed, 57% wins, avg +1.82%",
+    "Regular Other: 8 closed, 50% wins, avg +1.08%",
     "Leveraged Commodity: 4 closed, 25% wins, avg -0.64%",
     "Leveraged Other: 6 closed, 50% wins, avg +1.95%"
    ]
@@ -1402,6 +1448,19 @@
      "Verdict": "Bad buy so far."
     },
     {
+     "Game": "Regular",
+     "Time (ET)": "2026-12-22T10:05:52",
+     "Action": "Sell",
+     "Ticker": "CLS",
+     "Shares": 3.0,
+     "Price": 325.63,
+     "Reason": "Stop-loss order hit: last 325.63 at or below 328.0 (order set 2026-12-21 14:51 ET, filled by the referee)",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
+    },
+    {
      "Game": "Leveraged",
      "Time (ET)": "2026-12-15T09:50:00",
      "Action": "Buy",
@@ -1567,7 +1626,7 @@
    ],
    "What has worked": [
     "Regular Commodity: 2 closed, 0% wins, avg -2.95%",
-    "Regular Dip/turnaround: 1 closed, 0% wins, avg -1.98%",
+    "Regular Dip/turnaround: 2 closed, 50% wins, avg +3.31%",
     "Regular Dividend: 1 closed, 0% wins, avg -2.84%",
     "Regular Momentum: 1 closed, 0% wins, avg -3.76%",
     "Regular News/catalyst: 1 closed, 0% wins, avg -2.68%",
@@ -6454,53 +6513,6 @@
      "Up after 5 days": 0.57
     }
    ]
-  },
-  "NVDA": {
-   "Ticker": "NVDA",
-   "Days": 251,
-   "As of": "2026-12-21",
-   "Year %": -24.86,
-   "Daily swing %": 3.4,
-   "Any 5 days %": -0.56,
-   "Any 5 days up": 0.48,
-   "Today": [],
-   "Setups": [
-    {
-     "Setup": "Drop day (-3% or worse)",
-     "Times": 34,
-     "Avg next day %": -0.13,
-     "Avg 5 days %": -0.29,
-     "Up after 5 days": 0.5
-    },
-    {
-     "Setup": "Jump day (+3% or more)",
-     "Times": 19,
-     "Avg next day %": -0.44,
-     "Avg 5 days %": -1.4,
-     "Up after 5 days": 0.37
-    },
-    {
-     "Setup": "RSI under 30",
-     "Times": 11,
-     "Avg next day %": -0.03,
-     "Avg 5 days %": -4.61,
-     "Up after 5 days": 0.27
-    },
-    {
-     "Setup": "New 20-day high",
-     "Times": 28,
-     "Avg next day %": -0.2,
-     "Avg 5 days %": -1.74,
-     "Up after 5 days": 0.43
-    },
-    {
-     "Setup": "3 down days in a row",
-     "Times": 32,
-     "Avg next day %": 0.11,
-     "Avg 5 days %": 0.82,
-     "Up after 5 days": 0.53
-    }
-   ]
   }
  },
  "market_mood": [
@@ -6520,7 +6532,7 @@
     "Corr": 0.1
    },
    "Canadian dollar": {
-    "Beta": 1.1,
+    "Beta": 1.11,
     "Corr": 0.18
    }
   },
@@ -6540,8 +6552,8 @@
     "Corr": 0.68
    },
    "Canadian dollar": {
-    "Beta": 1.61,
-    "Corr": 0.37
+    "Beta": 1.64,
+    "Corr": 0.38
    }
   },
   {
@@ -6560,8 +6572,8 @@
     "Corr": 0.73
    },
    "Canadian dollar": {
-    "Beta": 1.68,
-    "Corr": 0.4
+    "Beta": 1.71,
+    "Corr": 0.41
    }
   },
   {
@@ -6580,8 +6592,8 @@
     "Corr": 0.54
    },
    "Canadian dollar": {
-    "Beta": 1.99,
-    "Corr": 0.19
+    "Beta": 2.02,
+    "Corr": 0.2
    }
   },
   {
@@ -6600,7 +6612,7 @@
     "Corr": 0.61
    },
    "Canadian dollar": {
-    "Beta": 1.83,
+    "Beta": 1.85,
     "Corr": 0.19
    }
   },
@@ -6640,8 +6652,8 @@
     "Corr": 0.65
    },
    "Canadian dollar": {
-    "Beta": 0.78,
-    "Corr": 0.18
+    "Beta": 0.79,
+    "Corr": 0.19
    }
   },
   {
@@ -6680,7 +6692,7 @@
     "Corr": 0.02
    },
    "Canadian dollar": {
-    "Beta": 1.03,
+    "Beta": 1.04,
     "Corr": 0.36
    }
   },
@@ -6700,8 +6712,8 @@
     "Corr": -0.06
    },
    "Canadian dollar": {
-    "Beta": 1.0,
-    "Corr": 0.29
+    "Beta": 1.01,
+    "Corr": 0.3
    }
   },
   {
@@ -6720,7 +6732,7 @@
     "Corr": 0.8
    },
    "Canadian dollar": {
-    "Beta": 1.4,
+    "Beta": 1.41,
     "Corr": 0.39
    }
   }
