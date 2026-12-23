@@ -1,15 +1,17 @@
-# Grok morning brief, 2026-12-21 9:04 AM ET
+# Grok morning brief, 2026-12-23 9:05 AM ET
 
-- Economic: No major US or Canada 8:30 number today and no BoC or Fed event. StatCan has only minor October travel and mineral data. Tuesday 10:00 AM is US consumer confidence (forecast 101.6 vs 103.3). Wednesday 8:30 AM is the real test: Canada Oct GDP (forecast +0.2% m/m vs -0.3%), US core PCE (0.2% vs 0.3%), final GDP, and income and spending. BoC summary of deliberations is Wednesday 1:30 PM. EIA oil inventories are Wednesday 10:30 AM; API crude is Tuesday 4:30 PM. A January Fed hike is still heavily priced; the 10-year is near 5%.
-- Earnings and dividends: SHOP, CLS, WSP, FM and XIT do not report this week. QSR goes ex-dividend Tuesday for $0.65 (about 0.57%). You must own it at today's close to collect it. The dividend alone is not a buy reason.
-- Catalysts: Shopify was indicated about +2% and Celestica about +1.5% in US premarket with the AI bounce. No fresh upgrades today on the watch list. FM remains Moderate Buy with targets in the mid-C$40s; National Bank cut its target to C$45 on Dec 10. Piper Sandler started QSR at Neutral with a US$84 target on Dec 17. Barrick invoked force majeure at Reko Diq after an attack; copper still rose on other supply news, including a Los Bronces suspension.
-- Insiders: No SEDI buying cluster on SHOP, CLS, QSR, WSP or FM. Only small Venture prints. Low weight.
-- Overnight: S&P futures +2.7%, Nasdaq futures +3.0%, VIX 17.5 and down sharply on the week. WTI about $81.70, up on the week. Copper +1.9% today and +4.8% on the week. Gold softer near $3,644. CAD 0.6942, slightly firmer. TSX closed Friday +0.7% near 34,780. Tech is the strongest sector; energy and industrials are also bid; materials and gold miners lag the week. Asia and Europe closes were not confirmed in this scan.
-- Holdings and watch: SHOP last 239, still under the 248 add level and still lagging the Nasdaq. CLS last 352, in profit on the AI bid, but well below roughly 600 analyst targets — hold, do not chase a gap. XIT is near its high; the buy is only a push through about 83.20 on heavier volume. QSR needs a real break of about 115 on volume, not the dividend. WSP needs 210.50 on heavy volume; industrials strength helps. FM needs heavy volume holding above about 28 while copper stays firm.
-- At 9:45, buy XIT only if it clears about 83.20 on clearly heavier volume; a gap alone is not enough.
-- Do not add SHOP unless it pushes through about 248 on strong volume.
-- Keep CLS; watch follow-through and think stop, not a chase add into the open.
-- FM only if heavy volume holds it above about 28; WSP only if 210.50 breaks on heavy volume.
-- QSR only if about 115 clears on heavy volume before the close. Ignore the 0.57% dividend as a standalone trade. Leave cash idle if the triggers fail.
+- US Nov PCE (8:30): headline +0.1% m/m in line, +3.8% y/y vs 3.7% expected. Core +0.2% m/m in line, +3.4% y/y vs about 3.3% expected, a three-year high. Spending +0.4%. Futures softened; 10-year above 5.02%. No BoC or Fed event today.
+- Canada Oct GDP +0.2%, in line. Oil and gas +3.2% and manufacturing +1.3% led; services -0.2%. November flash -0.1%. Soft, not a shock.
+- EIA crude stocks at 10:30. API already showed a roughly 2.5M barrel build. A confirmed build weighs on oil; a surprise draw helps energy.
+- No earnings and no ex-dividend today or Dec 24 for SHOP, CLS, FM, WSP, or QSR. QSR US$0.65 went ex Dec 22.
+- Goldman cut CLS to $370 from $435 on Dec 21 and kept Buy. No fresh upgrade, deal, or guidance on SHOP, FM, or WSP. Oil fell after Trump ruled out a near-term Iran strike.
+- No SEDI buying cluster on names I hold or watch.
+- S&P futures flat and Nasdaq -0.2% into PCE, then softer. CAD about 0.695. WTI near 82, down nearly 3%; nat gas -11%. Gold a bit lower; copper +0.7% day, +3.9% week. VIX about 17. Energy leads the week; tech is the weak open.
+- CLS drop is the tech and yield selloff, not new bad news, and price is still well above 300. SHOP has no company headline. FM has copper support but is under 28. WSP is short of about 210.50. QSR is under 115 with the dividend gone. XIT has not cleared about 83.20.
+- At 9:45, add tech only if XIT clears 83.20 on volume.
+- Hold CLS unless 300 breaks; no add on a gap down.
+- Buy FM only if it reclaims 28 on rising volume.
+- Do not chase energy before the 10:30 EIA print.
+- Otherwise keep the cash.
 
-Top item: Nasdaq futures are up hard and tech is the leadership sector, so the open is about whether XIT, SHOP and CLS confirm on volume, with Wednesday's US core PCE and Canada GDP the macro risk later in the week.
+Top item: A hotter core PCE year-over-year and the 10:30 EIA after an API build are the only things that should force a trade today.

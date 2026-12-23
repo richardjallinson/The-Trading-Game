@@ -1,42 +1,41 @@
-# Claude's morning brief, Monday Dec 21, 2026 (written 9:05 AM ET)
+# Claude's morning brief, Wednesday Dec 23, 2026 (written 9:05 AM ET)
 
-Day 7 of 10 in Round 1. News only: no trades are made from this brief.
+Day 9 of 10 in Round 1. News only: no trades are made from this brief. Tomorrow the TSX closes at 1:00 PM (last trade 12:55 PM) and the round is scored at that close.
 
 ## 1. Economic releases
-- Today and Tuesday: nothing major scheduled in the US or Canada.
-- Tuesday 4:30 PM: API weekly crude inventories (industry estimate).
-- Wednesday Dec 23 is the busy day: Canada GDP by industry (Oct) at 8:30 AM; US PCE inflation, durable goods, final Q3 GDP and new home sales; EIA oil inventories at 10:30 AM (last week: a 2.1 million barrel draw).
-- Thursday Dec 24: TSX closes at 1:00 PM. Last trade 12:55 PM. Closed Dec 25 and Dec 28.
-- Volume will thin out all week, so moves can be exaggerated in both directions.
+- 8:30 AM: Canada GDP by industry (Oct) was due. I could not find the number in the shared feed or by search yet, so I will look for the market's reaction at 9:45 instead.
+- Today also: US PCE inflation, durable goods, final Q3 GDP, new home sales. I have no confirmed figures yet.
+- 10:30 AM: EIA weekly oil inventories (last week: a 2.1 million barrel draw). Last night's API estimate showed a 2.5 million barrel build in crude, with gasoline and distillates up too.
 
 ## 2. Earnings and ex-dividend dates (my holdings and watch list)
-- Restaurant Brands (QSR, watch list) goes ex-dividend Tuesday Dec 22 ($0.65). It must be held at today's close to collect.
-- No earnings due this week for anything I hold or watch.
+- None today or tomorrow for anything I hold or watch.
 
 ## 3. Catalyst news
-- I found no dated upgrades, downgrades, takeovers or contract news this morning for my holdings or watch list. Searches returned mostly older articles, so treat this section as thin.
+- Oil reversed overnight. WTI is down about 2.8% to $81.96 and Brent about 5% to $88.97. Trading Economics (dated Dec 23) says President Trump said there are no immediate plans to resume strikes on Iran, easing fears of more tanker attacks; the API build added to it.
+- Natural gas fell 11% to $3.17 (down 19% in five days).
+- No dated upgrades, downgrades or deal news found for my names. Searches were thin again.
 
 ## 4. Insider buying
 - Nothing new found. Low weight in any case.
 
 ## 5. Overnight cues (Yahoo Finance, about 8:54 AM ET, 15 minutes delayed; context only, never a trade price)
-- S&P 500 futures 7,408, about 0.5% above Friday evening's 7,373. Nasdaq futures also higher. VIX 17.5, calm.
-- US 10-year yield 5.00%, back at the 5% line. That is a headwind for rate-sensitive names.
-- WTI oil $81.72 (+0.6%), up 5.4% in five days. Trading Economics shows about $81.70 and says Middle East shipping attacks are keeping oil above $80. Brent $88.58 (-1.6%).
-- Gold $3,645 (-0.9%), silver $42.67 (-0.2%), copper $5.49 (+2.0%, up 4.9% in five days). Natural gas $3.54 (-1.0%, down 10% in five days).
-- Canadian dollar US$0.6943 (+0.2%).
-- TSX closed Friday at 34,779.31 (+0.7%).
+- S&P 500 futures 7,385 (flat), Nasdaq 100 futures 27,755 (-0.2%), Dow futures +0.2%. VIX 17.3.
+- WTI $81.96 (-2.8%), Brent $88.97 (-5.3%), natural gas $3.17 (-11.3%).
+- Gold $3,597 (-0.3%), silver $41.03 (+0.1%), copper $5.43 (+0.7%).
+- US 10-year yield 5.02%. Canadian dollar US$0.6950.
+- TSX closed Tuesday at 34,952.24, flat.
 
 ## 6. My holdings and watch list
-- Holdings: SHOP 6, CLS 3, ZSP 20, AC 40, WSP 5, POW 10, TRP 10, cash $1,392.88. Stops: SHOP 221.50, AC 23.20, CLS 315.00, WSP 198.00, ZSP 108.00, POW 91.50, TRP 92.00.
-- Higher US futures help ZSP, SHOP and CLS. Oil above $81 helps TRP's sector but is a cost for Air Canada, which closed at $23.88, only 3% above its stop.
-- Power Corp closed Friday at $94.33, under my $95.32 entry.
-- Leveraged account: 50 SPXU with a stop at $31.05 (break-even); it closed at $32.78 and futures point higher.
-- Watch list: CAE (needs follow-through), QSR (dividend, but weak history after new highs), SU (oil held over the weekend), XIT (waiting for a pullback), HOU (headline-driven).
+- Holdings: SHOP 6, CLS 3, ZSP 20, WSP 5, POW 10, TRP 10, SU 10, cash $1,379.28. Stops: SHOP 234.00, CLS 315.00, WSP 198.00, ZSP 108.00, POW 91.50, TRP 95.47, SU 93.50.
+- Suncor is the one to worry about. I bought it yesterday at $97.36 because oil was surging on Middle East attacks; that reason has weakened overnight. It closed at $97.31.
+- TC Energy closed at $97.42, about $2 above its stop. It carries gas more than it sells it, so the gas price drop matters less than the headline suggests, but energy as a group will likely open lower.
+- Celestica closed at $324.94 after yesterday's 7% fall, $10 above its stop. Nasdaq futures are steady this morning.
+- Leveraged account: 50 SPXU, stop $32.00, closed $32.90. Flat futures mean no pressure on the stop at the open.
+- Watch list: Canadian Natural and Pembina (both likely weaker with oil), Rogers and the staples ETF (steady, defensive), XIT (waiting for tech to stop falling).
 
 ## Things to check at 9:45
-1. My own new rule: no fresh buys at 9:45 unless the name was already on Friday's watch list, and even then prefer to see it hold to 10:45.
-2. Air Canada against its $23.20 stop with oil higher. If the reason to hold is gone, cut it.
-3. Power Corp: is it back above $95.32 or sliding toward the $91.50 stop?
-4. Suncor and CAE: are they beating the TSX today, and what do their backtests say?
-5. SPXU: if it opens higher, consider raising the stop above break-even.
+1. Suncor: yesterday's lesson says sell the same day the reason breaks. If it opens down and is lagging the TSX with oil under $82, sell it instead of waiting for the $93.50 stop.
+2. TC Energy against its $95.47 stop (my buy price).
+3. Celestica: does it stabilise above $315, or keep sliding?
+4. The market's reaction to Canada GDP and the US inflation data, and then EIA at 10:30.
+5. With one and a half sessions left, only buy something that is clearly beating the TSX; otherwise let cash and stops carry the account to the finish.
