@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-23T16:06:02",
+ "updated": "2026-12-23T16:11:04",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7439.5,
-   "Change %": 0.76,
-   "As of (ET)": "2026-12-23T15:56:00"
+   "Price": 7444.0,
+   "Change %": 0.82,
+   "As of (ET)": "2026-12-23T16:01:03"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28142.5,
-   "Change %": 1.18,
-   "As of (ET)": "2026-12-23T15:56:03"
+   "Price": 28159.5,
+   "Change %": 1.24,
+   "As of (ET)": "2026-12-23T16:01:04"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50467.0,
-   "Change %": 0.58,
-   "As of (ET)": "2026-12-23T15:56:03"
+   "Price": 50507.0,
+   "Change %": 0.66,
+   "As of (ET)": "2026-12-23T16:01:04"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
    "Price": 35274.84,
    "Change %": 0.92,
-   "As of (ET)": "2026-12-23T16:06:01"
+   "As of (ET)": "2026-12-23T16:11:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 15.86,
-   "Change %": -8.59,
-   "As of (ET)": "2026-12-23T15:51:01"
+   "Price": 15.83,
+   "Change %": -8.76,
+   "As of (ET)": "2026-12-23T15:56:01"
   },
   {
    "Name": "U.S. 10-year yield",
@@ -48,7 +48,7 @@
    "Symbol": "CADUSD=X",
    "Price": 0.6962,
    "Change %": -0.13,
-   "As of (ET)": "2026-12-23T16:06:04"
+   "As of (ET)": "2026-12-23T16:11:05"
   },
   {
    "Name": "Nikkei 225",
@@ -176,6 +176,13 @@
   }
  ],
  "headlines": [
+  {
+   "Time": "2026-12-23T16:03:17",
+   "Title": "Markets Shake Off Higher-Than-Expected Inflation Gauge. Stocks Climb.",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.ibtimes.com/us-stocks-rise-despite-inflation-chipmakers-recover-3811277?.tsrc=rss",
+   "Tag": "Economy"
+  },
   {
    "Time": "2026-12-23T16:02:36",
    "Title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
@@ -377,13 +384,6 @@
    "Title": "Is AI behind lower hiring in Canada? Bank of Canada board debated it",
    "Source": "Global News",
    "URL": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQenlXY21Lb0NrN2w5dGhNV2ZHMTJTel9UMDRER3Z0TUNUWm53ZjlxZFBGaDByNUpnNG9YWm5jclpDcHoxNlNFLTZPNFExclh0V0k4QmVRUzdZN0wyMUFpSUdMSnpyaF9RYlRiV2JIcDFCaUV2bkUtbjVVRmlqRVE?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-23T14:34:49",
-   "Title": "'Clear consensus' for December rate hike despite falling gas prices: Bank of Canada",
-   "Source": "Castanet",
-   "URL": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTzRXTGNvS0YySVVjOG15N3ZzSDJHajMtRW84Qkw3WG9JZFlWMWNQQnNpbFVmOFZXTlBZT2FNZldqeHpVZktSaExvSkpnbnd5VzZMdThYSjlYQWhGLUx0X3U1X0k3aElUNC1pakVCcHZuNzJyV2dmWHZXc245WVhNNXVKQ3JmcXpYeV9FTGFjcHhUTXVSNk5kSkV1ODA5UlMzeklfMmhGYnJIdlFTYUExYmFCT1pyT0F6RC1yQzUteldoeUxET3c?oc=5",
    "Tag": "Central banks"
   }
  ],
