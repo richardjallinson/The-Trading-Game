@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-23T12:06:18",
+ "updated": "2026-12-23T12:21:23",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7395.75,
-   "Change %": 0.17,
-   "As of (ET)": "2026-12-23T11:56:17"
+   "Price": 7400.25,
+   "Change %": 0.23,
+   "As of (ET)": "2026-12-23T12:11:20"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27924.25,
-   "Change %": 0.39,
-   "As of (ET)": "2026-12-23T11:56:17"
+   "Price": 27943.5,
+   "Change %": 0.46,
+   "As of (ET)": "2026-12-23T12:11:22"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50254.0,
-   "Change %": 0.16,
-   "As of (ET)": "2026-12-23T11:56:16"
+   "Price": 50270.0,
+   "Change %": 0.19,
+   "As of (ET)": "2026-12-23T12:11:16"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35201.82,
-   "Change %": 0.71,
-   "As of (ET)": "2026-12-23T12:06:16"
+   "Price": 35193.72,
+   "Change %": 0.69,
+   "As of (ET)": "2026-12-23T12:21:16"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 16.51,
-   "Change %": -4.84,
-   "As of (ET)": "2026-12-23T11:51:16"
+   "Price": 16.32,
+   "Change %": -5.94,
+   "As of (ET)": "2026-12-23T12:06:16"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.04,
-   "Change %": 0.58,
-   "As of (ET)": "2026-12-23T11:51:16"
+   "Price": 5.03,
+   "Change %": 0.46,
+   "As of (ET)": "2026-12-23T12:06:16"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6958,
-   "Change %": -0.19,
-   "As of (ET)": "2026-12-23T12:06:17"
+   "Price": 0.6962,
+   "Change %": -0.13,
+   "As of (ET)": "2026-12-23T12:21:23"
   },
   {
    "Name": "Nikkei 225",
@@ -62,7 +62,7 @@
    "Symbol": "^STOXX50E",
    "Price": 6241.5,
    "Change %": 1.11,
-   "As of (ET)": "2026-12-23T11:30:00"
+   "As of (ET)": "2026-12-23T12:00:00"
   }
  ],
  "brief": {
@@ -189,6 +189,34 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-23T12:20:44",
+   "Title": "Nasdaq 100: Chip Stocks Weaken as Core PCE Inflation Hits Three-Year High",
+   "Source": "FXEmpire",
+   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQWk2S2t1TzBGQjVCQlUwY2ZKdDFFaVN0VENhbmEwU1BrcDJvcjQ3QUZQY2tkcW5GbFlpNU84cGRrM084LTJqb0p4ZTFKU1lLY0NPbUh0azNwUlZmZWtGcG1QdXlGLXBxVTREOXZ3VTU5QmhlT3VQSVFNZ2xiY1hTNW1OZ243T01YSS1PdEZMOV82djdMTHV5bjhpekYyZmR2T3U3czlseHhrUkF2UzZyYURnR3psMi1OTmVR?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T12:19:59",
+   "Title": "Gold price falls as US rate-hike bets persist despite soft inflation data",
+   "Source": "Mining.com",
+   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSWVtLV9McUhvTGxSc2xiSWoteTJoOU1UZEE5Qmttb2hNTlh0SEFLdVV1Q3pEWHl5ZjZmN01Va1Q0UUpTNkI4SGhDSkZvNkkyYUI4V19qZ25jbC1Qd2xqcFpqVE5aY3l3Sksxa0hlZGkyYWF2UmZaSmROa0VzZVo0ZFFoTFJpNkVTUUFlRXctbHFkWVUwTHgzY29yUlZKeTQ0V2lj?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T12:13:25",
+   "Title": "Canadian dollar weakens as GDP data supports bets on rate-hike pause",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWHJsTVFGT01yVXVsNVNRU2ZlRzVIVWZ2S0h0ZXhsaXpWTGRDemVPSE5IdGVnUHExWVM4YUNIN19aUXVzaHMzOTUxMGpETzJvc0RUUkVLaDVkRzBPZkRtRnN2X1BGZURIbTRSOUk2czEyMkJHakx6aUlneDdNeVlYakJadUtFeUJMaEpubk9pZWJkNm56Z0VSTkx6OWlSZ2dBNmlfQVVUSmxwUzRxM2FlMm8tLWRaTzR1SzBR?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T12:03:45",
+   "Title": "Canada's real GDP up 0.2 per cent in October as resource extraction surges: StatCan",
+   "Source": "CBC",
+   "URL": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11RHZMUFk2VGlKR0NSU19hRkdCVVFwTHNBaXVodHFuVEpjRml5YnZZUTJpVk9JNGg3T3czRm40NW9EQjB5NElCY0xISW84S21yWVdvM1R6MUY1X0UzVzFLWlFLbWtsYVE0eWxPbjVpUQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-23T12:02:04",
    "Title": "Key inflation gauge hits three-year high as prices keep rising too fast",
    "Source": "The Washington Post",
@@ -252,6 +280,13 @@
    "Tag": "Markets"
   },
   {
+   "Time": "2026-12-23T11:41:35",
+   "Title": "Wall Street drifts in its last full day of trading this week",
+   "Source": "thecanadianpressnews.ca",
+   "URL": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZGFQZGdTVTlIRU5Wei1Cal9oUUZRYmpHZlI5bWp4b1V3RUpxQ1VvSUhtWU9jY0prd2RjeGVIMjhTaGpIbDA4ZW5yeUE5MlctOXJueEc0UHJDSUZWS2F6emJpNjJrOTFtRkxqSUs5U3RpYXN5YUpuVzJ6TFVIS2Z0V3ZLMXFGZ29QeUFmUTV2eEJVN29EenVHak1aVkJLQ3N5MDcyOXdfc2NSdFYxcWZWUU9RSVFzN2ZtYWVlX0NyQ2xKaHgxQ0sxZXpNRmYzaF91YkdRNXc5Y2I4Y2VzUUtWRE5fN01CWU42NkZv?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-23T11:40:45",
    "Title": "Trump wants a giant rate cut even as core inflation hits its highest since 2023",
    "Source": "FXStreet",
@@ -277,13 +312,6 @@
    "Title": "US core inflation at 3.8% in November, making rate rise likely",
    "Source": "The Times",
    "URL": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZVRQUXJFY1l0S3BpZnBIbGp5U2s3NkotY2xLdmVCTU05TFRDZXdLMVhFazdBM0JBSjF6MWNjeEt2cDhhWTU2TDl1djhvdlg5TkhJN0l4S1l5eVI2REFBdEZLT3RnSWJnSlctZXVvbkxZeHR4N1BPZEpsSlpLMXlRcFlObmp6NTk0YW0tMk81NWdWVFF4QnBjQm9yRzFHWUdKRVVoLTJyQVhkTGpKbjRuZUJNWDhrQW1SRmtJemkxVTh4WERKby1CdA?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-23T11:38:26",
-   "Title": "Nasdaq 100: Chip Stocks Weaken as Core PCE Inflation Hits Three-Year High",
-   "Source": "FXEmpire",
-   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQWk2S2t1TzBGQjVCQlUwY2ZKdDFFaVN0VENhbmEwU1BrcDJvcjQ3QUZQY2tkcW5GbFlpNU84cGRrM084LTJqb0p4ZTFKU1lLY0NPbUh0azNwUlZmZWtGcG1QdXlGLXBxVTREOXZ3VTU5QmhlT3VQSVFNZ2xiY1hTNW1OZ243T01YSS1PdEZMOV82djdMTHV5bjhpekYyZmR2T3U3czlseHhrUkF2UzZyYURnR3psMi1OTmVR?oc=5",
    "Tag": "Economy"
   },
   {
@@ -336,6 +364,13 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-23T11:13:54",
+   "Title": "Cerebras Systems Inc (CBRS: NASDAQ) Stock Price & News",
+   "Source": "Google",
+   "URL": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yd3N5NlRYX0FWcnBEcHlFaFd1RVZDWU15cnBBck0wZndtNTg2bTIzYWtVSVoyRF81ODRSczlTaUc4UUs4MVFwZW5kNUptRzNtT2EtWWN2N3pnWWpC?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-23T11:11:43",
    "Title": "Inflation Remained Stubbornly High in November",
    "Source": "Newser",
@@ -361,41 +396,6 @@
    "Title": "Wall Street drifts in quiet, mixed trading in its last full day of the week",
    "Source": "thecanadianpressnews.ca",
    "URL": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQm94bm5XcF9MUXBHTm1pVFMxYTd0eXI2T1ZMcGxhS0NOQjB0VWNyRmk2M3RWV0JaalFkWEJmcG9XbGQ3c2lhaFZ4VTBDSnBrM2ZTdUlYcmVnMmRpenQxRzVfODRzWGtmYmM5bVpZLTR6cTQ3QkhUQjlqMHFDN0VzU0laM2RNNUF5U1Nuclo5aUFlZmd6eEs2N3hZR3NOXzRZWDlXZGhmN3d0azRRVDEzMVNNUjd2dDUtV21uSjhTZEh3SUNYcTFiOFZ3dFMtaGplZVAySTBzRlAwdVphWmg0VkRZdTl0UkxpT0VYLW02a0tYdUY1ZS1hTE5DZC1mZw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-23T10:58:18",
-   "Title": "Latin American Currencies Mixed As Inflation Pressures Persist",
-   "Source": "Finimize",
-   "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMHdoXzNvRVd1SFpIRWVIQTM0eWtyYlU2UzdkVWItWDdpMVFwS3dsUURpSkxENVZNb3A1SGdQclBsTGdvQXppeF9RV2dqeTl5UlFDTVRlSXB4Y3JOZEEtLXlHTXNKaXVPbjhseTFGSnRNZlR2bGtlQlJrajBRdk5Fc2dDSkxnTEs0QUNSZVFaMVlvcE5VaEE?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-23T10:58:00",
-   "Title": "Key Inflation Measure Hits Three-Year High",
-   "Source": "WSJ",
-   "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZmJzYkxwa19MUWhQMTJYbWtYZEs2Zk5LTFUzZmZ3VFQta3F0TGxsbFpZMWN3ZFFJZ1lTRFkxaklIUVhzU0RyUjllQWp5RWk5alhqQTdmSUJXdWFOUlRGQ05ZdXRUcnFCempWSDl4T3JvUjBUSjZtcEN3OXRNNllYYWNtQWt5NGNDeGJQOHJTcEdrTVIxWFE?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-23T10:55:23",
-   "Title": "‘Reinforces case for patience’ — economists expect Bank of Canada to hold rates after subdued economic growth",
-   "Source": "Financial Post",
-   "URL": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcHN3eEdGTWQ5czZwTEFzRXktS19pSy1OWlFlaTl1ZTIwZTdmT2UtZ1ZUcWQxYzdOMnR6STIyNjFfaFdFemtVcmViY09KWUV1T2dqQlhNVGlCbWJLNHJEQlV3NDFmN1FqUTFOMXQ4RnhLLUJaZkZVb3pTbVpZYjF0dUNoWGpHUHgzeFBJ?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-23T10:54:53",
-   "Title": "US Consumer Spending Picks Up, Core PCE Inflation Rises 0.2%",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDBqa0pNb2hsZFY2bDVBdUEwMzRqWmFoSkhwNHdWclFHaUJHV3drUl9pN1BjZzl2cDI5dmVncWJuaXJUV1BudXdJdkk2T3lFUlAxWWxhVXVQTzJjU1NDMXFoamhUeTBVMnp1Umc1SHVGWUxvcVZrZGJiWmlEdEFTRGR3cUtjRmNRZnl2eHVkZmdnektFSHVWRG16WnFTS2FiLWxkc3Q1SE8tWFpwY0E?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-23T10:54:10",
-   "Title": "Wall St seesaws as megacaps decline but defensive stocks gain; rate-hike bets intact",
-   "Source": "Reuters",
-   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
    "Tag": "Markets"
   }
  ],

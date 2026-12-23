@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-23T12:06:16",
+ "updated": "2026-12-23T12:21:21",
  "prices": [
   {
    "Name": "WTI crude",
    "Symbol": "CL=F",
-   "Price": 81.51,
-   "Change %": -3.36,
-   "As of (ET)": "2026-12-23T11:56:14"
+   "Price": 81.72,
+   "Change %": -3.11,
+   "As of (ET)": "2026-12-23T12:11:22"
   },
   {
    "Name": "Brent crude",
    "Symbol": "BZ=F",
-   "Price": 88.71,
-   "Change %": -2.88,
-   "As of (ET)": "2026-12-23T11:55:36"
+   "Price": 88.92,
+   "Change %": -2.65,
+   "As of (ET)": "2026-12-23T12:11:19"
   }
  ],
  "brief": {
@@ -148,11 +148,39 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-23T12:18:12",
+   "Title": "War, oil prices, Nvidia, SpaceX, Anthropic: Key financial stories in 2026",
+   "Source": "Chattanooga Times Free Press",
+   "URL": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUEo5cmExTnVnbHpsNUZYQkJhNy1PS3AyWVp4dHp4WG1rdXVMYThjOW5hNDdiSVRKcXpGbU1OVEtJZlJWMlBnb21hV3ZPNHQ1M1RTXzY3dWtMa1FiMDY5NU5lNzNGVTNQZ25QMzNpMk5idS0zSHpkS3YyUHNzRU9qY0R5V1A3MEFVZngzZC1NRjNvM0ZORkprbTBRRFNYdDNWb0pKNl94dGdYMDZSN0xla3VRdDliSWJC?oc=5",
+   "Tag": "Geopolitics"
+  },
+  {
+   "Time": "2026-12-23T12:16:00",
+   "Title": "Crude Oil Down Over 3%; MediciNova Shares Plunge",
+   "Source": "Benzinga",
+   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWE54cU5LWm1DNURzakZlRVliVk80WHJUTkFTSUhDMTdmOHJHcDNnaFA0WmFQRW5Ua0JnTmRkRXl1ZE4yYzF3ckppcFc1NGZ4S0hWYWtSaXlCNmNQS3F6Zkp5WFNhU3A2c2dKblpEdFdqZlduWjZQS1hRY0FsMHo4d3lhSkRIcFVyZHA1emE1aHF0blVpajduYnh1UTNXQmx2ZlVaZFJtdXZzR0M5SlE?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-23T12:05:00",
+   "Title": "EIA Shows US Petroleum Inventories Resume Their Climb",
+   "Source": "Crude Oil Prices Today | OilPrice.com",
+   "URL": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeDRPX1o2TWlzR0JKV3NGOE5DclZfMk5fMFhfWnRCVWR3ZFVkb3pPLTNHYkdrTG5xZUE0YmplTi1HS2ZiMVNRSHlaMjYyMVphemk3MEZLTTFlVDBKN05KVlBLWFVpV2ZpMXFzdU00V1l5dEd0RC1ka3ZuazVKbG5tWVhuZGJkSE5mdkN6VGtyMDg1cWRoc1RaZGlOMTfSAaIBQVVfeXFMTmgyQk51S2NKX2dHYWtHRWhYS0laRm1rdjVqS0czRi1LS3Z6SldRZ0hjQVVzUTdneFFWc1BhWHJiNWFsM1ZnSTBUMVpfQXpMdEdMWkdmSkxmZGVRQXpGYmU2bFZHYlFoZGZVbTB2WG5oWElqeTUtUkw4TE95bEtsWXYyRjBoMDhuNExzZjN1OWVqUWV5ckZJX0hCanJVc0Y3ZmRR?oc=5",
+   "Tag": "Inventory"
+  },
+  {
    "Time": "2026-12-23T11:54:51",
    "Title": "Natural Gas and Oil Prices Ease, but US Inflation Proves Stubbornly High",
    "Source": "Natural Gas Intelligence",
    "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaWNhMlVnVU5lS1pLVU9VNF9ubmRMQmd2eXR5eXZJYWkxRF85b3gwSXYtWm9OYlI2RzdTcDN3c3Y5ajRzY08tTjZQbW9nZ18wekw0NjU4RldQakFzZXJXRHktdFAySXhtZnBpTmF2eFRGQWdlODNPMjUxcEREbDY0eXNZbGd4NzZGTDRYR0p2YUxHeFhfMTl1YURrRjk3Y0Y2TTh6TXBVc3RqVmZNakE?oc=5",
    "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-23T11:54:07",
+   "Title": "US crude stocks, gasoline and distillate inventories rise, the EIA says",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlhaWFRrZGczcXFYY1F2T0JOaWt4OUhUZHcxNzlYREg4QmJ0MHZXZzN4MncyazJKcmhpRkxIWGVvREx5b3RxQmFhb0xlSVlnbXM1dEtKLTY0YWV0YlkzTmNaMnNGZFhyWkVHa0pNdnpkNk1TOHJjMEZULUNEclI4aHBlQU0tWHo1N0FVSVVhb1BmcFZ2cThYa2lMNGNUS3RUSnI0LWZ4MVFhTEdSVjNBNGZXaw?oc=5",
+   "Tag": "Inventory"
   },
   {
    "Time": "2026-12-23T11:52:19",
@@ -218,13 +246,6 @@
    "Tag": "Inventory"
   },
   {
-   "Time": "2026-12-23T10:55:00",
-   "Title": "US crude stocks, gasoline and distillate inventories rise, the EIA says",
-   "Source": "Reuters",
-   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlhaWFRrZGczcXFYY1F2T0JOaWt4OUhUZHcxNzlYREg4QmJ0MHZXZzN4MncyazJKcmhpRkxIWGVvREx5b3RxQmFhb0xlSVlnbXM1dEtKLTY0YWV0YlkzTmNaMnNGZFhyWkVHa0pNdnpkNk1TOHJjMEZULUNEclI4aHBlQU0tWHo1N0FVSVVhb1BmcFZ2cThYa2lMNGNUS3RUSnI0LWZ4MVFhTEdSVjNBNGZXaw?oc=5",
-   "Tag": "Inventory"
-  },
-  {
    "Time": "2026-12-23T10:50:00",
    "Title": "EIA Cushing Crude Oil Stocks Change (Dec/18) 1.218M (Prev. -0.257M)",
    "Source": "Newsquawk",
@@ -250,6 +271,13 @@
    "Title": "US EIA Heating Oil Stocks Change (Dec/18) 0.438M (Prev. 0.159M)",
    "Source": "Newsquawk",
    "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcEVxSnltdkp3YTk3QndfUlNUdW9NaG9UZUpOd0VYWDctLU13NWN1cE00SW12V0ZydFhzZ0ZxZzJLMklkOVRITmR0NnI1S285LUg1NnhIVERPYkNmLUJBa29FdTJFMC0zVVF4VkpCa3ItSHJDS01YdWQxX1JuR1J3ekl0YXJCd2xtNk9TWGlFRC1jWVJEVWc?oc=5",
+   "Tag": "Inventory"
+  },
+  {
+   "Time": "2026-12-23T10:46:43",
+   "Title": "EIA: US gas inventories down by 101 billion cubic feet",
+   "Source": "Forex Factory",
+   "URL": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOejhjYm5lQ0dJaS0xdWtpUVZoTGgxSFNCLTd4ZHJKdTZSWkVLbHgzVUI5czM4bUJBdnlYNHlaZWZraHpMQTF3VU9LOFpZVmpFQ3IxSUdUZGtGMm9ySU1hX1lSU2YwVFNwaUFFb05LdEZINjAxR3NVbHM5bUlnbUFXY2dQRlBWcTlRWm5NRtIBkgFBVV95cUxQZXZVM1FNY01qb3FXMWdkR3IzNnZRNzBFdlRWSTdTcnhxX1RTTWhwNzJfT0VTM3NVOHpaNm43Wmx5ZXRDMWF5ZXZpT3d0eVlUbkVBbnI4ZHVBd3RvaTltbE9POFV5Z2lWSE82VDI4anNmRlMxN2J2elo5RzZ6QndkUDJmMmFwV0lFQktveFpiaWdtdw?oc=5",
    "Tag": "Inventory"
   },
   {
@@ -295,6 +323,13 @@
    "Tag": "Geopolitics"
   },
   {
+   "Time": "2026-12-23T10:33:04",
+   "Title": "Banks expect oil prices to fall in 2027. But gasoline and jet fuel may become more expensive",
+   "Source": "Oninvest",
+   "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU1BPWDFfdjE2SFBVbWhKOUR5a0Q0d1FCZ0hvVllrd3RhcGl2aUNTTF9YY1ZZWUd1VU5sVHRJdG54aFRfaWV4cHZQQmF4TFc5djg4YmZkbnl2TWsxZU51ZmwzdE9lS3BYRHcxdGllRDJJZFg0Ump2NGtqNXpnRnVuOHR1YjVwRnA1TjJTQzR4TEdZeGl0S0lucWJZN3J3a0UwdzA1aDhEcFAxQm1VMkhJWGtFS1hvenUxb0Jsb2ZxQTQ?oc=5",
+   "Tag": "Price"
+  },
+  {
    "Time": "2026-12-23T10:32:18",
    "Title": "Crude Oil Inventories Rise, Defying Forecasts and Previous Trends",
    "Source": "Investing.com",
@@ -321,41 +356,6 @@
    "Source": "TradingView",
    "URL": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZmpiR3hnQjNqN3AwUXJhTGJGRF83bHBtS1l3RHFEWTR0eUxuSE1KNlkwQUpjY0ZSX1RDNnJHNmZVRU9pNUFfZTRFOFhNSHFVejM2SlVnTENsb3NQaWNmSTc0NzlFbFg4R0YtMDJKMW1uVzVRVkg0LTNtX0VELXJjN0p2Wmc1c3FWSkNXa0FjSGhLN1VrQ1BISW5mY1BIb1JjVTYxMjgtbERpa2lyS3VhM3NJbTVQeGFBVE41dUtFUVF5R2hQS011cm9xRnd6Yk81V2xfUVctT3Z5bWJYTHlfS1d5Q2kwZDBZRVNOM2tDVHFVdUV3c3hKVw?oc=5",
    "Tag": "Inventory"
-  },
-  {
-   "Time": "2026-12-23T10:25:00",
-   "Title": "Wall Street Banks Turn Bearish on 2027 Oil Prices as Gulf Output Surge May Push Brent Toward $70",
-   "Source": "BigGo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00QUxOdUlUWThkSmZDcFpYVFZzRHc4Z3JqLVZEZUFPX0RBNEl5X1d1LVBnSjZVaDdwRnpXUHZRU2J5cXVtSS1PaElpS1B4a2c1cmlUNG12dlZCLWR0S2ZQWEw3bVphRmRZYTh2Q2t2cmtBWGRXVHc?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-23T10:19:00",
-   "Title": "EOG Resources vs. Diamondback: Which Oil Stock Has the Edge?",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/energy/articles/eog-resources-vs-diamondback-oil-151900246.html?.tsrc=rss",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-23T10:07:16",
-   "Title": "Oil Prices Fall After President Trump Says \"No Immediate Plan\" to Attack Iran",
-   "Source": "www.marketscreener.com",
-   "URL": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLWVrT2pHWW9sTm53Z2EzZXhtWVE1Nm1NeGpMdFlCZnZHVE91ZmdkeWdWU1ZadmNBOXp3Y3lYQ0RMUzZXUnRKS2xydUZiOTdFVk5adnZSMVpBWUw1M2ZSTzdXYXJRUHlKdngyWDdoMHRHcG5nQnVwTHpPcHJJWmNqRmV5RU9pbElBZ2lEQWFiZnNGamlSMjJLY3pwamlobE9hRGgtZllWNlhRVWFhLUVjcGsyRk4xM0Z5NzYzb2hoU2N0UzRtZjU4?oc=5",
-   "Tag": "Geopolitics"
-  },
-  {
-   "Time": "2026-12-23T10:00:15",
-   "Title": "BC-Crude Oil Futures",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/commodities/articles/bc-crude-oil-futures-150015793.html?.tsrc=rss",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-23T10:00:00",
-   "Title": "Crude Oil Extends Recovery as Shipping Security and Producer Exports Shape Prices",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV0pOLUJzVXRUUkJvTU9MOFNqUlY0WFBMU05sbzBDVl9uV2pzc1VOSFZDVnFlU2ZfV1hqVnE2bGhSNWx0WFU2M1ZFclM0QnlnQm5VUlp6c2VoUE8yWmhwMmFqVkliRkFNMnJUSW5uX3Zid1lGeFRuWmtjUnByQlhEald1bnZqNnFHNkJKY3UzSVBpTTl0bW9oeEI3T3EzMkd5RVZVTnZOcE4taVpXaGZTRHV4NXhvcHpWV0E?oc=5",
-   "Tag": "Price"
   }
  ],
  "sources": [
