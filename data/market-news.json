@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-23T16:11:04",
+ "updated": "2026-12-23T16:26:04",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7444.0,
-   "Change %": 0.82,
-   "As of (ET)": "2026-12-23T16:01:03"
+   "Price": 7445.5,
+   "Change %": 0.84,
+   "As of (ET)": "2026-12-23T16:16:02"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28159.5,
-   "Change %": 1.24,
-   "As of (ET)": "2026-12-23T16:01:04"
+   "Price": 28164.5,
+   "Change %": 1.26,
+   "As of (ET)": "2026-12-23T16:16:02"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
    "Price": 50507.0,
    "Change %": 0.66,
-   "As of (ET)": "2026-12-23T16:01:04"
+   "As of (ET)": "2026-12-23T16:16:01"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
    "Price": 35274.84,
    "Change %": 0.92,
-   "As of (ET)": "2026-12-23T16:11:01"
+   "As of (ET)": "2026-12-23T16:20:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 15.83,
-   "Change %": -8.76,
-   "As of (ET)": "2026-12-23T15:56:01"
+   "Price": 15.69,
+   "Change %": -9.57,
+   "As of (ET)": "2026-12-23T16:11:01"
   },
   {
    "Name": "U.S. 10-year yield",
@@ -46,9 +46,9 @@
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6962,
-   "Change %": -0.13,
-   "As of (ET)": "2026-12-23T16:11:05"
+   "Price": 0.696,
+   "Change %": -0.16,
+   "As of (ET)": "2026-12-23T16:26:05"
   },
   {
    "Name": "Nikkei 225",
@@ -177,6 +177,20 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-23T16:15:17",
+   "Title": "TSX hits two-week high as BoC minutes signal move to the sidelines",
+   "Source": "marketscreener.com",
+   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOblBfRmV3SWp0MDJlVjduZ3k2eGlidEpQdG1ockYzU2xhOXdiaEtjVWZKQmlIbXFfczFTUW5rWUJibDNqVDNqeUtfWUF5WEJ5UWFZOExyYUFEbGtHTWszTnI1eHUwNHdhMVJYMDVhcnVjUExwbTRNZk9RQm9ydkZNeG9SNEtTcVphVm5Ecnp5TEM2a2NaV3JQaXpJQy05Q01ud0ZFdVlhUF9URVROM19MYzluUEloSTdzX0VR?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-23T16:09:00",
+   "Title": "Educational Development Corporation Received NASDAQ Deficiency Letter Regarding Minimum Bid Price Requirement",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSUhDR2dpbjJCcW5udlFXb1haaVpNeTJQWDhObmx5T3ZiYjhEeU9KaTRGMnVWejZfZm9hcnZIWDZkYlJjTm1Xd1lCRGhEbXVkblR5N25VMFFVcmJDUmR3RGNpQ1VUX1pwTy02OW5aNXB6dFkyMDdqLUZZTURMcFJKYTlCYjJ4NzE5aXptdVJ4U0NULXFQQmY2bGxqZ0dPMWozVDd2OXNUdWJJOXlERTFkUDhBRnZrOFFiRUln?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-23T16:03:17",
    "Title": "Markets Shake Off Higher-Than-Expected Inflation Gauge. Stocks Climb.",
    "Source": "Yahoo Finance",
@@ -195,6 +209,13 @@
    "Title": "Uruguay’s central bank hikes key rate to 6.25% to anchor inflation expectations",
    "Source": "Investing.com Canada",
    "URL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU1Vxa2lfSDRfVkI5WVUxLURZajVmRFJkdU9pREdlekwyTXBRVGVIeExpaWpoM3Y1Y2FXUllDTnRvZGJfeEVyc0NBX1hlcEpjQmVwZ1E4ODQ3NTZKbG1uZ1VtTzR3b2VJTzZKWHRTSk4xSHZEVGZ6X2MweHlWTnB3SGFZVU1qcXl1bUVuLXpLdGFVLVBiT2V1d29WQ21SSzRSYjRoQ01hbEY4dkVQRjl2dGYwQlFYYWo1NEtkTDFZRjFaRkk?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T15:52:24",
+   "Title": "S&P500: Nvidia Rebound Lifts Index Despite Hot PCE Inflation",
+   "Source": "FXEmpire",
+   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWlVFU2lEbFZNLUpfS3pONVVGZkJLWkVQN2RWblRRVTFEYWJ4cjdTcnplRjFraFBNMzFIVHhRNnpJNklyb2U1b2VDM1ZLWThnb0h5TU90MjhnYWxvQjdxS25CdndzY2VYM2w0WTd6eEtnUVJOSjUtRjBDRHZocTdVek5KcW9xVGFyU0thTTlNcUpXY2FwZWJqUXJ0LWw3eFhaYU5kMVhJM0hHYzF3Z0E?oc=5",
    "Tag": "Economy"
   },
   {
@@ -289,6 +310,13 @@
    "Tag": "Markets"
   },
   {
+   "Time": "2026-12-23T15:05:22",
+   "Title": "Gold near one-month low as US rate-hike bets persist despite soft inflation data",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-23T15:02:15",
    "Title": "Dominari Holdings receives Nasdaq notice for minimum bid price non-compliance",
    "Source": "Investing.com Canada",
@@ -307,13 +335,6 @@
    "Title": "Nowcasted “Core GDP” Decelerates",
    "Source": "Econbrowser",
    "URL": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rY19zWXBNbW83aHNUOXVaOFl3YWhxdWVRS2tqWjZ4c2tlb0RCRE15NF9ZM1pUNWxmcHR3S1NMc3AwN0s3eDBYa1VIUmxvQTRpQUx2cjlxdEkyTklHYXY3eXRuZWFtS29lWl8wYzN4WVNnM1dhdkRwOC02WlVkdw?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-23T14:54:38",
-   "Title": "S&P500: Nvidia Rebound Lifts Index Despite Hot PCE Inflation",
-   "Source": "FXEmpire",
-   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWlVFU2lEbFZNLUpfS3pONVVGZkJLWkVQN2RWblRRVTFEYWJ4cjdTcnplRjFraFBNMzFIVHhRNnpJNklyb2U1b2VDM1ZLWThnb0h5TU90MjhnYWxvQjdxS25CdndzY2VYM2w0WTd6eEtnUVJOSjUtRjBDRHZocTdVek5KcW9xVGFyU0thTTlNcUpXY2FwZWJqUXJ0LWw3eFhaYU5kMVhJM0hHYzF3Z0E?oc=5",
    "Tag": "Economy"
   },
   {
@@ -359,31 +380,10 @@
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-23T14:42:24",
-   "Title": "US Stocks Rise as Key Inflation Print Cools, Nvidia Recovers",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGJVb081WDNBazR4R2h1TTB4UEY5QW1vcmVfX3JrN29PNHZNSWMwQ1FYeTlsQTRuc1BOZW9aOERkc2haQkIyVXNLaEZMSGJrYmQ1OWJieW1TdjZpZURZTGEyZWJyN2NuZnZCWGRMSnZfNzVRMWh6SjNJVmFaSFBGeFQwWTZGMTg0blVUMkprOEJick51cFpUSWlYNmV2N2xEVkVNek9ZS1ppbmpEVks0TzJQZ1lPUQ?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-23T14:41:58",
-   "Title": "Inflation is making holiday travel more expensive for Nebraskans",
-   "Source": "Nebraska Public Media",
-   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOVZwWmhGdm9YYzBNU1UtZ214b3lmQWhVWkhvbW5EZzJ4ZnpZdXN4TV9xTVphU05lbmw5QllMUzR4WDJ2WXh1NkcyR2dZdUVPcktzVjE2eFdBcFRvZU5HWjB4TUcwc2NyNGpydmxRdmNFSTlqMDBuYkJScWRrRHFIWlVNVGF4WGVCMnB6WDFpVTlWVHA1VldyZ3Zjd0RmT0dDWm5tU3hVXzVmeXZjZ2Q4NzctM0g1T3I1dl9B?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-23T14:40:00",
-   "Title": "Major U.S. Stock Indexes Gain; Trump Puts Fate of Chip-Trade Bill in Question",
-   "Source": "WSJ",
-   "URL": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUVOZTlBMGwzRHczaTkyTktxMHBaT09nR3pSMi1tUHI0STRRRXFpS3R0UHl6RzJROUtRSUptcDJrb05xSXpHTzFncDZycjFRWEx4NDhqcTJzR1pJWnIySFY0NWJqTk1Rd0htV2Y0a1psZUczVFQ3SERWUHJELVBLVWYxX1o4OUFucUhfREdTVEo2cFBEUG9oX1JQWTBVU1lpbGc?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-23T14:34:49",
-   "Title": "Is AI behind lower hiring in Canada? Bank of Canada board debated it",
-   "Source": "Global News",
-   "URL": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQenlXY21Lb0NrN2w5dGhNV2ZHMTJTel9UMDRER3Z0TUNUWm53ZjlxZFBGaDByNUpnNG9YWm5jclpDcHoxNlNFLTZPNFExclh0V0k4QmVRUzdZN0wyMUFpSUdMSnpyaF9RYlRiV2JIcDFCaUV2bkUtbjVVRmlqRVE?oc=5",
+   "Time": "2026-12-23T14:43:36",
+   "Title": "Dollar gains as inflation, growth data back Fed hike bets",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
    "Tag": "Central banks"
   }
  ],
