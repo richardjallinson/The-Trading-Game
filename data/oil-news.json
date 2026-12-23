@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-23T10:22:10",
+ "updated": "2026-12-23T10:36:10",
  "prices": [
   {
    "Name": "WTI crude",
    "Symbol": "CL=F",
-   "Price": 80.94,
-   "Change %": -4.03,
-   "As of (ET)": "2026-12-23T10:12:11"
+   "Price": 80.88,
+   "Change %": -4.1,
+   "As of (ET)": "2026-12-23T10:26:08"
   },
   {
    "Name": "Brent crude",
    "Symbol": "BZ=F",
-   "Price": 88.06,
-   "Change %": -3.59,
-   "As of (ET)": "2026-12-23T10:12:06"
+   "Price": 87.97,
+   "Change %": -3.69,
+   "As of (ET)": "2026-12-23T10:26:08"
   }
  ],
  "brief": {
@@ -100,9 +100,16 @@
    "Actual": null,
    "Expected": null,
    "Previous": -2.1,
-   "Headlines": [],
-   "Status": "Today",
-   "Note": "Heads-up: EIA report Wed Dec 23 at 10:30 AM ET. A bigger crude draw than expected usually lifts oil (good for HOU); a surprise build usually pushes oil down (good for HOD)."
+   "Headlines": [
+    {
+     "Time": "2026-12-23T10:31:00",
+     "Title": "EIA: US crude oil inventories up by 828,000 barrels",
+     "Source": "Breakingthenews.net",
+     "URL": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcEJnU3J2YXFrMmdZMG10THA0S1NLQUZJX3J2cGotYW5Wc2k3THgwVmlBUElabHRGZlQ3OG5IdURVTHp5cE5LelNkR2Z1c2xWc2FVVmNnYVZDbFJlbFlMbV93TGQyX3pSVGJyUkVSZ0dsNkpKTUR3c0x4Z1JvU2dMWmZ3TWtRQ3lBMnYtMWpWNzEyWkpxaVFhcndaVQ?oc=5"
+    }
+   ],
+   "Status": "Out",
+   "Note": "Out: see the headlines."
   },
   {
    "Time": "2026-12-29T16:30:00",
@@ -129,6 +136,20 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-23T10:32:18",
+   "Title": "Crude Oil Inventories Rise, Defying Forecasts and Previous Trends",
+   "Source": "Investing.com",
+   "URL": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNendMeTQwWjhkMkhPU2dKM2dXUEJHd1ZNZnY5eEgza1FLdGUwUFY4S3FWUTB6Y0Iwb3JvVm1paUczdFNleVBFQlFKNlFIalg4cDRZT01rQkNPMGJyakFPOS1KREdSelBHWDd2Mzl1SG9acjg4SlVNdUhHa1ZZTVYzOGNWUE1aQTllamFyX3JRZk1pVjR5WjFrVXMwNXdJejVTNDZhM1M4T2hyNUVlTVVCSmUzeHhfYkZFRUtWeWYwNEctRkowOGQ4?oc=5",
+   "Tag": "Inventory"
+  },
+  {
+   "Time": "2026-12-23T10:31:00",
+   "Title": "EIA: US crude oil inventories up by 828,000 barrels",
+   "Source": "Breakingthenews.net",
+   "URL": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcEJnU3J2YXFrMmdZMG10THA0S1NLQUZJX3J2cGotYW5Wc2k3THgwVmlBUElabHRGZlQ3OG5IdURVTHp5cE5LelNkR2Z1c2xWc2FVVmNnYVZDbFJlbFlMbV93TGQyX3pSVGJyUkVSZ0dsNkpKTUR3c0x4Z1JvU2dMWmZ3TWtRQ3lBMnYtMWpWNzEyWkpxaVFhcndaVQ?oc=5",
+   "Tag": "Inventory"
+  },
+  {
    "Time": "2026-12-23T10:07:16",
    "Title": "Oil Prices Fall After President Trump Says \"No Immediate Plan\" to Attack Iran",
    "Source": "www.marketscreener.com",
@@ -140,6 +161,13 @@
    "Title": "BC-Crude Oil Futures",
    "Source": "Yahoo Finance",
    "URL": "https://finance.yahoo.com/markets/commodities/articles/bc-crude-oil-futures-150015793.html?.tsrc=rss",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-23T10:00:00",
+   "Title": "Crude Oil Extends Recovery as Shipping Security and Producer Exports Shape Prices",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV0pOLUJzVXRUUkJvTU9MOFNqUlY0WFBMU05sbzBDVl9uV2pzc1VOSFZDVnFlU2ZfV1hqVnE2bGhSNWx0WFU2M1ZFclM0QnlnQm5VUlp6c2VoUE8yWmhwMmFqVkliRkFNMnJUSW5uX3Zid1lGeFRuWmtjUnByQlhEald1bnZqNnFHNkJKY3UzSVBpTTl0bW9oeEI3T3EzMkd5RVZVTnZOcE4taVpXaGZTRHV4NXhvcHpWV0E?oc=5",
    "Tag": "Price"
   },
   {
@@ -315,27 +343,6 @@
    "Title": "Current price of oil as of Dec. 23, 2026",
    "Source": "Fortune",
    "URL": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IVlhObXd5Ykl4NFdGQ1BSUEpucVltbkJ1MFVfZjZJU2lfSkZJUGRCSk0ySzFrN0ZzV3dSNk1WV1pkdXJwa1JVQmdrQkdYQXBPcWlHbzRsYnVyRG82b3BzZmdB?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-23T07:00:07",
-   "Title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
-   "Source": "Financial Times",
-   "URL": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVVpBVXItdUZYNFA4X2dCVUZGM0ZIX1I1WndhLTdwWEgxTGpXU1FCSVlTRExLcF9ycndaOUxLTkdpUjJKRHNOSF9ZZGtaUUc0YURkYjA5Y3lyM2FiR0FZOUlSU2xnYUd4ektxLUxSZEhjeklZY2VTM2NZN2hVWnRuLU1vbDQ?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-23T06:55:00",
-   "Title": "Trump Signals No Immediate Plan to Strike Iran, Oil Prices Retreat and US Stock Futures Surge",
-   "Source": "BigGo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15NFZFcWtUZ050UktQS2ZSYkpNYThTQWNzUElFOUk2ekRwTTBOV0xlejVqWmZNTWYxZUVxRVVVNWFaUUt0ZE9YR2FDMUVHNWRSOVJPaW0tSFhiN1NuR3oxenB0SEhoRk82ancwd0hTd2ljQTVLbkE?oc=5",
-   "Tag": "Geopolitics"
-  },
-  {
-   "Time": "2026-12-23T06:41:26",
-   "Title": "Indian Rupee declines further as oil prices extend recovery",
-   "Source": "FXStreet",
-   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUUyX2xCd2tRdkh5a2NQWnFuSXEtZ2lDelEzOUNKU18tX1Z2N3hEQ2tSUXdLQ2x3LWpFYTl4V0txSGx3Z1NDQTdCejZwRDRBbEpuTXF5aEM1d2thRU8xbFBnTVNZV0pieTJJd1dvamtESGg0LVdtR3poWno1RmFZeV83T1RfMDdFSEVDYWVjQm5GaHVDUHNmRXFMTThtN2ctUzNNTGpfUEVtZw?oc=5",
    "Tag": "Price"
   }
  ],
