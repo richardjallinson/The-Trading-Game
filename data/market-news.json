@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-23T09:04:00",
+ "updated": "2026-12-23T09:21:11",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7386.25,
+   "Price": 7386.5,
    "Change %": 0.04,
-   "As of (ET)": "2026-12-23T08:53:50"
+   "As of (ET)": "2026-12-23T09:11:10"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27766.25,
-   "Change %": -0.17,
-   "As of (ET)": "2026-12-23T08:53:59"
+   "Price": 27780.5,
+   "Change %": -0.12,
+   "As of (ET)": "2026-12-23T09:11:13"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50287.0,
-   "Change %": 0.23,
-   "As of (ET)": "2026-12-23T08:53:55"
+   "Price": 50280.0,
+   "Change %": 0.21,
+   "As of (ET)": "2026-12-23T09:11:00"
   },
   {
    "Name": "S&P/TSX Composite",
@@ -32,23 +32,23 @@
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.24,
-   "Change %": -0.63,
-   "As of (ET)": "2026-12-23T08:48:46"
+   "Price": 17.23,
+   "Change %": -0.69,
+   "As of (ET)": "2026-12-23T09:06:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.02,
-   "Change %": 0.22,
-   "As of (ET)": "2026-12-23T08:48:56"
+   "Price": 5.03,
+   "Change %": 0.3,
+   "As of (ET)": "2026-12-23T09:06:06"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.695,
-   "Change %": -0.3,
-   "As of (ET)": "2026-12-23T09:04:02"
+   "Price": 0.6952,
+   "Change %": -0.27,
+   "As of (ET)": "2026-12-23T09:21:12"
   },
   {
    "Name": "Nikkei 225",
@@ -60,9 +60,9 @@
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 6232.95,
-   "Change %": 0.97,
-   "As of (ET)": "2026-12-23T08:49:00"
+   "Price": 6236.63,
+   "Change %": 1.03,
+   "As of (ET)": "2026-12-23T09:06:00"
   }
  ],
  "brief": {
@@ -88,12 +88,31 @@
    "Event": "Canada GDP by industry (Oct)",
    "Kind": "CA-GDP",
    "Unit": "%",
-   "Actual": null,
+   "Actual": 0.2,
    "Expected": null,
    "Previous": null,
-   "Headlines": [],
+   "Headlines": [
+    {
+     "Time": "2026-12-23T08:53:00",
+     "Title": "Canada GDP Tracking Weaker After Return to Growth in October",
+     "Source": "WSJ",
+     "URL": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTXJIWkEycFpjUVZmSXFjMjR4N3ktWlM1d2QtUmFMSUVweS1QWVdXRzdUYS1JTldKOTZxWnRoeEZDaHhFYWlSczJXX1llbGhhaWgzZy13ZW9BSmtQU21fUGt2bERLUkttbkVmTGhhMTQwNk43ZWFYbEhuZFlrOGZLMnItRW94ZTYtc3paaV9hcG9POV84REtwVzhqN1FSQQ?oc=5"
+    },
+    {
+     "Time": "2026-12-23T09:02:34",
+     "Title": "Canada GDP rises 0.2% in October, but November estimate points to contraction",
+     "Source": "PrimeXBT",
+     "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeGVSMU1rWkRIbjhBTGJRNHdYNGtNZkRLeEdzeXB0Y0F3M3B1T0J5NDVYMk55WFRfM3JvTklMTHhCbi1YM2VRQ0xRc01ub0I5T1NSQ3c3R1l1b1JlbkJPX21NMS1RS2dDVFg3Wk9UWDM5R1NSV0tUTUZyeTNXLU5Cdl9MUTRyRGlYc2JPMks2NG0wSjMyRlRKUVVtZ0p1QXBMeEY4Rw?oc=5"
+    },
+    {
+     "Time": "2026-12-23T09:04:24",
+     "Title": "Canadian dollar weakens after GDP data as November contraction outlook weighs",
+     "Source": "Investing.com Canada",
+     "URL": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTXlMSHdhSEZpSFZxSE8zTGg0UjBFV2tEWlhuZmg4aVdXUlYzMnJiYjVlZmh6Sk8xeUFVa2d1ZDJmYkxJZ01HcEgzMkhYUk9BNDI3VFhIX3BkenYxM0R1UEtrdjlCRFVhZGpiN0k4eFZHMEdOeFVxbngzeTQ0UnptNXVUVjZoYzdaMTRRVl80Y0t0YnlGLWdfQjlIcExqMUVaQ195d0hFeEM2NUZIVGhZYUt2VjhYZEJBSmN0WmFMZkdGdUdf?oc=5"
+    }
+   ],
    "Status": "Out",
-   "Note": "Out: waiting for the first headlines."
+   "Note": "Actual 0.2%"
   },
   {
    "Time": "2027-01-08T08:30:00",
@@ -170,213 +189,213 @@
  ],
  "headlines": [
   {
-   "Time": "2026-12-23T08:12:12",
-   "Title": "TSX futures edge higher ahead of key U.S. inflation data",
+   "Time": "2026-12-23T09:16:47",
+   "Title": "Update: US Equity Futures Mixed on Chip Worries, Infation Reports",
    "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/economy/policy/articles/tsx-futures-edge-higher-ahead-131212851.html?.tsrc=rss",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-23T08:10:42",
-   "Title": "US Stock Market Today: S&P 500 Futures Edge Higher On Core PCE Inflation Test",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131042716.html?.tsrc=rss",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-23T08:02:28",
-   "Title": "US Equity Futures Edge Upward, Oil Declines Following Trump Comments on Chip Rules, Iran War",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-edge-upward-130228083.html?.tsrc=rss",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mixed-chip-141647157.html?.tsrc=rss",
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-23T07:56:34",
-   "Title": "Stock Futures Rise Ahead of Key Inflation Data",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-ahead-key-125634952.html?.tsrc=rss",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-23T07:37:00",
-   "Title": "Is Santa Warming Up His Sleigh for Wall Street? 5 ETF Picks",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/santa-warming-sleigh-wall-street-123700744.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T22:15:26",
-   "Title": "Rising inflation drives gold to 15-month low",
-   "Source": "Mining.com.au",
-   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iX1VwWjhFX0tSN0pFLTZYWl9paFdxNXlpWkxMMlVjMlZDTEpoNVFyUkltMVN3UkQ1SWNHRk05Q1E0d19PMTczZHROT1V6cTdIa1dubDExSjJ6YWlQUENjQW81S01JWTFjS1JkRWF6ZzBOY0gxSWc?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T22:12:43",
-   "Title": "Asia stocks mixed as traders weigh U.S. chip curbs, await PCE inflation",
-   "Source": "Investing.com Canada",
-   "URL": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcVVpNHBSYnVKX3RwMmtvRno1YVRZS0Z4d2pxTGUtdDZOYzdNaVI1SEhCajJPTmlEZmYya0pabmRvV2FzbEx6RENHaGk2Z21tWnpFalhWSzE3NGJ0TUotb1p2QUZZdUNZM1Q4NG1PQlFQUUxzR0hmUERFbE15TEVhRWprUVYwVzVVZ0NMZ3c5ZXBWWnl2ZFpGQ3hCcFNpTHdzeFVFQWhiZEtRZUpUalQwOXQ0eHZERi1DcGY3ZFNTQ01SUQ?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T22:00:00",
-   "Title": "Wall Street Is Making More Money Than Ever on an Asian Stock Boom",
-   "Source": "WSJ",
-   "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdC13ZjZ5QjcxNFF6cEtfYi1fenpDMDdNWWRrUFJCXy1YN1R0YVNIeTlwdGktMzIxTnFZU3pZendmNENvcWE5YmFtbmIyazhFbU1hZHlDWHBrSDhSaktoQ010M1hpOUF0cGVfY3pEQTBmZmx0MVFwb2UxMVItV2N3MzZFSExycGpFeUhxRzF6QzVmd0ViNWo0WS1nRzdKVE5Ec1pITQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T21:52:00",
-   "Title": "Gold holds ground ahead of US inflation data",
-   "Source": "ET Retail",
-   "URL": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOLU9OamgtMkI5azRVRkkxWGpvTWxSMmFDbE9UTjFIVUxBMkRSY3NVSVJ3X0tVTUNLeGRwZ3J3MmxLNVdWR1dRT3RSeUVMYi05SmItM1pfdURmOG92V29naElPY2VzTUxZbFhaR01RNUU3bWdVajJGWk5BMVNhdjdOdUNLRXMxRTRxeHR2M1lwemtWSWEyVTU2OWo1QjNmbndhY09qZldkbHFPd0x2cVBfRmQybUJpNmVZMGF3dVk0LXhWQkU1WFFGUTg0Rm1lQkUwM3ZZbTZ4OE9NajA5TTl0YVhuY2VqZnJOVXE5WWZEaHRXV0t2S2JfUVcyMDZBdUROQ2fSAc4BQVVfeXFMTjJaUlRodDVLcTBSS2ZKT09VeE92ekcyamctWmtoZ3NVbk52VXNwUnlJX0pjSVU2UFp2NElEaVhjM2FnVmFiOFREd1BETzhrem9hUDFOVVRSSWp0dkgtOTJnaVV6MnduYUdQR2JrUlFvaGZ6REJGUk83QkNsQXBETVp4VUtCMDlxV3ZKZ0J5VzdYZXJJcm1GSDY0MkdVelVnR1pNa3M4YnlRcXl3RUF1U1hMN2pjRE82UjhLWjFvdGl3RUhKUU04X00tZy00bnc?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T21:42:00",
-   "Title": "Germany's GDP to grow 1% in 2026, 1.1% in 2027: Bundesbank",
-   "Source": "Fibre2Fashion",
-   "URL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcEN1RVVHRGhkbDgwcXdCQzhGTjl5dHl1Z0NGMFQxZkJSN05rb2NZY0lqc1FNYXdENWV1UkRPdUJNUE5NQ1BWQmVGVktaTHdNUUNXTEs5QnluVWI3b051bzVyYmNQWnpOTDRLeFUwME1rb3JDbWtHWGxTV1JFOW9OdzdNOFlqSWNSSGpuZlVLbGsxSnpFZTVPbUluQ2pFbWxGTlB6dnpNNHJOaEtJd2pKZWJfNWNCcjhVb0xZeWZ4clRmUTQ?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T21:40:06",
-   "Title": "United States Dollar Index receives support from inflation fears, Fed hike bets",
-   "Source": "FXStreet",
-   "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQmhvVXpNdWdBN0s3bXNnWUVaRFhSdlN2aTdBeVZmbjhCbk1sZHdIUTFBRVNSUjBvOU9kbnVRZm5qSXB3d1NiX01ILU14d1Zzb3dzbkp4bkxHM0RBd29qbHY0T3RwOTU2RjYwT3A4ZW9GX1ZOZ1ljbWVvLWMtV2NsbzctTlp6RkZVS2ZPdE01bzBGQ1E1bGtvanJ6c0l4WmQ1clNUT1VzRlJPS1doUTROay1Kd242cS1kT2hnQUhB?oc=5",
+   "Time": "2026-12-23T09:16:21",
+   "Title": "US Fed's Preferred Inflation Gauge Remains Near Three-year High",
+   "Source": "Barron's",
+   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbEFRaTl3bG9rdVVsWTRPRTEtcVUwS1V6MDhPT2FRa1laUGh4X0toRWpGenlkRWo3dUtmUzllZlNIczY0aDhFeEI0NXFGaTVmczItckpmZjF6RmowX0JkX2hSNnlUUzM4VExqX2VNbHZrd3BfdktER0IwMjhlTEZkS0JHLUtkYk9fSXlraVVaVzFuaTFxM2lkLTRfdGFmMndCWGE4?oc=5",
    "Tag": "Central banks"
   },
   {
-   "Time": "2026-12-22T21:36:44",
-   "Title": "Australian Dollar holds steady above 0.6500 as traders await US PCE inflation release",
-   "Source": "FXStreet",
-   "URL": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMUtrclUxOHNvTGFCVHdfbERlb2NFYllBbzNwaDd5M0NVbVdtSWViNTBmc0J4WVc0NkxhWnNlTE81RVhGSlcweGNJQUk1Zk9QYXVNUTB0X0NhbGFqMHUwRDZyamhwRWk0SS1FNXBEanV1U0ppV3BaUmtKX1pibk90WkFTQnQ3X05Qa3N3cDRzQmtZcHh4MTNmVmdIWThYOHhHNmFIRDZpa1JCZGhHaUxBenJ2dGd6MzRkazB2eDhydXYtN2FIa0E?oc=5",
+   "Time": "2026-12-23T09:16:18",
+   "Title": "Canada’s real GDP up 0.2% in October as resource extraction surges",
+   "Source": "Advisor.ca",
+   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPejR1LUNJcXhfSk10N25OdWtTN1o5VGZxeEFPbGt0OWt4R0Zaa1hiZVJLTnEzV0ZpMjcxd08xTGFWa1g1NWdxT2d3c3p4WFVxejdWYTRnM2JjTDlHanByWnJlWlNlSHBuUkYxZGxnek1JTzN2MEZRQjdkYUFuVkwzWENfNFd2Tzk0US1VclFUV0VQOVJvZUVMS3pUZjZQMEhNV25obVFzdjBmM3l3d0VNNVhUc2F5eWM?oc=5",
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-22T21:28:24",
-   "Title": "DrJaguar8 | DAILY MARKET INTELLIGENCE: Wall Street’s Three Front Battle: AI uncertainty. Deteriorating consumer confidence. Renewed energy inflation. 122226",
-   "Source": "Moomoo",
-   "URL": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZmJXMzRIYnl0NVM2QzIzTE5RblhkaTMzM0NzcTdnZXN3aDVSSVNQSVZNTFhCRHFpZ0ZpZDkxekM5X2xOSWxBT29WajQ4M2NHZ2UzYXBVamxYbWh0R1lUbnZZTkRWZ3BUYVlsTkxKSU0taEVYM25yZUNxQ0JiUkR0RkVmblNyS2RROFYxWVl0TTByTVBzQlJSbHBNY2dmaEJWaDJ2UUZLaS1VVTJhNjZMUS1kNkV1alpWQ0dwVXE4dw?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T21:20:58",
-   "Title": "US PCE preview: 0.2% or 0.3%? Banks' core inflation forecasts sit on a knife edge",
-   "Source": "investingLive",
-   "URL": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdXFWX3hxc1IxdTdlZEc1SEc4OTE0T1JlMURMQnhHNmtpWldidklNb2dMRVNuZGdyYm9MTW9WaVdEdzhyRUJic2dySzlsbi1hTGtNSmZMemtBazZzTXFpcUpjSXVrbXg5TlNGeXRQY01vU3h6MmdmZDl3QWx3WUVtczZNWm51VTR4cFZOX19HZHpmd3NsV01JN2NGTm5VTzJSVUdyX1hCM2RVS0swY2hF?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T21:20:45",
-   "Title": "Gold prices hold near recent lows as oil surge fuels inflation, Fed rate concerns",
-   "Source": "Investing.com",
-   "URL": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOUJPZ0lUZ2NnMmVLT1VKWndtUllvM0EwbmEyR0d1VEpkZ1RDcUZEOE1XUGlwakltQVN4TzNxNmY0WW11ek5QeTF6OHhXVzZiYmlLTllhdzBvengtVmlxdURLX05WTDNNd2VSckdVNzlXWGdPeTBCSzExN2NDUWhuek5Kal9kZmVvUEFZbndLLXdZSkZiT1oxR2dLYTdBVkdVZ3NZdnVMUjl1ZEk3YkVrZXFHR3d2SGlGQVB5RWlTSEZYNE1LM0hGaTJSWHFaaGJXbVE?oc=5",
+   "Time": "2026-12-23T09:16:09",
+   "Title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+   "Source": "Castanet",
+   "URL": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNelREMDBRZE90M2hFQTNXUXhvLThYZGJ0OVVuOWhLeG5ZdmRIaHFLbHp3TVh2dS1wR2g2LXRZLUNScXVERi13T1FhZUZES092al92MzdiRFlLblpzVUtialZlQzd4UzdvbUNkUHJJQlIxUlJsQURMcmVaMGJyTTFSNmJJdV9CN3ZYMzd3OU5Sd3BKeVNKOVJqVEkzMjNBYThrQ1RrbUE4MjF6eGFCb2tVOXd2QjM2UlRtd29yVnhmQXFyMDJRQ0RGSWp2ZHdrV1BjOEl5cW5HRFE?oc=5",
    "Tag": "Central banks"
   },
   {
-   "Time": "2026-12-22T21:15:35",
-   "Title": "Gold holds ground as markets await US inflation data",
-   "Source": "marketscreener.com",
-   "URL": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeDRnaUJHajZBYUZOZFctZXF4Q3dpemlGb1FOakhLdFppZTJkSnVJUEZiTG9nQTlJY2VpeXQtNmJJVl9JNTdsdnZQREo1WktkdTFrTGZ5MmV6UXNxWUJCMjVjb2g2X0t1N01oQTNBM2xfTDFNZUVOZTR5MWFoMGQ5YnpyV2M3bWNWWlcwNWlSc1NOb1V5M3lRVUZiZ00zMFItZkp6NTB2MEg?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T21:14:38",
-   "Title": "Asian Stocks Mixed as Investors Weigh US Chip Curbs and Await Inflation Data",
-   "Source": "kaohoon international",
-   "URL": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHTnJKQlVLTkg0RndENnB5VHNqUE80X0JvZDk3LUlnal9fX2tnRWE4NGFSd01vQ20yUlRtXzFXMTctWTNSaC1WTWNkYWVLeXJKbDFXb2ZDcjFLY2tKeEQweg?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T21:14:14",
-   "Title": "Tom Lee Sees S&P 500 Surging 15% To Record Highs By May 2027 — Says Investors Waiting For Another Buy Signal Is A ‘Huge Mistake’",
-   "Source": "Yahoo Finance",
-   "URL": "https://stocktwits.com/news-articles/markets/equity/tom-lee-sp500-surging-record-highs-may-2027-waiting-another-buy-signal-huge-mistake/cNdKEyyRaIS?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T21:08:00",
-   "Title": "Wildfire unemployment assistance",
-   "Source": "KXLY.com",
-   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeVJJMDQtWjNqWnFNaVRYOGFiM25ScThBdVRMcHIyaUk1TkVPUGdMRDZJM3pMYXNPR2YxcS1IOVNzaTVfcjdhbEJWS0VwYWg5VFhwUEdDckFaTXhXeVV2MnJWTE52MWV1bkNvOWdWa0NaMjkwaDhIcDJSUnZ6TWQtX1JYVF9DS05tdHl4SFUwUzVNSTVKVzJYVlVzekVzUXFSUENDSllObGREMGM?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T20:57:19",
-   "Title": "China on track to hit annual GDP target",
-   "Source": "China Daily Global Edition",
-   "URL": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb3NkeDdfYktpWE4wR05KdTcwdUNQeWN1NWZRQWlSc2QtM3lNQ1BGOFFQX2wxVFJheXdiM2RJX2IwMEtHbnVBOTFTbjZCZTFJYmpYUk14d2lWNWJ6b1FOQlNTOTM4TER6RkpqcE0yTDZYWG54ZExRcGxuZ0lxdU43N0Vn?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T20:54:39",
-   "Title": "Japanese Yen flatlines after BoJ Minutes, US PCE inflation data looms",
-   "Source": "FXStreet",
-   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR01kamRDSFF1WkJMUktIVFZIWlFES21FY1hoZVZhbnZFWk5oTk1nLThzNjlnS1k3b3Vmb1NyeWVFTTF6V1JIUndCRzAzRUxla2JmLXo1bmtfVFBKeVJWWlR5OVB5MWdBbUV2eWRKckRTNFRfdTRCUDBXWUl6VE41bWNVeG1MOFpuaXhxTzd4QkNLZEkzQXZXTkd1YUtyZmk5LUpJUlhJdWpHUUFwTG44Ng?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T20:53:37",
-   "Title": "Dollar steadies near 21-month high as US inflation test looms By Reuters",
-   "Source": "Investing.com",
-   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHBsN21uckl0TmVtcmUzOUVaVk9aeHFBT3AwSDhkcGFCdndvRUhQQXZ4LW93Um5rLUNjVms1NHpnWXhpNFZfVFg3bl9RS2Z5bXQzdUczRXdHbGVvRmlHOUpLZ2RDbjNSYmtSN0swR2JncGRKZFlEWjlNZklRTUc0cXRWdkpMdFYtXzZhN2hFQngyX1Z3SGpybmVuSG1PN0FWQnR5d3dXOGFDcExjOGlDWUR3?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T20:48:22",
-   "Title": "Dollar Holds Near 21-Month High Ahead Of Inflation Data",
+   "Time": "2026-12-23T09:13:31",
+   "Title": "Inflation Data Leaves Wall Street Weighing Rate Hikes",
    "Source": "Finimize",
-   "URL": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRWNyTlRQc0Y0Tzl3cnRGVzJkc1pUMERSd2hyRmI4eDd6eDJxUzJTR0FKaTgyTlVWaHFBWlNQME1sRnRLYnR3TkNGSTI4RFFValhLX2VvT20zOG9Sam1GUkc4Nnh5amZNNkxqR2I0MnYwY0NTYnBOQjZnN3JCVUMxU0VSTjRwcmJCeHo0Mg?oc=5",
-   "Tag": "Economy"
+   "URL": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaUdrS3lIOXkycklVSU9ndUlDaHM2bGY0a3luYWFZNDFxOV9hNE45V2h6TTZ0MmQzcTYtUGhSRWJBNjZKcUFOWmgwak1wOEQ2RlVON1R3RTBwZG9pSTR5TDZYcDJVblVnVnNXWkhUYXlyT2pqcUpKdlIzX0lLdUlFSjFET2p6bUFua0E?oc=5",
+   "Tag": "Central banks"
   },
   {
-   "Time": "2026-12-22T20:37:57",
-   "Title": "New Zealand Dollar consolidates below 0.5400 as USD bulls await key US inflation data",
+   "Time": "2026-12-23T09:10:55",
+   "Title": "Gold slides below $3,600 as US PCE data keeps Fed rate hike expectations intact",
    "Source": "FXStreet",
-   "URL": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVVRLZl9GQ0VrOUE1ZWdScDkxWGpMYUx3dlIwYk1jWmFBVmVncEw5aVV5Q2ZRemhBY21MSzJ1ZzdYZjB6ZDRuVXVXZG9UaHNvdU5HdUNzeDZDQllPdC1kR3FGQVRfMElLdHU5eXltcGhYVUNMQ05NSkgySm01cTJEQnJCb25XZExRRk43d3FQem0xN0dkWjE3MWwyb3lkeldHZEZBbmZrd2luVHNaYUp2d0w3eTJJajJnQnFTZWZWRzB1NlhSdnc?oc=5",
-   "Tag": "Economy"
+   "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVTVhanZ1Sks4d3RzNWNuMmtaT216NHhmWTBYd3ZLMzY4UGFjZkd0dE5EellLX3c0UjVma1k2NW1mNXA5bThpYVkwOWRjcnlNSG1yelEtcWhlLVBxdTIxWmV0SkstQ0hlSGhiZGtiYzZvZHY5U3pYMFY2aEhKSDZiSk5SOHFodDJsRHhzS3UwcWw5bXFFUGt1Z3ZEbFhGR1JNX3RyYQ?oc=5",
+   "Tag": "Central banks"
   },
   {
-   "Time": "2026-12-22T20:29:00",
-   "Title": "Disaster Unemployment Assistance available for workers impacted by eastern Washington fires",
-   "Source": "KREM",
-   "URL": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQlZDaFJLenVzQzM4TVlaQk5wTFNENFpITlIxZnFIeTdkSGF2Rm96U09HbTU2bGY4OU1lNEltQ1JfNkNlOXVhZjBtMnJnaThUcno1QnFROXZSYWdLTnRtY0tFU1E0MWRDYnpIazhxd3JPNzRsN2FZTGkxaGd5TTVlemZFQUFGOUMtbjZGVkdJMy1VUHJ1WkhNTngxcFlXMElWYi1TMDhJY254cXVneG5mSFVrQTUtN0EwLW80SHB5WDBFRldBaHFuQktWdjNIUWJQQ084UXR2Y0t6dWdadUFEM1ZQLU0yMHpvLVRlNG1sdE5IcFVCYU5BVE1LeS16OXM?oc=5",
-   "Tag": "Economy"
+   "Time": "2026-12-23T09:09:01",
+   "Title": "Markets Shrug Off US PCE and Canada GDP as Fed Hike and BoC Hold Bets Stand Firm",
+   "Source": "Action Forex",
+   "URL": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYUxJUFdtdmZJQzJFeVZtbTdNT1hWRFBNVlp4YWtEOWgxRFFkcExYbGZ1ZWlCOG5teXBhQnNkSERLUVFEbFFtSkdrYXlmb3k5ODBaSnpCUVJxazB3SG1Xaks5UjJUemVzclRIbHV3NFUyRTdPQkxNVUNxcDZBU2ZBalZibnFUcVREZEplR0RmVjY3clpQQnQ1Y1RNNlJQdVpZcHEzak5tVmlqb2x1Uy1xQ1ZNNTFyaUc1d2NkRjBzUWx3OFFBX29oQjJHNGJMTFJadFcxZEtzMHh1RGhqT0oySQ?oc=5",
+   "Tag": "Central banks"
   },
   {
-   "Time": "2026-12-22T20:27:22",
-   "Title": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
+   "Time": "2026-12-23T09:06:53",
+   "Title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Wednesday Amid New Inflation Data Release",
    "Source": "Yahoo Finance",
-   "URL": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-5-stocks-to-gift-kids-spacex-ant-aapl-lly-amzn/cNdKdoARaIK?.tsrc=rss",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140653432.html?.tsrc=rss",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T09:05:59",
+   "Title": "Our top 10 things to watch in the stock market Wednesday",
+   "Source": "CNBC",
+   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMUFoNE1FQU9ZaXpqYURJQzlmdjBoX3B1U2xKM1gxaVVZelRsajVaWldvTE9UbHFoMExLeUlRNjNXU0Q2M3VUSW53LVhYdmE0bkFJOEpPSVRIR2JjT2lpNmg1X3RqOThybUVwQ0VlZVY5MTZ0Z3VrRjB4UmRrN2F4RDZOTWwtLUVPUkFuVlZtaElPUlp4VFNFQmdqTkZDMG41UXpZQ19JX2VYMms?oc=5",
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-22T20:25:38",
-   "Title": "Japan bond yields rise as oil fuels inflation concerns ahead of budget talks",
+   "Time": "2026-12-23T09:05:20",
+   "Title": "US Fed’s preferred inflation gauge holds at 3.8% in November, above expectations",
+   "Source": "Anadolu Ajansı",
+   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZTFodTgwYmp0MkVmUzFjX3pTNTlTTU9qNEhwV3FGcmE0c3ZMVU1tczZzUWlNM3BjRGsyMUxMVjc2SFVKR2l0WVRidXhJeWZpbko0ZHkzX19xbG1wbS1ITzB4M2pvcmw5MkstMXR0QjBJMXA1SEJDZk5PWDVJaFhvN0M3NXRSb19MMmpJWm5SMG5tTzhCaDFfWWdCZG5Nc2cyY0hRbjhmdkw0VGJkRFhvdzhPUWk?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-23T09:05:06",
+   "Title": "Cantor Fitzgerald Downgrades 4 AI Stocks—But Wall Street Still Sees Triple-Digit Upside",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOYVUyXzMzb0hUZDk5NlU0OHk2ekpxXzFqYV9ackJWd0hPeDMxM1dSZnJUbzhUM0lwYnVndzBHOUU5ZkFkc09oWU9zbC1wOENpb2ZMUDdSaDFnVVg1RHh4X1lQV2V0NjkyZGZxYWg5cFN0bzdKMHRIRE5LdF9IMTJrb0lQWEhUTHNCSWRwcFBMMkplV1lmZDJpZjVUS2RycXUyeVdac2xLVVdpbk95NGlUNWtEMGVXRURsQWMxRzhSNW5lYk9IbDBLcUtxTE5aVDkwSE9uTC1lQ2otY3p4RG1UU0VrWjBLQzUxZ3J0UDFOdmhYVjFCbzZJX2k3cWFvNGQy?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-23T09:05:00",
+   "Title": "US Core PCE Inflation Holds at 3.4% in November as Fed Rate-Hike Bets Persist",
+   "Source": "BigGo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oTEdicGRva2NyUEFicnk3aWRzOGxrbDMwdFdGc0JqOEZBNERTdnJmMlAydzd5eWUxVUFjX3piZVg2cEhwNkFiMDcxblJmLURjenhZampJZEFGM2lJSEVpV08zVEU0Y2dna190NDNTZ3c0YWhfVkE?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-23T09:04:24",
+   "Title": "Canadian dollar weakens after GDP data as November contraction outlook weighs",
+   "Source": "Investing.com Canada",
+   "URL": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTXlMSHdhSEZpSFZxSE8zTGg0UjBFV2tEWlhuZmg4aVdXUlYzMnJiYjVlZmh6Sk8xeUFVa2d1ZDJmYkxJZ01HcEgzMkhYUk9BNDI3VFhIX3BkenYxM0R1UEtrdjlCRFVhZGpiN0k4eFZHMEdOeFVxbngzeTQ0UnptNXVUVjZoYzdaMTRRVl80Y0t0YnlGLWdfQjlIcExqMUVaQ195d0hFeEM2NUZIVGhZYUt2VjhYZEJBSmN0WmFMZkdGdUdf?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T09:02:34",
+   "Title": "Canada GDP rises 0.2% in October, but November estimate points to contraction",
+   "Source": "PrimeXBT",
+   "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeGVSMU1rWkRIbjhBTGJRNHdYNGtNZkRLeEdzeXB0Y0F3M3B1T0J5NDVYMk55WFRfM3JvTklMTHhCbi1YM2VRQ0xRc01ub0I5T1NSQ3c3R1l1b1JlbkJPX21NMS1RS2dDVFg3Wk9UWDM5R1NSV0tUTUZyeTNXLU5Cdl9MUTRyRGlYc2JPMks2NG0wSjMyRlRKUVVtZ0p1QXBMeEY4Rw?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T09:02:00",
+   "Title": "Experts react to November PCE inflation data",
+   "Source": "CNBC",
+   "URL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMXIteUJMS01wcFJPdlpPTkM2UkRZMl91Qjh6RFdFc1lLdklvRTFJZ3JJNUVfY1N3bEVOUHZvdE94NVVwaVFfX2pVN2ZyQXVPZklQaktmT2VNbGhzeG5EeTF0VlZZeUNITEpNRHI4c0w2VDA5OG5pQXBTUDMwUjNIdDh5NVc4eklQclJ3NExIMHE?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T09:00:49",
+   "Title": "Most residents on Thunder Bay street not impressed with its naturalized median",
+   "Source": "Turf & Rec",
+   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONmM1Z3BoelREelNfellOb3JZUmtDSHlMNW5VRXE3ZEplTGxlZElvWlZ2S3YwM0RjNmJKOWJhdmdScWwzbWtYN3lRX3RxS0VVV3g0Z21HWVg0b1BLeFdadWZTWUFpazhkT3Q3VHcyQWR0WjZ0NU5tNERocTEtWU5FaG12ZF9BOE1YTXFzeGdZNlhPeHd1T3Bpa1dqN3o5eURfTmVKUDZaTlhBdw?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-23T09:00:00",
+   "Title": "TSX Today: What to Watch for in Stocks on Wednesday, December 23",
+   "Source": "The Motley Fool Canada",
+   "URL": "https://news.google.com/rss/articles/CBMiigNBVV95cUxNbnZNT1FtUWVzUlZndEM2cWZCTEZDMnVRYlVlblNoWTZNenhrdlJ1WTlLQTY3eWRtbnJZX1Q2eG5JQ1U2TUJjWHZESDJHWl9XMVVZXzF0aHdGVGZxalRJamFqR1ZOcjRMNGpzbkdoemtISkdEaDdLS1psd2tiSXVWa29zUlhfdlNENm91UEpIc21aRVBlcDlackNuU19VMUNORnBVbjZndXNidmszNGE0X0QyUm9ibTFrZ2M1OGVjbXhCMGU5Y0ZxdkVNTEh2emtqZXlYd1hodlVVb1UteVlKTzZuanE3alNVX2tqNjBlV1A4Skh3S2FaWDdzSDNPNDF5cWFReFAyTWVWTURxbm0tS1gwX1U3R1luZzVSVFVIMWJSUzRZYUVBNk50WmJ4QVhoUFB1TE5jeFNBLXRmQm1CSXVPVjZOQVlXM2Q5RkU4VTNLckpual9SOFFRNW9YY0xFVVF3Y25EVjdvcmFoenk0MTVMWWdXX1REOGJOWDJ6elJId2R6MElGZjdn?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-23T09:00:00",
+   "Title": "2027 economic forecast: GDP, interest rates and AI investment",
+   "Source": "LP Gas Magazine",
+   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0pDeFU5US0yVlpqS2pTVVlTUmhLUV9kVHhrSVdPVzlnd2VOWjBob0RKZVFjX2NDUFZQWU5sUGJERWdKb1dsd1p4cnJzb2UzN1BxVDdVamlWQVBSVWNJVTZrX1lFa2QydFZWTFFWaWdRdlJGRWxzU0Z1cEY3czNrR1Rkd3J1UmxHMkU5NVg3Zlk5VlA1?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T09:00:00",
+   "Title": "Third-Quarter U.S. GDP Grew at 4.3% in Third Estimate",
+   "Source": "WSJ",
+   "URL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOVpHTUxJUlR4NUktLXhjRHE1cE5qa18wR3lXaXZrRlV0eDRmNU1pSXFfdVJad3FqdmE2N2JhdU4xZzZjSUNMNVJaaXQ5UWNvSVhKeUtXVFBxdEgzWHl3MmpGdWZPbUZxWm1rZkJVcjZjcmhWUG84OGpuOE5CQ3NKMG9lR2hGUTNrNjFNdl9paVdzWE1HOWp0cWpxM0ExbkNwQ2tIVTVDdw?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T08:59:01",
+   "Title": "1 Dividend Stock Up 16% This Year That Still Looks Reasonable",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.fool.com/investing/2026/12/23/1-dividend-stock-up-16-this-year-that-still-looks-reasonable/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-23T08:59:00",
+   "Title": "Futures Give Back Ground Following Key Inflation Data",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTVk3QnZ0SHBRVzk2QW5CaThLLTZEbWZqcVV3UWl5QlI4NGpYRjhCaWdIWUh3LVJjaDB3c3VrRERiLWhhWEgwbzBkMXpySk9QVUpacVJTQVNkNEpDS2JIQXgwaUcxV29EbmhjcUJIY0JuSGMzREI5UWdzWWtDd3AtZldqNFkzUlFpMjBoZm1R?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T08:56:23",
+   "Title": "Saudi stock market eases 0.52% to close at 9,839",
+   "Source": "Arab News",
+   "URL": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOVBGSUVxYW5IMTk5WG44OHJ4MjFNbUN5c3ZuYUgzSEQ0b0djMmRVbVBJTXRVLTl1UXhCc3laZEpyeWlYQ2tVTXRQMkFOcnVWTms5blktbl9rUGc3MDJ3UENrZm9TNmM1bWw5cWRoNlViZG1jcTdoY05RYk5HV2ZVTGljZmFZSHp1dV9FR1pndw?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-23T08:55:22",
+   "Title": "U.S. PCE inflation was hotter than expected in November at 3.8%",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQXzJQZ3VEdzg2azg4U3cxZHZ2NUhQVkstQzhVVjY0UDVCWF9PQXZjbjN0RE5wal8tU2dvcm9VV2czZmpaMnRHSDRfVTBKdE5URkdVUTdNY1hlVmViZExqeWhWRjNSQmJBcEVHX3NySWEtMlJuMUMwVW4zeFliM0RiOEt2YlRabGs?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T08:54:25",
+   "Title": "The Fed's Preferred Inflation Gauge Climbed More Than Expected Last Month, Cementing Rate Hike Forecasts",
+   "Source": "Yahoo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUGlhYUoyWjlDTTI1VEJRUEp6QkhHOV9KdXVKZlozZlNHai03M21JNEI0WlJ0QzVlNXBIck1jeE5tRWRrR3Q2Y0RPb2N4cGEyMlphdktfZHdjMHFJMlE0cDlWbEFiVDFsb0NjYjFEUGVIaEdoNzFGQkJYeVpsa0xUT2ZQVV9yc3MzN1VYc3pyUVlocUQwZkxtQjVXYjBodkM1aE9UZFJ3?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-23T08:54:00",
+   "Title": "US 3Q GDP/FINAL REVISION: REAL FINAL SALES TO PRIVATE PURCHASERS +5.5%, -0.3; REAL GROSS OUTPUT +3.7%; REAL GROSS DOMESTIC INCOME +4.6%. +0.2",
+   "Source": "TradingView",
+   "URL": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNU2RPOC1JTE9VamxVZmNET1NsZUN5MXdfWGZVYVhwMWN3QUV6TExYaThZTkFJaUV5endqRUxBbERCZXRyYk5zR0JTUjhkR296Mmh4NnNGY25JOEdZNXMtdHpSeEtCMzUydzVvQmlBTHEzQ1k5NFhxSXoybm1DblJHSTMzeEZPWVpIUmpQTDVVSzJ0d09Da1NXVnQ3YlNFbkFPcndOM1NQT3lvOGZLV25MSG1KTlRQclFvTHN2SWdhd3NvM1VlLU1Dc2VvT1ZWa2VhLUNBRFRPeVdxeHRienBvWGFyNXFnTmZ0OGpaeGpsSDBwUEh1VUFrNG1JaEwyTFYyeTRqbkRGRGVQWlVIOGN1RWU2VWpRQQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T08:53:39",
+   "Title": "Canada’s economy tracking decline after October expansion",
+   "Source": "Canadian Mortgage Trends",
+   "URL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdjBra0oxQVRrM0dwNVlKX1RTWVhHUGZjdFpwU2N1c2VkSlVRMUt4MlhJZW52MTBEWmZBZU9JbUQ2ek4tanlidXkyMlU3QUM0UmZxTzNlaXVHV09vcms1WS1McHo4dDR3MjBRYVJ0SS1LQlJJcnJKLXlXZFVCeVV3QVVPcnpveXFXSFRJVncydnZkbkswaDVheVpOZE4yNkVockx3d2djcw?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T08:53:03",
+   "Title": "Brazil’s annual inflation tops 5% as food prices surge",
+   "Source": "Anadolu Ajansı",
+   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdGs4WUZpeWxxSUNTSGpmV0IxYk16OE51b0ozTHdxNFRIbkt0cFBVUVhfWHpjOFBEM1lIbkhOdXZ1akh4RnR6dTY3U0pwVzNpdTNMZUdmNmdrdU5tS2htLW4zOTBUT0N5RHBpMy1kX0dYSEc3anBNUkJobXNPN0V2czM1ckM0d0FVWlplaTZheGktRXdr?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T08:53:00",
+   "Title": "Canada GDP Tracking Weaker After Return to Growth in October",
+   "Source": "WSJ",
+   "URL": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTXJIWkEycFpjUVZmSXFjMjR4N3ktWlM1d2QtUmFMSUVweS1QWVdXRzdUYS1JTldKOTZxWnRoeEZDaHhFYWlSczJXX1llbGhhaWgzZy13ZW9BSmtQU21fUGt2bERLUkttbkVmTGhhMTQwNk43ZWFYbEhuZFlrOGZLMnItRW94ZTYtc3paaV9hcG9POV84REtwVzhqN1FSQQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T08:51:17",
+   "Title": "Canada's Payrolls Edge Higher in October Driven by Healthcare, Public Administration",
    "Source": "marketscreener.com",
-   "URL": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZmJyNnRleGxSM05lV3lCNzJWUTA5amE4dVpPWWpQb1Zyb0VIXzBMdlV1WWRuVkVydm1rRFVITGlDSFB6X1dBY2l6UE1qd1dQcnpUcnVNTGpsR2w4XzV6U3E4YUZGUENZbWxxZ3RFeUlrYUpKeUxKNDlBWmtLdlctQ1pRSk5uRFR5R3h5UXdaYXBNa3VTTUc5NlAwMjY4RjlyVEZQTWRkc2lnNVBSVFZhbkM4aXFFbmF4N0ZYaEZndU1NbXpSbVFkRQ?oc=5",
+   "URL": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQODhCZTk1bVJvRV91YUk0T3VIVFNfc0hwWHprcWlSZjk3MHVwM3d4MTJGZmhWTU1qUWtIZkxCdkdkYzMta2FxZWdhN2RVSGd1M3NKRFRRXzU4cHVMR0dTMWNIaVpfZmVJakowSVFVYmlTUDNTZmxxY3Zva1ZiY0JNNlNrWGxuSVRuTUVvOE4zaUhwalRrSzA1M0IwMkZ1andWaFFmdGQwQ2FpVVZsR1JrckVidTYxMnhUdThhSGdrTWlEamdhMUZ2SlAyczJGOGFWSmc?oc=5",
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-22T20:21:27",
-   "Title": "Strategist picks Chevron & Pfizer for dividends as S&P risks rise",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.thestreet.com/investing/chevron-pfizer-could-offer-income-security-as-sp-500-risks-rise?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T20:17:00",
-   "Title": "‘We Wouldn’t Wait for a Meaningful Pullback,’ Morgan Stanley’s Mike Wilson Just Told Investors. Here’s What Waiting Did to a 63-Year-Old’s $300,000 the Last 22 Times Stocks Jumped This Fast",
-   "Source": "Yahoo Finance",
-   "URL": "https://247wallst.com/investing/2026/12/22/we-wouldnt-wait-for-a-meaningful-pullback-morgan-stanleys-mike-wilson-just-told-investors-heres-what-waiting-did-to-a-63-year-olds-300000-the-last-22-times-stocks-jumped-this-fast/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T20:16:37",
-   "Title": "Gold News: Oil-Driven Inflation Fears Keep Spot Gold Under Pressure Ahead of PCE",
-   "Source": "FXEmpire",
-   "URL": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUhRZEtncE44aEtBU054V0RCakU5UDdfdW9lRXBIaTNWcUpocjZxUTkwM2ZQRmZNWWpUX0ZQLUpxNkV1Nzl0RjRMVVRram1xNUhkN3NjdE5HLTBsMXV4T0dSQ1NKOVBVekU3MGpZNmU0WmVDYUNRTFhxQVJsVGtEZWlnOEYtS010YmxNVmwtQ2llVXl3Um1rYzk4aGc0cWluLVJBSk14TEJTVGhaSFFaME02VmVaMVhndWprV3FyMHR3bGdneUJBeVB3?oc=5",
+   "Time": "2026-12-23T08:50:28",
+   "Title": "Monthly US inflation slows as expected in November",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
    "Tag": "Economy"
   }
  ],
