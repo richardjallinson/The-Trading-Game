@@ -1069,7 +1069,7 @@ def main():
     force = "--force" in sys.argv
     mode = args[0] if args else "scan"
     now = now_et(); today = now.date()
-    if not trading_day(today) and not force and mode != "radar":
+    if not trading_day(today) and not force and mode not in ("radar", "rollover"):
         print(f"{today} is not a TSX trading day; nothing to do."); return 0
     if not force:
         if mode == "scan" and (now.hour, now.minute) < (9, 45):
