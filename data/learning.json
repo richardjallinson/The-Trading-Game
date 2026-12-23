@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:52:59",
+ "updated": "2026-12-23T18:52:59",
  "date": "2026-12-23",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
@@ -4595,12 +4595,12 @@
   },
   "XUT": {
    "Ticker": "XUT",
-   "Days": 251,
+   "Days": 246,
    "As of": "2026-12-23",
-   "Year %": 27.26,
-   "Daily swing %": 0.68,
-   "Any 5 days %": 0.47,
-   "Any 5 days up": 0.66,
+   "Year %": 26.75,
+   "Daily swing %": 0.69,
+   "Any 5 days %": 0.48,
+   "Any 5 days up": 0.67,
    "Today": [
     "New 20-day high"
    ],
@@ -4614,10 +4614,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 61,
+     "Times": 59,
      "Avg next day %": 0.17,
      "Avg 5 days %": 0.55,
-     "Up after 5 days": 0.67
+     "Up after 5 days": 0.66
     },
     {
      "Setup": "3 down days in a row",
@@ -6636,7 +6636,7 @@
    "Symbol": "XIT",
    "Oil": {
     "Beta": -0.11,
-    "Corr": -0.15
+    "Corr": -0.16
    },
    "US 10-yr yield": {
     "Beta": 1.25,
