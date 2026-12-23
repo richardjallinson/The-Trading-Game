@@ -3,7 +3,7 @@
 
 Record type "Vote" (public database): fields "round" (Int64, queryable) and "pick" (full player name);
 recordName "vote-r<round>-<user>", so one vote per Apple ID per round. Votes changed after the cutoff
-(end of Day 3 of the round, 4 PM ET) don't count.
+(close of Day 3 of Round 1, close of Day 1 of every later round) don't count.
 
 Called by tools/referee.py on every run. Needs CLOUDKIT_KEY_ID and CLOUDKIT_PRIVATE_KEY (the same
 server key as the instant alerts); without them the old "votes" block is kept as it is.
@@ -15,33 +15,20 @@ from zoneinfo import ZoneInfo
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import referee  # noqa: E402
+import rounds  # noqa: E402
 
 CONTAINER = "iCloud.com.richardallinson.botsvsbaystreet"
 ET = ZoneInfo("America/Toronto")
-ROUND1_START = datetime.date(2026, 12, 11)
-ROUND_DAYS = 10
-CUTOFF_DAY = 3
-
-
-def trading_days_from(start, n):
-    out, d = [], start
-    while len(out) < n:
-        if referee.trading_day(d):
-            out.append(d)
-        d += datetime.timedelta(days=1)
-    return out
 
 
 def round_days(number):
-    start = ROUND1_START
-    for _ in range(number - 1):
-        last = trading_days_from(start, ROUND_DAYS)[-1]
-        start = trading_days_from(last + datetime.timedelta(days=1), 1)[0]
-    return trading_days_from(start, ROUND_DAYS)
+    """Trading days of the round (tools/rounds.py: R1 ten days, R2 Dec 29-31, then Monday-Friday weeks)."""
+    return rounds.days(number, referee.trading_day)
 
 
 def cutoff(number):
-    d = round_days(number)[CUTOFF_DAY - 1]
+    d = round_days(number)
+    d = d[min(rounds.cutoff_day(number), len(d)) - 1] if d else datetime.date(2026, 12, 15)
     return datetime.datetime(d.year, d.month, d.day, referee.close_hour(d), 0, tzinfo=ET)
 
 
@@ -153,4 +140,5 @@ if __name__ == "__main__":
     g = json.load(open(referee.GAME, encoding="utf-8"))
     print("Round 1 days:", [str(d) for d in round_days(1)], "cutoff", cutoff(1))
     print("Round 2 days:", [str(d) for d in round_days(2)], "cutoff", cutoff(2))
+    print("Round 3 days:", [str(d) for d in round_days(3)], "cutoff", cutoff(3))
     update(g, referee.now_et())
