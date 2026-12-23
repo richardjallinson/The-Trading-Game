@@ -1,13 +1,13 @@
 {
- "Updated (ET)": "2026-12-23T15:50:04",
+ "Updated (ET)": "2026-12-23T15:51:47",
  "Sectors": [
   {
    "Sector": "Energy",
    "ETF": "XEG",
-   "Today %": 1.22,
-   "Week %": 6.18,
-   "Month %": 4.25,
-   "Vs TSX (week)": 3.08,
+   "Today %": 1.23,
+   "Week %": 6.2,
+   "Month %": 4.27,
+   "Vs TSX (week)": 3.1,
    "Quote (ET)": "2026-12-23 15:50"
   },
   {
@@ -22,20 +22,20 @@
   {
    "Sector": "Financials",
    "ETF": "XFN",
-   "Today %": 1.0,
-   "Week %": 2.83,
-   "Month %": -1.87,
-   "Vs TSX (week)": -0.27,
-   "Quote (ET)": "2026-12-23 15:50"
+   "Today %": 1.05,
+   "Week %": 2.89,
+   "Month %": -1.81,
+   "Vs TSX (week)": -0.21,
+   "Quote (ET)": "2026-12-23 15:51"
   },
   {
    "Sector": "Banks",
    "ETF": "ZEB",
-   "Today %": 1.1,
-   "Week %": 2.55,
-   "Month %": -3.25,
-   "Vs TSX (week)": -0.55,
-   "Quote (ET)": "2026-12-23 15:50"
+   "Today %": 1.19,
+   "Week %": 2.64,
+   "Month %": -3.16,
+   "Vs TSX (week)": -0.46,
+   "Quote (ET)": "2026-12-23 15:51"
   },
   {
    "Sector": "Health care",
@@ -58,11 +58,11 @@
   {
    "Sector": "Gold miners",
    "ETF": "XGD",
-   "Today %": 0.95,
-   "Week %": 2.05,
-   "Month %": 9.81,
-   "Vs TSX (week)": -1.05,
-   "Quote (ET)": "2026-12-23 15:50"
+   "Today %": 0.93,
+   "Week %": 2.03,
+   "Month %": 9.79,
+   "Vs TSX (week)": -1.07,
+   "Quote (ET)": "2026-12-23 15:51"
   },
   {
    "Sector": "Materials",
@@ -76,19 +76,19 @@
   {
    "Sector": "Utilities",
    "ETF": "XUT",
-   "Today %": 1.6,
-   "Week %": 1.47,
-   "Month %": 6.62,
-   "Vs TSX (week)": -1.63,
+   "Today %": 1.55,
+   "Week %": 1.42,
+   "Month %": 6.57,
+   "Vs TSX (week)": -1.68,
    "Quote (ET)": "2026-12-23 15:50"
   },
   {
    "Sector": "Real estate",
    "ETF": "XRE",
-   "Today %": 0.31,
-   "Week %": 0.81,
-   "Month %": 1.25,
-   "Vs TSX (week)": -2.29,
+   "Today %": 0.37,
+   "Week %": 0.87,
+   "Month %": 1.31,
+   "Vs TSX (week)": -2.23,
    "Quote (ET)": "2026-12-23 15:50"
   },
   {
@@ -107,51 +107,51 @@
    "Week %": 3.1,
    "Month %": 3.89,
    "Vs TSX (week)": 0.0,
-   "Quote (ET)": "2026-12-23 15:50"
+   "Quote (ET)": "2026-12-23 15:51"
   }
  ],
  "Live cues": [
   {
    "Cue": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7431.75,
-   "Day %": 0.65,
-   "Time (ET)": "2026-12-23 15:40"
+   "Price": 7430.25,
+   "Day %": 0.63,
+   "Time (ET)": "2026-12-23 15:41"
   },
   {
    "Cue": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28084.25,
-   "Day %": 0.97,
-   "Time (ET)": "2026-12-23 15:40"
+   "Price": 28080.25,
+   "Day %": 0.96,
+   "Time (ET)": "2026-12-23 15:41"
   },
   {
    "Cue": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50445.0,
-   "Day %": 0.54,
-   "Time (ET)": "2026-12-23 15:40"
+   "Price": 50441.0,
+   "Day %": 0.53,
+   "Time (ET)": "2026-12-23 15:41"
   },
   {
    "Cue": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 15.87,
-   "Day %": -8.53,
-   "Time (ET)": "2026-12-23 15:34"
+   "Price": 15.85,
+   "Day %": -8.65,
+   "Time (ET)": "2026-12-23 15:36"
   },
   {
    "Cue": "TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35282.89,
+   "Price": 35282.69,
    "Day %": 0.95,
-   "Time (ET)": "2026-12-23 15:50"
+   "Time (ET)": "2026-12-23 15:51"
   },
   {
    "Cue": "WTI oil",
    "Symbol": "CL=F",
-   "Price": 81.47,
-   "Day %": -3.4,
-   "Time (ET)": "2026-12-23 15:39"
+   "Price": 81.46,
+   "Day %": -3.41,
+   "Time (ET)": "2026-12-23 15:41"
   }
  ],
  "Scorecards": {
@@ -177,7 +177,7 @@
     {
      "Ticker": "SPXU",
      "Kind": "Momentum",
-     "Gain %": 12.59
+     "Gain %": 12.76
     }
    ],
    "Last closed": [
@@ -220,7 +220,7 @@
     {
      "Ticker": "SPXU",
      "Kind": "Dip/turnaround",
-     "Gain %": 7.1
+     "Gain %": 7.26
     },
     {
      "Ticker": "CNDU",
@@ -329,7 +329,7 @@
     {
      "Ticker": "SPXU",
      "Kind": "Momentum",
-     "Gain %": 7.03
+     "Gain %": 7.19
     }
    ],
    "Last closed": [
@@ -399,7 +399,7 @@
     {
      "Ticker": "HOU",
      "Kind": "Commodity",
-     "Gain %": 0.57
+     "Gain %": 0.52
     }
    ],
    "Last closed": [
