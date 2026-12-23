@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:52:48",
+ "updated": "2026-12-23T10:50:59",
  "date": "2026-12-23",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
@@ -993,6 +993,19 @@
      "Verdict": "Too early to judge (no close since)."
     },
     {
+     "Game": "Regular",
+     "Time (ET)": "2026-12-23T10:48:00",
+     "Action": "Sell",
+     "Ticker": "CLS",
+     "Shares": 3,
+     "Price": 322.95,
+     "Reason": "Sold Celestica because its momentum is gone: down 8% today after 7% yesterday while the TSX rises, with tech the weakest group.",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
+    },
+    {
      "Game": "Leveraged",
      "Time (ET)": "2026-12-15T09:47:00",
      "Action": "Buy",
@@ -1165,6 +1178,7 @@
     "Regular Commodity: 2 closed, 0% wins, avg -1.08%",
     "Regular Dip/turnaround: 3 closed, 0% wins, avg -8.17%",
     "Regular Momentum: 5 closed, 80% wins, avg +4.89%",
+    "Regular Other: 1 closed, 0% wins, avg -0.69%",
     "Leveraged Commodity: 1 closed, 0% wins, avg -3.64%",
     "Leveraged Dip/turnaround: 1 closed, 0% wins, avg -1.13%",
     "Leveraged Momentum: 1 closed, 100% wins, avg +2.35%",
