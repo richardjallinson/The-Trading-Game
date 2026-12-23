@@ -27,6 +27,7 @@ if HERE not in sys.path:
 import rounds  # noqa: E402
 
 WAIT_MINUTES = 15       # after the End day's close (the 4:10 PM close run has scored it by then)
+LEVERAGED_R1_RESET = "2026-12-28"     # the Leveraged game's Round 1 -> 2 reset day (no tracker involved)
 DROP_ROW_KEYS = ("Today", "Today %", "Today date", "Report", "Dividends", "Vs hold", "Vs index")
 
 
@@ -86,7 +87,9 @@ def run(ref, game, now, dry=False, force=False):
         print("Rollover: this game's file has no round Number; nothing to do."); return False
     local = int(game["round"]["Number"])
     if n < 2 and not force:
-        print(f"Rollover ({ref.GAME_NAME}): Round {local} is archived and reset by the website thread; nothing to do."); return False
+        # Bay Street Round 1 is the website thread's (it needs the tracker). Leveraged Round 1 is reset here on Dec 28.
+        if ref.GAME_NAME == "regular" or now.date().isoformat() < LEVERAGED_R1_RESET:
+            print(f"Rollover ({ref.GAME_NAME}): Round {local} is archived and reset elsewhere (website thread, Dec 28 for Leveraged); nothing to do."); return False
     over, why = is_over(game, now, lambda d: ref.close_hour(datetime.date.fromisoformat(d)), force)
     if not over:
         print(f"Rollover ({ref.GAME_NAME}): Round {local} not finished: {why}."); return False
