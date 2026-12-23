@@ -26,6 +26,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import referee  # noqa: E402
 import votes    # noqa: E402  (CloudKit request signing)
+import rollover  # noqa: E402  (round archive and reset)
 
 MAX_SHARES = 1_000_000
 DUP_SECONDS = 20             # an identical order this soon after the last one is treated as a double tap
@@ -227,6 +228,13 @@ def run_one(dry):
         game.setdefault(k, [])
     if game["benchmark"].get("Start") is None:
         game["benchmark"] = new_game(now)["benchmark"]
+    # Follow the real game's round: when it moves on, archive this round's public file and give everyone a fresh start.
+    real_file = os.path.join(referee.REPO, "data", "wallstreet" if GAME == "open-wall" else "", "game.json")
+    try:
+        changed = rollover.run_open(referee, game, real_file, OUT, now, dry)
+    except Exception as e:          # never let a calendar or quote hiccup stop the order filling
+        print("Open game: round check failed:", repr(e)[:120])
+    reset_at = (game.get("round") or {}).get("Reset at")
 
     # Players: one row each, 10,000 to start. The public "Player id" is a hash; the CloudKit record stays private.
     by_id, gone = {}, []
@@ -288,6 +296,8 @@ def run_one(dry):
         seen[dkey] = placed
         if not oid or oid in done:
             continue
+        if reset_at and referee.iso(placed) < reset_at:
+            continue               # placed in an earlier round (the game was reset after it)
         dup = prev is not None and abs((placed - prev).total_seconds()) <= DUP_SECONDS
         pid = by_id[rid][1] if rid in by_id else ""
         row = next((s for s in game["standings"] if s.get("Player id") == pid), None) if pid else None

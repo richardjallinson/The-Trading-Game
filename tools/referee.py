@@ -376,6 +376,8 @@ def ingest(game, log, today, accepted=None):
             when = parse_time(r.get("decision_time_et"))
             if when is None:
                 reject("no decision time"); continue
+            if ROUND_FLOOR and when.date().isoformat() < ROUND_FLOOR:
+                continue                          # an earlier round's trade (archived)
             last = max((parse_time(t.get("Decision time (ET)")) for t in game["trades"] if t.get("Player") == player
                         and parse_time(t.get("Decision time (ET)"))), default=None)
             if last and when < last:
@@ -662,6 +664,7 @@ def keep_bot_rows(game, old):
     lessons and report status the referee already published, until the tracker catches up."""
     log = {"rejected": []}
     ensure_players(game)
+    set_floor(old)
     ingest(game, log, now_et().date(), accepted=old.get("trades", []))
     merge_reports(game)
     # Positions the tracker doesn't carry (e.g. the human player's, rebuilt at cost by ingest) take the
@@ -728,6 +731,8 @@ def merge_reports(game):
                              "Quote": (r.get("quote") or "").strip(), "Lesson": (r.get("lesson") or "").strip(),
                              "Evidence": (r.get("evidence") or "").strip(), "Action": (r.get("action") or "").strip()})
         for r in rows:
+            if ROUND_FLOOR and str(r.get("Date", ""))[:10] < ROUND_FLOOR:
+                continue                          # an earlier round's quote (archived); lessons keep running
             if r.get("Quote") and not any(q.get("Player") == player and str(q.get("Date", ""))[:10] == r["Date"]
                                           for q in game.setdefault("quotes", [])):
                 game["quotes"].append({"Date": r["Date"], "Player": player, "Quote": r["Quote"]})
@@ -992,6 +997,17 @@ def stamp_round(game):
         r.update(Start=d["Start"], End=d["End"], Days=d["Days"])
 
 
+ROUND_FLOOR = None      # first date whose trades and quotes count in this game's current round (None in Round 1)
+
+
+def set_floor(game):
+    """From Round 2 on, trades and quotes dated before the round's Start belong to an earlier round: the players'
+    cumulative trades.csv / reports files must not put them back after the archive and reset (tools/rollover.py)."""
+    global ROUND_FLOOR
+    import rollover
+    ROUND_FLOOR = rollover.floor_for(game, (SIDE_GAMES.get(GAME_NAME) or {}).get("round_offset", 0))
+
+
 def new_side_game(name):
     """A fresh data/<name>/game.json: a C$10,000 account per player, TSX benchmark from the close before the start."""
     cfg = SIDE_GAMES[name]
@@ -1066,9 +1082,21 @@ def main():
     log = json.load(open(LOG, encoding="utf-8")) if os.path.exists(LOG) else {"rejected": []}
     ensure_players(game)
     stamp_round(game)
+    set_floor(game)
     before = json.dumps(game, sort_keys=True)
     nrej = len(log["rejected"])
 
+    if mode == "rollover":                     # archive a finished round and reset the game (tools/rollover.py)
+        import rollover
+        changed = rollover.run(sys.modules[__name__], game, now, dry, force)
+        if changed and not dry:
+            if GAME_NAME == "regular":
+                update_votes(game, now)
+            with open(GAME, "w", encoding="utf-8") as f:
+                json.dump(game, f, indent=1, ensure_ascii=False); f.write("\n")
+        elif changed:
+            print("(dry run, nothing written)")
+        return 0
     if mode == "prices":                       # 15-minute price-only refresh: no trades, orders, reports or alerts
         if not force and not ((9, 30) <= (now.hour, now.minute) and now.hour * 60 + now.minute <= close_hour(today) * 60 + 15):
             print("Market closed; price refresh skipped."); return 0

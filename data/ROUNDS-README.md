@@ -26,7 +26,16 @@ Standings rows may carry `"Color": "#RRGGBB"` for a new player (any number of pl
 - `holidays`: extra TSX closure days (yyyy-MM-dd) not in the app's built-in list.
 - `note`: one line shown under the Hall of Fame (e.g. "Grok joins in Round 3").
 
-## At the end of a round
+## At the end of a round (automatic from Round 2)
+`python3 -I tools/referee.py rollover [--game=leveraged|wallstreet]` (workflow mode "rollover", kicked every weekday at
+4:25 PM ET) does steps 1-3 for each game by itself once the round's last day has its 4:10 PM Close point; it does nothing
+on any other day and is safe to run twice. Archives: data/rounds/round-N.json (Bay Street), data/leveraged/rounds/,
+data/wallstreet/rounds/ (its own numbering), data/open/rounds/ and data/open/wallstreet/rounds/ (the open player games,
+which follow the real game's round). Lessons keep running; quotes, picks, trades and positions restart. After the reset the
+referee ignores trades and quotes dated before the round's Start. Round 1 of Bay Street and Leveraged (ends Dec 24) is
+archived and reset by hand; the steps below are what it does.
+
+
 1. Copy the final data/game.json to data/rounds/round-N.json.
 2. Add the round to `past` in data/rounds.json (winner = top of the final standings).
 3. Reset data/game.json for the next round: every player back to $10,000, empty trades,
