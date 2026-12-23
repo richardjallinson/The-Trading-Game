@@ -8,9 +8,8 @@
   // The side games: each has its own data file, first trading day, allowed funds and labels.
   const SIDE = {
     leveraged: {file: 'data/leveraged/game.json', start: '2026-12-15', kicker: 'Leveraged game · ', sub: 'Oil, TSX 60 and S&P 500 2x funds only'},
-    // Bots vs. Wall Street: NYSE + Nasdaq stocks in US$, judged against the S&P 500 (and Hold QQQ). Its Round 1 = the Canadian Round 2.
-    wallstreet: {file: 'data/wallstreet/game.json', start: '2026-12-29', end: '2027-01-12', round: 1, base: '2026-12-28', bench: 'S&P 500', cur: 'US$',
-      days: ['2026-12-29', '2026-12-30', '2026-12-31', '2027-01-04', '2027-01-05', '2027-01-06', '2027-01-07', '2027-01-08', '2027-01-11', '2027-01-12'],
+    // Bots vs. Wall Street: NYSE + Nasdaq stocks in US$, judged against the S&P 500 (and Hold QQQ). Its Round 1 = the Canadian Round 2 (Dec 29-31); weekly rounds from Jan 4.
+    wallstreet: {file: 'data/wallstreet/game.json', start: '2026-12-29', end: '2026-12-31', round: 1, bench: 'S&P 500', cur: 'US$',
       kicker: 'Wall Street game · ', title: 'Bots vs. Wall Street', banner: 'banner-wallstreet.jpg', poster: 'poster-wallstreet.jpg', bannerAlt: 'Bots vs. Wall Street poster: Jerry, Gemini, Grok and Claude in suits in a Wall Street trading office, with the New York skyline at sunset behind them.', sub: 'NYSE and Nasdaq stocks', money: 'US$10,000'},
   };
   const GAME = SIDE[asked || saved] ? (asked || saved) : 'regular';
@@ -100,7 +99,6 @@
   const AVATARS = { gemini: 'avatar-gemini.jpg', jerry: 'avatar-jerry.jpg', claude: 'avatar-claude.jpg', grok: 'avatar-grok.jpg' };
   const avatarFor = (name) => { const k = String(name || '').split(' ')[0].toLowerCase(); if (!AVATARS[k]) return null; const i = el('img', 'tg-avatar'); i.src = AVATARS[k]; i.alt = name + ' picture'; i.style.borderColor = color(name); return i; };
   const dotFor = (name, kind) => { const d = el('span', 'tg-dot'); d.style.background = color(name, kind); return d; };
-  const days = (G && G.days) || ['2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18', '2026-12-21', '2026-12-22', '2026-12-23', '2026-12-24'];
 
   // Poster toggle
   document.querySelectorAll('.tg-banner').forEach((btn) => btn.addEventListener('click', () => {
@@ -168,22 +166,27 @@
 
   // Day counter
   const t = new Intl.DateTimeFormat('en-CA', {timeZone: 'America/Toronto', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date());
-  const rStart = (D.round && D.round.Start) || (LEV ? G.start : days[0]);
-  const rEnd = (D.round && D.round.End) || days[days.length - 1];
-  const rDays = days.filter((d) => d >= rStart && d <= rEnd);
+  // Round days come from the round's own Start/End in the data (rounds vary: 10 days, 3 days, then Mon-Fri weeks),
+  // counted on the game's exchange calendar (TSX, or NYSE for Wall Street).
+  const rStart = (D.round && D.round.Start) || (LEV ? G.start : '2026-12-11');
+  const rEnd = (D.round && D.round.End) || (LEV ? G.end || '2026-12-24' : '2026-12-24');
+  const rDays = []; for (let d = rStart, i = 0; d <= rEnd && i < 400; d = nextDay(d), i++) if (isTradingDay(d)) rDays.push(d);
+  const prevDay = (d) => { const m = d.match(/^(\d{4})-(\d{2})-(\d{2})$/); let x = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3])); do { x = new Date(x.getTime() - 864e5); } while (!isTradingDay(x.toISOString().slice(0, 10))); return x.toISOString().slice(0, 10); };
   // The race starts from the close of the trading day before the game's first day.
-  const startDate = LEV ? (G.base || days[days.indexOf(rStart) - 1] || '2026-12-14') : '2026-12-10';
+  const startDate = (D.round && D.round['Base date']) || prevDay(rStart);
+  if ($('tg-since')) $('tg-since').textContent = 'the ' + when(startDate, true) + ' close';
   const n = rDays.filter((d) => d <= t).length;
   $('tg-day').textContent = n === 0 ? 'Starts ' + when(rDays[0], true) : t > rDays[rDays.length - 1] ? 'Round finished' : rDays.includes(t) ? 'Trading day ' + n + ' of ' + rDays.length : 'After day ' + n + ' of ' + rDays.length;
-  if (LEV) {
-    $('tg-kicker-game').textContent = G.kicker;
-    // A game that hasn't started yet: "Round 1 starts Tue Dec 29" (its own round, not Bay Street's).
-    const rn = (D.round && D.round.Number) || G.round || 1; const kp = $('tg-kicker-game').parentNode;
-    if (n === 0 && kp) { const wd = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][new Date(rDays[0] + 'T12:00:00Z').getUTCDay()]; kp.textContent = G.kicker + 'Round ' + rn + ' starts ' + wd + ' ' + when(rDays[0], true); }
+  {
+    // Round line: "Round 2 · Trading day 1 of 3", or before it starts "Round 2 starts Tue Dec 29" (each game's own round).
+    const kick = LEV ? G.kicker : ''; $('tg-kicker-game').textContent = kick;
+    const rn = (D.round && D.round.Number) || (G && G.round) || 1; const kp = $('tg-kicker-game').parentNode;
+    if (n === 0 && kp && rDays.length) { const wd = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][new Date(rDays[0] + 'T12:00:00Z').getUTCDay()]; kp.textContent = kick + 'Round ' + rn + ' starts ' + wd + ' ' + when(rDays[0], true); }
     else if (kp && kp.childNodes[1] && kp.childNodes[1].nodeType === 3) kp.childNodes[1].nodeValue = 'Round ' + rn + ' · ';
+  }
+  if (LEV) {
     $('tg-sub-game').textContent = G.sub + ' · ' + (G.money || '$10,000') + ' of pretend money each';
     if (G.bench) { const tl = $('tg-tsxline'); if (tl && tl.firstChild && tl.firstChild.nodeType === 3) tl.firstChild.nodeValue = ' The ' + BM + ' is '; }
-    $('tg-since').textContent = 'the ' + when(startDate, true) + ' close';
     const pk = $('picks'); if (pk) pk.hidden = true;
   }
   if (t === '2026-12-24' && $('tg-cadence')) $('tg-cadence').textContent = $('tg-cadence').textContent.replace('3:45 PM ET', '12:45 PM ET');
