@@ -190,6 +190,9 @@ if __name__ == '__main__':
             import referee
             old = json.load(open(os.path.join(REPO, 'data', 'game.json'), encoding='utf-8'))
             referee.keep_bot_rows(data, old)
+            # The round (Number/Start/End) is set in data/game.json at each round change; a tracker rebuild keeps it.
+            if isinstance(old.get('round'), dict):
+                data.setdefault('round', old['round'])
         except Exception as e:
             print('note: could not merge referee rows:', e)
         print('wrote', write_json(data))
