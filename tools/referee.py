@@ -31,6 +31,9 @@ ET = ZoneInfo("America/Toronto")
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(HERE, "scan"))   # sectors.py, scorecard.py (shared with every player's scan)
+if HERE not in sys.path:
+    sys.path.insert(0, HERE)                      # python -I leaves the script's folder off the path
+import rounds                                      # the round calendar (tools/rounds.py)
 GAME = os.path.join(REPO, "data", "game.json")
 LOG = os.path.join(REPO, "data", "referee-log.json")
 TOOLS = os.path.join(REPO, "data", "bot-tools.json")
@@ -45,8 +48,8 @@ SIDE_GAMES = {
                   "note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only"},
     # Bots vs. Wall Street (person said build it Dec 18; starts with Round 2 on Tue Dec 29): NYSE/Nasdaq stocks and
     # ETFs, US$10,000 each, US market hours and holidays, benchmark S&P 500 + "Hold QQQ". Spec: WALLSTREET-SPEC.md.
-    "wallstreet": {"allowed": None, "market": "US", "start": "2026-12-29", "end": "2027-01-12", "hold": "QQQ",
-                   "hold_label": "Hold QQQ (Nasdaq 100)", "round": 1,
+    "wallstreet": {"allowed": None, "market": "US", "start": "2026-12-29", "end": "2026-12-31", "hold": "QQQ",
+                   "hold_label": "Hold QQQ (Nasdaq 100)", "round": 1, "round_offset": 1,
                    "note": "Wall Street game: NYSE and Nasdaq stocks and ETFs, US$"},
     # "oil" (HOU/HOD only) was built Dec 16 and taken out the same evening at the person's ask; it may come back
     # after Dec 24 as {"allowed": OIL, "start": ..., "end": ..., "hold": "HOU", "hold_label": "Hold HOU (2x oil)", ...}.
@@ -972,6 +975,23 @@ def close_before(ticker, date_iso):
     return [(d, round(c, 2)) for d, c in closes if d < date_iso][-1]
 
 
+def stamp_round(game):
+    """From Round 2 on, write the round's Start, End and Days (trading days of THIS market) into game["round"], from the
+    shared calendar in tools/rounds.py (R1 ten days, R2 Dec 29-31, then Monday-Friday weeks). The apps and the website
+    read these instead of counting ten days. A game whose file has no "round" field (Round 1 of the Regular game) or is
+    still in Round 1 is left exactly as it is. The Wall Street game numbers its own rounds from 1 on Dec 29 (offset 1)."""
+    r = game.get("round")
+    if not isinstance(r, dict) or not r.get("Number"):
+        return
+    offset = (SIDE_GAMES.get(GAME_NAME) or {}).get("round_offset", 0)
+    n = int(r["Number"]) + offset
+    if n < 2 and not offset:
+        return
+    d = rounds.describe(n, trading_day)
+    if d:
+        r.update(Start=d["Start"], End=d["End"], Days=d["Days"])
+
+
 def new_side_game(name):
     """A fresh data/<name>/game.json: a C$10,000 account per player, TSX benchmark from the close before the start."""
     cfg = SIDE_GAMES[name]
@@ -981,7 +1001,9 @@ def new_side_game(name):
     else:
         sdate, start = close_before(BENCH_SYM, cfg["start"]); asof = sdate + "T16:00:00"
     extra = {"currency": CURRENCY, "market": "NYSE and Nasdaq"} if cfg.get("market") == "US" else {}
-    return {"game": name, **extra, "round": {"Number": cfg.get("round", 1), "Start": cfg["start"], "End": cfg["end"]},
+    return {"game": name, **extra, "round": {"Number": cfg.get("round", 1), "Start": cfg["start"], "End": cfg["end"],
+                                                      **({"Days": rounds.describe(cfg["round"] + cfg.get("round_offset", 0), trading_day)["Days"]}
+                                                         if cfg.get("round_offset") else {})},
             "allowed": sorted(cfg["allowed"]) if cfg.get("allowed") else "NYSE and Nasdaq stocks and ETFs (no 3x funds)",
             "updated": iso(now_et()),
             "standings": [{"Player": s["Player"], "Total value": START_CASH, "Return": 0.0, "Cash": START_CASH,
@@ -1043,6 +1065,7 @@ def main():
     game = json.load(open(GAME, encoding="utf-8"))
     log = json.load(open(LOG, encoding="utf-8")) if os.path.exists(LOG) else {"rejected": []}
     ensure_players(game)
+    stamp_round(game)
     before = json.dumps(game, sort_keys=True)
     nrej = len(log["rejected"])
 
