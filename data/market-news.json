@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-23T17:14:51",
+ "updated": "2026-12-23T17:52:55",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
    "Price": 7453.25,
-   "Change %": 0.94,
+   "Change %": 0.16,
    "As of (ET)": "2026-12-23T16:59:58"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
    "Price": 28198.5,
-   "Change %": 1.38,
+   "Change %": 0.2,
    "As of (ET)": "2026-12-23T16:59:58"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
    "Price": 50564.0,
-   "Change %": 0.78,
+   "Change %": 0.16,
    "As of (ET)": "2026-12-23T16:59:55"
   },
   {
@@ -46,9 +46,9 @@
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6963,
-   "Change %": -0.11,
-   "As of (ET)": "2026-12-23T17:14:13"
+   "Price": 0.6961,
+   "Change %": -0.14,
+   "As of (ET)": "2026-12-23T17:52:53"
   },
   {
    "Name": "Nikkei 225",
@@ -177,7 +177,70 @@
  ],
  "headlines": [
   {
-   "Time": "2026-12-23T17:07:46",
+   "Time": "2026-12-23T17:37:54",
+   "Title": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNc3JpWUdlbEllY0hRekhicUoyOGR0SEc5aTl6eWhZMXZQMmFiX2lFUGtfZGpnLTRiV1RSV2FzYm90ZzRYZzNhM1Zwc3JDY1RpeW14ZzdLakNmX3ZzcjVnNXI3WDYtVTU4eEJxLTFjV2ZsbGRVUE9mcmM3T19PeDZHMDhFS3A3QzF0MkN4Y25pSy05dzQzVWZPVmFGT2lYS0ZCR0VBRkkzQmxST3FHczNxMElrSmFaaUowMlRsUkFwcjhKMWl2SzdVUm81VUdDb090WHdLc0hNTDhid25iX1hjSmxWZXVpZktnTkQ4NmNhOHQ4NXgyUUoyOVcwWTZnN1NsR2hLb1JGQ0hHei13RFhDdTFR?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-23T17:32:56",
+   "Title": "News of the day: GDP growth, rate expectations, last-minute tax actions, the earnings mirage, gold price rebound and more",
+   "Source": "Yahoo! Finance Canada",
+   "URL": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LbTg1cDlCdDl5SFVLWFVfOVNrQUxzQzZ2ODRZV2M5RVJ3eC13VE1DNWl1a2QtbFp0REFnYW9WRlJEOHU5X2RSRWYzYm1tS1p6ajlmMWdLejdtbDJIb2NlcWlVUzJJRjc5eGJHejNFU2hKOGtGODBaN2dNZndtUQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T17:32:01",
+   "Title": "Why Anthropic Stock Surged Today",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.fool.com/investing/2026/12/23/why-anthropic-stock-surged-today/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-23T17:26:40",
+   "Title": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-23T17:19:38",
+   "Title": "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound",
+   "Source": "Yahoo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMUNLWlVCaEdwNG02VWFaeEpxUlRyaGdTVWphS0RGeDNpMkJlUkt6NWZpSEUzTGZUSUJWVEV2cGdlYkRRWUtnejhKNHB1eEJnNHVnc2MtUy1VTkstYmZnRzdEay12MHRycWlQelB5UzdmOHhaS2lna0VZaG9KZW95RzAyX0sxSlFEY3FvUWQyUVUzZjR6?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-23T17:19:34",
+   "Title": "Uruguay Hikes Key Rate to 6.25% Amid Above Target Inflation",
+   "Source": "Bloomberg.com",
+   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlZQU2lyWHdZX08xeHJ4VUhGNmNJRm9kR1dsXzB6b3pFX1ptUnhXMmdoZVBjWFhEdXBFZnJzTUU3T1RYa3hYd0QteFV4RXR6V1JRU1paejBxN19WQnlNQ2pZX2RJRDhNOFRLMUJfeEZtQU9jS2tMeHZqVDdlRlE1bjlFZWszN25JbHp0bV9mT1VRS3ppUi1NdzBtbFkyMXhMaE9kNWphaGpxV1FZaFE?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T17:19:28",
+   "Title": "S&P 500 could fall to 6,800 in 2027, says Piper Sandler's Craig Johnson",
+   "Source": "CNBC",
+   "URL": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSzV0aHk4NnJqM3F6UnA4d1R0aWQzTnd4TjZSZGU3b1FuUHlGQ2pfaHFwMklfOFExYm9oM2JpMGc2V29QNFhwVzgtcTdnaHpMeHdmQkF1RVJYSU5Nel9xSmpkdlVpT1lJX1ZBUFg2cE9wajN6eXFMM0R1Uk9UbEVySnZiSEJuQ3RLVVUyWVRDck16dW5VSnBQak8yVU1XT2RYSVJVWTlCbUNWeFpkNFRJ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-23T17:19:01",
+   "Title": "Stocks to End 2027 Up Significantly, Morgan Stanley's Entwistle Predicts",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/video/stocks-end-2027-significantly-morgan-221901173.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-23T17:14:05",
+   "Title": "Bank of Canada weighs AI's impact on hiring as federal Translation Bureau reduces workforce",
+   "Source": "Cryptopolitan",
+   "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRTBvUmdTNDdOTkoyUHNadkdfQTRtZmtwXzJhZURrVDhSX00wT2tMWHktNkhoZWNmT2JmREphVXg4eUdzeER4UU15N2xTcTRyMzdQd2UtVE5sUEJMWXhvclJNOEMtMmVhTWJOZFJyUkttT0lFb21paHNfZ2s2TTF5cFBwdi0yMDRWd0VnVEdUMFhaeklnNmhOSl83aDd4SHpnVldJd3RxdmRHQmxNZEs3OEs5LWpJMC1KZ3NsbllB?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-23T17:09:00",
    "Title": "Netcapital gets new Nasdaq notice over missing financial filings By Investing.com",
    "Source": "Investing.com Canada",
    "URL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWTREYWpNWTZKNFNoRllVNWk0dHhWekpNOEItQU9DYWxlenBiVUhpUHpFelNreVZnU2xWNkxYUVlTVExsSXRNSHZsSmhXOHZxZDA1YnZUZmQxMHRMX0JMMzY3UU1vWGlINlh3UUdjY25hS29UdVpWMXFMeDJURG41U1Y1bGt3UjBOWE5ZcEU3a0dvUDV2b3Rtc3dFUTUwcTFNLVI1SkN5MFhnLXdfcmh2bVFUTGhuSUs3YXFucWdZcFlYSHM?oc=5",
@@ -191,11 +254,32 @@
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-23T17:01:07",
+   "Time": "2026-12-23T17:03:47",
    "Title": "Chip boom puts $50,000 GDP per capita within reach — within a single year",
    "Source": "Korea JoongAng Daily",
    "URL": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbXVJSnhCN3BZa3RLNE5WcWRydXRsTVRwNzVVWG1DOEk4azVYRWo3VV9mYUpTc2lKQXNYYjJIUnU4NzNDVktIX1E0VWtpRDdfOTExVHlDemoxZ1JtaWNSakExWmR2ai1seHYxQ0pwaGNuMXZhejdXQVBJNER4SF9UY1FUc1hWSXFLUnpMQnlYZ3lpYTg1N2RURzNCXy1LSXMzMDM4UUVMaFBtY0hWLThjM0JHemN4S19DaHpsUC1uMA?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T17:01:00",
+   "Title": "Nasdaq-100 Index(R): What Lies Ahead and How to Navigate Increased Volatility With Options",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHBBb3hDMDhnMUpKei1CcTRYRjJYQ1pjSFhXczdTaDZfQUdwejQ3REVmYjdSbGExei0zRVY5Q1FXSWRuRG10T25pSEYyaHdkNGhxaHBlQlhIeFdMa0UxQ2ZRZ1ZfN0ZnbGxOZE5HaXlHeFFfcFlXX0F6X1ZMNnVUcm1FUUlncV9GZ1UzR0RwMTA3dk12bkpiOHRzTGhlTkhlSGlCcmUyV0lxR0VNZUp6NEhGQmV2dnVzZUltU0Rn?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-23T16:51:36",
+   "Title": "US Stocks Rise as Key Inflation Print Cools, Nvidia Recovers",
+   "Source": "Bloomberg.com",
+   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGJVb081WDNBazR4R2h1TTB4UEY5QW1vcmVfX3JrN29PNHZNSWMwQ1FYeTlsQTRuc1BOZW9aOERkc2haQkIyVXNLaEZMSGJrYmQ1OWJieW1TdjZpZURZTGEyZWJyN2NuZnZCWGRMSnZfNzVRMWh6SjNJVmFaSFBGeFQwWTZGMTg0blVUMkprOEJick51cFpUSWlYNmV2N2xEVkVNek9ZS1ppbmpEVks0TzJQZ1lPUQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T16:49:00",
+   "Title": "Foresight Regains Full Nasdaq Listing Compliance",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT1RJQjhHSWdGZEdfWGNpOE1iMHFrdFpyWDVZaXNJOEY1QnZtTkpTTkIwZzB4bmRhTi05ejVkTmQzVXpXYXp4TDkzeEduRFdsdlBHbWRWRUU2TGt1WGVVVkVJRVkxVWl1aE1XX2hFZTZlQTROaHhTMS1JME9sYTBNTzlhQ1VIRXM?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-23T16:47:18",
@@ -226,11 +310,39 @@
    "Tag": "Markets"
   },
   {
+   "Time": "2026-12-23T16:45:21",
+   "Title": "investingLive Americas FX news wrap 23 Dec: It's a Wrap: PCE inflation remains elevated, but AI stocks rebound ahead of Christmas",
+   "Source": "investingLive",
+   "URL": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaENMR19vWm1SRk1iM1RSTlhBVm0xQ1VmR3BSNnlmVnFFZHpQNmZEelZkbHJxVGdDSFNsMkpiNWpTb1FYQmQ1ZHNqMndjdUQtMnI0MmtFYmd5SjNScTVFU1FFbGFPMDJoT1dOMGRDRkNqYUhWNkRic0V4dzFqajhXX2Vqc09XbHV0eko5Q05FLURsRFQwelBRSkZVbEM1aWxwa3lqM1hVeXpBZTlxZnNkNUc0SmV0b0J4UGdQZ2E2RUo1NC16MHQyMU9nS3Z5ZFE4THFQRm9reVU1cUhza0E0MmJnVW1yUmQyNzFHRGF2TQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T16:43:19",
+   "Title": "Q3 GDP Strong, November Inflation Up, Disposable Income Increased",
+   "Source": "U.S. Congress Joint Economic Committee | (.gov)",
+   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMHdqbjY1VTdXREJxUlFjY0U0VjFsMU84TTZ4WG5PUU52a3JFOUNmYmRrN3d0LTh4R0R0WTkzLWtIS1h1QWN6ZTBQV3JlTWRzYzhPc2xpUEhhM1RFZEFoZXhiZXpvOUZIalRMV0ZTaVJxcWQ3M0hvcUphbmFYcWR5dkpxejZ2cjd4VjUzU0RKSmkxVzkwejJQQWltUnA0NkNUTTcw?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-23T16:40:57",
    "Title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap",
    "Source": "Bloomberg.com",
    "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T16:39:13",
+   "Title": "Big Gains for TSX at Noon",
+   "Source": "Baystreet.ca",
+   "URL": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZUkdrSTFZNkw2ajNmMDA2MWx0TzBUNWR4WXBvT3I2dE9DRThJUG5wUVlpbDJXU3EtTVd2ODZxN1NHcFFOZnRhWWV5Y2Y0MGZybEdXVUF1Q24weThyMzhPR2lhWE83T29SSl9saU1kb2tRamdEdE1NYdIBfkFVX3lxTFBndnVRalFVQWtFUHZrR0JRdXJxV3I3VzNCY1d4UHF0U0kzMFJUREt6djd0T1hBdGVTS29veW5mYjNtUVFmSFNydE9xckRjQlZQSjZuQ0ViRzJKVlFmNUdBamRsREpSd09UQ1REVzlzdjNwY0c1d0lBV041cG9oQQ?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-23T16:35:00",
+   "Title": "Royal Bank of Canada stock rises Wednesday, still underperforms market",
+   "Source": "MarketWatch",
+   "URL": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZHRob3JhV1h0dGFqa2pZZjZNTURJNHZ3c3AtM0hMbXdRMHdFUlNfaUZ6LUZTTnAxMVZSWFhUN0MzWXBmV1FoWTVhSTRZWDJHNUNUbXhfWGpFMURDSlFiMV9rLUFBcmZJaDZna0RrTmRRUV93bEh5Z1ZobEZFdjRiUk5zc0c0S3NiQ2JqNUxIaVFuQXZtbGZrOWc1OFd1YV9kN0p1bk8zRlk1VC0wOC1sZ1Jxd2VPVGw5OUlJekFhVVJocGgyWkYyTQ?oc=5",
+   "Tag": "Central banks"
   },
   {
    "Time": "2026-12-23T16:31:31",
@@ -254,6 +366,13 @@
    "Tag": "Markets"
   },
   {
+   "Time": "2026-12-23T16:26:46",
+   "Title": "\"The stock market has turned into a pinball machine\": The S&P 500 and Nasdaq rebounded ahead of Christmas",
+   "Source": "Oninvest",
+   "URL": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcTFZTTZBenVaUGZhUkRBN2I2cV9BVTBTNWR6WmpiYnV5Umc4YV9IYVlUbERCYlF1a2pjLUgwdnQtcGpuSXl2WGU4dVNhLVd2eGNRVmpMYXNNUXpaaXItaHFJdzhhblIxdmdWRWNWRUQta0FpRE1qUFhQenIzSlI1VzZCcG5kbzk1TzNWRjdUSkxFSGpBVkE1Szl5QWNEYVlBbWcwUFQtNnN6LXFkTHp5LURpMmlJbWdmZXJMamxxWWhtYkE2bVh4bHBlR3RPY3I3VE9RZmdKcUwzdw?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-23T16:26:00",
    "Title": "Market Shrugs Off Inflation Ahead of Christmas Holiday",
    "Source": "RealMoney Pro",
@@ -266,125 +385,6 @@
    "Source": "Forex.com",
    "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWDV0RHBfMHpIU0ZOSE9BNG15MmtoRWE5UWduNEl4VFBuZ2g2VDBUTlF0MWFISTVLQ0lLbTJCblMtUmlscnlCR0EwZ3RNaU9wYXEtUlg3d2ZVX25YWEdCWllsTGFMSU92c0EyVzVLTV9iYmxXRkxwZzFDWDUyellRY3dtZkhxNC1rYTZ2NEpvMHpxU1A5R1I5UVNPdTBuQ3R5OXd4NWx5Z0VGQ1BFLWtjamJQM0pZUQ?oc=5",
    "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-23T16:20:00",
-   "Title": "U.S. Stocks Rise as AI Optimism Returns",
-   "Source": "WSJ",
-   "URL": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObE9EQWdFZzRRV0lpd01qdEFPY0RTZDYxQ3pYSTJRRXVhak9Qbl94Mzh2OEw1a0oxbUV2QW43Wkszc1ZlcWtwcG9YWDRiZ0hEcDVJV2tMMFhxaEhQdzlXVXlrSGk2Z19fem1mLS1rZi1ZVGZiUWdmQW5MZUVOZlVyMVRiVUxIZ2luQlE?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-23T16:15:17",
-   "Title": "TSX hits two-week high as BoC minutes signal move to the sidelines",
-   "Source": "marketscreener.com",
-   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOblBfRmV3SWp0MDJlVjduZ3k2eGlidEpQdG1ockYzU2xhOXdiaEtjVWZKQmlIbXFfczFTUW5rWUJibDNqVDNqeUtfWUF5WEJ5UWFZOExyYUFEbGtHTWszTnI1eHUwNHdhMVJYMDVhcnVjUExwbTRNZk9RQm9ydkZNeG9SNEtTcVphVm5Ecnp5TEM2a2NaV3JQaXpJQy05Q01ud0ZFdVlhUF9URVROM19MYzluUEloSTdzX0VR?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-23T16:15:00",
-   "Title": "Five9 Announces Inducement Award Under Nasdaq Listing Rule 5635(c)(4)",
-   "Source": "Yahoo Finance Singapore",
-   "URL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR21Jd3Rxd2tqUktoa29vTS05QlMzX1VvaVV3WUJTSU9EdElGX0NQRlJKbURvSG1LSlJ3dUlKTTBZS1hMQnh5Vll1RXFvR1d5Y29UVFdsVDZGVUNIc21XU1pPQkVadVB0UkpaVTdfVXBTbk02SHNaTE1xSVZiNDVfOGhIVDhvZ2Vjb2FsS3RDQWY?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-23T16:14:24",
-   "Title": "U.S. stocks rise in their last full day of trading for the week",
-   "Source": "BNN Bloomberg",
-   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVkRhc1NKdERJWlJVUXJ6TFFqR3hwc01NMVBqWVNhem5XRERlVzlqMkk4NEJodGlEX2FCWTlJejhDZk5ILVJQUnQxSnRqa0ltS05tc213d3RyQ0FTMDBPcU9MQ2c5bXM5bTY0LWtVdFJkZnlzMG5PRjRnb2otVVA2M2ZFWFZhdFZIeV9VUUNKQ3NCMW9hbXlwaXVlaFVBbHJWcDJDZDUzRUllZ3BCQjBmSkNNd1hBVVRsem13?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-23T16:12:12",
-   "Title": "Tech leads stocks higher as Trump weighs China trade risks",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/video/tech-leads-stocks-higher-as-trump-weighs-china-trade-risks-211212249.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-23T16:09:00",
-   "Title": "Educational Development Corporation Received NASDAQ Deficiency Letter Regarding Minimum Bid Price Requirement",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSUhDR2dpbjJCcW5udlFXb1haaVpNeTJQWDhObmx5T3ZiYjhEeU9KaTRGMnVWejZfZm9hcnZIWDZkYlJjTm1Xd1lCRGhEbXVkblR5N25VMFFVcmJDUmR3RGNpQ1VUX1pwTy02OW5aNXB6dFkyMDdqLUZZTURMcFJKYTlCYjJ4NzE5aXptdVJ4U0NULXFQQmY2bGxqZ0dPMWozVDd2OXNUdWJJOXlERTFkUDhBRnZrOFFiRUln?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-23T16:03:17",
-   "Title": "Markets Shake Off Higher-Than-Expected Inflation Gauge. Stocks Climb.",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.ibtimes.com/us-stocks-rise-despite-inflation-chipmakers-recover-3811277?.tsrc=rss",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-23T16:02:55",
-   "Title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
-   "Source": "Reuters",
-   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-23T15:58:58",
-   "Title": "Uruguay’s central bank hikes key rate to 6.25% to anchor inflation expectations",
-   "Source": "Investing.com Canada",
-   "URL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU1Vxa2lfSDRfVkI5WVUxLURZajVmRFJkdU9pREdlekwyTXBRVGVIeExpaWpoM3Y1Y2FXUllDTnRvZGJfeEVyc0NBX1hlcEpjQmVwZ1E4ODQ3NTZKbG1uZ1VtTzR3b2VJTzZKWHRTSk4xSHZEVGZ6X2MweHlWTnB3SGFZVU1qcXl1bUVuLXpLdGFVLVBiT2V1d29WQ21SSzRSYjRoQ01hbEY4dkVQRjl2dGYwQlFYYWo1NEtkTDFZRjFaRkk?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-23T15:52:24",
-   "Title": "S&P500: Nvidia Rebound Lifts Index Despite Hot PCE Inflation",
-   "Source": "FXEmpire",
-   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWlVFU2lEbFZNLUpfS3pONVVGZkJLWkVQN2RWblRRVTFEYWJ4cjdTcnplRjFraFBNMzFIVHhRNnpJNklyb2U1b2VDM1ZLWThnb0h5TU90MjhnYWxvQjdxS25CdndzY2VYM2w0WTd6eEtnUVJOSjUtRjBDRHZocTdVek5KcW9xVGFyU0thTTlNcUpXY2FwZWJqUXJ0LWw3eFhaYU5kMVhJM0hHYzF3Z0E?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-23T15:45:00",
-   "Title": "Invest $20,000 in 2 TSX Stocks for $800 in Passive Income",
-   "Source": "The Motley Fool Canada",
-   "URL": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObDRudF82NzJuSFotQnM5ZTNCelNsbXZLMi1vRVZEdXV2ZTBjUG1rRndvbFdEMnRFLV9rQzlENVVnemxUVFV5R1AwNHpUZ0FzVUVwM0NGMVZKem1rdUNzVVR6eE81X3BHU2d1WnpaQkZLZkNVYjZmaVBQWjRoQnY3dE1aclAyeEQ3X2lvcVM2dw?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-23T15:44:57",
-   "Title": "Uruguay Hikes Key Rate to 6.25% Amid Above Target Inflation",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlZQU2lyWHdZX08xeHJ4VUhGNmNJRm9kR1dsXzB6b3pFX1ptUnhXMmdoZVBjWFhEdXBFZnJzTUU3T1RYa3hYd0QteFV4RXR6V1JRU1paejBxN19WQnlNQ2pZX2RJRDhNOFRLMUJfeEZtQU9jS2tMeHZqVDdlRlE1bjlFZWszN25JbHp0bV9mT1VRS3ppUi1NdzBtbFkyMXhMaE9kNWphaGpxV1FZaFE?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-23T15:42:28",
-   "Title": "Treasuries Steady as Traders Await Release of PCE Inflation Data",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzlNMGxoOU9qWVFlWWR1NU5LYTVBaXNRcnpLNnc5YmdZci0xM3hKWWNlMU84UXhPa0lEX05lTnRrUE5FS3c3S2RBVHV3dGZqVWxhOFI4dGJIVlQyTlc1UFhHV1JwQWhwNGp4b0RsTUZidlNMQTNPQmN3T0FVUFZkYldaMTZYRVh1T2RORmk3bFVvVmNNUE15amZTcDJuSzV2YktlOHUyNExabE9XY1dSeWk3MWtDdw?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-23T15:29:15",
-   "Title": "Bank of Canada debated waiting until January to raise rates",
-   "Source": "Canadian Mortgage Trends",
-   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObnBBckNsc05XSm4wOFpiQUdobHpqSkJodmxlS3JMZ3JXNGRxRFdJZ1BQU1NxQ2VEZHRyR0VTOV9iV0ZQNjBHNmpHRWFNX1ZsZVBOWjRIeDNfdUs5cTB3elRKYlZ6b2UtdThCWGVjcE1fWDZCdDNHN2h0SUwtTVNYVmhUMzBPRkRWQVEzMjRMMDhfRnZRdWNXRjVGb1dyT2pzNnJ2VHFOWDFrYVk?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-23T15:25:00",
-   "Title": "Treasuries Seeing Modest Weakness Following Key Inflation Data",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdTB4SkdUUEhjOUpYa003RlU2R19SbnZCem9DTndOT2lhQldDTHJlZFQ0X3JrbVdmNWZ6VnNFTDc2ZXhwUTdHN2JXUjJHRlFmdE9va0hmdkY1OTY3bmNqdHBoVHdVT3hJclBQRGF5WC1yTW9YaFJHLUZaUDhpVlZxc0ZiNmJXOWhfS2kyX0lVWlh6Z3lCcXdPd3BB?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-23T15:18:00",
-   "Title": "Bank Of Canada Minutes Show Clear Consensus On Hike, Loonie Unmoved - TalkMarkets",
-   "Source": "Howl.link",
-   "URL": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBKMVVBb1R4akRNT3VITExQU2FPUHpWM3VxbmJ0dDI4U1Jtd3ZxWWJieEUyNUpWWUNGYXdr?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-23T15:17:12",
-   "Title": "The issue for consumers is not inflation but price level, says Solus' Dan Greenhaus",
-   "Source": "CNBC",
-   "URL": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNWxYVGNOTVBDWmYwMzRUcnV2czdVbUhVSEpIZS1fSTNSbjBLejNIeHJIQUY4bjV5aWhqaFhINEh6R3FPMW5YNnFQRkJrTEQzb2dUR3RZdWt5blR2MHExZEVsVlhGaW52VWJuMTIybk95QUxwaE5ISHBqRjl1cTIxZkZHT183YVFBZk1JcndNVDJYazN3U1gtYVFQMXRiY3N6OHFJNzdaNjlnTFc1SFl3ZEhINWZyRTBUYVh6aDR2TEhWdw?oc=5",
-   "Tag": "Economy"
   }
  ],
  "sources": [
