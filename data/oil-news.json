@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-23T15:51:27",
+ "updated": "2026-12-23T16:06:00",
  "prices": [
   {
    "Name": "WTI crude",
    "Symbol": "CL=F",
-   "Price": 81.47,
-   "Change %": -3.4,
-   "As of (ET)": "2026-12-23T15:40:52"
+   "Price": 81.35,
+   "Change %": -3.55,
+   "As of (ET)": "2026-12-23T15:55:56"
   },
   {
    "Name": "Brent crude",
    "Symbol": "BZ=F",
-   "Price": 88.57,
-   "Change %": -3.03,
-   "As of (ET)": "2026-12-23T15:38:57"
+   "Price": 88.48,
+   "Change %": -3.13,
+   "As of (ET)": "2026-12-23T15:55:30"
   }
  ],
  "brief": {
@@ -147,6 +147,13 @@
   }
  ],
  "headlines": [
+  {
+   "Time": "2026-12-23T15:54:58",
+   "Title": "Update: US Equity Indexes Rise as November Inflation Eases, Oil Prices Decline",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/economy/articles/us-equity-indexes-rise-november-205458924.html?.tsrc=rss",
+   "Tag": "Price"
+  },
   {
    "Time": "2026-12-23T15:45:52",
    "Title": "U.S. crude oil, gasoline and distillate inventories rise, EIA reports",
@@ -349,13 +356,6 @@
    "Source": "Quantum Commodity Intelligence",
    "URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONS1SMnNRZGZ3aUlxc3pSQjBOczJxUWdJWlVVY01VNjZ5V2tGXzB6MUlJc3BodWJPcDJTa0EwbWtWcmV5cTZqbVpQQ2g4ZVRUc1Z0QnMtUVpRa3k5ajVSWTNGd25jZzZ1MmNzTnZ4VjNQTGZ5clFNcXlzVG85SnBsUWpXWkJrbnVVWDJKX2tFOE9obC00VlQ5QWZDQmgwZlUt?oc=5",
    "Tag": "Inventory"
-  },
-  {
-   "Time": "2026-12-23T12:08:13",
-   "Title": "ProShares K-1 Free Crude Oil ETF declares monthly distribution of $4.4333",
-   "Source": "TradingView",
-   "URL": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdlN2VlpEaXBFMmZKbDRoS3VxMEMxWXBaV0ZUcEp5QTRMR0NYS3E5Mmx4V0w1ZW9SaHRJQklsbW9DUHBOQTN4WC1NSzM5SHdKT3QyYk5ZYjJNdGtFMEx2U1ZGaURtMmhXcmtCQXExcDc3bTJnY0FRelQ3UjIxVHljUkxWUGx1aV80d0FaYjJNTDRxMUF5MFRPbHhOS2lHZ1FHbk1DaHJKazdjVC1QN010X1YybGFUdld5TnN6cmN4UEEzUkNHQ1l6WmswV3hVTmFy?oc=5",
-   "Tag": "Price"
   }
  ],
  "sources": [
