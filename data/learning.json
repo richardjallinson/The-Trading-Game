@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:11:07",
+ "updated": "2026-12-23T17:14:54",
  "date": "2026-12-23",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
@@ -2448,6 +2448,48 @@
      "Avg next day %": -0.1,
      "Avg 5 days %": 0.69,
      "Up after 5 days": 0.61
+    }
+   ]
+  },
+  "ENB": {
+   "Ticker": "ENB",
+   "Days": 251,
+   "As of": "2026-12-23",
+   "Year %": 8.22,
+   "Daily swing %": 1.15,
+   "Any 5 days %": 0.12,
+   "Any 5 days up": 0.54,
+   "Today": [
+    "New 20-day high"
+   ],
+   "Setups": [
+    {
+     "Setup": "Drop day (-3% or worse)",
+     "Times": 3,
+     "Avg next day %": -0.63,
+     "Avg 5 days %": 1.03,
+     "Up after 5 days": 0.67
+    },
+    {
+     "Setup": "RSI under 30",
+     "Times": 15,
+     "Avg next day %": 0.06,
+     "Avg 5 days %": -0.21,
+     "Up after 5 days": 0.4
+    },
+    {
+     "Setup": "New 20-day high",
+     "Times": 32,
+     "Avg next day %": 0.05,
+     "Avg 5 days %": -0.71,
+     "Up after 5 days": 0.41
+    },
+    {
+     "Setup": "3 down days in a row",
+     "Times": 40,
+     "Avg next day %": -0.09,
+     "Avg 5 days %": 0.63,
+     "Up after 5 days": 0.62
     }
    ]
   },
@@ -6594,7 +6636,7 @@
    "Symbol": "XIT",
    "Oil": {
     "Beta": -0.11,
-    "Corr": -0.16
+    "Corr": -0.15
    },
    "US 10-yr yield": {
     "Beta": 1.25,
