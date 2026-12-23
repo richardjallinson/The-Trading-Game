@@ -13,21 +13,21 @@
   "SPXD",
   "SPXU"
  ],
- "updated": "2026-12-23T13:54:12",
+ "updated": "2026-12-23T14:06:06",
  "standings": [
   {
    "Player": "Richard",
-   "Total value": 10449.5,
-   "Return": 0.044950000000000045,
+   "Total value": 10404.59,
+   "Return": 0.04045900000000002,
    "Cash": 0.44,
-   "Shares value": 10449.06,
-   "Vs TSX": 0.019742965162207193,
+   "Shares value": 10404.15,
+   "Vs TSX": 0.01540518969546123,
    "Note": "Human player, joined Tue Dec 15",
    "Rank": 1,
-   "Vs hold": -0.0038304878048780466,
+   "Vs hold": -0.00832148780487807,
    "Report": "Human player",
-   "Today": -54.89,
-   "Today %": -0.52,
+   "Today": -99.8,
+   "Today %": -0.95,
    "Today date": "2026-12-23"
   },
   {
@@ -36,7 +36,7 @@
    "Return": 0.02982000000000018,
    "Cash": 7633.4,
    "Shares value": 2664.8,
-   "Vs TSX": 0.0046129651622073276,
+   "Vs TSX": 0.004766189695461387,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 2,
    "Report": "Due 4 PM",
@@ -51,7 +51,7 @@
    "Return": 0.013660000000000005,
    "Cash": 3451.6,
    "Shares value": 6685.0,
-   "Vs TSX": -0.011547034837792847,
+   "Vs TSX": -0.011393810304538787,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 3,
    "Report": "Due 4 PM",
@@ -66,7 +66,7 @@
    "Return": 0.00541999999999998,
    "Cash": 8388.7,
    "Shares value": 1665.5,
-   "Vs TSX": -0.019787034837792872,
+   "Vs TSX": -0.019633810304538812,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 4,
    "Report": "Due 4 PM",
@@ -81,7 +81,7 @@
    "Return": -0.012900000000000023,
    "Cash": 9871.0,
    "Shares value": 0.0,
-   "Vs TSX": -0.038107034837792875,
+   "Vs TSX": -0.037953810304538815,
    "Note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only",
    "Rank": 5,
    "Report": "Due 4 PM",
@@ -95,9 +95,9 @@
   "Index": "S&P/TSX Composite",
   "Start": 34393.97,
   "Start date": "2026-12-14",
-  "Latest": 35260.94,
-  "As of (ET)": "2026-12-23T13:54:01",
-  "Return": 0.025207034837792852,
+  "Latest": 35255.67,
+  "As of (ET)": "2026-12-23T14:06:01",
+  "Return": 0.025053810304538793,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
  "positions": [
@@ -162,13 +162,13 @@
    "Ticker": "HOU",
    "Name": "BetaPro Crude Oil Leveraged Daily Bull ETF",
    "Shares": 499.0,
-   "Price": 20.94,
-   "Value": 10449.06,
-   "Quote time": "2026-12-23T13:53:49",
+   "Price": 20.85,
+   "Value": 10404.15,
+   "Quote time": "2026-12-23T14:05:47",
    "Cost": 10503.95,
-   "Gain": -54.89,
+   "Gain": -99.8,
    "Day high": 21.35,
-   "Day low": 20.84,
+   "Day low": 20.79,
    "Day range date": "2026-12-23"
   }
  ],
@@ -478,7 +478,7 @@
    "Date": "2026-12-23",
    "Series": "Richard",
    "Kind": "Player",
-   "Return": 0.044950000000000045,
+   "Return": 0.04045900000000002,
    "Point": "Latest"
   },
   {
@@ -513,7 +513,7 @@
    "Date": "2026-12-23",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
-   "Return": 0.025207034837792852,
+   "Return": 0.025053810304538793,
    "Point": "Latest"
   },
   {
@@ -1531,7 +1531,8 @@
   "Last run (ET)": "2026-12-23T13:54:12",
   "Mode": "scan",
   "Missing quotes": [],
-  "Trades added": []
+  "Trades added": [],
+  "Last price refresh (ET)": "2026-12-23T14:06:06"
  },
  "benchmark2": {
   "Index": "Hold CNDU (2x TSX 60)",
