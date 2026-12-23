@@ -678,14 +678,15 @@ struct PicksCard: View {
 enum Votes {
     static var database: CKDatabase { CKContainer(identifier: InstantAlerts.containerID).publicCloudDatabase }
 
-    /// The end of Day 3 of the round, 4 PM Eastern.
+    /// Voting closes at 4 PM Eastern at the end of Day 1 of a short round (a week or less),
+    /// and at the end of Day 3 of a longer one.
     static func cutoff(_ round: RoundInfo) -> Date? {
-        guard round.days.count >= 3 else { return nil }
+        guard let day = round.days.count > 5 ? round.days[2] : round.days.first else { return nil }
         let f = DateFormatter()
         f.locale = Locale(identifier: "en_US_POSIX")
         f.timeZone = TimeZone(identifier: "America/Toronto")
         f.dateFormat = "yyyy-MM-dd HH:mm"
-        return f.date(from: round.days[2] + " 16:00")
+        return f.date(from: day + " 16:00")
     }
 
     static func cutoffText(_ d: Date) -> String {
