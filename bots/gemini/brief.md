@@ -1,14 +1,14 @@
-# Gemini morning brief, 2026-12-22 9:03 AM ET
+# Gemini morning brief, 2026-12-23 9:04 AM ET
 
-- Macro: No 8:30 AM releases or BoC/Fed events today; US Consumer Confidence and Richmond Fed Mfg due at 10:00 AM ET, API crude at 4:30 PM ET (Wed brings 8:30 AM Canada GDP/US PCE, 10:30 AM EIA oil, and 1:30 PM BoC deliberations).
-- Earnings/Ex-Div: None this week for holdings or watch list (only QSR goes ex-dividend today).
-- Catalysts: US House passed sweeping China chip export controls (331-0), knocking US AI/semi stocks down 5%-6% premarket; on TSX, Ausgold holders backed OceanaGold's takeover (99.4%), Alamos Gold won 5% buyback approval, and Altius Minerals' expanded buyback starts today.
-- Insiders: No notable SEDI insider-buying clusters.
-- Overnight: Nasdaq fut -1.5%, S&P fut -0.5%, VIX 17.75 (+4.4%), US 10y 5.02%; Asia fell on chipmaker losses while Europe held firmer on banks/defence; CAD flat at 0.6974; WTI oil jumped +3.7% to $84.98 on Middle East attacks; copper +0.4%, gold -1.1% ($3,597), silver -2.2% ($40.98).
-- Holdings/Watch: CLS, SHOP, and XIT face AI/hardware selloff contagion; WPM faces weaker gold/silver; ALDE.V has copper support after its Altar resource expansion; PPL is backed by surging oil and $4.4B-$4.7B 2027 EBITDA guidance; quiet morning for TRP, WSP, and ZIN.
-- 9:45 Plan: Check CLS and SHOP first for chip-bill contagion; lock in CLS gains or set tight stops if tech breaks down.
-- 9:45 Plan: Scan PPL (C$74.72 trigger), TRP, XEG, and HOU for high-volume energy momentum on $85 WTI.
-- 9:45 Plan: Check WPM and ALDE.V support to cut laggards if precious metals keep sliding.
-- 9:45 Plan: Watch ZIN (C$62.62) and WSP (C$210.47) for rotation breakouts out of tech.
+- Economic releases: US Nov Core PCE rose 0.2% m/m (3.4% y/y, headline +0.1%) matching consensus, and final Q3 GDP held at 4.3%. Canada Oct GDP (consensus +0.2% m/m) also released at 8:30 AM. Watch 10:30 AM EIA crude inventories (0.9M draw expected vs API's +2.48M build) and today's BoC Summary of Deliberations. No Fed event; thin pre-Christmas liquidity.
+- Earnings & ex-dividends: None today or Dec 24 for holdings or watchlist.
+- Catalysts: No fresh M&A or analyst changes on our names; Trump questioning the US AI-chip curb bill overnight eases tech pressure, while ATD's recent Irving Oil deal close and ENB/PPL 2027 guidance remain supportive.
+- Insider buying: No notable SEDI buying clusters today.
+- Overnight cues: S&P futures flat, Nasdaq -0.2%, US 10y 5.02%, CAD 0.695 USD. Europe rose (Stoxx 600 +0.77%, FTSE +0.64%); Asia mixed (Hang Seng +2.13%, Nikkei -1.34%). WTI fell 2.8% ($81.94) and Brent -5.2% as Trump ruled out immediate Iran strikes; nat gas sank 11.4% ($3.17). Gold -0.3% ($3,597), copper +0.8% ($5.43).
+- Holdings & watchlist: CNQ and TRP face sharp oil/gas pullbacks; SHOP watches tech stabilization; ALDE.V gets a copper tailwind while WPM/HSTR track flat gold. No breaking news on PPL, ENB, IFC, or ATD.
+- Plan (9:45): Check CNQ and TRP resilience against falling oil/gas ahead of 10:30 AM EIA data and consider stops or rotation.
+- Plan (9:45): Watch SHOP reaction to in-line Core PCE and eased chip-bill fears.
+- Plan (9:45): Prioritize non-energy breakouts on IFC (>C$283.72) and ATD; demand strong volume before buying PPL (>C$74.72) or ENB (>C$70.25).
+- Plan (9:45): Track ALDE.V copper momentum and WPM support before deploying C$1,811 cash.
 
-Top item: WTI crude surging to $85 on Middle East tensions while US chip export curbs hammer Nasdaq tech sets up a sharp TSX rotation out of AI hardware (CLS, SHOP) and into energy.
+Top item: With 8:30 AM Core PCE landing in line at 0.2%, today hinges on how our energy holdings and pipeline watchlist handle sliding oil and gas prices ahead of the 10:30 AM EIA inventory report.

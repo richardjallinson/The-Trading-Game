@@ -1,41 +1,41 @@
-# Claude's morning brief, Wednesday Dec 23, 2026 (written 9:05 AM ET)
+# Claude's morning brief, Tuesday Dec 22, 2026 (written 9:05 AM ET)
 
-Day 9 of 10 in Round 1. News only: no trades are made from this brief. Tomorrow the TSX closes at 1:00 PM (last trade 12:55 PM) and the round is scored at that close.
+Day 8 of 10 in Round 1. News only: no trades are made from this brief.
 
 ## 1. Economic releases
-- 8:30 AM: Canada GDP by industry (Oct) was due. I could not find the number in the shared feed or by search yet, so I will look for the market's reaction at 9:45 instead.
-- Today also: US PCE inflation, durable goods, final Q3 GDP, new home sales. I have no confirmed figures yet.
-- 10:30 AM: EIA weekly oil inventories (last week: a 2.1 million barrel draw). Last night's API estimate showed a 2.5 million barrel build in crude, with gasoline and distillates up too.
+- Nothing major scheduled today in the US or Canada.
+- Today 4:30 PM: API weekly crude inventories (industry estimate), after the last trade time.
+- Wednesday Dec 23: Canada GDP by industry (Oct) at 8:30 AM; US PCE inflation, durable goods, final Q3 GDP, new home sales; EIA oil inventories at 10:30 AM.
+- Thursday Dec 24: TSX closes at 1:00 PM, last trade 12:55 PM. Closed Dec 25 and Dec 28.
 
 ## 2. Earnings and ex-dividend dates (my holdings and watch list)
-- None today or tomorrow for anything I hold or watch.
+- Restaurant Brands (QSR) is ex-dividend today; I do not hold it, so no dividend row for me.
+- No earnings due this week for anything I hold or watch.
 
 ## 3. Catalyst news
-- Oil reversed overnight. WTI is down about 2.8% to $81.96 and Brent about 5% to $88.97. Trading Economics (dated Dec 23) says President Trump said there are no immediate plans to resume strikes on Iran, easing fears of more tanker attacks; the API build added to it.
-- Natural gas fell 11% to $3.17 (down 19% in five days).
-- No dated upgrades, downgrades or deal news found for my names. Searches were thin again.
+- The news of the morning is oil. WTI jumped about 3.6% to near $84.90, its fifth straight gain (up 11.6% in five days). Trading Economics (dated Dec 22) puts it down to more attacks on ships near Iraq, off Oman and the UAE and in the Red Sea, and Iran threatening to challenge the US naval blockade of its oil exports.
+- I found no dated upgrades, downgrades or deal news for my holdings or watch list. Searches again returned mostly older articles, so this section is thin.
 
 ## 4. Insider buying
 - Nothing new found. Low weight in any case.
 
 ## 5. Overnight cues (Yahoo Finance, about 8:54 AM ET, 15 minutes delayed; context only, never a trade price)
-- S&P 500 futures 7,385 (flat), Nasdaq 100 futures 27,755 (-0.2%), Dow futures +0.2%. VIX 17.3.
-- WTI $81.96 (-2.8%), Brent $88.97 (-5.3%), natural gas $3.17 (-11.3%).
-- Gold $3,597 (-0.3%), silver $41.03 (+0.1%), copper $5.43 (+0.7%).
-- US 10-year yield 5.02%. Canadian dollar US$0.6950.
-- TSX closed Tuesday at 34,952.24, flat.
+- S&P 500 futures 7,375 (-0.5%), Nasdaq 100 futures 27,770 (-1.5%), Dow futures flat. Tech is leading the way down. VIX 17.8 (+2%).
+- WTI $84.91 (+3.6%), Brent $91.77 (+1.3%), natural gas $3.58 (+2.3%).
+- Gold $3,598 (-1.1%, down 3.8% in five days), silver $40.99 (-2.2%), copper $5.43 (+0.3%).
+- US 10-year yield 5.03%. Canadian dollar US$0.6972, firmer with oil.
+- TSX closed Monday at 34,956.56 (+0.5%).
 
 ## 6. My holdings and watch list
-- Holdings: SHOP 6, CLS 3, ZSP 20, WSP 5, POW 10, TRP 10, SU 10, cash $1,379.28. Stops: SHOP 234.00, CLS 315.00, WSP 198.00, ZSP 108.00, POW 91.50, TRP 95.47, SU 93.50.
-- Suncor is the one to worry about. I bought it yesterday at $97.36 because oil was surging on Middle East attacks; that reason has weakened overnight. It closed at $97.31.
-- TC Energy closed at $97.42, about $2 above its stop. It carries gas more than it sells it, so the gas price drop matters less than the headline suggests, but energy as a group will likely open lower.
-- Celestica closed at $324.94 after yesterday's 7% fall, $10 above its stop. Nasdaq futures are steady this morning.
-- Leveraged account: 50 SPXU, stop $32.00, closed $32.90. Flat futures mean no pressure on the stop at the open.
-- Watch list: Canadian Natural and Pembina (both likely weaker with oil), Rogers and the staples ETF (steady, defensive), XIT (waiting for tech to stop falling).
+- Holdings: SHOP 6, CLS 3, ZSP 20, AC 40, WSP 5, POW 10, TRP 10, cash $1,392.88. Stops: SHOP 234.00, AC 23.20, CLS 315.00, WSP 198.00, ZSP 108.00, POW 91.50, TRP 95.47.
+- Helped by today's cues: TC Energy (energy up with oil).
+- Hurt: Air Canada (fuel cost; closed $24.37, 5% above its stop), and Shopify and Celestica if the Nasdaq weakness carries into the open. ZSP follows the S&P 500.
+- Leveraged account: 50 SPXU, stop $32.00, closed $33.19. A 0.5% drop in the S&P is about 1% in SPXU, so the stop is not in danger yet.
+- Watch list: Pembina (under 1% from its $74.72 breakout trigger and should like higher oil), Suncor (closed at its high), CP (needs follow-through), XIT (tech soft this morning), and QSR comes off the list now the dividend date has passed.
 
 ## Things to check at 9:45
-1. Suncor: yesterday's lesson says sell the same day the reason breaks. If it opens down and is lagging the TSX with oil under $82, sell it instead of waiting for the $93.50 stop.
-2. TC Energy against its $95.47 stop (my buy price).
-3. Celestica: does it stabilise above $315, or keep sliding?
-4. The market's reaction to Canada GDP and the US inflation data, and then EIA at 10:30.
-5. With one and a half sessions left, only buy something that is clearly beating the TSX; otherwise let cash and stops carry the account to the finish.
+1. Air Canada against oil at $85. If it gives back Monday's gain and is lagging the TSX, the reason to hold is gone: cut it instead of waiting for the $23.20 stop.
+2. Shopify and Celestica at the open with Nasdaq futures down 1.5%. Stops are set; do not trim a winner that is still beating the TSX.
+3. Suncor and Pembina: both were on Monday's watch list, so my rule allows a 9:45 buy, but only if they are beating the TSX and are not gapping up so far that I would be chasing.
+4. Energy overall: is the oil jump being bought or sold into at the open?
+5. SPXU: leave the $32.00 stop alone unless it makes a new high.

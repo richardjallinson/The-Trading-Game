@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-22T22:19:07",
+ "updated": "2026-12-23T09:04:00",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7363.0,
-   "Change %": -0.28,
-   "As of (ET)": "2026-12-22T22:09:05"
+   "Price": 7386.25,
+   "Change %": 0.04,
+   "As of (ET)": "2026-12-23T08:53:50"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27667.5,
-   "Change %": -0.53,
-   "As of (ET)": "2026-12-22T22:09:07"
+   "Price": 27766.25,
+   "Change %": -0.17,
+   "As of (ET)": "2026-12-23T08:53:59"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50133.0,
-   "Change %": -0.08,
-   "As of (ET)": "2026-12-22T22:09:06"
+   "Price": 50287.0,
+   "Change %": 0.23,
+   "As of (ET)": "2026-12-23T08:53:55"
   },
   {
    "Name": "S&P/TSX Composite",
@@ -32,43 +32,43 @@
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.35,
-   "Change %": -0.23,
-   "As of (ET)": "2026-12-22T16:15:01"
+   "Price": 17.24,
+   "Change %": -0.63,
+   "As of (ET)": "2026-12-23T08:48:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.01,
-   "Change %": 0.02,
-   "As of (ET)": "2026-12-22T14:59:54"
+   "Price": 5.02,
+   "Change %": 0.22,
+   "As of (ET)": "2026-12-23T08:48:56"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6968,
-   "Change %": -0.04,
-   "As of (ET)": "2026-12-22T22:19:08"
+   "Price": 0.695,
+   "Change %": -0.3,
+   "As of (ET)": "2026-12-23T09:04:02"
   },
   {
    "Name": "Nikkei 225",
    "Symbol": "^N225",
-   "Price": 60341.97,
-   "Change %": -1.1,
-   "As of (ET)": "2026-12-22T21:35:03"
+   "Price": 60196.63,
+   "Change %": -1.34,
+   "As of (ET)": "2026-12-23T01:45:03"
   },
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 6173.03,
-   "Change %": 0.21,
-   "As of (ET)": "2026-12-22T12:00:00"
+   "Price": 6232.95,
+   "Change %": 0.97,
+   "As of (ET)": "2026-12-23T08:49:00"
   }
  ],
  "brief": {
-  "Time": "2026-12-22T09:02:57",
-  "Date": "2026-12-22",
-  "Text": "S&P 500 futures 7,374.50 (-0.54%).\nNasdaq 100 futures 27,766.75 (-1.46%).\nDow futures 50,171.00 (-0.07%).\nS&P/TSX Composite 34,956.56 (+0.51%).\nVIX (fear index) 17.74 (+2.01%).\nU.S. 10-year yield 5.02 (+0.28%).\nCanadian dollar (US$) 0.6973 (+0.16%).\nNikkei 225 61,013.60 (-0.69%).\nEuro Stoxx 50 6,167.15 (+0.11%).\nNext: Canada GDP by industry (Oct), Wed Dec 23 8:30 AM ET.\n- Royal Bank of Canada – Trading Volume and Diversified Financial Services in Focus (kalkine.ca)\n- Cheniere Energy Shares Gain Nearly 3% in S&P 500 Debut: NYSE Content Update (Yahoo Finance)\n- Trading the S&P 500 (Forex.com)\n- Retirees Can Lock In 2.8% Above Inflation With TIPS. Here's How That Compares With Dividend Growers Like Home Depot (24/7 Wall St.)\n- Will Bitcoin's Decline Spread to Stocks in 2027? Two Wall Street Views (Yahoo Finance)"
+  "Time": "2026-12-23T09:04:00",
+  "Date": "2026-12-23",
+  "Text": "S&P 500 futures 7,386.25 (+0.04%).\nNasdaq 100 futures 27,766.25 (-0.17%).\nDow futures 50,287.00 (+0.23%).\nS&P/TSX Composite 34,952.24 (+0.50%).\nVIX (fear index) 17.24 (-0.63%).\nU.S. 10-year yield 5.02 (+0.22%).\nCanadian dollar (US$) 0.6950 (-0.30%).\nNikkei 225 60,196.63 (-1.34%).\nEuro Stoxx 50 6,232.95 (+0.97%).\nToday: Canada GDP by industry (Oct) at 8:30 AM ET.\n- TSX futures edge higher ahead of key U.S. inflation data (Yahoo Finance)\n- US Stock Market Today: S&P 500 Futures Edge Higher On Core PCE Inflation Test (Yahoo Finance)\n- US Equity Futures Edge Upward, Oil Declines Following Trump Comments on Chip Rules, Iran War (Yahoo Finance)\n- Stock Futures Rise Ahead of Key Inflation Data (Yahoo Finance)\n- Is Santa Warming Up His Sleigh for Wall Street? 5 ETF Picks (Yahoo Finance)"
  },
  "calendar": [
   {
@@ -92,8 +92,8 @@
    "Expected": null,
    "Previous": null,
    "Headlines": [],
-   "Status": "Upcoming",
-   "Note": "Heads-up: Canada GDP by industry (Oct), Wed Dec 23 at 8:30 AM ET. Stronger than expected is usually good for Canadian stocks (CNDU); weaker is good for CNDD."
+   "Status": "Out",
+   "Note": "Out: waiting for the first headlines."
   },
   {
    "Time": "2027-01-08T08:30:00",
@@ -169,6 +169,41 @@
   }
  ],
  "headlines": [
+  {
+   "Time": "2026-12-23T08:12:12",
+   "Title": "TSX futures edge higher ahead of key U.S. inflation data",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/economy/policy/articles/tsx-futures-edge-higher-ahead-131212851.html?.tsrc=rss",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T08:10:42",
+   "Title": "US Stock Market Today: S&P 500 Futures Edge Higher On Core PCE Inflation Test",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131042716.html?.tsrc=rss",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T08:02:28",
+   "Title": "US Equity Futures Edge Upward, Oil Declines Following Trump Comments on Chip Rules, Iran War",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-edge-upward-130228083.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-23T07:56:34",
+   "Title": "Stock Futures Rise Ahead of Key Inflation Data",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-ahead-key-125634952.html?.tsrc=rss",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T07:37:00",
+   "Title": "Is Santa Warming Up His Sleigh for Wall Street? 5 ETF Picks",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/santa-warming-sleigh-wall-street-123700744.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
   {
    "Time": "2026-12-22T22:15:26",
    "Title": "Rising inflation drives gold to 15-month low",
@@ -342,41 +377,6 @@
    "Title": "Gold News: Oil-Driven Inflation Fears Keep Spot Gold Under Pressure Ahead of PCE",
    "Source": "FXEmpire",
    "URL": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUhRZEtncE44aEtBU054V0RCakU5UDdfdW9lRXBIaTNWcUpocjZxUTkwM2ZQRmZNWWpUX0ZQLUpxNkV1Nzl0RjRMVVRram1xNUhkN3NjdE5HLTBsMXV4T0dSQ1NKOVBVekU3MGpZNmU0WmVDYUNRTFhxQVJsVGtEZWlnOEYtS010YmxNVmwtQ2llVXl3Um1rYzk4aGc0cWluLVJBSk14TEJTVGhaSFFaME02VmVaMVhndWprV3FyMHR3bGdneUJBeVB3?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T20:16:00",
-   "Title": "Hong Kong Stock Market May Run Out Of Steam On Wednesday",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNb05uYWdYZFI2TFowTXNYNmxya0JFZ041WUFEdzI3WXF6OXdMQUk3ajdzYlh6RnRKcHlrYVo1eGl0R3I4SXdpaXBycGV4Ym83R1dSSzFnYTFORDNEblY4cWdRMDBDOFhsYThodWc3MlVwZkNwRjAzMjRBV3dYVDFBdDNiS29WazBnMVE?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T20:09:54",
-   "Title": "MSTR, MP, COHR, COIN, BMNR: 5 Trending Stocks Today - Strategy (NASDAQ:MSTR)",
-   "Source": "Benzinga",
-   "URL": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWWEySEV5Yk9ndXZNVmNJaTRaNk1XNlZ2UTEyczgtRWx5dm9vdkFaY095S1VfdXFfT3dqQmJJWG91SklKTHRMVnVfQzlYMk42aThyaGQ2ZW1CSnFEQWIwdVlqaXZJRmZfWExwcnpGelNuWGJfVEQtUXFZbWJEdFg5SWdWQzdqNTI0WHVPcENWWk5mdUs2WTNFZ3JwWEVlWkV6RnlnREttckRVSjQzSXEzQ1I3a0ZaeEVhR1RhWjlBVlFaZFdVaXBwb3FWemUxZDE4Uy1PakIyQTZhZzF5d0dNbm9WbkpNNVBKWkhJWA?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-22T20:08:00",
-   "Title": "Gold holds three-day drop as higher oil fans inflation risks",
-   "Source": "The Business Times",
-   "URL": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWmxXUUY2STZWRUVlQk9ac3ZGZkVLSjcyLVlkRUNuaUZndDdmMkJKOGhlZXBzelFaTmt5VndHUXNIamdNalZyVHlpSVB2cHl2RWNpTFJ3QUpnU0FVdnZFa0xZeVdHLUlwSWFCZGtQdmE2U1k3QzdkSFhZWkRwbmVBMllCaGVlTGJuNGVQVURoVzNNX2JmSkFKS2dPVTlETmhpTHl5U2RqTTRNNHZQN2xaT3lpZkI0LS1JVFExcTlfZDZtQ3BnN2c?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T20:06:00",
-   "Title": "Las Vegas-area unemployment falls to 4.6% in November",
-   "Source": "FOX5 Vegas",
-   "URL": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbWV3M3pMQjZ3ZzQ4NXkxTklhdjRkS2xGUWVORjJsbDlKMnJqYmM2d2RmNnNBczZMeTRFVkNxbmRwc1d1UkxVdXR1dC1oR2tRbndxTXpCVHkyNm80dWY2LWJSTFJMbHQtTkpmdEZQV2lRSkVfWkdadWFEQUJHbGxxM1pmbEhFaVQ1a3B3?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-22T20:03:18",
-   "Title": "Gold Steadies As Traders Await US Inflation Data",
-   "Source": "Finimize",
-   "URL": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZXFjdlpjVFFvb3BhYkZ5UFlLODRZZDNnZklNN01mYVJmdXlVdHFkSWwzZFdWRHdlMnZHZE8zMlJ5TzVKOHc5QXRETEczLUsyUlNjSF9PN0hFcjRNbk1BOEt4ZVlrSTBpNW9qWWtwQkRibEZZU0NyMmJodXVQdERYeDlFSQ?oc=5",
    "Tag": "Economy"
   }
  ],
