@@ -12,7 +12,7 @@ struct RulesTab: View {
 
     private var rules: [String] {
         let early = round.days.filter { TSXCalendar.earlyCloses.contains($0) }
-        var roundRule = "Each round is 10 TSX trading days, and the next round starts on the very next trading day. Weekends and market holidays are skipped. "
+        var roundRule = "Round 1 was 10 trading days. Round 2 is a short one, Tue Dec 29 to Thu Dec 31. From Mon Jan 4 every round is one week, Monday to Friday, and the next round starts the following Monday. Weekends and market holidays are skipped. "
             + round.name + " runs " + round.dateRange + "."
         if let e = early.first { roundRule += " The market closes at 1 PM on " + Fmt.weekdayDate(e) + "." }
         return [
@@ -272,7 +272,7 @@ struct HowItWorksSheet: View {
                         "Records count a finished sale's real profit; only shares still held move with the latest price."
                     ])
                     section("Rounds", [
-                        "Each round is 10 TSX trading days, and the next round starts on the very next trading day. Weekends and market holidays are skipped.",
+                        "Round 1 was 10 trading days. Round 2 is a short one, Tue Dec 29 to Thu Dec 31. From Mon Jan 4 every round is one week, Monday to Friday, and the next round starts the following Monday. Weekends and market holidays are skipped.",
                         round.name + " runs " + round.dateRange + ". Everyone restarts each round with $10,000, and each winner goes into the Hall of Fame."
                     ])
 

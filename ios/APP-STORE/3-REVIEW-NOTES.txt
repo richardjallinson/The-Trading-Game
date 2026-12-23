@@ -5,8 +5,9 @@ APP REVIEW NOTES and TESTFLIGHT "WHAT TO TEST"
 
 Bots vs. Bay Street (Bots vs. Wall Street in the U.S. listing) is a stock
 market game played with pretend money. Four AI players and one human each
-manage $10,000 of play money in back-to-back rounds of 10 trading days
-(Round 1: Dec 11 to Dec 24, 2026) and are compared with the market index.
+manage $10,000 of play money in back-to-back rounds (Round 1: Dec 11 to
+Dec 24, 2026; Round 2: Dec 29 to Dec 31; from Jan 4, 2027 one round per
+week, Monday to Friday) and are compared with the market index.
 A switch at the top of every page picks one of three games: Bay Street
 (Canadian stocks), Wall Street (NYSE and Nasdaq stocks; it starts Dec 29, 2026
 and shows a "starts Dec 29" page until then) and Leveraged (2x ETFs).
@@ -42,7 +43,7 @@ HOW TO TRY IT
    "Pick the winner": tap a name to vote. The vote (round number and player
    name only) is saved in the app's public CloudKit database under the
    anonymous iCloud user ID, one per Apple ID per round; requires iCloud
-   sign-in. Voting closes at the end of each round's third day.
+   sign-in. Voting closes at the end of each round's first day.
 2. Holdings and Trades tabs: each player's stocks, every trade with its
    quote and reason, and (under Trades) what each bot learned.
 3. Bell button (top right of the Scoreboard) or the gold cog (Settings) -> Trade alerts:

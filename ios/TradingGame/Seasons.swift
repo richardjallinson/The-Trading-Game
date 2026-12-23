@@ -80,25 +80,71 @@ enum TSXCalendar {
 struct RoundInfo: Hashable {
     let number: Int
     let name: String
-    /// The 10 trading days, yyyy-MM-dd.
+    /// The round's trading days, yyyy-MM-dd.
     let days: [String]
 
-    static let length = 10
+    /// Round 1 was 10 trading days. Round 2 is Dec 29 to 31, 2026. From Mon Jan 4, 2027 every round
+    /// is one week, Monday to Friday (fewer days in a holiday week).
+    static let firstLength = 10
     static let firstStart = "2026-12-11"
+    static let shortStart = "2026-12-29"
+    static let shortEnd = "2026-12-31"
+    static let firstWeek = "2027-01-04"
+
+    private static let cal: Calendar = {
+        var c = Calendar(identifier: .gregorian)
+        c.timeZone = TimeZone(identifier: "America/Toronto") ?? .current
+        return c
+    }()
+
+    private static func add(_ days: Int, to day: String) -> String {
+        guard let d = Fmt.day(day), let n = cal.date(byAdding: .day, value: days, to: d) else { return day }
+        return Fmt.dayString(n)
+    }
+
+    /// The trading days from `start` to `end` (both included), on the TSX or the US calendar.
+    static func span(from start: String, to end: String, us: Bool) -> [String] {
+        var out: [String] = []
+        var day = start
+        var steps = 0
+        while day <= end && steps < 60 {
+            if us ? USCalendar.isTradingDay(day) : TSXCalendar.isTradingDay(day) { out.append(day) }
+            day = add(1, to: day)
+            steps += 1
+        }
+        return out
+    }
+
+    /// The Friday of the week `day` is in.
+    private static func friday(of day: String) -> String {
+        guard let d = Fmt.day(day) else { return day }
+        let wd = cal.component(.weekday, from: d)   // Sunday = 1 ... Saturday = 7
+        return add(max(6 - wd, 0), to: day)
+    }
+
+    /// Where a round that starts on `start` ends when the data doesn't say: Dec 31 for the short
+    /// round, otherwise that week's Friday.
+    static func defaultEnd(for start: String) -> String {
+        start >= shortStart && start <= shortEnd ? shortEnd : friday(of: start)
+    }
+
+    /// The days of round n (Bay Street numbering) on the TSX or the US calendar.
+    static func scheduleDays(_ n: Int, us: Bool) -> [String] {
+        if n <= 1 { return us ? [] : TSXCalendar.tradingDays(from: firstStart, count: firstLength) }
+        if n == 2 { return span(from: shortStart, to: shortEnd, us: us) }
+        let monday = add(7 * (n - 3), to: firstWeek)
+        return span(from: monday, to: add(4, to: monday), us: us)
+    }
 
     var start: String { days.first ?? "" }
     var end: String { days.last ?? "" }
     /// Scores are measured from the close of the trading day before the round starts.
     var baseDate: String { TSXCalendar.previousTradingDay(start) }
 
-    /// Round n, worked out from the TSX calendar.
+    /// Round n, worked out from the schedule and the TSX calendar.
     static func computed(_ n: Int) -> RoundInfo {
-        var start = firstStart
-        for _ in 1..<max(n, 1) {
-            let days = TSXCalendar.tradingDays(from: start, count: length)
-            start = TSXCalendar.nextTradingDay(after: days.last ?? start)
-        }
-        return RoundInfo(number: n, name: "Round \(n)", days: TSXCalendar.tradingDays(from: start, count: length))
+        let n = max(n, 1)
+        return RoundInfo(number: n, name: "Round \(n)", days: scheduleDays(n, us: false))
     }
 
     /// The round that includes `day`, or the next one to start after it.
@@ -113,11 +159,17 @@ struct RoundInfo: Hashable {
     }
 
     /// From game.json's optional "round" object:
-    /// {"Number": 2, "Name": "Round 2", "Days": ["2026-12-29", ...]}. Missing parts are worked out.
+    /// {"Number": 2, "Name": "Round 2", "Days": ["2026-12-29", ...]} or {"Number", "Start", "End"}.
+    /// Missing parts are worked out.
     init?(json: Any?) {
         guard let d = json as? JSONDict, let n = J.double(d["Number"]).map(Int.init), n > 0 else { return nil }
         let base = RoundInfo.computed(n)
-        let days = (d["Days"] as? [Any])?.map { String(J.text($0).prefix(10)) }.filter { !$0.isEmpty } ?? []
+        var days = (d["Days"] as? [Any])?.map { String(J.text($0).prefix(10)) }.filter { !$0.isEmpty } ?? []
+        let start = String(J.text(d["Start"]).prefix(10))
+        if days.isEmpty, !start.isEmpty {
+            let end = String(J.text(d["End"]).prefix(10))
+            days = RoundInfo.span(from: start, to: end.isEmpty ? RoundInfo.defaultEnd(for: start) : end, us: false)
+        }
         let name = J.text(d["Name"])
         self.init(number: n, name: name.isEmpty ? base.name : name, days: days.isEmpty ? base.days : days)
     }
@@ -128,7 +180,7 @@ struct RoundInfo: Hashable {
         self.days = days
     }
 
-    /// "Trading day 3 of 10", "After day 3 of 10", "Starts Mon Dec 29", "Round finished".
+    /// "Trading day 3 of 5", "After day 3 of 5", "Starts Mon Jan 4", "Round finished".
     var dayLine: String {
         let t = Fmt.todayET()
         let n = days.filter { $0 <= t }.count
@@ -252,7 +304,8 @@ enum USCalendar {
 }
 
 extension RoundInfo {
-    /// Bots vs. Wall Street Round 1 (Tue Dec 29, 2026 for 10 US trading days), used until its game.json exists.
+    /// Bots vs. Wall Street Round 1 (Tue Dec 29 to Thu Dec 31, 2026), used until its game.json exists.
+    /// Its round n runs on the same dates as Bay Street's round n + 1, on the US calendar.
     static let wallStreetStart = "2026-12-29"
 
     /// A Wall Street round from game.json's "round" ({"Number", "Start", "End"}; "Days" optional), on the US calendar.
@@ -264,8 +317,8 @@ extension RoundInfo {
         if !listed.isEmpty { return RoundInfo(number: n, name: name, days: listed) }
         let start = String(J.text(d["Start"]).prefix(10))
         let end = String(J.text(d["End"]).prefix(10))
-        var days = USCalendar.tradingDays(from: start.isEmpty ? wallStreetStart : start, count: 40)
-        if !end.isEmpty { days = days.filter { $0 <= end } } else { days = Array(days.prefix(length)) }
+        if start.isEmpty { return RoundInfo(number: n, name: name, days: scheduleDays(n + 1, us: true)) }
+        let days = span(from: start, to: end.isEmpty ? defaultEnd(for: start) : end, us: true)
         return RoundInfo(number: n, name: name, days: days)
     }
 }
