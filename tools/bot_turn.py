@@ -453,6 +453,8 @@ def main():
     dry = "--dry" in sys.argv
     bot, mode = args[0], (args[1] if len(args) > 1 else "scan")
     cfg = BOTS[bot]
+    if os.path.exists(os.path.join(REPO, "bots", bot, "PAUSED")):    # person paused this bot (no paid API calls); delete the file to resume
+        print(f"{cfg['player']} is paused (bots/{bot}/PAUSED); no API call made."); return 0
     key = os.environ.get(cfg["key"])
     if not key:
         print(f"{cfg['key']} isn't set; {cfg['player']} skipped."); return 0
