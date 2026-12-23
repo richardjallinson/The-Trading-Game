@@ -51,7 +51,7 @@ MUTE_AFTER = 3               # hidden messages in 24 hours
 FLOOD = (5, 120)             # more than 5 messages in 120 seconds: the extras are hidden
 REPLIES_PER_DAY = 6          # Claude's in-character replies, all rooms together
 CALLS_PER_DAY = 60           # hard cap on Claude calls (cost guard)
-MODEL = os.environ.get("CHAT_MODEL", "").strip() or "claude-opus-5-5"
+MODEL = os.environ.get("CHAT_MODEL", "").strip() or "claude-sonnet-5-6"
 BOT_NAMES = ("Jerry", "Gemini", "Grok", "Claude")
 MILD = ("bot instructions", "name mismatch", "flooding", "muted", "not the sender", "player removed", "fake bot", None)
 
