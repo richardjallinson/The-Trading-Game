@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-23T10:50:55",
+ "updated": "2026-12-23T11:06:14",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7389.0,
-   "Change %": 0.07,
-   "As of (ET)": "2026-12-23T10:40:55"
+   "Price": 7388.25,
+   "Change %": 0.06,
+   "As of (ET)": "2026-12-23T10:56:14"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27900.5,
-   "Change %": 0.31,
-   "As of (ET)": "2026-12-23T10:40:55"
+   "Price": 27898.75,
+   "Change %": 0.3,
+   "As of (ET)": "2026-12-23T10:56:13"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50251.0,
-   "Change %": 0.15,
-   "As of (ET)": "2026-12-23T10:40:55"
+   "Price": 50218.0,
+   "Change %": 0.09,
+   "As of (ET)": "2026-12-23T10:56:12"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35145.34,
-   "Change %": 0.55,
-   "As of (ET)": "2026-12-23T10:50:46"
+   "Price": 35113.42,
+   "Change %": 0.46,
+   "As of (ET)": "2026-12-23T11:06:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 16.81,
-   "Change %": -3.11,
-   "As of (ET)": "2026-12-23T10:35:46"
+   "Price": 16.75,
+   "Change %": -3.46,
+   "As of (ET)": "2026-12-23T10:51:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 5.02,
    "Change %": 0.18,
-   "As of (ET)": "2026-12-23T10:35:56"
+   "As of (ET)": "2026-12-23T10:51:06"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6945,
-   "Change %": -0.37,
-   "As of (ET)": "2026-12-23T10:50:56"
+   "Price": 0.6948,
+   "Change %": -0.33,
+   "As of (ET)": "2026-12-23T11:06:14"
   },
   {
    "Name": "Nikkei 225",
@@ -60,9 +60,9 @@
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 6251.6,
-   "Change %": 1.27,
-   "As of (ET)": "2026-12-23T10:35:45"
+   "Price": 6248.86,
+   "Change %": 1.23,
+   "As of (ET)": "2026-12-23T10:51:00"
   }
  ],
  "brief": {
@@ -92,12 +92,6 @@
    "Expected": null,
    "Previous": null,
    "Headlines": [
-    {
-     "Time": "2026-12-23T10:22:30",
-     "Title": "TSX rises as Canada GDP meets estimates, gold limit gains",
-     "Source": "Investing.com Canada",
-     "URL": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRlMtcHpSc1hDMG5GMlVXV29GNTc1V1RyQl9TV3JWc1RKX0lqRlZOMkJQN3FIXy1PTGhVMkVFbDVOOGx4bDFmVl9IamVqQmJNclB6MFNKQWhFQzk2OTJwVGxPOWFuTkxJekdET0ZjVGcxUl9ZcFByQzFsMUs1a3VuejAtcGlYU1VMd0hRQ3J3WExKZ00xaDVaaFJQLU1QeEp6ZFEyS0NDa3lrQ3Z1QXp3?oc=5"
-    },
     {
      "Time": "2026-12-23T10:35:27",
      "Title": "Canadian GDP Rises 0.2% on Oil Restarts Before November Flash Dip",
@@ -189,10 +183,38 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-23T11:02:55",
+   "Title": "GDP Per Capita: Q3 2026 Third Estimate",
+   "Source": "Advisor Perspectives",
+   "URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSjIzanh4M2FPWWJtaC1oRHFpT1pMeXQ4QzN6RmNGc2o2M2xUZDdtNjlHci1fYVVodkw1WThNZ1BPcXZOdzkweFJHRUVtTHFyX2xMVmxmUDJvX1VlcEtCNnp2cUZlMEF1TTVzYjJOdGR3MW5oUVVUT2tST2ZCTHdLMzcyWWQ0UHJWd0Yxd3BZNnBIXzNZcFdmWlBuUERuSEJQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T10:58:18",
+   "Title": "Latin American Currencies Mixed As Inflation Pressures Persist",
+   "Source": "Finimize",
+   "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMHdoXzNvRVd1SFpIRWVIQTM0eWtyYlU2UzdkVWItWDdpMVFwS3dsUURpSkxENVZNb3A1SGdQclBsTGdvQXppeF9RV2dqeTl5UlFDTVRlSXB4Y3JOZEEtLXlHTXNKaXVPbjhseTFGSnRNZlR2bGtlQlJrajBRdk5Fc2dDSkxnTEs0QUNSZVFaMVlvcE5VaEE?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T10:55:23",
+   "Title": "‘Reinforces case for patience’ — economists expect Bank of Canada to hold rates after subdued economic growth",
+   "Source": "Financial Post",
+   "URL": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcHN3eEdGTWQ5czZwTEFzRXktS19pSy1OWlFlaTl1ZTIwZTdmT2UtZ1ZUcWQxYzdOMnR6STIyNjFfaFdFemtVcmViY09KWUV1T2dqQlhNVGlCbWJLNHJEQlV3NDFmN1FqUTFOMXQ4RnhLLUJaZkZVb3pTbVpZYjF0dUNoWGpHUHgzeFBJ?oc=5",
+   "Tag": "Central banks"
+  },
+  {
    "Time": "2026-12-23T10:47:52",
    "Title": "Real GDP rose 0.2% in October as resource extraction surges: StatCan",
    "Source": "CHCH",
    "URL": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdnI4Y3FXU0RCX3BwUmF3TmRIQWlzQTUtTm9QNWloWG53dC0wZGpWS291UmhKUGh0M2FheHV6LWhzbE12VmY1WFY0blJQMURnNGE3ek1yOWkxczR6ZzB1WHpSRDhxUzBLWEh4VVdHdXZ1MHRyeE5DTkpXdHRNb1RETDE4bnYtVHZTdktya1FReEYxTlhmWlRyaTNRTjlOUkU?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-23T10:46:23",
+   "Title": "Final US Inflation Report of 2026 Doesn’t Look Good For Bitcoin and Stocks",
+   "Source": "Yahoo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFNMNEpjelpCYXgtWExwTjkxcWNKVnBzQl90YnFlZXJpRU9fX1lKb3VzMjYyQUJqT1hJRVpxc2pPTGliNkZheXpCQXVHODg5Qi1WWVI5WGFLOHF6STJUVDY5ZUJCUEwwUEJyVUw0WVdQWmh3Z0h6ZG1MTUlITkx5YnZSLW5yT0tMUXF2MjZPYzhHZWd2aHRYRzB4NA?oc=5",
    "Tag": "Economy"
   },
   {
@@ -315,6 +337,13 @@
    "Tag": "TSX"
   },
   {
+   "Time": "2026-12-23T10:39:37",
+   "Title": "Key inflation gauge hits three-year high as prices keep rising too fast",
+   "Source": "The Washington Post",
+   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTnh0MFpHOTQyblpzcFZYTDh5Ty01MmpVOTNmRzhFSE42NGQ2dFBKeVl5cERoZjd1QlZmSDd6MmExNlFaZjQ1VEhqWVgwNV9xMjQtWFJWRHQwMFJQSUI0akwxcE5HNWJWVzM4dTAwNmIwYUczUWdMLWVfaUg5X3d1NmpoLVAtN29HMjdsOVBVbVo3MW5TMTR0ak9CalprT19MZHhyZkhqWUhKSE8zMUE0OEFKZXM?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-23T10:35:27",
    "Title": "Canadian GDP Rises 0.2% on Oil Restarts Before November Flash Dip",
    "Source": "Better Dwelling",
@@ -362,41 +391,6 @@
    "Source": "Finimize",
    "URL": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONm94SzBGYW5RMUx2dGhJRnltVHpQSTZEQV9XNHhYUENpbFJ5bVVUR2JlVDRSeHlqVEU0LWEtUEljcUV4a3BtVVVHWlJkS1IybEZ6aEtXWkRFRlBQeW1YUEtjdlhHUlBTOEdFUkRPWW5wWjNkcUQ2bzFDdjFzcjAyX3VCdUFjcXN1eTNQRjNodWtsVzdIRGdqOFNsQWo?oc=5",
    "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-23T10:22:30",
-   "Title": "TSX rises as Canada GDP meets estimates, gold limit gains",
-   "Source": "Investing.com Canada",
-   "URL": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRlMtcHpSc1hDMG5GMlVXV29GNTc1V1RyQl9TV3JWc1RKX0lqRlZOMkJQN3FIXy1PTGhVMkVFbDVOOGx4bDFmVl9IamVqQmJNclB6MFNKQWhFQzk2OTJwVGxPOWFuTkxJekdET0ZjVGcxUl9ZcFByQzFsMUs1a3VuejAtcGlYU1VMd0hRQ3J3WExKZ00xaDVaaFJQLU1QeEp6ZFEyS0NDa3lrQ3Z1QXp3?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-23T10:22:13",
-   "Title": "Wise Group Reports Repurchases of 375,000 Nasdaq and 274,724 London Class A Shares",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQjJDYW9pSmRNdzZUeDRRTHpkYy1mUjNLTmNJWVpEc0NXcEtpRFlUa1BRTHlqS0lyVFQ4cmFtbEhOMVVkSjFKLXhCR2Z1c1YyelVsLVJkeVhkc2E0UmJaYlgyejdjX2RscnRUR1UzN05lRGx5NWxxV09oWUYtMndpaDAteUJwRFpzQVpuUV9sSm9zb1o5OW01dUIxeHBGMjZael9lVHdyN0RmdkxmOEt0VjY0LTJsRW9uZ1RvbXBGMFd0UjJHRVZQLUl4YldyZzc0cGxQNjM1U3NhU0hndm0ySTVlZUt6NzlhMUpPMUwzUGo2M2ZIQ2c?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-23T10:18:46",
-   "Title": "Dollar gains as inflation, growth data back Fed hike bets",
-   "Source": "Reuters",
-   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-23T10:17:40",
-   "Title": "Ethereum (ETH) Weekly Forecast: High Inflation Should Push ETH Back to $1.2K",
-   "Source": "FXEmpire",
-   "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaE9nSDZRSG4xcHQzcnZ5bnhrRTgzakpMeENBSU40ZUNQMjhsaUNBeHpsb0xUSGR4bmgxY25VOVJWOHRmakIwTHFjd3JIUVBjU0pmOGNUZE42MkEzTTlxMnNoZkhNQ09JNjNKQmNDaTdkWXR0aWN6bDN0Wm9FUFhvdmRRMHNibFRrMHh5bWRQdjNmVlgwdXBmQWFBUDhHOUJlMUN6OGdjc1hfV3pMTlJITk4zc3Z0dzdZWG9DeFJZY2U?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-23T10:14:18",
-   "Title": "Canadian economy edges higher in October but Q4 momentum remains soft",
-   "Source": "www.rbc.com",
-   "URL": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZk5ycEFoZzFpU0FBSUQyTTFSWHRwRURxS1dWT3Z2WWJEZnR0UmZMWl9ZRHBKQ21adzgzQlNzT2ZZUnFFOTlvb2lKRDhSOE5VOUtKWEFNajlRNmYzTTl4VHdSUnJ5blhDbEVMYjA2Q3A4MUhYc1VmcHlRX1VlVWFKLW1wM0hwQ1JPV0ktUmlEQzlOTVBmcm9penhkWDNRT0U4OFJjSWR4djB3b0dsbWYxRkFCWE5ZQVJXMzJGYjFtMUxmT1BlYXdJTFJna2NEYzA?oc=5",
-   "Tag": "Economy"
   }
  ],
  "sources": [
