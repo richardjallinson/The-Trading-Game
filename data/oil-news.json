@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-23T13:21:08",
+ "updated": "2026-12-23T13:36:00",
  "prices": [
   {
    "Name": "WTI crude",
    "Symbol": "CL=F",
-   "Price": 81.42,
-   "Change %": -3.46,
-   "As of (ET)": "2026-12-23T13:11:07"
+   "Price": 81.27,
+   "Change %": -3.64,
+   "As of (ET)": "2026-12-23T13:26:01"
   },
   {
    "Name": "Brent crude",
    "Symbol": "BZ=F",
-   "Price": 88.63,
-   "Change %": -2.97,
-   "As of (ET)": "2026-12-23T13:10:53"
+   "Price": 88.53,
+   "Change %": -3.08,
+   "As of (ET)": "2026-12-23T13:26:00"
   }
  ],
  "brief": {
@@ -102,12 +102,6 @@
    "Previous": -2.1,
    "Headlines": [
     {
-     "Time": "2026-12-23T10:37:39",
-     "Title": "EIA: US crude oil inventories up by 828,000 barrels",
-     "Source": "Forex Factory",
-     "URL": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZzU5YUdVS3laWmt1Q1ZHbURpY2kwcWFLZGxDVGN1TDQxMUlxTVlFMEc2NThiM0t2SFloQjU1cGdpSm9Qb3NZcC00d0VIVGQ3T0pQTTdyQ0QyckhndXFUWlN1Y2RUaUJobm40b0pHUmN1UTNPYm5oV1JmM1BhSWZPTjJuQzdNNDJFVUFJ0gGQAUFVX3lxTE11UU5pSWFCQXlFWGdsWWVuRFJ1cFV0WUdqaDdIUkw0T1lSVHFIRUxoMGdVcTlIX3RveE91d1V3MWpSSEhobklqWkZ1TE1xanB0a0hRRE53QUJFZ1hySFpDTV9PQXhydmtDc2ZiUE53U0VtVlBZQ2E5VU95MnNHcm04cWR6ekY1anFfSnMtamMyRQ?oc=5"
-    },
-    {
      "Time": "2026-12-23T10:50:00",
      "Title": "EIA Cushing Crude Oil Stocks Change (Dec/18) 1.218M (Prev. -0.257M)",
      "Source": "Newsquawk",
@@ -118,6 +112,12 @@
      "Title": "US EIA Crude Oil Imports Change (Dec/18) 1.276M (Prev. -1.690M)",
      "Source": "Newsquawk",
      "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdE4zNzk4OGpEby1rZV9kTnAtc3Fjc1NKUEc2Z3U5RmQzcUVDQlZwMWs3a2NkSTVlRjluTUZvODhpYVhuME5JMXF3azJTQmtMS2kxbDZEVkVnU3djSGFPa2FhQWxCNENyODduaVZhZ3VSV3ZZVGo1V2RQbHZDZVY3US1LY003ZWxER3pLbjZPUG12aVRpWWc?oc=5"
+    },
+    {
+     "Time": "2026-12-23T10:50:00",
+     "Title": "US EIA Crude Oil Stocks Change (Dec/18) 0.828M vs. Exp. -0.3M (Prev. -2.074M)",
+     "Source": "Newsquawk",
+     "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTnQwME15bEswQ2lwNmRCeTNPdEx3eHNUX1l1UU9CcWl2Q2ZJbnl0RHhMT0F4bDR6ZUtyTTV3RnJRWHB3RjhKUTFGZy1pS0pQNmFZVDl4LTQ0aVJTUG5qQ1JNZV9odV9WUTA0cHNRS2xwQkhrRmdFOUJ0NndqZ1hRSi1FOTNHM2RKbWdVeWFqZ2pSaDRqQ0czTG1hXzk4dWdCb2NGQw?oc=5"
     }
    ],
    "Status": "Out",
@@ -147,6 +147,20 @@
   }
  ],
  "headlines": [
+  {
+   "Time": "2026-12-23T13:32:06",
+   "Title": "EIA: US crude oil inventories up 800,000 bbl",
+   "Source": "Oil & Gas Journal",
+   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRk1WTUpNNThkZjI4Sk1lSmp1WWNhbWo2dUFCNHAtMDR0QnRoem5NNHJUMjVJRTB1R2tNQVRUSzRTNEZ2NXl0UldXdTNTVzNPbjZGSE1jcXRqcU5rYllYSXVCLVprVEtyQVpHSkd1dFhlY2V1cW9JQVJ4WXNyV1NqaXNVTlFsbTFQa0lBX2hEVUR3RUhBQVBpYmxfV2Z4RWc0UkQ0LXJXRXZCQnpEeWtrNQ?oc=5",
+   "Tag": "Inventory"
+  },
+  {
+   "Time": "2026-12-23T13:19:09",
+   "Title": "CME : WTI Crude Oil futures fall 3.8%, snapping 5-day rally.",
+   "Source": "www.marketscreener.com",
+   "URL": "https://news.google.com/rss/articles/CBMingJBVV95cUxNem1rdUZkX1NEVHZkRnFFUVVwdGlnQUlUVGxhYS0yT2xrVXVQYnlPZ1daRUw3WlFJRFNQWFROZkh5YVoyYVpwSkVURVZ2eHZKLUQ0bWZpeFNJd2hqRWZCa2xEbTZFbDdyWGpIdFdzalZKRTJCMG03Yzl5ZVl5dGFtLUpPcm9tc0duQ3FRRkZLOG5TRGYxdzgxYXlYR185Ul8zYjRUMEJoSndtNFFmblRCS1ZDS0xrQ2Q5bHVvY2lfR1lWVjZINzJiYnRGNTN6T3Y4VVNkV2d3ZzNyWjJORmJ6dnJFSTNnVXotVm1zTFZsOE9talNWNXc0UW11a0t3eDh1VEJ2SmVCaVljdzItVm93Uk1MM0dfSWRWSGJkenBB?oc=5",
+   "Tag": "Price"
+  },
   {
    "Time": "2026-12-23T13:00:00",
    "Title": "Crude Oil Prices Retreat as Middle East Tensions Ease",
@@ -235,7 +249,7 @@
    "Time": "2026-12-23T11:54:51",
    "Title": "Natural Gas and Oil Prices Ease, but US Inflation Proves Stubbornly High",
    "Source": "Natural Gas Intelligence",
-   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaWNhMlVnVU5lS1pLVU9VNF9ubmRMQmd2eXR5eXZJYWkxRF85b3gwSXYtWm9OYlI2RzdTcDN3c3Y5ajRzY08tTjZQbW9nZ18wekw0NjU4RldQakFzZXJXRHktdFAySXhtZnBpTmF2eFRGQWdlODNPMjUxcEREbDY0eXNZbGd4NzZGTDRYR0p2YUxHeFhfMTl1YURrRjk3Y0Y2TTh6TXBVc3RqVmZNakE?oc=5",
+   "URL": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVWlDVzRXQ0RqTUlPdlcyaFMzOGJ1S3NXUFBwd3l6WVQtbFVPVG5VMENzZmxxWFRKY3hyNnVtM040MW1IOFphbktPaDdSaEt6ZUdFMFQyVnlPRkJiRkd3TVlqRHZETlRkRVVjMDZ6TkVWNXEzeDlYSmQ2QlZQUXhKT0JuTHRucnk1MjJIYkg4cXdSTFpqLUNOWW5VeURNeXBad1VsYVNkUkM?oc=5",
    "Tag": "Price"
   },
   {
@@ -341,20 +355,6 @@
    "Title": "US EIA Heating Oil Stocks Change (Dec/18) 0.438M (Prev. 0.159M)",
    "Source": "Newsquawk",
    "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcEVxSnltdkp3YTk3QndfUlNUdW9NaG9UZUpOd0VYWDctLU13NWN1cE00SW12V0ZydFhzZ0ZxZzJLMklkOVRITmR0NnI1S285LUg1NnhIVERPYkNmLUJBa29FdTJFMC0zVVF4VkpCa3ItSHJDS01YdWQxX1JuR1J3ekl0YXJCd2xtNk9TWGlFRC1jWVJEVWc?oc=5",
-   "Tag": "Inventory"
-  },
-  {
-   "Time": "2026-12-23T10:43:10",
-   "Title": "US Total Crude Oil Stocks Fall in Week Ended Dec. 18",
-   "Source": "marketscreener.com",
-   "URL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQVFFUnU1dDNINUJ0ZlJNRGlVUG52QTlWVXE4VUFiR2lXemRwY0NmU2JMdmhPaFpMdGJfVmNGRDF4TkVfSkxWVmxCUUh3VV9uUXJZNmZJNmdNamdhUnM1bG5pNm9lUkprcF9OR3FWOXNwbm85alI5Mi1mVHJ1VlNCSXRWblVfZC1WNUdIZFN1RTY3UG5HSWR3ZC1FZG5uTl9nd3VKZFJISQ?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-23T10:37:39",
-   "Title": "EIA: US crude oil inventories up by 828,000 barrels",
-   "Source": "Forex Factory",
-   "URL": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZzU5YUdVS3laWmt1Q1ZHbURpY2kwcWFLZGxDVGN1TDQxMUlxTVlFMEc2NThiM0t2SFloQjU1cGdpSm9Qb3NZcC00d0VIVGQ3T0pQTTdyQ0QyckhndXFUWlN1Y2RUaUJobm40b0pHUmN1UTNPYm5oV1JmM1BhSWZPTjJuQzdNNDJFVUFJ0gGQAUFVX3lxTE11UU5pSWFCQXlFWGdsWWVuRFJ1cFV0WUdqaDdIUkw0T1lSVHFIRUxoMGdVcTlIX3RveE91d1V3MWpSSEhobklqWkZ1TE1xanB0a0hRRE53QUJFZ1hySFpDTV9PQXhydmtDc2ZiUE53U0VtVlBZQ2E5VU95MnNHcm04cWR6ekY1anFfSnMtamMyRQ?oc=5",
    "Tag": "Inventory"
   }
  ],
