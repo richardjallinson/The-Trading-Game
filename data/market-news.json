@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-24T10:36:07",
+ "updated": "2026-12-24T10:51:07",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
    "Price": 7490.0,
    "Change %": 0.65,
-   "As of (ET)": "2026-12-24T10:26:00"
+   "As of (ET)": "2026-12-24T10:41:01"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28344.25,
-   "Change %": 0.72,
-   "As of (ET)": "2026-12-24T10:26:07"
+   "Price": 28331.0,
+   "Change %": 0.67,
+   "As of (ET)": "2026-12-24T10:41:03"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50830.0,
-   "Change %": 0.69,
-   "As of (ET)": "2026-12-24T10:26:05"
+   "Price": 50846.0,
+   "Change %": 0.72,
+   "As of (ET)": "2026-12-24T10:41:06"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35469.32,
-   "Change %": 0.55,
-   "As of (ET)": "2026-12-24T10:36:01"
+   "Price": 35488.75,
+   "Change %": 0.61,
+   "As of (ET)": "2026-12-24T10:51:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 15.19,
-   "Change %": -3.12,
-   "As of (ET)": "2026-12-24T10:21:01"
+   "Price": 15.08,
+   "Change %": -3.83,
+   "As of (ET)": "2026-12-24T10:36:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.02,
-   "Change %": -0.08,
-   "As of (ET)": "2026-12-24T10:20:54"
+   "Price": 5.03,
+   "Change %": 0.04,
+   "As of (ET)": "2026-12-24T10:36:04"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.698,
-   "Change %": 0.27,
-   "As of (ET)": "2026-12-24T10:36:08"
+   "Price": 0.6975,
+   "Change %": 0.2,
+   "As of (ET)": "2026-12-24T10:51:08"
   },
   {
    "Name": "Nikkei 225",
@@ -62,7 +62,7 @@
    "Symbol": "^STOXX50E",
    "Price": 6241.5,
    "Change %": 1.11,
-   "As of (ET)": "2026-12-24T10:21:00"
+   "As of (ET)": "2026-12-24T10:36:00"
   }
  ],
  "brief": {
@@ -177,11 +177,46 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-24T10:47:52",
+   "Title": "Federal Reserve Seeks En Banc Rehearing of Eighth Circuit Decision Invalidating Debit Card Interchange Fee Cap",
+   "Source": "Consumer Finance Monitor",
+   "URL": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNc2ZKeC1TeTdlOWRQa2RjbkVwYXo0b0VDU3JJZTE1VDhnYTBDMFRZcVNBZjZEZkRQa2JsSUQxSmNjLWFYa0F5MENmYWRlXzlFUm43NVkxVG1YWHhyWUhSY085WjMzS3BacTVkMjZqQlY0bUhibVZsM0ZiM1p4TFVOS0phU1lrN1BNOVo2UHU0OWlDYXhJSmFUY3lmdi1uY3dqRFp5ZFo4N2h6VnhCMkZlekFsN0dlZkdYOURnRm00am53NGM5SncybmREVlRzNTNYR3BNc2JSNXdxT0JfcVdON3d1U2N4VFMtMk1lX2R0QmplcG8?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-24T10:42:41",
+   "Title": "Tebboune claims inflation at 1.4% as official data shows 7.6%",
+   "Source": "The North Africa Post",
+   "URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkFIdUw3THdkX1AwNF9jSFFld1NhM1E5M2prZkFVcXdHeGNaYm02QmN4U3E1MjZrZFBPblJhMjBnX2U0dlU1TnhZa1RjT3VDOW1vRlU4VWZrSENFNFdETU9QTXhiUjBNSUFmTG1NRlM4Zl9yZl85M1FBTVdpRmVIbDFjOTR4eWlFYWVOSG9CNkpCN0lGdGM4TWJabTN2cHBu?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-24T10:28:10",
+   "Title": "Bank of Canada hiked to guard against lingering costs despite oil slide, summary shows",
+   "Source": "The Hub | More Signal. Less Noise.",
+   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRlExb0t0clhBYUJhZ1c2a0Y1bmR3eE54dmwxV05SdmR0cVNZZTJrWjBlX3RKWHFWdFo3MXdWakxXdWE1X2lvRkJ6MHRvVXo4Y1hWWWg2WHJVaWstYWNudGhaN3BJZk1lRlhScXRmT0FYMlFWM2FudGZrQi1xYkZucExLQ0tlY0dNTzVZa2UxUDVlMzhPMDFISEFicFJSNDVTUnZBRkxsQ1FYOWg5Y0ZkYVo3VE4ydw?oc=5",
+   "Tag": "Central banks"
+  },
+  {
    "Time": "2026-12-24T10:26:11",
    "Title": "S&P/TSX Composite Index Rallies in Mid-Morning Trade as Information Technology Stocks Advance",
    "Source": "marketscreener.com",
    "URL": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZURIMmFlOUFmQWFqWDFkRTBqYVhZMlNMV19CdTZfUFZsNFlDY1NFa0puS0VKTkRRUl9hYlVPMWlhYzFIMFk5ZXhLWkpWM0VtaFBkaTkxRHBRRFI4Uk1mTFVIS25jY1FfUkNHbmczSlRpSHdsQ1dDN1RsLWs3SnJmNlIxSWJ4bmx4Nm15MVZsUzR2b0JUVEpOUzJ4YllEbkZnY2JQOG8tYkZ0V0tzRDh3MHhOaXBmSmROZGF0Y2F3RU5kaVBIZF9RcWVXcHBFX1dHUGFKQjcxN1V2QlFSUTNN?oc=5",
    "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-24T10:18:00",
+   "Title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+   "Source": "The Philadelphia Tribune",
+   "URL": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPOExLTVlhWGk5LVU2dnJfaWIyOW1wczY0WUhRNERXMEdwZzFfRWRKNS1UVlBoNUtwWTRzcmhJNjNSRkhPRjJ3SHlwNGhMWTQyRXhKVTdpUHlfT0hHeWR3aTBVQU5uMDJfTVlhUTlmRWV0OE84dWYybHdDSjhua0dwWTlsOHEwOHgyN1ZJeGlLZ1ZKMnk2Q1dVT2lnSUxHUXdVRUt0VElzcUwtRFdtTUl2cUhPVUI3N2plTjczblI1dkRvSE9HRFNGdnBXc0ltUV95MFRWQmtfQWp0ZUVDX1U4bFVya0RZOHlwczBvRDFXS3NBdTQ0bEJCd0JoQ1hJai1TenlZd2lR?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-24T10:16:00",
+   "Title": "Selling Bonds On Hot Inflation? Look At TIP First",
+   "Source": "Trefis",
+   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVVQyd2VfZXE4VXZIOGxWSzVoWmtJZEhzTkdIbTJJWmVmUFBFVFU4NDM3VmRHaVg3aDFLVzlGWkFfLWtBaU1oWWVwa0d4ZFFOMXB3dFFxWTlTMjg4VGVBT1loNEUydHNZajNfQmRSZDNwM3FtWmtFdzFZV05xd0cxa2FVUHJMek5uVldsWU1faVFWTmVWdjVqS1ZTQ0J4bGtreEJqZ3JiVGZEbHBK?oc=5",
+   "Tag": "Economy"
   },
   {
    "Time": "2026-12-24T10:07:03",
@@ -283,6 +318,20 @@
   },
   {
    "Time": "2026-12-24T09:32:00",
+   "Title": "National Bank of Canada at a Turning Point: What the TSX Composite Signal Means for NA (TSX:NA)",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdlVMRTNmbzFIVXV3RWFYaEN1VVNtZkUwb2g2S01nTzBaZ2lPR1ZxbFpncnJrczd4bXpPVGZlYkpuWDM0RVUxVW9KbjljNEdWTk11eEZQSEozYkZVdUg5bV90eXhIV3Yxdm1UNjNNd3JzOWtlT01VOXQ2VFB5RnNVaE9Tc3FjcEhUaER4eFBCdVh3eXpPdzVxREVUSzlOLUJCM0U5dExIYTV1UjlNTm1PaldRSlhyR3A3WnFjQ1htZmE2Mzg?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-24T09:32:00",
+   "Title": "Royal Bank of Canada at a Turning Point: What the TSX Composite Signal Means for RY (TSX:RY)",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSnZDMGxrOVNnVldjSV9xSF9BLVNuenJ4REJ5VTBmQkpjbVNBNDFTdFdab2VVdjRCRm92WTlNYVhxN0wxaHFYT2otMTlySVdraW9DaVlXdHlTYnhKb2JuZ0R1UXFROXBSWHU5MFhuT0FpQ2tWclpWdFJJSEt2WFZGb1FOamZJS3RRbGh0X2RmZGxwYTE0QUd5OE02Qk9UOTh1clhFcnhfY2syZExYc1pwVF83SHFRMS0yTGhXU0xFbw?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-24T09:32:00",
    "Title": "Fortis Inc. and the TSX Composite’s Year-End Move: The Rate and Project Watch for FTS (TSX:FTS)",
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaE93LUlHZmVvT3IySWFqeW1XQnJCZ2lpYV9IdUhPdWFDWExjNUlqYzNNMU9PX1FtX2tRY0p5dkYtUUJscDZsZG1fWlgwM2pxOWJqYlpkYVJLWkFrWUpjckRVQTZQd21OQ2dNbzVXenBrRk5TVmZSUklPMDUwSHpMTFdIMklZN1k4VFV0YXlOaWxYaDA3UmI1MERVd2hPZTRRbVhTRURJS2I0VUh0aDFCd1JTWldXV2lNZ3BrZXE2MUU?oc=5",
@@ -335,55 +384,6 @@
    "Title": "Franco-Nevada Corporation in the Metals Spotlight: TSX Composite Signals and the Next Catalyst for FNV (TSX:FNV)",
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbmYxUEhLSVlJRXRPMTZmaG4yMHRBY2hsQ01idEhWU1FKTzZ1MkZmRUlSQ1JDaUJ3bm9xem5SQWM1dFhkMEJDc0tOcHVWUG85bFY0cGxYUExyQ3MySDlIWWg4c21yS1ZtMjkyblY0NjFEeFZtcnRkX0VfN19rcVZ0a29SVmdTSzNlQk14bnE1X1BDUW1UQ3ZRcTBFR1h2SjJ2SWNYU1dOUHplRGZKYkZpdE5kOFdDTFdWRmpsek9hLUstbDNTTkRTNkJWaVl1Q0dhQkJwa0F3?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-24T09:32:00",
-   "Title": "Brookfield Corporation Limited Class A at a Turning Point: What the TSX Composite Signal Means for BN (TSX:BN)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNREcySEJVOXVWdFZVTnJUSC05Q1BtaEV2bmJKN045ZnI3aWdocGVzd1BoTG9LOE00RjBoUzZ3c3dvR1dlRklwWHBJVC1WYXZIZ2JINTQ2dlN0LTF3dmtDc3hkM0ZfN0YxRkEwWWpOa3UtZmQ4RF92ZW54ZVo0eXg4UFNIcm1qNkUxaXd3VTVrSkE0SUxwX0ZpczFOY2MwRDFaMVZ5NFBmQ0VPVDRneXhIeE4tRVRGYW1fcE42NlI0ekFMVW1nZC1kRnpvWVlyelpxQWhGdElENA?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-24T09:32:00",
-   "Title": "TELUS Corporation in the TSX Composite Spotlight: Growth, Cash Flow and the Road Ahead for T (TSX:T)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUVFLWF9jd1VycUtYUV92eVJoUDY0NnJGV2xka04wZXRzcHEtZWpKYko5WFZfRmtKRV9wV3RKWkdicFZSRm1DcmdWTml1ZHREb0pDTHg3LVBYQWNCYU5IalZveGhmTzI1S3NSTDl5aV94TDlnSHVMRnZmRks3bWNYOVp2MEVuMGxqVHgyOURsNXRvRHg5QU5GZGRWemhMZUJSVTZOamVRMlJZazA0cHZBLVg2b0ZBTUZBbjVVVFJVRjRHUmQ5TWRIYjlR?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-24T09:32:00",
-   "Title": "Celestica Inc. in the TSX Composite Spotlight: Growth, Cash Flow and the Road Ahead for CLS (TSX:CLS)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcU1NQXB5UFVMQWdxVmJSX0NaWS1CakZsY3lXeTJVTzVZS0VyVVpnVGNSQXc5UEUxbkVFbkV5OVJ1djVNMFpTUG9zV0VHX1NiaWlQQVBVYi1Dd29OS1ZjNjhycVF4SDI3Z2RCb3YwQmtUZzRVaS1GdjJLSlZsTk9jVkFZYVJUX3Ixb1kza1VzRnFRNEFTa3ZnSHEyMjRoNXB3S1hLajNzS2FFXzJmaEJaaEFvRUxpVFlOMXBQdWhDZFhldU1MOHUwQmJR?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-24T09:32:00",
-   "Title": "Canadian Imperial Bank of Commerce at a Turning Point: What the TSX Composite Signal Means for CM (TSX:CM)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRVRLX1MzeUtsdXhSVFhSZzN1N3hpdnlud2hNV2Eydk9DSGtackxpU2Y5cV9KSnJsdXRXckt5bjVlZDY5NDZOYzk5UUtqTENnOExyTDl6ZkVnUlVMcl9rSVhheklZOUxvaF9mYkZ3TzRrUXo2SHEybG12OE1VWXRYTmZIVU4zMEtKUkNBNnp3Z1JMZXlrc2ttd1BQR2JyekJrWmVzUmVTSXZuRFVucXJxQ3ZKVmIzMkNlYktIWnJRdEJGNTZjRkxEVi1tU3pWVmRCRkE?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-24T09:32:00",
-   "Title": "Lundin Gold Inc. in the Metals Spotlight: TSX Composite Signals and the Next Catalyst for LUG (TSX:LUG)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYVUza3VsZU5EMEZXQzBadGRTX0ZHUGVmb1FOZlJ0dllETWpCOXB3QkE3clY5eDRSNmdGUzZEUlloTV96c2lsaFdMbmhndFBBVV8tQVJlQkNIYUJmNHZULUdrT0J3YjFITGxIeGY0WE43alo3TmJBWEl0UVdRVG9IdjRqUXZKVkp5N3RpVERUcGdhanBlOHExaEh4aHhYTFZ6aV92UnhVQVZqVU84XzhXSmFmZ092eGtMMHdLX1I2SjJPVUNDUVRaOQ?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-24T09:32:00",
-   "Title": "Rogers Communications Inc. Class A in the TSX Composite Spotlight: Growth, Cash Flow and the Road Ahead for RCI.A (TSX:RCI.A)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMjFVaVJqOWtSeEFSQ3ZHcWRfdzR2U3NKYzZfV2NDSVFMUTlXeHctdGpMd3JiM19RWjY4M2tET0ZUWldBaXpaQU44b2tTSV9IRG1TRkNINmY5cVNfbVFlQVdYc0ZoeUhVVTRQa2JsSTg1bTZRTmRCX3pwTklaWm5hSTBVVDlPaHBRYUZJbW1iSG1LcHRzZzJORFVVdnhTZDRMRGhQNmpnZ2UtMkRNajFnMGlZZ3FKeEp4a09mZ3FsRmVGQTRWZWozeUpwVUFSQ3ljNHdaNUJzNm1YMm1aNzM1d2dxVmpOWWM?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-24T09:32:00",
-   "Title": "CGI Inc. Class A in the TSX Composite Spotlight: Growth, Cash Flow and the Road Ahead for GIB.A (TSX:GIB.A)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPREVNTlJxeUZ6Z0c1emhWV0RMcWo2bWFyYjBPRDE0U3dRUHEwM2JxVTkyZXVSMTItX3MzUVZ6bWNNRnU2T2lEd0lNb3FuX3FJRzhFUnFUektRb2JYSGMyU3lnalp4MmdkeWV1U0dFSTZtck8yckgtUnY5cU5uV2EyM3pvaFotdldJRXFjQjhYZmxlbHE5UzVZdWRSTlNmUFNSQ3E4ZlJkV0xncU5ZX0tjSFFtb0tfblBvOHVQMjhqeWlCVHpXTm5iRi1EZXBvM3M?oc=5",
    "Tag": "TSX"
   }
  ],
