@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-24T12:06:04",
+ "updated": "2026-12-24T12:21:09",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7491.0,
-   "Change %": 0.67,
-   "As of (ET)": "2026-12-24T11:56:04"
+   "Price": 7497.25,
+   "Change %": 0.75,
+   "As of (ET)": "2026-12-24T12:10:59"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28333.75,
-   "Change %": 0.68,
-   "As of (ET)": "2026-12-24T11:56:05"
+   "Price": 28342.75,
+   "Change %": 0.71,
+   "As of (ET)": "2026-12-24T12:11:09"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50856.0,
-   "Change %": 0.74,
-   "As of (ET)": "2026-12-24T11:56:04"
+   "Price": 50898.0,
+   "Change %": 0.82,
+   "As of (ET)": "2026-12-24T12:11:07"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35542.35,
-   "Change %": 0.76,
-   "As of (ET)": "2026-12-24T12:06:01"
+   "Price": 35526.17,
+   "Change %": 0.71,
+   "As of (ET)": "2026-12-24T12:21:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 14.98,
-   "Change %": -4.46,
-   "As of (ET)": "2026-12-24T11:51:01"
+   "Price": 14.89,
+   "Change %": -5.04,
+   "As of (ET)": "2026-12-24T12:06:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 5.03,
-   "Change %": 0.0,
-   "As of (ET)": "2026-12-24T11:51:04"
+   "Change %": 0.12,
+   "As of (ET)": "2026-12-24T12:06:04"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
    "Price": 0.6976,
    "Change %": 0.22,
-   "As of (ET)": "2026-12-24T12:06:05"
+   "As of (ET)": "2026-12-24T12:21:10"
   },
   {
    "Name": "Nikkei 225",
@@ -62,7 +62,7 @@
    "Symbol": "^STOXX50E",
    "Price": 6257.19,
    "Change %": 1.36,
-   "As of (ET)": "2026-12-24T11:30:00"
+   "As of (ET)": "2026-12-24T12:00:00"
   }
  ],
  "brief": {
@@ -177,6 +177,20 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-24T12:08:33",
+   "Title": "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today",
+   "Source": "Benzinga",
+   "URL": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTmxtV0dXOFA5UWwxN05PaWNBczk2VmNJN3ZiSEhHbkUyUHZkeGlGVThVWFo0cldEVWhrSmFsaXZPNlVDY0RQZHM4NHJHUzJVM3RoVHRTRWhpbDVpaEhzQmZVZ2puU3QyNW1Ud1pranVoZEkxdVVCdXA2TzJNQnZlTV9uR3doV3l6RVo1eVZVeWFNTU9HbzIwSFU3YjlwME5FUGpSMU5sc2huY3JXbTVBMl85VzIyTGljdWZCN0NuU2FLLWN5V2V3RGFQY2F1Z2tNMGF3?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-24T12:02:05",
+   "Title": "Canada’s TSX rises on Christmas Eve as precious metals and trade truce lift mood",
+   "Source": "PrimeXBT",
+   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOWU3YmNBU0JMWGFxSUNYYkJuX241bGJyM0pfa3BSYVR2akFlRndlcTJXN01KYjcwVWZBclprN3JGRDluck9zcUFnWmZBU3RDM2g3Z0xZYk85amhkSlFRTkl6dVF4RU1YR2Q1RHQ3ekRnbnhjeGxxQUluOGpWbmF1LXF6eW0yeGhEdzRzNE5XbUg3SEZMenBta2w2cGtrUDE5MVhxZXNzemtIZw?oc=5",
+   "Tag": "TSX"
+  },
+  {
    "Time": "2026-12-24T11:59:00",
    "Title": "Stocks Supported by US-China Trade Truce Extension",
    "Source": "Nasdaq",
@@ -188,6 +202,13 @@
    "Title": "Nasdaq 100 and S&P500: Tech Stocks Rise as China Trade Truce Eases Fears",
    "Source": "FXEmpire",
    "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlNBa1pPV01ZQ19jZVlNWVZaS3B1TmZnM2FadVJPc3ZlWmV4YnVOclJ4dGc5U3AyX3RRZ3FkMGxYUkVGWm9KQ21xX09rTEF6MFZ2cFlKbjdsaWF1YWNhSk9pZlhCMGptLWc2QkhoSnNsN0dwRV9RVnYxTlpZSlFfd1dReVI3eVpfMWF6bTdSX3g4dkR5Q1NQd3o4NzNOSHNOMm9QaWxyMDRSTFQ0RkFCV1JGYUthZldwY1dZWnRR?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-24T11:52:30",
+   "Title": "S&P 500 Futures Up in Premarket Trading; AppFolio, Service Corp Intl Lead",
+   "Source": "Barron's",
+   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTNNc2NVeHB1MUtmV3NFMnI0cE9iQm5QT2c5NHEzbW1OdmY4b2xCWmhYNmJyQUJhajFLT1Bma0ttdmhjN0FhOHlfYkhVdnNJUUY5Nm1YSkV6VGg3T0lSdk5IbzJDQXJTZXktem52N3lXOHpjWjJFSkJVaHpyUUFRejFtYXQtVTY0b0Jqam5sWG5WVzZ2bHVfaEU1cXFWNzh5cUVaN2Z0alk1TlhhOXBIYld4Yw?oc=5",
    "Tag": "Markets"
   },
   {
@@ -205,11 +226,25 @@
    "Tag": "TSX"
   },
   {
+   "Time": "2026-12-24T11:44:00",
+   "Title": "El-Sayed accuses Wall Street Journal of libel, demands retraction over opinion piece",
+   "Source": "The Hill",
+   "URL": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vMHpLeExkWk1MWWYtT0t2TUY1dDAtY01TN0NJSVRoUF9aQ1NJTGFWc3k1LW9DLUZBNUUxVWZNdFR3UGNpZkFiQ0FxZVFaTDFueFFGUHhWdGNJSmxLX0pyYm8yM1ZneVBzWExtUDc2Qjhzd9IBd0FVX3lxTE9YZGNSSU0yRGxlRjdwU1BJUkdvVWRGNzBJdWJFQzNpZDltZjd2anp6VkxELUNmVWtNUUx4RHRHallUemFHVUVJdnFlT3NnR3EyeFN1aTlfa2VZejZCUVltUVBVTVJIRXJRSDJFd2R5dU5BTV9ocGxv?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-24T11:40:47",
    "Title": "Bank of Canada says there's enough cash to go around as withdrawal demand jumps",
    "Source": "Yahoo! Finance Canada",
    "URL": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTzRHaWl0MVVvNXQ4Vjk0TzZiWFVLeGxkUWRwQnVZdUNsaVBZc2NsZlNQVnlRTHVrS21hc2E5cnJ3S0o0dWhPSkJMMV9hWHdoUDVYTVN3dUxjcFRmbENyamZnSVV4d3RDNGdxMWZNQnlzQk5paldha0lXR3BnX1hjVThGaXRaZw?oc=5",
    "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-24T11:39:45",
+   "Title": "This Magnificent Seven Stock Could Surprise Wall Street in 2027",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaUZnb1JPSHlGa0VCLTlITEpaUjRraXlMLV9mSllXM2xhaVJyZWxVOFBwWnFRZ19ZTlRRNzRGaEQwTHE3cTRwV3NRNS1WLTRGN1pWU2dQbV9MMnZwOHhhYTdUaGJfSHdsbExRZVFfeUxoYmtaQXJ1bEdCX202UEpHRUpkREVOOFY5dkJxRjlIbDFVQ19DSG1ncUZXTndLX0Q3MGpvWU8tN1I4Wk1Jd3FCVlUyQnp3WndaQk1nTldUa3NKMl9oWGYwUURMamxvRDhmZDExcnVJRXFLdk0yNkRCa01R?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-24T11:32:56",
@@ -350,41 +385,6 @@
    "Source": "CNBC",
    "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYW1xZEh4S2NLQVIwa0daWnhqMzBuaWs3R0hDUTM3OEdKQ0ZTT1JGRnJocFVpU3RPT2xwUk40dlFfZUNyU25feUs3VjNpcThLRGNxZm02cUtZMktURjJYeENtWDdvT2liZWZOYVdtVHEzdFZXQUh4NlZPVXhiRFdjemRUdnNqZUF6MjYwY3lhZFE1VEJEdnVFbWJySWQ1SWJTUXdXVkFXT184SnV2b205QnB3b0dadU81NHc?oc=5",
    "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-24T10:37:00",
-   "Title": "Winpak Ltd. Sets Its Next Catalyst as the S&P/TSX Composite Turns Higher (TSX:WPK)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVTJZeG95MFU5ZGtVTkNoOUd6ZkhrUTgyTXhqVGVjREpzanRNd2hROGxkUFd1VXVjQU1pTWxUREFSSFZWRS14RUx2UFhNVnV4ZXAwdHpqUUxjQmQya0Q4aTBEZ1Uwb3lEWmFsT0JaZC0xa25KVW1WS19IdDA2UlRpQV9HU1VhalYwTHZrOUxZd2t0ZllfSU9FNl95UEVzSjA1S0Rib1lia0NkZHRmOGthUTVn?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-24T10:37:00",
-   "Title": "Neo Performance Materials Inc. Sets Its Next Catalyst as the S&P/TSX Composite Turns Higher (TSX:NEO)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa1BKVHgwZmItaXVLSFRtWWI3OE82QUFjWnNFemZfYW96ODJiZkk3UlRGZWI3Rm9RLTg2clR4SU9FN1daV0cwVUhjaEdoWU9wQjN4LU5TY3lQQThmcFJjS05tSDNtU1M4Z2NoY0t4ZGtGb0IzS1RWRDVkVzdXZFV3NGZEOFh2dWtnd2FPSnVheUdZaDVWcXBFOUZSLWhNTzdINnp5OWFDb0FTR055aloyYXkySlQwWFRhbTZqWVZic1Rua05vcER4VGNETQ?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-24T10:37:00",
-   "Title": "Ero Copper Corp. Sets Its Next Catalyst as the S&P/TSX Composite Turns Higher (TSX:ERO)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb3hKRUN0NjVfYm1xanNfbnV2MXVZcmgtYTVEdU5vRlF1TFRlaWQ4OWFmclZTQU9TVnNqMUgxOWVBay1NSE1CZ01XbmJZbDlDNkVJOGd1WFZWLS1kaWtQalJBREhuRnYzMmlTeEFSdWZqakZMUFVmeHRaVEx0U2pXeDFPUXpHQUthWFBSck1VTDk2clEza0RoQW10SXFWNzE0UGxiSHVGRjZpLUtRb0laU0ln?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-24T10:37:00",
-   "Title": "Dream Impact Trust Sets Its Next Catalyst as the S&P/TSX Composite Turns Higher (TSX:MPCT.UN)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdmUtWUxITmlLWXV1R0dyZE9RSEdQemV5ZWpKNlUxMWJMeFp5UDRJUXVvbGpBMFJEWlFGdXdiLVFOREtJLWtuakdGN1lSRGRCWUtDNTcxcmVNM2JLN3JDMXRJQ0RFaDItVzVPSjdXNXphcUdXdVA0R2ZlNlJlckxvYkdlYjJ5RnUzQUJlcjBwZ2lYdzZQY25XTmM5V29MX1d0TGZQdXAtcnRkYzZIN0hOQ2p3elFhQm1qVFdlRkgyaVU?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-24T10:37:00",
-   "Title": "GURU Organic Energy Corp. Sets Its Next Catalyst as the S&P/TSX Composite Turns Higher (TSX:GURU)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObE9lUDdsYnV0YWpNcmxmMFpMR1g0VGZCT2ItMGd3dGhZcUY0elJvZnRDVGFYQno5bG5SWDhhbExkdWEzVkVOS3drT3owN3FMUERwY0NxVy1wdDhnbmMxbF84MkNLYmtzbHhkQTV6ZjdCOTNUZ2JTcDFfUTBqamVZMkktY2NsYW5UUXBVbDdJVHdPTFR2R2R4Y2lENnNUOXlleUFldTBVOTl1SEhiSTU1bHdEMC1DenRlYTVzZzd5ZE9VUQ?oc=5",
-   "Tag": "TSX"
   }
  ],
  "sources": [
