@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:20:00",
+ "updated": "2026-12-24T13:51:45",
  "standings": [
   {
    "Player": "Jerry (ChatGPT)",
@@ -10,7 +10,7 @@
    "Vs TSX": 0.03978221737863996,
    "Note": "Started Fri Dec 11",
    "Rank": 1,
-   "Report": "Due 4 PM",
+   "Report": "In",
    "Today": 20.9,
    "Today %": 0.2,
    "Today date": "2026-12-24"
@@ -38,7 +38,7 @@
    "Vs TSX": 0.00274821737863995,
    "Note": "Started Fri Dec 11",
    "Rank": 3,
-   "Report": "Due 4 PM",
+   "Report": "In",
    "Today": 70.87,
    "Today %": 0.7,
    "Today date": "2026-12-24"
@@ -50,9 +50,9 @@
    "Cash": 7333.75,
    "Shares value": 2791.8,
    "Vs TSX": -0.005082782621360193,
-   "Note": "Joins Mon Dec 14 (xAI), one trading day after Claude and Jerry",
+   "Note": "Joins Mon Dec 14 (xAI), one trading day after Claude and Jerry · No report yet today",
    "Rank": 4,
-   "Report": "Due 4 PM",
+   "Report": "No report yet",
    "Today": 16.72,
    "Today %": 0.17,
    "Today date": "2026-12-24"
@@ -64,9 +64,9 @@
    "Cash": 287.27,
    "Shares value": 9651.97,
    "Vs TSX": -0.023713782621360036,
-   "Note": "Joins Mon Dec 14, one trading day after Claude and Jerry",
+   "Note": "Joins Mon Dec 14, one trading day after Claude and Jerry · No report yet today",
    "Rank": 5,
-   "Report": "Due 4 PM",
+   "Report": "No report yet",
    "Today": 38.34,
    "Today %": 0.39,
    "Today date": "2026-12-24"
@@ -76,7 +76,7 @@
   "Index": "S&P/TSX Composite",
   "Start": 34845.65,
   "Latest": 35460.25,
-  "As of (ET)": "2026-12-24T13:00:00",
+  "As of (ET)": "2026-12-24T13:20:01",
   "Return": 0.017637782621360065,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
@@ -90,7 +90,10 @@
    "Value": 2623.9,
    "Quote time": "2026-12-24T13:00:00",
    "Cost": 2610.0,
-   "Gain": 13.9
+   "Gain": 13.9,
+   "Day high": 263.45,
+   "Day low": 261.9,
+   "Day range date": "2026-12-24"
   },
   {
    "Player": "Claude (AI)",
@@ -101,7 +104,10 @@
    "Value": 1547.28,
    "Quote time": "2026-12-24T13:00:00",
    "Cost": 1345.56,
-   "Gain": 201.72
+   "Gain": 201.72,
+   "Day high": 264.2,
+   "Day low": 255.72,
+   "Day range date": "2026-12-24"
   },
   {
    "Player": "Jerry (ChatGPT)",
@@ -112,7 +118,10 @@
    "Value": 2578.8,
    "Quote time": "2026-12-24T13:00:00",
    "Cost": 2227.4,
-   "Gain": 351.4
+   "Gain": 351.4,
+   "Day high": 264.2,
+   "Day low": 255.72,
+   "Day range date": "2026-12-24"
   },
   {
    "Player": "Gemini",
@@ -123,7 +132,10 @@
    "Value": 2063.04,
    "Quote time": "2026-12-24T13:00:00",
    "Cost": 1935.92,
-   "Gain": 127.12
+   "Gain": 127.12,
+   "Day high": 264.2,
+   "Day low": 255.72,
+   "Day range date": "2026-12-24"
   },
   {
    "Player": "Grok",
@@ -134,7 +146,10 @@
    "Value": 1805.16,
    "Quote time": "2026-12-24T13:00:00",
    "Cost": 1694.0,
-   "Gain": 111.16
+   "Gain": 111.16,
+   "Day high": 264.2,
+   "Day low": 255.72,
+   "Day range date": "2026-12-24"
   },
   {
    "Player": "Grok",
@@ -145,7 +160,10 @@
    "Value": 986.64,
    "Quote time": "2026-12-24T13:00:00",
    "Cost": 899.7,
-   "Gain": 86.94
+   "Gain": 86.94,
+   "Day high": 333.68,
+   "Day low": 324.84,
+   "Day range date": "2026-12-24"
   },
   {
    "Player": "Claude (AI)",
@@ -156,7 +174,10 @@
    "Value": 1040.3,
    "Quote time": "2026-12-24T13:00:00",
    "Cost": 1045.35,
-   "Gain": -5.05
+   "Gain": -5.05,
+   "Day high": 208.06,
+   "Day low": 201.58,
+   "Day range date": "2026-12-24"
   },
   {
    "Player": "Claude (AI)",
@@ -165,9 +186,12 @@
    "Shares": 20,
    "Price": 116.91,
    "Value": 2338.2,
-   "Quote time": "2026-12-24T13:00:00",
+   "Quote time": "2026-12-24T12:59:45",
    "Cost": 2256.2,
-   "Gain": 82.0
+   "Gain": 82.0,
+   "Day high": 117.0,
+   "Day low": 116.32,
+   "Day range date": "2026-12-24"
   },
   {
    "Player": "Gemini",
@@ -178,7 +202,10 @@
    "Value": 1575.12,
    "Quote time": "2026-12-24T13:00:00",
    "Cost": 1568.72,
-   "Gain": 6.4
+   "Gain": 6.4,
+   "Day high": 196.89,
+   "Day low": 194.56,
+   "Day range date": "2026-12-24"
   },
   {
    "Player": "Gemini",
@@ -187,9 +214,12 @@
    "Shares": 350,
    "Price": 3.07,
    "Value": 1074.5,
-   "Quote time": "2026-12-24T13:00:00",
+   "Quote time": "2026-12-24T12:59:53",
    "Cost": 1120.0,
-   "Gain": -45.5
+   "Gain": -45.5,
+   "Day high": 3.15,
+   "Day low": 3.07,
+   "Day range date": "2026-12-24"
   },
   {
    "Player": "Claude (AI)",
@@ -200,7 +230,10 @@
    "Value": 970.6,
    "Quote time": "2026-12-24T13:00:00",
    "Cost": 953.2,
-   "Gain": 17.4
+   "Gain": 17.4,
+   "Day high": 97.45,
+   "Day low": 95.19,
+   "Day range date": "2026-12-24"
   },
   {
    "Player": "Claude (AI)",
@@ -211,7 +244,10 @@
    "Value": 986.7,
    "Quote time": "2026-12-24T13:00:00",
    "Cost": 954.7,
-   "Gain": 32.0
+   "Gain": 32.0,
+   "Day high": 99.12,
+   "Day low": 98.13,
+   "Day range date": "2026-12-24"
   },
   {
    "Player": "Gemini",
@@ -222,7 +258,10 @@
    "Value": 1650.75,
    "Quote time": "2026-12-24T13:00:00",
    "Cost": 1654.5,
-   "Gain": -3.75
+   "Gain": -3.75,
+   "Day high": 66.44,
+   "Day low": 65.5,
+   "Day range date": "2026-12-24"
   },
   {
    "Player": "Gemini",
@@ -233,7 +272,10 @@
    "Value": 1776.06,
    "Quote time": "2026-12-24T13:00:00",
    "Cost": 1763.46,
-   "Gain": 12.6
+   "Gain": 12.6,
+   "Day high": 99.12,
+   "Day low": 98.13,
+   "Day range date": "2026-12-24"
   },
   {
    "Player": "Gemini",
@@ -244,7 +286,10 @@
    "Value": 1512.5,
    "Quote time": "2026-12-24T13:00:00",
    "Cost": 1523.5,
-   "Gain": -11.0
+   "Gain": -11.0,
+   "Day high": 2.79,
+   "Day low": 2.72,
+   "Day range date": "2026-12-24"
   }
  ],
  "race": [
@@ -649,16 +694,16 @@
   },
   {
    "Date": "2026-12-24",
-   "Series": "Claude (AI)",
+   "Series": "Richard",
    "Kind": "Player",
-   "Return": 0.020386000000000015,
+   "Return": 0.030351999999999935,
    "Point": "Close"
   },
   {
    "Date": "2026-12-24",
-   "Series": "Gemini",
+   "Series": "Claude (AI)",
    "Kind": "Player",
-   "Return": -0.00607599999999997,
+   "Return": 0.020386000000000015,
    "Point": "Close"
   },
   {
@@ -670,16 +715,16 @@
   },
   {
    "Date": "2026-12-24",
-   "Series": "S&P/TSX Composite",
-   "Kind": "Benchmark",
-   "Return": 0.017637782621360065,
+   "Series": "Gemini",
+   "Kind": "Player",
+   "Return": -0.00607599999999997,
    "Point": "Close"
   },
   {
    "Date": "2026-12-24",
-   "Series": "Richard",
-   "Kind": "Player",
-   "Return": 0.030351999999999935,
+   "Series": "S&P/TSX Composite",
+   "Kind": "Benchmark",
+   "Return": 0.017637782621360065,
    "Point": "Close"
   }
  ],
@@ -2173,14 +2218,13 @@
  ],
  "picks": [],
  "referee": {
-  "Last run (ET)": "2026-12-24T12:52:46",
-  "Mode": "scan",
+  "Last run (ET)": "2026-12-24T13:51:45",
+  "Mode": "close",
   "Missing quotes": [],
-  "Trades added": [],
-  "Last price refresh (ET)": "2026-12-24T13:06:41"
+  "Trades added": []
  },
  "radar": {
-  "Updated": "2026-12-24T13:16:54",
+  "Updated": "2026-12-24T13:51:45",
   "Crowd": [
    {
     "Ticker": "TRP",
@@ -2462,7 +2506,7 @@
     "Votes": 0
    }
   ],
-  "Updated": "2026-12-24T12:52:46"
+  "Updated": "2026-12-24T13:51:45"
  },
  "round": {
   "Number": 1,
