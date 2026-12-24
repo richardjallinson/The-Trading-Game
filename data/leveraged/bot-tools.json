@@ -1,14 +1,14 @@
 {
- "Updated (ET)": "2026-12-24T09:47:43",
+ "Updated (ET)": "2026-12-24T09:54:06",
  "Sectors": [
   {
    "Sector": "Energy",
    "ETF": "XEG",
-   "Today %": 0.29,
-   "Week %": 4.48,
-   "Month %": 1.62,
-   "Vs TSX (week)": 1.89,
-   "Quote (ET)": "2026-12-24 09:45"
+   "Today %": 0.04,
+   "Week %": 4.21,
+   "Month %": 1.37,
+   "Vs TSX (week)": 1.57,
+   "Quote (ET)": "2026-12-24 09:53"
   },
   {
    "Sector": "Industrials",
@@ -16,26 +16,35 @@
    "Today %": 1.04,
    "Week %": 3.16,
    "Month %": 4.7,
-   "Vs TSX (week)": 0.57,
+   "Vs TSX (week)": 0.52,
    "Quote (ET)": "2026-12-23 15:50"
   },
   {
-   "Sector": "Utilities",
-   "ETF": "XUT",
-   "Today %": 0.02,
-   "Week %": 2.42,
-   "Month %": 7.21,
-   "Vs TSX (week)": -0.17,
-   "Quote (ET)": "2026-12-24 09:43"
+   "Sector": "Consumer staples",
+   "ETF": "XST",
+   "Today %": 0.66,
+   "Week %": 2.84,
+   "Month %": -1.12,
+   "Vs TSX (week)": 0.2,
+   "Quote (ET)": "2026-12-24 09:50"
   },
   {
    "Sector": "Tech",
    "ETF": "XIT",
-   "Today %": 1.28,
-   "Week %": 2.41,
-   "Month %": 12.83,
-   "Vs TSX (week)": -0.18,
-   "Quote (ET)": "2026-12-24 09:45"
+   "Today %": 1.5,
+   "Week %": 2.63,
+   "Month %": 13.08,
+   "Vs TSX (week)": -0.01,
+   "Quote (ET)": "2026-12-24 09:53"
+  },
+  {
+   "Sector": "Utilities",
+   "ETF": "XUT",
+   "Today %": -0.0,
+   "Week %": 2.4,
+   "Month %": 7.18,
+   "Vs TSX (week)": -0.24,
+   "Quote (ET)": "2026-12-24 09:53"
   },
   {
    "Sector": "Health care",
@@ -43,7 +52,7 @@
    "Today %": 0.45,
    "Week %": 2.16,
    "Month %": -2.05,
-   "Vs TSX (week)": -0.43,
+   "Vs TSX (week)": -0.48,
    "Quote (ET)": "2026-12-24 09:44"
   },
   {
@@ -52,17 +61,8 @@
    "Today %": 0.2,
    "Week %": 1.92,
    "Month %": -1.3,
-   "Vs TSX (week)": -0.67,
+   "Vs TSX (week)": -0.72,
    "Quote (ET)": "2026-12-24 09:30"
-  },
-  {
-   "Sector": "Consumer staples",
-   "ETF": "XST",
-   "Today %": 0.46,
-   "Week %": 1.86,
-   "Month %": -1.04,
-   "Vs TSX (week)": -0.73,
-   "Quote (ET)": "2026-12-23 15:59"
   },
   {
    "Sector": "Banks",
@@ -70,17 +70,17 @@
    "Today %": 0.12,
    "Week %": 1.69,
    "Month %": -2.65,
-   "Vs TSX (week)": -0.9,
-   "Quote (ET)": "2026-12-24 09:46"
+   "Vs TSX (week)": -0.95,
+   "Quote (ET)": "2026-12-24 09:51"
   },
   {
    "Sector": "Real estate",
    "ETF": "XRE",
-   "Today %": 0.49,
-   "Week %": 1.56,
-   "Month %": 1.75,
-   "Vs TSX (week)": -1.03,
-   "Quote (ET)": "2026-12-24 09:46"
+   "Today %": 0.43,
+   "Week %": 1.5,
+   "Month %": 1.69,
+   "Vs TSX (week)": -1.14,
+   "Quote (ET)": "2026-12-24 09:48"
   },
   {
    "Sector": "Gold miners",
@@ -88,70 +88,70 @@
    "Today %": 0.49,
    "Week %": 1.27,
    "Month %": 5.33,
-   "Vs TSX (week)": -1.32,
-   "Quote (ET)": "2026-12-24 09:44"
+   "Vs TSX (week)": -1.37,
+   "Quote (ET)": "2026-12-24 09:53"
   },
   {
    "Sector": "Materials",
    "ETF": "XMA",
-   "Today %": -0.02,
-   "Week %": 0.25,
-   "Month %": 3.87,
-   "Vs TSX (week)": -2.34,
-   "Quote (ET)": "2026-12-24 09:33"
+   "Today %": 0.47,
+   "Week %": 0.75,
+   "Month %": 4.38,
+   "Vs TSX (week)": -1.89,
+   "Quote (ET)": "2026-12-24 09:51"
   },
   {
    "Sector": "TSX index",
    "ETF": "^GSPTSE",
-   "Today %": 0.42,
-   "Week %": 2.59,
-   "Month %": 2.9,
+   "Today %": 0.47,
+   "Week %": 2.64,
+   "Month %": 2.95,
    "Vs TSX (week)": 0.0,
-   "Quote (ET)": "2026-12-24 09:47"
+   "Quote (ET)": "2026-12-24 09:54"
   }
  ],
  "Live cues": [
   {
    "Cue": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7472.5,
-   "Day %": 0.42,
-   "Time (ET)": "2026-12-24 09:37"
+   "Price": 7483.0,
+   "Day %": 0.56,
+   "Time (ET)": "2026-12-24 09:44"
   },
   {
    "Cue": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28295.5,
-   "Day %": 0.54,
-   "Time (ET)": "2026-12-24 09:37"
+   "Price": 28333.0,
+   "Day %": 0.68,
+   "Time (ET)": "2026-12-24 09:43"
   },
   {
    "Cue": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50673.0,
-   "Day %": 0.37,
-   "Time (ET)": "2026-12-24 09:37"
+   "Price": 50777.0,
+   "Day %": 0.58,
+   "Time (ET)": "2026-12-24 09:44"
   },
   {
    "Cue": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 15.35,
-   "Day %": -2.1,
-   "Time (ET)": "2026-12-24 09:32"
+   "Price": 15.32,
+   "Day %": -2.3,
+   "Time (ET)": "2026-12-24 09:39"
   },
   {
    "Cue": "TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35424.01,
-   "Day %": 0.42,
-   "Time (ET)": "2026-12-24 09:47"
+   "Price": 35442.18,
+   "Day %": 0.47,
+   "Time (ET)": "2026-12-24 09:54"
   },
   {
    "Cue": "WTI oil",
    "Symbol": "CL=F",
-   "Price": 80.69,
-   "Day %": -0.74,
-   "Time (ET)": "2026-12-24 09:37"
+   "Price": 80.55,
+   "Day %": -0.91,
+   "Time (ET)": "2026-12-24 09:44"
   }
  ],
  "Scorecards": {
@@ -177,7 +177,7 @@
     {
      "Ticker": "SPXU",
      "Kind": "Momentum",
-     "Gain %": 13.98
+     "Gain %": 14.11
     }
    ],
    "Last closed": [
@@ -220,12 +220,12 @@
     {
      "Ticker": "SPXU",
      "Kind": "Dip/turnaround",
-     "Gain %": 8.41
+     "Gain %": 5.54
     },
     {
      "Ticker": "CNDU",
      "Kind": "Commodity",
-     "Gain %": 2.82
+     "Gain %": 1.91
     }
    ],
    "Last closed": [
@@ -329,7 +329,7 @@
     {
      "Ticker": "SPXU",
      "Kind": "Momentum",
-     "Gain %": 8.35
+     "Gain %": 8.48
     }
    ],
    "Last closed": [
@@ -399,7 +399,7 @@
     {
      "Ticker": "HOU",
      "Kind": "Commodity",
-     "Gain %": -1.57
+     "Gain %": -1.43
     }
    ],
    "Last closed": [
@@ -455,30 +455,30 @@
   {
    "Player": "Gemini",
    "Ticker": "SPXU",
-   "Shares": 100.0,
-   "Average cost": 31.14,
-   "Stop loss (C$)": 32.65,
-   "Take profit (C$)": 34.15,
-   "Set (ET)": "2026-12-23T15:47:19",
+   "Shares": 150.0,
+   "Average cost": 32.0267,
+   "Stop loss (C$)": 33.1,
+   "Take profit (C$)": null,
+   "Set (ET)": "2026-12-24T09:51:11",
    "Order": {
-    "stop_loss": "32.65",
-    "take_profit": "34.15"
+    "stop_loss": "33.10",
+    "take_profit": ""
    },
-   "Note": "Raise trailing stop and target as VIX falls below 16 and S&P 500 futures hold gains"
+   "Note": "Raise trailing stop and remove C$34.15 cap so the bull-flag breakout can run into the 1:00 PM close"
   },
   {
    "Player": "Gemini",
    "Ticker": "CNDU",
-   "Shares": 65.0,
-   "Average cost": 51.06,
-   "Stop loss (C$)": 50.8,
-   "Take profit (C$)": 53.5,
-   "Set (ET)": "2026-12-23T15:47:19",
+   "Shares": 95.0,
+   "Average cost": 51.5147,
+   "Stop loss (C$)": 51.4,
+   "Take profit (C$)": null,
+   "Set (ET)": "2026-12-24T09:51:11",
    "Order": {
-    "stop_loss": "50.80",
-    "take_profit": "53.50"
+    "stop_loss": "51.40",
+    "take_profit": ""
    },
-   "Note": "Raise protective stop behind today's 1% TSX rally into Christmas Eve"
+   "Note": "Raise trailing stop and remove C$53.50 cap on 9.1x volume TSX momentum"
   },
   {
    "Player": "Claude (AI)",
