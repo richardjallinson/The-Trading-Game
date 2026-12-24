@@ -1,14 +1,14 @@
-# Gemini morning brief, 2026-12-23 9:04 AM ET
+# Gemini morning brief, 2026-12-24 9:03 AM ET
 
-- Economic releases: US Nov Core PCE rose 0.2% m/m (3.4% y/y, headline +0.1%) matching consensus, and final Q3 GDP held at 4.3%. Canada Oct GDP (consensus +0.2% m/m) also released at 8:30 AM. Watch 10:30 AM EIA crude inventories (0.9M draw expected vs API's +2.48M build) and today's BoC Summary of Deliberations. No Fed event; thin pre-Christmas liquidity.
-- Earnings & ex-dividends: None today or Dec 24 for holdings or watchlist.
-- Catalysts: No fresh M&A or analyst changes on our names; Trump questioning the US AI-chip curb bill overnight eases tech pressure, while ATD's recent Irving Oil deal close and ENB/PPL 2027 guidance remain supportive.
-- Insider buying: No notable SEDI buying clusters today.
-- Overnight cues: S&P futures flat, Nasdaq -0.2%, US 10y 5.02%, CAD 0.695 USD. Europe rose (Stoxx 600 +0.77%, FTSE +0.64%); Asia mixed (Hang Seng +2.13%, Nikkei -1.34%). WTI fell 2.8% ($81.94) and Brent -5.2% as Trump ruled out immediate Iran strikes; nat gas sank 11.4% ($3.17). Gold -0.3% ($3,597), copper +0.8% ($5.43).
-- Holdings & watchlist: CNQ and TRP face sharp oil/gas pullbacks; SHOP watches tech stabilization; ALDE.V gets a copper tailwind while WPM/HSTR track flat gold. No breaking news on PPL, ENB, IFC, or ATD.
-- Plan (9:45): Check CNQ and TRP resilience against falling oil/gas ahead of 10:30 AM EIA data and consider stops or rotation.
-- Plan (9:45): Watch SHOP reaction to in-line Core PCE and eased chip-bill fears.
-- Plan (9:45): Prioritize non-energy breakouts on IFC (>C$283.72) and ATD; demand strong volume before buying PPL (>C$74.72) or ENB (>C$70.25).
-- Plan (9:45): Track ALDE.V copper momentum and WPM support before deploying C$1,811 cash.
+- Economic releases: TSX closes early at 1:00 PM ET (last trade 12:55 PM); US jobless claims (8:30 AM, 190K consensus), Fed's Cook (9:30 AM), and EIA gas storage (10:30 AM) lead a quiet calendar with no BoC events.
+- Earnings & ex-dividends: None today for any holdings or watch-list names.
+- Catalysts: US-China trade truce extension through July 10 lifts global tech and risk appetite; Brookfield Renewable debuts its simplified BEP structure on the TSX.
+- Insider buying: No notable SEDI clusters reported.
+- Overnight cues: S&P 500 and Nasdaq futures +0.3% (VIX 15.42); Asia rallied (Nikkei +0.7%, Taiex +2.1%, Hang Seng +0.5%) and Europe gained (FTSE and CAC +0.4%, Germany closed).
+- Commodities & FX: CAD is flat at 0.6973 USD; Silver (+3.4% to $42.85), Copper (+2.2% to $5.53), and Gold (+1.0% to $3,656) surge, while WTI oil (-0.9% to $80.52) and natural gas (-12.2% to $3.11) retreat.
+- Holdings & watch list: WPM funded a US$12.5M royalty tranche to Spanish Mountain Gold and enjoys strong metals tailwinds alongside ALDE.V and HSTR; tech strength aids SHOP, weak energy prices pressure CNQ, TRP, and PPL, and QSR, IFC, and ZIN have no new headlines.
+- 9:45 scan plan: Check CNQ and TRP for early selling on lower oil and plunging natural gas, ready to rotate out of weak energy exposure early.
+- 9:45 scan plan: Confirm opening strength in WPM, ALDE.V, and SHOP on surging metals and tech cues.
+- 9:45 scan plan: Watch QSR (C$114.91), IFC (C$286.61), ZIN (C$62.52), and HSTR (C$2.75, factoring the 1% Venture spread) for high-volume breakouts to deploy our C$1,810.77 cash before 12:55 PM ET.
 
-Top item: With 8:30 AM Core PCE landing in line at 0.2%, today hinges on how our energy holdings and pipeline watchlist handle sliding oil and gas prices ahead of the 10:30 AM EIA inventory report.
+Top item: On Round 1's shortened Christmas Eve finale closing at 1:00 PM ET, surging precious/base metals and a US-China trade truce favor our metals and tech exposure while sliding oil and natural gas put our energy holdings on watch.

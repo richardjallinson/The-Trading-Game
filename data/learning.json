@@ -1,49 +1,10 @@
 {
- "updated": "2026-12-23T22:13:50",
- "date": "2026-12-23",
+ "updated": "2026-12-24T09:03:35",
+ "date": "2026-12-24",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
   "Jerry (ChatGPT)": {
    "Post-mortems": [
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-15T11:41:00",
-     "Action": "Sell",
-     "Ticker": "SHOP",
-     "Shares": 10,
-     "Price": 243.63,
-     "Reason": "Sold half the Shopify position to lock in profit after it rose about 10% above the buy price.",
-     "Next close %": -0.27,
-     "3 days later %": -1.42,
-     "Since %": 5.14,
-     "Verdict": "Sold too early: it kept rising."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-15T12:50:23",
-     "Action": "Buy",
-     "Ticker": "HOD",
-     "Shares": 100.0,
-     "Price": 20.06,
-     "Reason": "Commodity: WTI down 2.04% at 12:39 and energy sector weak across day week and month; modest 20% exposure limits daily-reset and reversal ris",
-     "Next close %": 0.6,
-     "3 days later %": -12.46,
-     "Since %": -15.0,
-     "Verdict": "Bad buy so far."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-15T14:49:32",
-     "Action": "Sell",
-     "Ticker": "HOD",
-     "Shares": 100.0,
-     "Price": 20.09,
-     "Reason": "Exit as WTI rebounds from 75.64 at 13:42 to 76.17 at 14:37 and HOD gives back most of its gain; avoid holding daily 2x exposure as the intra",
-     "Next close %": 0.45,
-     "3 days later %": -12.59,
-     "Since %": -15.13,
-     "Verdict": "Good sale: it fell after."
-    },
     {
      "Game": "Leveraged",
      "Time (ET)": "2026-12-16T12:44:35",
@@ -58,15 +19,7 @@
      "Verdict": "Good buy so far."
     }
    ],
-   "Mistakes": [
-    {
-     "Game": "Regular",
-     "Ticker": "SHOP",
-     "What": "Sold, then it rose 5.1%",
-     "Kind": "Sold too early",
-     "Bought because": "Sold half the Shopify position to lock in profit after it rose about 10% above the buy price."
-    }
-   ],
+   "Mistakes": [],
    "What has worked": [
     "Regular Momentum: 1 closed, 100% wins, avg +9.38%",
     "Leveraged Commodity: 1 closed, 100% wins, avg +0.15%"
@@ -74,45 +27,6 @@
   },
   "Richard": {
    "Post-mortems": [
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-15T13:00:00",
-     "Action": "Buy",
-     "Ticker": "HOD",
-     "Shares": 120.0,
-     "Price": 20.14,
-     "Reason": "Richard bought at 1:00 PM ET (relayed from chat)",
-     "Next close %": 0.2,
-     "3 days later %": -12.81,
-     "Since %": -15.34,
-     "Verdict": "Bad buy so far."
-    },
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-15T14:54:00",
-     "Action": "Sell",
-     "Ticker": "HOD",
-     "Shares": 120.0,
-     "Price": 20.08,
-     "Reason": "Richard sold all at 2:54 PM ET (relayed from chat)",
-     "Next close %": 0.5,
-     "3 days later %": -12.55,
-     "Since %": -15.09,
-     "Verdict": "Good sale: it fell after."
-    },
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-15T15:54:00",
-     "Action": "Buy",
-     "Ticker": "HOU",
-     "Shares": 150.0,
-     "Price": 18.31,
-     "Reason": "Richard bought at 3:54 PM ET (relayed from chat; he saw C$18.30)",
-     "Next close %": -0.0,
-     "3 days later %": 13.71,
-     "Since %": 15.67,
-     "Verdict": "Good buy so far."
-    },
     {
      "Game": "Regular",
      "Time (ET)": "2026-12-16T09:53:00",
@@ -423,45 +337,6 @@
      "Next close %": 0.62,
      "3 days later %": null,
      "Since %": 0.62,
-     "Verdict": "Good buy so far."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-15T13:00:00",
-     "Action": "Buy",
-     "Ticker": "HOD",
-     "Shares": 120.0,
-     "Price": 20.14,
-     "Reason": "Richard bought at 1:00 PM ET (relayed from chat)",
-     "Next close %": 0.2,
-     "3 days later %": -12.81,
-     "Since %": -15.34,
-     "Verdict": "Bad buy so far."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-15T14:54:00",
-     "Action": "Sell",
-     "Ticker": "HOD",
-     "Shares": 120.0,
-     "Price": 20.08,
-     "Reason": "Richard sold all at 2:54 PM ET (relayed from chat)",
-     "Next close %": 0.5,
-     "3 days later %": -12.55,
-     "Since %": -15.09,
-     "Verdict": "Good sale: it fell after."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-15T15:54:00",
-     "Action": "Buy",
-     "Ticker": "HOU",
-     "Shares": 150.0,
-     "Price": 18.31,
-     "Reason": "Richard bought at 3:54 PM ET (relayed from chat; he saw C$18.30)",
-     "Next close %": -0.0,
-     "3 days later %": 13.71,
-     "Since %": 15.67,
      "Verdict": "Good buy so far."
     },
     {
@@ -794,32 +669,6 @@
    "Post-mortems": [
     {
      "Game": "Regular",
-     "Time (ET)": "2026-12-15T09:47:00",
-     "Action": "Sell",
-     "Ticker": "SHOP",
-     "Shares": 4,
-     "Price": 244.14,
-     "Reason": "Up 3% at the open and still too big a share of my account, so I took some profit and kept 10 shares.",
-     "Next close %": -0.48,
-     "3 days later %": -1.63,
-     "Since %": 4.92,
-     "Verdict": "Sold too early: it kept rising."
-    },
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-15T09:47:00",
-     "Action": "Sell",
-     "Ticker": "CVE",
-     "Shares": 80,
-     "Price": 36.51,
-     "Reason": "Oil is sliding to a four-month low and energy is the weakest sector; the dividend is collected, so I sold.",
-     "Next close %": -2.33,
-     "3 days later %": -0.03,
-     "Since %": 3.42,
-     "Verdict": "Sold too early: it kept rising."
-    },
-    {
-     "Game": "Regular",
      "Time (ET)": "2026-12-16T09:48:00",
      "Action": "Sell",
      "Ticker": "SHOP",
@@ -1015,32 +864,6 @@
     },
     {
      "Game": "Leveraged",
-     "Time (ET)": "2026-12-15T09:47:00",
-     "Action": "Buy",
-     "Ticker": "HOD",
-     "Shares": 80.0,
-     "Price": 19.79,
-     "Reason": "Oil is falling again toward a four-month low on forecasts of a supply surplus, so I took a small position that gains when oil drops and kept",
-     "Next close %": 1.97,
-     "3 days later %": -11.27,
-     "Since %": -13.85,
-     "Verdict": "Bad buy so far."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-15T10:47:00",
-     "Action": "Buy",
-     "Ticker": "SPXD",
-     "Shares": 140.0,
-     "Price": 10.64,
-     "Reason": "US stock futures have turned negative, the fear index is rising and this fund is breaking out, so I took a small position that gains when th",
-     "Next close %": 1.79,
-     "3 days later %": -6.77,
-     "Since %": -11.28,
-     "Verdict": "Bad buy so far."
-    },
-    {
-     "Game": "Leveraged",
      "Time (ET)": "2026-12-16T09:48:00",
      "Action": "Sell",
      "Ticker": "HOD",
@@ -1156,13 +979,6 @@
     {
      "Game": "Regular",
      "Ticker": "SHOP",
-     "What": "Sold, then it rose 4.9%",
-     "Kind": "Sold too early",
-     "Bought because": "Up 3% at the open and still too big a share of my account, so I took some profit and kept 10 shares."
-    },
-    {
-     "Game": "Regular",
-     "Ticker": "SHOP",
      "What": "Sold, then it rose 5.8%",
      "Kind": "Sold too early",
      "Bought because": "Trimmed Shopify from 10 to 7 shares because the position had grown bigger than my risk rule allows for a stock that swings this much."
@@ -1210,32 +1026,6 @@
   "Grok": {
    "Post-mortems": [
     {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-15T13:51:00",
-     "Action": "Sell",
-     "Ticker": "CNQ",
-     "Shares": 35,
-     "Price": 61.7,
-     "Reason": "Sold all Canadian Natural because oil hit a four-month low and energy is the weakest sector, with the dividend already collected.",
-     "Next close %": -0.75,
-     "3 days later %": 1.6,
-     "Since %": 6.53,
-     "Verdict": "Sold too early: it kept rising."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-15T12:52:00",
-     "Action": "Buy",
-     "Ticker": "HOD",
-     "Shares": 100.0,
-     "Price": 20.05,
-     "Reason": "Oil is at a four-month low because next year's surplus is outweighing Middle East risks, so a small stake in the fund that rises when oil fa",
-     "Next close %": 0.65,
-     "3 days later %": -12.42,
-     "Since %": -14.96,
-     "Verdict": "Bad buy so far."
-    },
-    {
      "Game": "Leveraged",
      "Time (ET)": "2026-12-16T13:51:00",
      "Action": "Sell",
@@ -1258,13 +1048,6 @@
      "Bought because": "Oil is recovering after Friday's drop and the stock pays a dividend tomorrow."
     },
     {
-     "Game": "Regular",
-     "Ticker": "CNQ",
-     "What": "Sold, then it rose 6.5%",
-     "Kind": "Sold too early",
-     "Bought because": "Sold all Canadian Natural because oil hit a four-month low and energy is the weakest sector, with the dividend already collected."
-    },
-    {
      "Game": "Leveraged",
      "Ticker": "HOD",
      "What": "Lost -6.4% round trip",
@@ -1280,32 +1063,6 @@
   },
   "Gemini": {
    "Post-mortems": [
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-15T09:50:00",
-     "Action": "Sell",
-     "Ticker": "HND",
-     "Shares": 45,
-     "Price": 19.92,
-     "Reason": "Natural gas was rising on heavy volume, so she cut this short-term bet against gas quickly before the loss grew.",
-     "Next close %": 1.31,
-     "3 days later %": 12.55,
-     "Since %": 10.34,
-     "Verdict": "Sold too early: it kept rising."
-    },
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-15T09:50:00",
-     "Action": "Buy",
-     "Ticker": "HOD",
-     "Shares": 60,
-     "Price": 19.76,
-     "Reason": "Oil is sliding to multi-month lows on oversupply forecasts, so she bought the fund that rises when oil falls.",
-     "Next close %": 2.13,
-     "3 days later %": -11.13,
-     "Since %": -13.71,
-     "Verdict": "Bad buy so far."
-    },
     {
      "Game": "Regular",
      "Time (ET)": "2026-12-16T09:50:00",
@@ -1422,32 +1179,6 @@
      "3 days later %": null,
      "Since %": 0.18,
      "Verdict": "Flat so far."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-15T09:50:00",
-     "Action": "Buy",
-     "Ticker": "HOD",
-     "Shares": 150.0,
-     "Price": 19.76,
-     "Reason": "Opening a 30% position of 150 shares (quoted at C$19.76 at 9:50 AM ET on Yahoo Finance, ~15 min delayed) to ride the double-bottom breakout ",
-     "Next close %": 2.13,
-     "3 days later %": -11.13,
-     "Since %": -13.71,
-     "Verdict": "Bad buy so far."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-15T13:50:00",
-     "Action": "Buy",
-     "Ticker": "SPXD",
-     "Shares": 180.0,
-     "Price": 10.75,
-     "Reason": "S&P 500 futures reversed down 0.83% on sticky core producer inflation and elevated Fed rate-hike odds, driving SPXD higher with strong 20-da",
-     "Next close %": 0.74,
-     "3 days later %": -7.72,
-     "Since %": -12.19,
-     "Verdict": "Bad buy so far."
     },
     {
      "Game": "Leveraged",
@@ -1570,13 +1301,6 @@
      "What": "Lost -3.8% round trip",
      "Kind": "Momentum",
      "Bought because": "In a steady uptrend above its key averages after completing its purchase of the European convenience chain Zabka."
-    },
-    {
-     "Game": "Regular",
-     "Ticker": "HND",
-     "What": "Sold, then it rose 10.3%",
-     "Kind": "Sold too early",
-     "Bought because": "Natural gas was rising on heavy volume, so she cut this short-term bet against gas quickly before the loss grew."
     },
     {
      "Game": "Regular",
@@ -6439,7 +6163,7 @@
    "Ticker": "KTN:V",
    "Days": 252,
    "As of": "2026-12-23",
-   "Year %": -67.97,
+   "Year %": -67.74,
    "Daily swing %": 5.48,
    "Any 5 days %": -1.88,
    "Any 5 days up": 0.38,
@@ -6458,7 +6182,7 @@
      "Setup": "Jump day (+3% or more)",
      "Times": 48,
      "Avg next day %": -1.41,
-     "Avg 5 days %": -5.05,
+     "Avg 5 days %": -5.04,
      "Up after 5 days": 0.27
     },
     {
@@ -6539,7 +6263,7 @@
    "Sector": "Energy",
    "Symbol": "XEG",
    "Oil": {
-    "Beta": 0.48,
+    "Beta": 0.47,
     "Corr": 0.69
    },
    "US 10-yr yield": {
@@ -6551,7 +6275,7 @@
     "Corr": 0.09
    },
    "Canadian dollar": {
-    "Beta": 1.24,
+    "Beta": 1.25,
     "Corr": 0.19
    }
   },
@@ -6560,7 +6284,7 @@
    "Symbol": "ZEB",
    "Oil": {
     "Beta": -0.13,
-    "Corr": -0.28
+    "Corr": -0.3
    },
    "US 10-yr yield": {
     "Beta": 0.28,
@@ -6571,8 +6295,8 @@
     "Corr": 0.68
    },
    "Canadian dollar": {
-    "Beta": 1.59,
-    "Corr": 0.36
+    "Beta": 1.62,
+    "Corr": 0.37
    }
   },
   {
@@ -6580,7 +6304,7 @@
    "Symbol": "XFN",
    "Oil": {
     "Beta": -0.14,
-    "Corr": -0.31
+    "Corr": -0.33
    },
    "US 10-yr yield": {
     "Beta": 0.24,
@@ -6591,8 +6315,8 @@
     "Corr": 0.73
    },
    "Canadian dollar": {
-    "Beta": 1.67,
-    "Corr": 0.39
+    "Beta": 1.7,
+    "Corr": 0.4
    }
   },
   {
@@ -6600,7 +6324,7 @@
    "Symbol": "XGD",
    "Oil": {
     "Beta": -0.35,
-    "Corr": -0.32
+    "Corr": -0.33
    },
    "US 10-yr yield": {
     "Beta": 0.47,
@@ -6611,7 +6335,7 @@
     "Corr": 0.54
    },
    "Canadian dollar": {
-    "Beta": 2.0,
+    "Beta": 2.05,
     "Corr": 0.19
    }
   },
@@ -6620,7 +6344,7 @@
    "Symbol": "XMA",
    "Oil": {
     "Beta": -0.32,
-    "Corr": -0.31
+    "Corr": -0.32
    },
    "US 10-yr yield": {
     "Beta": 0.77,
@@ -6631,8 +6355,8 @@
     "Corr": 0.61
    },
    "Canadian dollar": {
-    "Beta": 1.79,
-    "Corr": 0.18
+    "Beta": 1.84,
+    "Corr": 0.19
    }
   },
   {
@@ -6640,7 +6364,7 @@
    "Symbol": "XIT",
    "Oil": {
     "Beta": -0.13,
-    "Corr": -0.18
+    "Corr": -0.19
    },
    "US 10-yr yield": {
     "Beta": 1.25,
@@ -6651,7 +6375,7 @@
     "Corr": 0.77
    },
    "Canadian dollar": {
-    "Beta": 0.77,
+    "Beta": 0.79,
     "Corr": 0.13
    }
   },
@@ -6659,8 +6383,8 @@
    "Sector": "Industrials",
    "Symbol": "ZIN",
    "Oil": {
-    "Beta": -0.14,
-    "Corr": -0.28
+    "Beta": -0.15,
+    "Corr": -0.29
    },
    "US 10-yr yield": {
     "Beta": 0.65,
@@ -6671,8 +6395,8 @@
     "Corr": 0.66
    },
    "Canadian dollar": {
-    "Beta": 0.75,
-    "Corr": 0.17
+    "Beta": 0.78,
+    "Corr": 0.18
    }
   },
   {
@@ -6680,7 +6404,7 @@
    "Symbol": "XUT",
    "Oil": {
     "Beta": -0.08,
-    "Corr": -0.35
+    "Corr": -0.37
    },
    "US 10-yr yield": {
     "Beta": -0.31,
@@ -6691,16 +6415,16 @@
     "Corr": -0.04
    },
    "Canadian dollar": {
-    "Beta": -0.26,
-    "Corr": -0.11
+    "Beta": -0.24,
+    "Corr": -0.1
    }
   },
   {
    "Sector": "Real estate",
    "Symbol": "XRE",
    "Oil": {
-    "Beta": -0.06,
-    "Corr": -0.21
+    "Beta": -0.07,
+    "Corr": -0.22
    },
    "US 10-yr yield": {
     "Beta": -0.6,
@@ -6711,8 +6435,8 @@
     "Corr": 0.03
    },
    "Canadian dollar": {
-    "Beta": 1.08,
-    "Corr": 0.36
+    "Beta": 1.09,
+    "Corr": 0.37
    }
   },
   {
@@ -6720,7 +6444,7 @@
    "Symbol": "XST",
    "Oil": {
     "Beta": -0.05,
-    "Corr": -0.12
+    "Corr": -0.13
    },
    "US 10-yr yield": {
     "Beta": -0.81,
@@ -6731,7 +6455,7 @@
     "Corr": -0.06
    },
    "Canadian dollar": {
-    "Beta": 1.04,
+    "Beta": 1.05,
     "Corr": 0.3
    }
   },
@@ -6740,7 +6464,7 @@
    "Symbol": "^GSPTSE",
    "Oil": {
     "Beta": -0.1,
-    "Corr": -0.24
+    "Corr": -0.26
    },
    "US 10-yr yield": {
     "Beta": 0.36,
@@ -6751,8 +6475,8 @@
     "Corr": 0.8
    },
    "Canadian dollar": {
-    "Beta": 1.39,
-    "Corr": 0.37
+    "Beta": 1.42,
+    "Corr": 0.38
    }
   }
  ]
