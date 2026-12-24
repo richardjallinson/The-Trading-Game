@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:51:19",
+ "updated": "2026-12-24T12:51:05",
  "date": "2026-12-24",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
@@ -340,6 +340,19 @@
      "Verdict": "Good buy so far."
     },
     {
+     "Game": "Regular",
+     "Time (ET)": "2026-12-24T12:22:00",
+     "Action": "Sell",
+     "Ticker": "HOU",
+     "Shares": 491.0,
+     "Price": 20.97,
+     "Reason": "Richard sold all HOU at 12:22 PM ET (relayed from chat)",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
+    },
+    {
      "Game": "Leveraged",
      "Time (ET)": "2026-12-16T09:53:00",
      "Action": "Sell",
@@ -598,6 +611,19 @@
      "3 days later %": null,
      "Since %": 0.62,
      "Verdict": "Good buy so far."
+    },
+    {
+     "Game": "Leveraged",
+     "Time (ET)": "2026-12-24T12:22:00",
+     "Action": "Sell",
+     "Ticker": "HOU",
+     "Shares": 499.0,
+     "Price": 20.97,
+     "Reason": "Richard sold all HOU at 12:22 PM ET (relayed from chat)",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
     }
    ],
    "Mistakes": [
@@ -659,9 +685,9 @@
     }
    ],
    "What has worked": [
-    "Regular Commodity: 3 closed, 33% wins, avg -0.38%",
+    "Regular Commodity: 4 closed, 25% wins, avg -0.38%",
     "Regular Other: 10 closed, 60% wins, avg +1.03%",
-    "Leveraged Commodity: 5 closed, 40% wins, avg -0.32%",
+    "Leveraged Commodity: 6 closed, 33% wins, avg -0.33%",
     "Leveraged Other: 6 closed, 50% wins, avg +1.95%"
    ]
   },
@@ -4358,12 +4384,12 @@
   },
   "XUT": {
    "Ticker": "XUT",
-   "Days": 251,
+   "Days": 247,
    "As of": "2026-12-23",
-   "Year %": 27.22,
-   "Daily swing %": 0.68,
-   "Any 5 days %": 0.48,
-   "Any 5 days up": 0.66,
+   "Year %": 26.75,
+   "Daily swing %": 0.69,
+   "Any 5 days %": 0.49,
+   "Any 5 days up": 0.67,
    "Today": [
     "New 20-day high"
    ],
@@ -4377,10 +4403,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 61,
+     "Times": 59,
      "Avg next day %": 0.17,
      "Avg 5 days %": 0.55,
-     "Up after 5 days": 0.67
+     "Up after 5 days": 0.66
     },
     {
      "Setup": "3 down days in a row",
