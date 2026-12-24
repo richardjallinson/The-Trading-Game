@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-24T13:20:47",
+ "updated": "2026-12-24T13:36:53",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7488.5,
-   "Change %": 0.63,
-   "As of (ET)": "2026-12-24T13:10:47"
+   "Price": 7494.25,
+   "Change %": 0.71,
+   "As of (ET)": "2026-12-24T13:14:59"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28226.0,
-   "Change %": 0.3,
-   "As of (ET)": "2026-12-24T13:10:48"
+   "Price": 28272.5,
+   "Change %": 0.46,
+   "As of (ET)": "2026-12-24T13:14:59"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50855.0,
-   "Change %": 0.73,
-   "As of (ET)": "2026-12-24T13:10:20"
+   "Price": 50863.0,
+   "Change %": 0.75,
+   "As of (ET)": "2026-12-24T13:14:58"
   },
   {
    "Name": "S&P/TSX Composite",
@@ -32,23 +32,23 @@
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 14.85,
-   "Change %": -5.29,
-   "As of (ET)": "2026-12-24T13:05:46"
+   "Price": 14.82,
+   "Change %": -5.48,
+   "As of (ET)": "2026-12-24T13:15:00"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 5.03,
-   "Change %": 0.08,
-   "As of (ET)": "2026-12-24T13:05:44"
+   "Change %": 0.0,
+   "As of (ET)": "2026-12-24T13:21:44"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6972,
-   "Change %": 0.16,
-   "As of (ET)": "2026-12-24T13:20:48"
+   "Price": 0.6971,
+   "Change %": 0.14,
+   "As of (ET)": "2026-12-24T13:36:48"
   },
   {
    "Name": "Nikkei 225",
@@ -177,6 +177,76 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-24T13:26:48",
+   "Title": "How major US stock indexes fared Thursday 12/24/2026",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-182648531.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-24T13:25:30",
+   "Title": "Bank of Canada says there’s enough cash to go around as withdrawal demand jumps",
+   "Source": "Yahoo News Canada",
+   "URL": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0QVBNN2VlVDkwRl9IeDd0azlPZE81TVJId0hsT3VWemE0UF9EdFczZnZHNWctbTNzbGlCRzNVU1FLMnljbllnQWF6WGpLR0JLVHJuRjM0VWs0Unc2ZW8taEQ5d2g3ZGFCaEx0Qk1aSXhCMTRwSFhFXw?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-24T13:24:17",
+   "Title": "TSX extends weekly gain as tech contributes to broad-based advance",
+   "Source": "marketscreener.com",
+   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYUVSNERzQzRpZFFTT0ZEZVpwZjNFVWpob0xpS0ZQSmo2WWNOY0lTeGc4dkgwTjBqUHJPU1hRWXlIclhZRTJUNENsc1ZjdlVSZ1J1QWxKOVJUa01SalhrSDNrYWxlTGpOaVY1NzBtaGNxallJTVU0d0M2YnRGaThIb2RVRTZwLVp3YWJwcWNiZkhpLXVMd1pKMTY5aEE3NFRlSkw1aHdPX20wS3kxRGo3cTVIYlNSS3ZwdWFJ?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-24T13:14:50",
+   "Title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
+   "Source": "Bloomberg.com",
+   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0tadHhLQ1Vfd05ibnRLNlVJam0yZFB0MW5qRHpIdHVzbkd6LU84bktWWklTZUN5aFM1VzQ3cnJ0ME0yVXJ1bTF1SHBINFpGVmNlckVJLTFodlcwMFRWMDdHcWZEdzFSMVI4STdoUmY1YUlsWVpFdURpN0ZuMEtlUUl3bW5XMnBkYWczWFRqVGUtRXJIV3hjdDZTeFBQRVJza3NBS21TLWFNRkRyZURTSFl1NzU?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-24T13:11:50",
+   "Title": "Santa Claus Is Finally Giving Wall Street Something to Cheer About",
+   "Source": "Yahoo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWHBsNTdQeGI0ME5kRDdrUjQ2SkRwZkY1aG8zQ0Z4Nk5OMjB3MjVJb3pkT3hCRGYtMjFSQ1ZuN2Y2cUFIRC1OS2ZOUlJMb3FRZlU1ZmQ1YnhTRV9aemV6R3ltQVFlTnlIb3pfcjVJNmZ0Tmp3V0pCbUFVVDZFaHB0NlFTb3RSdnFfQ3ZsLUU1LXZMVmhKR3RrbTVlUWI?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-24T13:10:51",
+   "Title": "S&P/TSX Composite Index Extends Gains to Two-Week High As Healthcare Stocks Rise",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/p-tsx-composite-index-extends-181051618.html?.tsrc=rss",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-24T13:10:00",
+   "Title": "Better Neocloud Stock for 2027: Nebius vs. CoreWeave",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM0pwSm1GMnQxalhLZkc4UXpVc1FLMEZ2Mk5CeU9BUXJqUlh1Ul91S042Mk9ZejBLS1dvMjZHYi1yckFjT2dFUGpDYnU0Sk04X09DWGRGc2hRb2w5RFRjd25NVWtHSlMyakREWnlYOFJESHVoajRGWVQyNW1oRmsxdTJCZ2I?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-24T13:07:00",
+   "Title": "Citi resets S&P 500 price target ahead of 2027",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.thestreet.com/investing/citi-resets-sp-500-price-target-ahead-of-2027?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-24T13:02:45",
+   "Title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-24T13:02:24",
+   "Title": "US Equity Indexes End Higher After US Trade Truce With China",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-higher-180224947.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-24T12:59:00",
    "Title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
    "Source": "MarketWatch",
@@ -201,7 +271,7 @@
    "Time": "2026-12-24T12:37:59",
    "Title": "S&P 500 Extends Winning Streak as Tech Stocks Fuel Year-End Rally",
    "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/p-500-extends-winning-streak-173759781.html?.tsrc=rss",
+   "URL": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTFRKazI3NzYwSHF0LXZEQ1FEVnB5SkFuR2NzUXdneDhFUDRJYzJfcVNZWjRWTWRjRkxTY3dJaVlteGZET1pBRUhEajgxTklsSGk4bzhZTWFjNEt3TGVSTExkTGkxVnFTVUloSFhFc1hQejh3TjBldnBvS19pY2t2ZjQtdFJQWXBJUThROHNfU08tY2ZGNUhEcw?oc=5",
    "Tag": "Markets"
   },
   {
@@ -261,13 +331,6 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-24T12:08:11",
-   "Title": "Bank of Canada says there’s enough cash to go around as withdrawal demand jumps",
-   "Source": "CityNews Vancouver",
-   "URL": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSGFwdmFhZmZKY0cxWnA4ZDVHQ1FvSl9FT2kxWEFyUWVSTHZZVXZRd3ZtajZyYkpCS2hSMno3dGdyY0J5blBiSUMxaWx5U3oxMEdDZ09WVlhqeG9XYUpLcEZYVmRrTXQtU3UzbUNTbHZLSnNMVTlnQ1BSek55X2V4eGNIdE9yLUlERTNjS2U0cmdpOU9FNnhMeFBjalFYbFJSNXpGTzZmRG9rRmhqcDlGeTJ4Y2tfMkgwdG9RSA?oc=5",
-   "Tag": "Central banks"
-  },
-  {
    "Time": "2026-12-24T12:02:05",
    "Title": "Canada’s TSX rises on Christmas Eve as precious metals and trade truce lift mood",
    "Source": "PrimeXBT",
@@ -322,69 +385,6 @@
    "Source": "BNN Bloomberg",
    "URL": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbkNKX0FhTFhkVHpkYm5zV0hHLVJGN1hwdFRnV2l2dFVoRDZ5M0VKMzBRa3pibmptRU9xV3IzMHctSFN5eWFSYmQ4NEhIeEpDNUw4RUFoZ2J6eXcxVUI5LU56ZVNtLUpXMnNGQVNxVUNnWThxTVVqendhTmxuNEZzNkN0ci1ETmQ0TEdqbHNtdUtBUFVfMGNVeW5rcmU?oc=5",
    "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-24T11:44:00",
-   "Title": "El-Sayed accuses Wall Street Journal of libel, demands retraction over opinion piece",
-   "Source": "The Hill",
-   "URL": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vMHpLeExkWk1MWWYtT0t2TUY1dDAtY01TN0NJSVRoUF9aQ1NJTGFWc3k1LW9DLUZBNUUxVWZNdFR3UGNpZkFiQ0FxZVFaTDFueFFGUHhWdGNJSmxLX0pyYm8yM1ZneVBzWExtUDc2Qjhzd9IBd0FVX3lxTE9YZGNSSU0yRGxlRjdwU1BJUkdvVWRGNzBJdWJFQzNpZDltZjd2anp6VkxELUNmVWtNUUx4RHRHallUemFHVUVJdnFlT3NnR3EyeFN1aTlfa2VZejZCUVltUVBVTVJIRXJRSDJFd2R5dU5BTV9ocGxv?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-24T11:39:45",
-   "Title": "This Magnificent Seven Stock Could Surprise Wall Street in 2027",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaUZnb1JPSHlGa0VCLTlITEpaUjRraXlMLV9mSllXM2xhaVJyZWxVOFBwWnFRZ19ZTlRRNzRGaEQwTHE3cTRwV3NRNS1WLTRGN1pWU2dQbV9MMnZwOHhhYTdUaGJfSHdsbExRZVFfeUxoYmtaQXJ1bEdCX202UEpHRUpkREVOOFY5dkJxRjlIbDFVQ19DSG1ncUZXTndLX0Q3MGpvWU8tN1I4Wk1Jd3FCVlUyQnp3WndaQk1nTldUa3NKMl9oWGYwUURMamxvRDhmZDExcnVJRXFLdk0yNkRCa01R?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-24T11:33:35",
-   "Title": "S&P 500 Eyes Back-to-Back Weekly Gains After China Truce Extends",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY2JoYUxrNGZQc01mSjZYdHJidlJPbDh6VkZ2UXVLczNVWnNGX2gxZDEtRVV1aGhnaDVpSUo5LVZVTDJsNWZxUUd3U09Eenl5c2JsR0tRcDBpdkt3QjNfSkFiNVBHakRobUo2N21FaWR0eUhpT1QyeG1EVlR5SWk4TlZIa3hrNXBCVjFYLUF2dTc5emtXV0tSbGhTVjVwU0FhUEVKWlljZ3I5Wl9NLWZzdkV3YUJSdw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-24T11:32:56",
-   "Title": "Environmental Costs Hit 4.3% of GDP: The Week in Sustainability",
-   "Source": "Mexico Business News",
-   "URL": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNHF0eU9nOU16OWRuVWlaLVdHdGIwZjUyX3RqNUFweDYzMHUzVVM2TTNFYXNrLV84YWt1Z2diOHYtUWluOHNHZVBVV2JRaV9LOUVtb2U3SGNvZDBjRHBwSldwTWRJOUE3R2NkbVhvbHAyZ29kQ2sybVdpRXdCTmUyOFNnWEJGNGhCUU1IQ3JvRjk1T3VFMDdjSE9FLU5jdEk?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-24T11:30:33",
-   "Title": "Will Stocks Start 2027 Strong? Here's What 25 Years of S&P 500 History Suggests",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWDNlSzZkcGhtYm44N01kR2dUeXRNdXBjMTFpVGRuOVkyRC1Oc0JIY1BVeFI5aUp5d2t4aW5ERXk4VmZzTHFHUk5UN2hDcGY4bzhTOU52cTZ1ckU3bFUwcjZwby1BakZUSmhyZTA0clVKNWVZaGVxV2NiakFjYVZaYzNnazJjamp2LU04dkFWSDY3V09PQ01jdnpUMHRQMl9pdlA5X1U4cHRkei1uR25TVnhwaUxNT2JYX3V0TTF1ZEdrUG5JT1pHNDB4VHREZTlqdTZVN1RrLXUtZVlfelkybmo2U2gwRzV4dHlMRA?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-24T11:28:00",
-   "Title": "Treasuries Steady as Investors Chew on Hotter-than-expected Inflation",
-   "Source": "Briefs Finance",
-   "URL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcFpXNDNVTlVtOEVjT09KWTdJbFRJNXFVN0FkRzViWE5HMG5fUEpGTTB6MjFnTmxlSXZfVFVSdDdwYjFKUzRTR3UydGUyMkJMLVhFZFo4RjhBMVBKUGNDTjBJcklGckhKZ29kSFR1bXhDeVZXanBQMzNOX2tQSk50X202RS1sWWl0V05aZjNwemI?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-24T11:28:00",
-   "Title": "Treasuries Steady as PCE Inflation Surprises",
-   "Source": "Briefs Finance",
-   "URL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcFpXNDNVTlVtOEVjT09KWTdJbFRJNXFVN0FkRzViWE5HMG5fUEpGTTB6MjFnTmxlSXZfVFVSdDdwYjFKUzRTR3UydGUyMkJMLVhFZFo4RjhBMVBKUGNDTjBJcklGckhKZ29kSFR1bXhDeVZXanBQMzNOX2tQSk50X202RS1sWWl0V05aZjNwemI?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-24T11:27:57",
-   "Title": "S&P/TSX composite index rise almost 250 points, U.S. markets also up",
-   "Source": "Yahoo! Finance Canada",
-   "URL": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSEFRM1dOYTU0ZVlQdXNNX2x3X0lmWmpDREt3SVZBMjJJVFprRzZGdlNwWkNCMGVwWGFsM1VtY01JUUNmZ1hkRzd4MGNDYXQ1S1hDaTlHOTVZblRRZ2ZyQjdYckJZSmg1OXE0VmdNTGlXNEkzVVVFVUdRS09mQWQzMg?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-24T11:20:58",
-   "Title": "China’s AI Dreams Meet Shanghai’s Stock Market Reality",
-   "Source": "Forbes",
-   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORGFxbl90MEo0a2l6U1JHdzFULTl5cTVPa05EYzdidjVMejExNEUtcnZzX1E0SFZBSE94ZVA3MkZBcDAzTnNpVUJhNHFMTEdkcExsSlByMnFfd0F6V2loOHpOa0Q1UlpBOXZJSFk0UEQxOXFHeE1laW5yY09wUHNaYlZhcU5vd2EwVUhLdXpfTlVQZXJpRXgxV2dwWEJyM1QxOGU3Mzhmck1zdw?oc=5",
-   "Tag": "Markets"
   }
  ],
  "sources": [
