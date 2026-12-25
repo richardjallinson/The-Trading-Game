@@ -1,24 +1,10 @@
 {
- "updated": "2026-12-24T22:02:33",
- "date": "2026-12-24",
+ "updated": "2026-12-25T14:11:44",
+ "date": "2026-12-25",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
   "Jerry (ChatGPT)": {
-   "Post-mortems": [
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-16T12:44:35",
-     "Action": "Buy",
-     "Ticker": "SPXU",
-     "Shares": 80.0,
-     "Price": 29.62,
-     "Reason": "Momentum: S&P futures improved to +0.55% and Nasdaq +1.02% at 12:16 while VIX fell 1.02%; modest position reflects 2x daily-reset and revers",
-     "Next close %": 1.15,
-     "3 days later %": 10.67,
-     "Since %": 14.38,
-     "Verdict": "Good buy so far."
-    }
-   ],
+   "Post-mortems": [],
    "Mistakes": [],
    "What has worked": [
     "Regular Momentum: 1 closed, 100% wins, avg +9.38%",
@@ -27,123 +13,6 @@
   },
   "Richard": {
    "Post-mortems": [
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-16T09:53:00",
-     "Action": "Sell",
-     "Ticker": "HOU",
-     "Shares": 150.0,
-     "Price": 19.25,
-     "Reason": "Richard sold all at 9:53 AM ET (relayed from chat)",
-     "Next close %": 2.49,
-     "3 days later %": 8.94,
-     "Since %": 7.48,
-     "Verdict": "Sold too early: it kept rising."
-    },
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-16T09:55:00",
-     "Action": "Buy",
-     "Ticker": "HOD",
-     "Shares": 261.0,
-     "Price": 19.15,
-     "Reason": "Richard bought C$5000 worth at 9:55 AM ET (relayed from chat)",
-     "Next close %": -2.77,
-     "3 days later %": -9.09,
-     "Since %": -9.14,
-     "Verdict": "Bad buy so far."
-    },
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-16T11:34:00",
-     "Action": "Sell",
-     "Ticker": "HOD",
-     "Shares": 261.0,
-     "Price": 19.05,
-     "Reason": "Richard sold all at 11:34 AM ET (relayed from chat)",
-     "Next close %": -2.26,
-     "3 days later %": -8.61,
-     "Since %": -8.66,
-     "Verdict": "Good sale: it fell after."
-    },
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-16T11:53:00",
-     "Action": "Buy",
-     "Ticker": "RY",
-     "Shares": 19.0,
-     "Price": 255.99,
-     "Reason": "Richard put C$5000 toward RY at 11:53 AM ET (relayed from chat)",
-     "Next close %": 0.44,
-     "3 days later %": 0.8,
-     "Since %": 2.5,
-     "Verdict": "Good buy so far."
-    },
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-16T12:23:00",
-     "Action": "Buy",
-     "Ticker": "HOD",
-     "Shares": 276.0,
-     "Price": 18.98,
-     "Reason": "Richard put the rest of his cash into HOD at 12:23 PM ET (relayed from chat)",
-     "Next close %": -1.9,
-     "3 days later %": -8.27,
-     "Since %": -8.32,
-     "Verdict": "Bad buy so far."
-    },
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-16T12:46:00",
-     "Action": "Sell",
-     "Ticker": "HOD",
-     "Shares": 276.0,
-     "Price": 18.75,
-     "Reason": "Richard sold all HOD at 12:46 PM ET (relayed from chat)",
-     "Next close %": -0.69,
-     "3 days later %": -7.15,
-     "Since %": -7.2,
-     "Verdict": "Good sale: it fell after."
-    },
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-16T12:53:00",
-     "Action": "Buy",
-     "Ticker": "HOD",
-     "Shares": 275.0,
-     "Price": 18.77,
-     "Reason": "Richard put all his cash into HOD at 12:53 PM ET (relayed from chat)",
-     "Next close %": -0.8,
-     "3 days later %": -7.25,
-     "Since %": -7.3,
-     "Verdict": "Bad buy so far."
-    },
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-16T15:21:00",
-     "Action": "Sell",
-     "Ticker": "HOD",
-     "Shares": 275.0,
-     "Price": 18.65,
-     "Reason": "Richard sold all HOD at 3:21 PM ET (relayed from chat)",
-     "Next close %": -0.16,
-     "3 days later %": -6.65,
-     "Since %": -6.7,
-     "Verdict": "Good sale: it fell after."
-    },
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-16T15:26:00",
-     "Action": "Buy",
-     "Ticker": "SPXU",
-     "Shares": 171.0,
-     "Price": 30.07,
-     "Reason": "Richard bought 171 SPXU at 3:26 PM ET (relayed from chat)",
-     "Next close %": -0.37,
-     "3 days later %": 9.01,
-     "Since %": 12.67,
-     "Verdict": "Good buy so far."
-    },
     {
      "Game": "Regular",
      "Time (ET)": "2026-12-17T15:35:00",
@@ -354,110 +223,6 @@
     },
     {
      "Game": "Leveraged",
-     "Time (ET)": "2026-12-16T09:53:00",
-     "Action": "Sell",
-     "Ticker": "HOU",
-     "Shares": 150.0,
-     "Price": 19.25,
-     "Reason": "Richard sold all at 9:53 AM ET (relayed from chat)",
-     "Next close %": 2.49,
-     "3 days later %": 8.94,
-     "Since %": 7.48,
-     "Verdict": "Sold too early: it kept rising."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-16T09:55:00",
-     "Action": "Buy",
-     "Ticker": "HOD",
-     "Shares": 261.0,
-     "Price": 19.15,
-     "Reason": "Richard bought C$5000 worth at 9:55 AM ET (relayed from chat)",
-     "Next close %": -2.77,
-     "3 days later %": -9.09,
-     "Since %": -9.14,
-     "Verdict": "Bad buy so far."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-16T11:34:00",
-     "Action": "Sell",
-     "Ticker": "HOD",
-     "Shares": 261.0,
-     "Price": 19.05,
-     "Reason": "Richard sold all at 11:34 AM ET (relayed from chat)",
-     "Next close %": -2.26,
-     "3 days later %": -8.61,
-     "Since %": -8.66,
-     "Verdict": "Good sale: it fell after."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-16T12:23:00",
-     "Action": "Buy",
-     "Ticker": "HOD",
-     "Shares": 263.0,
-     "Price": 18.98,
-     "Reason": "Richard put C$5000 into HOD at 12:23 PM ET (relayed from chat)",
-     "Next close %": -1.9,
-     "3 days later %": -8.27,
-     "Since %": -8.32,
-     "Verdict": "Bad buy so far."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-16T12:46:00",
-     "Action": "Sell",
-     "Ticker": "HOD",
-     "Shares": 263.0,
-     "Price": 18.75,
-     "Reason": "Richard sold all HOD at 12:46 PM ET (relayed from chat)",
-     "Next close %": -0.69,
-     "3 days later %": -7.15,
-     "Since %": -7.2,
-     "Verdict": "Good sale: it fell after."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-16T12:53:00",
-     "Action": "Buy",
-     "Ticker": "HOD",
-     "Shares": 535.0,
-     "Price": 18.77,
-     "Reason": "Richard put all his cash into HOD at 12:53 PM ET (relayed from chat)",
-     "Next close %": -0.8,
-     "3 days later %": -7.25,
-     "Since %": -7.3,
-     "Verdict": "Bad buy so far."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-16T15:21:00",
-     "Action": "Sell",
-     "Ticker": "HOD",
-     "Shares": 535.0,
-     "Price": 18.65,
-     "Reason": "Richard sold all HOD at 3:21 PM ET (relayed from chat)",
-     "Next close %": -0.16,
-     "3 days later %": -6.65,
-     "Since %": -6.7,
-     "Verdict": "Good sale: it fell after."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-16T15:25:00",
-     "Action": "Buy",
-     "Ticker": "SPXU",
-     "Shares": 200.0,
-     "Price": 30.07,
-     "Reason": "Richard bought 200 SPXU at 3:25 PM ET (relayed from chat)",
-     "Next close %": -0.37,
-     "3 days later %": 9.01,
-     "Since %": 12.67,
-     "Verdict": "Good buy so far."
-    },
-    {
-     "Game": "Leveraged",
      "Time (ET)": "2026-12-17T09:54:00",
      "Action": "Buy",
      "Ticker": "HOD",
@@ -643,13 +408,6 @@
     },
     {
      "Game": "Regular",
-     "Ticker": "HOU",
-     "What": "Sold, then it rose 7.5%",
-     "Kind": "Sold too early",
-     "Bought because": "Richard sold all at 9:53 AM ET (relayed from chat)"
-    },
-    {
-     "Game": "Regular",
      "Ticker": "SPXU",
      "What": "Sold, then it rose 6.4%",
      "Kind": "Sold too early",
@@ -678,13 +436,6 @@
     },
     {
      "Game": "Leveraged",
-     "Ticker": "HOU",
-     "What": "Sold, then it rose 7.5%",
-     "Kind": "Sold too early",
-     "Bought because": "Richard sold all at 9:53 AM ET (relayed from chat)"
-    },
-    {
-     "Game": "Leveraged",
      "Ticker": "SPXU",
      "What": "Sold, then it rose 6.4%",
      "Kind": "Sold too early",
@@ -700,58 +451,6 @@
   },
   "Claude (AI)": {
    "Post-mortems": [
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-16T09:48:00",
-     "Action": "Sell",
-     "Ticker": "SHOP",
-     "Shares": 3,
-     "Price": 242.19,
-     "Reason": "Trimmed Shopify from 10 to 7 shares because the position had grown bigger than my risk rule allows for a stock that swings this much.",
-     "Next close %": 0.64,
-     "3 days later %": -1.31,
-     "Since %": 6.48,
-     "Verdict": "Sold too early: it kept rising."
-    },
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-16T09:48:00",
-     "Action": "Buy",
-     "Ticker": "CLS",
-     "Shares": 2,
-     "Price": 315.0,
-     "Reason": "Small starter in Celestica as it broke back above $300 on about six times normal volume, in the strongest sector this week.",
-     "Next close %": 5.7,
-     "3 days later %": 11.78,
-     "Since %": 4.41,
-     "Verdict": "Good buy so far."
-    },
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-16T10:47:00",
-     "Action": "Sell",
-     "Ticker": "AC",
-     "Shares": 40,
-     "Price": 23.725,
-     "Reason": "Sold half my Air Canada because it is down more than 5% today on double volume as oil bounces, and the position was bigger than my risk rule",
-     "Next close %": 1.16,
-     "3 days later %": 0.65,
-     "Since %": 1.54,
-     "Verdict": "Sold too early: it kept rising."
-    },
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-16T14:47:00",
-     "Action": "Buy",
-     "Ticker": "WSP",
-     "Shares": 5,
-     "Price": 209.07,
-     "Reason": "Small starter in WSP Global, up 15% in a month while the market fell and rising again today as the market turns up; kept small because volum",
-     "Next close %": -1.01,
-     "3 days later %": -0.89,
-     "Since %": -0.48,
-     "Verdict": "Flat so far."
-    },
     {
      "Game": "Regular",
      "Time (ET)": "2026-12-17T09:48:00",
@@ -897,58 +596,6 @@
     },
     {
      "Game": "Leveraged",
-     "Time (ET)": "2026-12-16T09:48:00",
-     "Action": "Sell",
-     "Ticker": "HOD",
-     "Shares": 80.0,
-     "Price": 19.07,
-     "Reason": "Sold all my HOD because oil bounced almost 3% this morning, which broke the reason for the trade, and I did not want to hold a 2x fund throu",
-     "Next close %": -2.36,
-     "3 days later %": -8.7,
-     "Since %": -8.76,
-     "Verdict": "Good sale: it fell after."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-16T10:47:00",
-     "Action": "Buy",
-     "Ticker": "CNDD",
-     "Shares": 100.0,
-     "Price": 11.55,
-     "Reason": "Bought CNDD because the TSX is down again today even while US tech bounces, and it has lost 4.6% in a week with every sector but tech fallin",
-     "Next close %": -1.04,
-     "3 days later %": -4.07,
-     "Since %": -8.14,
-     "Verdict": "Bad buy so far."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-16T13:47:00",
-     "Action": "Sell",
-     "Ticker": "SPXD",
-     "Shares": 140.0,
-     "Price": 10.63,
-     "Reason": "Sold all my SPXD at about what I paid because US stocks have been climbing since midday and the fear index is falling, so the reason for the",
-     "Next close %": -0.19,
-     "3 days later %": -9.31,
-     "Since %": -12.37,
-     "Verdict": "Good sale: it fell after."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-16T14:47:00",
-     "Action": "Sell",
-     "Ticker": "CNDD",
-     "Shares": 100.0,
-     "Price": 11.42,
-     "Reason": "Sold all my CNDD for a small loss because US stocks are rallying hard this afternoon and that is likely to pull the TSX up with them.",
-     "Next close %": 0.09,
-     "3 days later %": -2.98,
-     "Since %": -7.09,
-     "Verdict": "Good sale: it fell after."
-    },
-    {
-     "Game": "Leveraged",
      "Time (ET)": "2026-12-17T09:48:00",
      "Action": "Buy",
      "Ticker": "SPXU",
@@ -1012,13 +659,6 @@
     {
      "Game": "Regular",
      "Ticker": "SHOP",
-     "What": "Sold, then it rose 6.5%",
-     "Kind": "Sold too early",
-     "Bought because": "Trimmed Shopify from 10 to 7 shares because the position had grown bigger than my risk rule allows for a stock that swings this much."
-    },
-    {
-     "Game": "Regular",
-     "Ticker": "SHOP",
      "What": "Sold, then it rose 9.9%",
      "Kind": "Sold too early",
      "Bought because": "Trimmed one Shopify share because it is swinging more and the position was one share over my risk limit."
@@ -1057,21 +697,7 @@
    ]
   },
   "Grok": {
-   "Post-mortems": [
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-16T13:51:00",
-     "Action": "Sell",
-     "Ticker": "HOD",
-     "Shares": 100.0,
-     "Price": 18.76,
-     "Reason": "A surprise drop in US oil stockpiles pushed crude up more than 3% and broke the case for betting against oil, so I am taking the loss rather",
-     "Next close %": -0.75,
-     "3 days later %": -7.2,
-     "Since %": -7.25,
-     "Verdict": "Good sale: it fell after."
-    }
-   ],
+   "Post-mortems": [],
    "Mistakes": [
     {
      "Game": "Regular",
@@ -1096,58 +722,6 @@
   },
   "Gemini": {
    "Post-mortems": [
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-16T09:50:00",
-     "Action": "Sell",
-     "Ticker": "CCL.B",
-     "Shares": 11,
-     "Price": 103.58,
-     "Reason": "Sold all CCL Industries after collecting the dividend, because the stock was drifting below its 20-day average.",
-     "Next close %": 0.01,
-     "3 days later %": -1.8,
-     "Since %": -0.82,
-     "Verdict": "Good sale: it fell after."
-    },
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-16T09:50:00",
-     "Action": "Sell",
-     "Ticker": "DOL",
-     "Shares": 8,
-     "Price": 220.28,
-     "Reason": "Sold all Dollarama because it was falling on nearly twice normal volume in a weak sector.",
-     "Next close %": -0.0,
-     "3 days later %": -0.69,
-     "Since %": 1.12,
-     "Verdict": "Sold too early: it kept rising."
-    },
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-16T10:50:00",
-     "Action": "Sell",
-     "Ticker": "HOD",
-     "Shares": 60,
-     "Price": 19.06,
-     "Reason": "Sold all HOD because the 10:30 oil inventory report showed a surprise drop in US crude stocks and oil was rising.",
-     "Next close %": -2.31,
-     "3 days later %": -8.66,
-     "Since %": -8.71,
-     "Verdict": "Good sale: it fell after."
-    },
-    {
-     "Game": "Regular",
-     "Time (ET)": "2026-12-16T14:50:00",
-     "Action": "Sell",
-     "Ticker": "ATD",
-     "Shares": 18,
-     "Price": 83.79,
-     "Reason": "Sold all Couche-Tard because it was sliding below its 20-day average and lagging the market.",
-     "Next close %": -0.02,
-     "3 days later %": 2.73,
-     "Since %": 5.45,
-     "Verdict": "Sold too early: it kept rising."
-    },
     {
      "Game": "Regular",
      "Time (ET)": "2026-12-17T09:50:00",
@@ -1225,32 +799,6 @@
      "3 days later %": null,
      "Since %": -0.72,
      "Verdict": "Bad buy so far."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-16T10:50:00",
-     "Action": "Sell",
-     "Ticker": "HOD",
-     "Shares": 150.0,
-     "Price": 19.06,
-     "Reason": "Cutting our 2x inverse crude oil position after a surprise 2.1-million-barrel US inventory draw and Middle East tanker strikes drove oil hig",
-     "Next close %": -2.31,
-     "3 days later %": -8.66,
-     "Since %": -8.71,
-     "Verdict": "Good sale: it fell after."
-    },
-    {
-     "Game": "Leveraged",
-     "Time (ET)": "2026-12-16T14:50:00",
-     "Action": "Sell",
-     "Ticker": "SPXD",
-     "Shares": 180.0,
-     "Price": 10.6,
-     "Reason": "Exiting our 2x inverse S&P 500 position (quoted at C$10.60 at 14:46 ET on Yahoo Finance, delayed ~15 min) because S&P 500 and Nasdaq futures",
-     "Next close %": 0.09,
-     "3 days later %": -9.06,
-     "Since %": -12.12,
-     "Verdict": "Good sale: it fell after."
     },
     {
      "Game": "Leveraged",
@@ -1373,13 +921,6 @@
      "What": "Lost -3.8% round trip",
      "Kind": "Momentum",
      "Bought because": "In a steady uptrend above its key averages after completing its purchase of the European convenience chain Zabka."
-    },
-    {
-     "Game": "Regular",
-     "Ticker": "ATD",
-     "What": "Sold, then it rose 5.5%",
-     "Kind": "Sold too early",
-     "Bought because": "Sold all Couche-Tard because it was sliding below its 20-day average and lagging the market."
     },
     {
      "Game": "Leveraged",
@@ -4332,7 +3873,7 @@
    "Ticker": "ZRE",
    "Days": 252,
    "As of": "2026-12-24",
-   "Year %": 3.57,
+   "Year %": 3.59,
    "Daily swing %": 0.78,
    "Any 5 days %": 0.07,
    "Any 5 days up": 0.5,
@@ -4400,12 +3941,12 @@
   },
   "XUT": {
    "Ticker": "XUT",
-   "Days": 248,
+   "Days": 252,
    "As of": "2026-12-24",
-   "Year %": 27.15,
+   "Year %": 27.63,
    "Daily swing %": 0.68,
-   "Any 5 days %": 0.5,
-   "Any 5 days up": 0.67,
+   "Any 5 days %": 0.48,
+   "Any 5 days up": 0.66,
    "Today": [
     "New 20-day high"
    ],
@@ -4419,10 +3960,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 59,
+     "Times": 61,
      "Avg next day %": 0.17,
      "Avg 5 days %": 0.55,
-     "Up after 5 days": 0.66
+     "Up after 5 days": 0.67
     },
     {
      "Setup": "3 down days in a row",
@@ -5230,7 +4771,7 @@
    "Ticker": "HND",
    "Days": 252,
    "As of": "2026-12-24",
-   "Year %": -38.58,
+   "Year %": -38.57,
    "Daily swing %": 6.78,
    "Any 5 days %": 0.01,
    "Any 5 days up": 0.53,
@@ -5401,7 +4942,7 @@
    "Ticker": "SPXD",
    "Days": 252,
    "As of": "2026-12-24",
-   "Year %": -14.62,
+   "Year %": -14.57,
    "Daily swing %": 2.01,
    "Any 5 days %": -0.22,
    "Any 5 days up": 0.49,
@@ -6360,7 +5901,7 @@
     "Corr": 0.1
    },
    "Canadian dollar": {
-    "Beta": 1.2,
+    "Beta": 1.21,
     "Corr": 0.19
    }
   },
@@ -6380,7 +5921,7 @@
     "Corr": 0.68
    },
    "Canadian dollar": {
-    "Beta": 1.58,
+    "Beta": 1.59,
     "Corr": 0.36
    }
   },
@@ -6460,7 +6001,7 @@
     "Corr": 0.77
    },
    "Canadian dollar": {
-    "Beta": 0.74,
+    "Beta": 0.73,
     "Corr": 0.12
    }
   },

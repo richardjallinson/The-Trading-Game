@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:02:33",
+ "updated": "2026-12-25T14:11:44",
  "indices": [
   {
    "Name": "S&P/TSX",
@@ -34,9 +34,9 @@
    "Price": 50539.15,
    "Level": 50539.15,
    "Chart": "$INDU",
-   "Change": 432.69,
+   "Change": 432.65,
    "Change %": 0.86,
-   "Previous close": 50106.46,
+   "Previous close": 50106.5,
    "As of (ET)": "2026-12-24T13:50:51",
    "Market": "Closed"
   },
@@ -70,13 +70,13 @@
    "Name": "USD/CAD",
    "Short": "USD/CAD",
    "Symbol": "CAD=X",
-   "Price": 1.4331,
-   "Level": 1.4331,
+   "Price": 1.4341,
+   "Level": 1.4341,
    "Chart": "$USDCAD",
-   "Change": -0.0008,
-   "Change %": -0.06,
+   "Change": 0.0002,
+   "Change %": 0.01,
    "Previous close": 1.4339,
-   "As of (ET)": "2026-12-24T22:02:01",
+   "As of (ET)": "2026-12-25T14:00:31",
    "Market": "Open"
   },
   {
@@ -127,9 +127,9 @@
    "Price": 50539.15,
    "Level": 50539.15,
    "Chart": "$INDU",
-   "Change": 432.69,
+   "Change": 432.65,
    "Change %": 0.86,
-   "Previous close": 50106.46,
+   "Previous close": 50106.5,
    "As of (ET)": "2026-12-24T13:50:51",
    "Market": "Closed"
   },
@@ -166,11 +166,11 @@
    "Price": 14.82,
    "Level": 14.82,
    "Chart": "$VIX",
-   "Change": -0.86,
-   "Change %": -5.48,
-   "Previous close": 15.68,
+   "Change": 0.0,
+   "Change %": 0.0,
+   "Previous close": 14.82,
    "As of (ET)": "2026-12-24T13:15:00",
-   "Market": "Closed"
+   "Market": "Open"
   },
   {
    "Name": "US 10-year yield",
@@ -214,11 +214,11 @@
  ],
  "us_market": {
   "Exchange": "NYSE / Nasdaq",
-  "Status": "Closed",
-  "Holiday": null,
-  "Today open (ET)": "09:30",
-  "Today close (ET)": "13:00",
-  "Early close": true,
+  "Status": "Holiday",
+  "Holiday": "Christmas",
+  "Today open (ET)": null,
+  "Today close (ET)": null,
+  "Early close": false,
   "Next open (ET)": "2026-12-28T09:30:00",
   "Holidays": [
    {
