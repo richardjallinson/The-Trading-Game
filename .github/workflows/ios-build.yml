@@ -1,7 +1,7 @@
 name: iOS app build
 
-# Builds the iPhone app on a Mac to make sure it compiles, then takes
-# App Store screenshots on the 6.9-inch iPhone simulator.
+# Builds the app on a Mac to make sure it compiles, then takes App Store
+# screenshots on the 6.9-inch iPhone and 13-inch iPad simulators.
 # Manual only (Actions tab > iOS app build > Run workflow): the repo is private now, and a Mac
 # build costs about US$0.78 of the monthly free allowance. The person builds in Xcode.
 on:
@@ -10,7 +10,7 @@ on:
 jobs:
   build:
     runs-on: macos-15
-    timeout-minutes: 40
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
@@ -30,32 +30,51 @@ jobs:
             CODE_SIGNING_ALLOWED=NO | tee build.log | grep -E "error:|warning:|BUILD" || true
           grep -q "BUILD SUCCEEDED" build.log
 
-      - name: Take screenshots on iPhone 16 Pro Max (6.9-inch)
+      - name: Take App Store screenshots (iPhone 6.9-inch and iPad 13-inch)
         run: |
           set -x
           APP=$(find build/Build/Products -name "TradingGame.app" -maxdepth 3 | head -1)
-          DEVICE=$(xcrun simctl list devices available | grep -E "iPhone 1[6-9] Pro Max" | head -1 | sed -E 's/.*\(([0-9A-F-]{36})\).*/\1/')
-          xcrun simctl boot "$DEVICE"
-          xcrun simctl bootstatus "$DEVICE" -b
-          xcrun simctl status_bar "$DEVICE" override --time "9:41" --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3
-          xcrun simctl install "$DEVICE" "$APP"
+          BUNDLE=com.richardallinson.botsvsbaystreet
+          xcrun simctl list devices available | grep -E "iPhone 1[6-9] Pro Max|iPad Pro" || true
           mkdir -p screenshots
-          for TAB in scoreboard radar records holdings trades lessons rules; do
-            xcrun simctl terminate "$DEVICE" com.richardallinson.botsvsbaystreet || true
-            xcrun simctl launch "$DEVICE" com.richardallinson.botsvsbaystreet -startTab "$TAB"
-            sleep 12
-            xcrun simctl io "$DEVICE" screenshot "screenshots/$TAB.png"
-          done
-          # Bottom of the Scoreboard, to check the Pick the winner buttons and the status bar band.
-          xcrun simctl terminate "$DEVICE" com.richardallinson.botsvsbaystreet || true
-          xcrun simctl launch "$DEVICE" com.richardallinson.botsvsbaystreet -startTab scoreboard -scrollToEnd YES
-          sleep 14
-          xcrun simctl io "$DEVICE" screenshot "screenshots/scoreboard-end.png"
+          shoot() {  # shoot <device id> <file prefix>
+            DEVICE="$1"; PREFIX="$2"
+            xcrun simctl boot "$DEVICE"
+            xcrun simctl bootstatus "$DEVICE" -b
+            xcrun simctl status_bar "$DEVICE" override --time "9:41" --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3
+            xcrun simctl install "$DEVICE" "$APP"
+            # One warm-up launch so the scores are downloaded and cached before the first picture.
+            xcrun simctl launch "$DEVICE" $BUNDLE -startTab scoreboard -league regular
+            sleep 20
+            snap() {  # snap <name> <launch arguments...>
+              NAME="$1"; shift
+              xcrun simctl terminate "$DEVICE" $BUNDLE || true
+              xcrun simctl launch "$DEVICE" $BUNDLE "$@"
+              sleep 14
+              xcrun simctl io "$DEVICE" screenshot "screenshots/$PREFIX-$NAME.png"
+            }
+            snap 01-scoreboard        -startTab scoreboard -league regular
+            snap 02-race-and-picks    -startTab scoreboard -league regular -scrollToEnd YES
+            snap 03-holdings          -startTab holdings   -league regular
+            snap 04-trades            -startTab trades     -league regular
+            snap 05-radar             -startTab radar      -league regular
+            snap 06-records           -startTab records    -league regular
+            snap 07-leveraged         -startTab scoreboard -league leveraged
+            snap 08-leveraged-trades  -startTab trades     -league leveraged
+            snap 09-wall-street       -startTab scoreboard -league wall
+            snap 10-settings          -startTab rules      -league regular
+            xcrun simctl shutdown "$DEVICE" || true
+          }
+          PHONE=$(xcrun simctl list devices available | grep -E "iPhone 1[6-9] Pro Max" | head -1 | sed -E 's/.*\(([0-9A-F-]{36})\).*/\1/')
+          PAD=$(xcrun simctl list devices available | grep -E "iPad Pro 13-inch|iPad Pro \(12.9-inch\)" | head -1 | sed -E 's/.*\(([0-9A-F-]{36})\).*/\1/')
+          shoot "$PHONE" iphone
+          if [ -n "$PAD" ]; then shoot "$PAD" ipad; else echo "NO-IPAD-SIMULATOR"; fi
+          sips -g pixelWidth -g pixelHeight screenshots/*.png | grep -v "^ *$" || true
 
       - name: Print screenshots into the log (so they can be copied without a download link)
         run: |
           for f in screenshots/*.png; do
-            sips -s format jpeg -s formatOptions 92 "$f" --out "${f%.png}.jpg" >/dev/null
+            sips -s format jpeg -s formatOptions 90 "$f" --out "${f%.png}.jpg" >/dev/null
             echo "SHOT-BEGIN $(basename "${f%.png}").jpg"
             base64 -i "${f%.png}.jpg" | fold -w 4000 | sed 's/^/SHOT-DATA /'
             echo "SHOT-END"
@@ -64,7 +83,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: iphone-6.9-screenshots
+          name: app-store-screenshots
           path: screenshots/
           if-no-files-found: ignore
 
