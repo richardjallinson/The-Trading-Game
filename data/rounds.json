@@ -1,5 +1,87 @@
 {
-  "note": "",
-  "holidays": [],
-  "past": []
+ "note": "",
+ "holidays": [],
+ "past": [
+  {
+   "Number": 1,
+   "Name": "Round 1",
+   "Start": "2026-12-11",
+   "End": "2026-12-24",
+   "Winner": "Jerry (ChatGPT)",
+   "TSX return": 0.017637782621360065,
+   "Final": [
+    {
+     "Player": "Jerry (ChatGPT)",
+     "Total value": 10574.2,
+     "Return": 0.05742000000000003,
+     "Cash": 5371.5,
+     "Shares value": 5202.7,
+     "Vs TSX": 0.03978221737863996,
+     "Note": "Started Fri Dec 11",
+     "Rank": 1,
+     "Report": "Due 4 PM",
+     "Today": 20.9,
+     "Today %": 0.2,
+     "Today date": "2026-12-24"
+    },
+    {
+     "Player": "Richard",
+     "Total value": 10303.52,
+     "Return": 0.030351999999999935,
+     "Cash": 10303.52,
+     "Shares value": 0.0,
+     "Vs TSX": 0.01271421737863987,
+     "Note": "Human player, joined Tue Dec 15",
+     "Rank": 2,
+     "Report": "Human player",
+     "Today": -103.11,
+     "Today %": -0.99,
+     "Today date": "2026-12-24"
+    },
+    {
+     "Player": "Claude (AI)",
+     "Total value": 10203.86,
+     "Return": 0.020386000000000015,
+     "Cash": 3320.78,
+     "Shares value": 6883.08,
+     "Vs TSX": 0.00274821737863995,
+     "Note": "Started Fri Dec 11",
+     "Rank": 3,
+     "Report": "Due 4 PM",
+     "Today": 70.87,
+     "Today %": 0.7,
+     "Today date": "2026-12-24"
+    },
+    {
+     "Player": "Grok",
+     "Total value": 10125.55,
+     "Return": 0.012554999999999872,
+     "Cash": 7333.75,
+     "Shares value": 2791.8,
+     "Vs TSX": -0.005082782621360193,
+     "Note": "Joins Mon Dec 14 (xAI), one trading day after Claude and Jerry",
+     "Rank": 4,
+     "Report": "Due 4 PM",
+     "Today": 16.72,
+     "Today %": 0.17,
+     "Today date": "2026-12-24"
+    },
+    {
+     "Player": "Gemini",
+     "Total value": 9939.24,
+     "Return": -0.00607599999999997,
+     "Cash": 287.27,
+     "Shares value": 9651.97,
+     "Vs TSX": -0.023713782621360036,
+     "Note": "Joins Mon Dec 14, one trading day after Claude and Jerry",
+     "Rank": 5,
+     "Report": "Due 4 PM",
+     "Today": 38.34,
+     "Today %": 0.39,
+     "Today date": "2026-12-24"
+    }
+   ],
+   "File": "data/rounds/round-1.json"
+  }
+ ]
 }

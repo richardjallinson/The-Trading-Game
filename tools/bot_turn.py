@@ -33,6 +33,7 @@ REPO = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, "scan"))
 import referee  # noqa: E402  (same folder; quotes and game helpers)
+import rounds  # noqa: E402  (the round calendar)
 
 BOTS = {
     "gemini": {"player": "Gemini", "key": "GEMINI_API_KEY", "model_var": "GEMINI_MODEL", "model": "gemini-4-carbon"},
@@ -315,6 +316,21 @@ def append_csv(rel, head, rows):
         w.writerows(rows)
 
 
+def round_line(now):
+    """One line telling the bot which round it is and how many trading days it has left (rounds: tools/rounds.py)."""
+    d = now.date()
+    n = rounds.number_for(d)
+    days = rounds.days(n, referee.trading_day) if n else []
+    if not days:
+        return ""
+    k = sum(1 for x in days if x <= d)
+    left = len(days) - k
+    return (f"THIS ROUND: Round {n}, {days[0]:%a %b %-d} to {days[-1]:%a %b %-d} ({len(days)} trading days). Today is day {k} of "
+            f"{len(days)}" + (f"; the last day is today." if left == 0 else f"; {left} trading day{'s' if left != 1 else ''} after today.")
+            + " After Round 1 and the short Round 2 (Dec 29-31), rounds are one week each, Monday to Friday (a holiday shortens "
+            "the week). Everyone restarts at the start of a round, and the winner is whoever leads at the round's last close.")
+
+
 def build_prompt(player, game, scan_text, mode, now, bot=""):
     import scorecard
     me = next(s for s in game["standings"] if s["Player"] == player)
@@ -324,7 +340,7 @@ def build_prompt(player, game, scan_text, mode, now, bot=""):
     playbook = open(os.path.join(HERE, "scan", "PLAYBOOK.md"), encoding="utf-8").read()
     lines = [f"You are {player}, one of four AI players in 'Bots vs. Bay Street', a TSX paper-trading contest "
              f"(Jerry = ChatGPT, Gemini, Grok, Claude). Time now: {now.strftime('%a %b %-d, %Y %-I:%M %p')} ET.",
-             RULES, ""]
+             RULES, round_line(now), ""]
     if mode != "brief":
         lines += [playbook, ""]
     lines += ["STANDINGS:"]
@@ -437,6 +453,8 @@ def main():
     dry = "--dry" in sys.argv
     bot, mode = args[0], (args[1] if len(args) > 1 else "scan")
     cfg = BOTS[bot]
+    if os.path.exists(os.path.join(REPO, "bots", bot, "PAUSED")):    # person paused this bot (no paid API calls); delete the file to resume
+        print(f"{cfg['player']} is paused (bots/{bot}/PAUSED); no API call made."); return 0
     key = os.environ.get(cfg["key"])
     if not key:
         print(f"{cfg['key']} isn't set; {cfg['player']} skipped."); return 0

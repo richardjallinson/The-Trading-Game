@@ -31,6 +31,9 @@ ET = ZoneInfo("America/Toronto")
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(HERE, "scan"))   # sectors.py, scorecard.py (shared with every player's scan)
+if HERE not in sys.path:
+    sys.path.insert(0, HERE)                      # python -I leaves the script's folder off the path
+import rounds                                      # the round calendar (tools/rounds.py)
 GAME = os.path.join(REPO, "data", "game.json")
 LOG = os.path.join(REPO, "data", "referee-log.json")
 TOOLS = os.path.join(REPO, "data", "bot-tools.json")
@@ -45,8 +48,8 @@ SIDE_GAMES = {
                   "note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only"},
     # Bots vs. Wall Street (person said build it Dec 18; starts with Round 2 on Tue Dec 29): NYSE/Nasdaq stocks and
     # ETFs, US$10,000 each, US market hours and holidays, benchmark S&P 500 + "Hold QQQ". Spec: WALLSTREET-SPEC.md.
-    "wallstreet": {"allowed": None, "market": "US", "start": "2026-12-29", "end": "2027-01-12", "hold": "QQQ",
-                   "hold_label": "Hold QQQ (Nasdaq 100)", "round": 1,
+    "wallstreet": {"allowed": None, "market": "US", "start": "2026-12-29", "end": "2026-12-31", "hold": "QQQ",
+                   "hold_label": "Hold QQQ (Nasdaq 100)", "round": 1, "round_offset": 1,
                    "note": "Wall Street game: NYSE and Nasdaq stocks and ETFs, US$"},
     # "oil" (HOU/HOD only) was built Dec 16 and taken out the same evening at the person's ask; it may come back
     # after Dec 24 as {"allowed": OIL, "start": ..., "end": ..., "hold": "HOU", "hold_label": "Hold HOU (2x oil)", ...}.
@@ -373,6 +376,8 @@ def ingest(game, log, today, accepted=None):
             when = parse_time(r.get("decision_time_et"))
             if when is None:
                 reject("no decision time"); continue
+            if ROUND_FLOOR and when.date().isoformat() < ROUND_FLOOR:
+                continue                          # an earlier round's trade (archived)
             last = max((parse_time(t.get("Decision time (ET)")) for t in game["trades"] if t.get("Player") == player
                         and parse_time(t.get("Decision time (ET)"))), default=None)
             if last and when < last:
@@ -659,6 +664,7 @@ def keep_bot_rows(game, old):
     lessons and report status the referee already published, until the tracker catches up."""
     log = {"rejected": []}
     ensure_players(game)
+    set_floor(old)
     ingest(game, log, now_et().date(), accepted=old.get("trades", []))
     merge_reports(game)
     # Positions the tracker doesn't carry (e.g. the human player's, rebuilt at cost by ingest) take the
@@ -725,6 +731,8 @@ def merge_reports(game):
                              "Quote": (r.get("quote") or "").strip(), "Lesson": (r.get("lesson") or "").strip(),
                              "Evidence": (r.get("evidence") or "").strip(), "Action": (r.get("action") or "").strip()})
         for r in rows:
+            if ROUND_FLOOR and str(r.get("Date", ""))[:10] < ROUND_FLOOR:
+                continue                          # an earlier round's quote (archived); lessons keep running
             if r.get("Quote") and not any(q.get("Player") == player and str(q.get("Date", ""))[:10] == r["Date"]
                                           for q in game.setdefault("quotes", [])):
                 game["quotes"].append({"Date": r["Date"], "Player": player, "Quote": r["Quote"]})
@@ -972,6 +980,34 @@ def close_before(ticker, date_iso):
     return [(d, round(c, 2)) for d, c in closes if d < date_iso][-1]
 
 
+def stamp_round(game):
+    """From Round 2 on, write the round's Start, End and Days (trading days of THIS market) into game["round"], from the
+    shared calendar in tools/rounds.py (R1 ten days, R2 Dec 29-31, then Monday-Friday weeks). The apps and the website
+    read these instead of counting ten days. A game whose file has no "round" field (Round 1 of the Regular game) or is
+    still in Round 1 is left exactly as it is. The Wall Street game numbers its own rounds from 1 on Dec 29 (offset 1)."""
+    r = game.get("round")
+    if not isinstance(r, dict) or not r.get("Number"):
+        return
+    offset = (SIDE_GAMES.get(GAME_NAME) or {}).get("round_offset", 0)
+    n = int(r["Number"]) + offset
+    if n < 2 and not offset:
+        return
+    d = rounds.describe(n, trading_day)
+    if d:
+        r.update(Start=d["Start"], End=d["End"], Days=d["Days"])
+
+
+ROUND_FLOOR = None      # first date whose trades and quotes count in this game's current round (None in Round 1)
+
+
+def set_floor(game):
+    """From Round 2 on, trades and quotes dated before the round's Start belong to an earlier round: the players'
+    cumulative trades.csv / reports files must not put them back after the archive and reset (tools/rollover.py)."""
+    global ROUND_FLOOR
+    import rollover
+    ROUND_FLOOR = rollover.floor_for(game, (SIDE_GAMES.get(GAME_NAME) or {}).get("round_offset", 0))
+
+
 def new_side_game(name):
     """A fresh data/<name>/game.json: a C$10,000 account per player, TSX benchmark from the close before the start."""
     cfg = SIDE_GAMES[name]
@@ -981,7 +1017,9 @@ def new_side_game(name):
     else:
         sdate, start = close_before(BENCH_SYM, cfg["start"]); asof = sdate + "T16:00:00"
     extra = {"currency": CURRENCY, "market": "NYSE and Nasdaq"} if cfg.get("market") == "US" else {}
-    return {"game": name, **extra, "round": {"Number": cfg.get("round", 1), "Start": cfg["start"], "End": cfg["end"]},
+    return {"game": name, **extra, "round": {"Number": cfg.get("round", 1), "Start": cfg["start"], "End": cfg["end"],
+                                                      **({"Days": rounds.describe(cfg["round"] + cfg.get("round_offset", 0), trading_day)["Days"]}
+                                                         if cfg.get("round_offset") else {})},
             "allowed": sorted(cfg["allowed"]) if cfg.get("allowed") else "NYSE and Nasdaq stocks and ETFs (no 3x funds)",
             "updated": iso(now_et()),
             "standings": [{"Player": s["Player"], "Total value": START_CASH, "Return": 0.0, "Cash": START_CASH,
@@ -1031,7 +1069,7 @@ def main():
     force = "--force" in sys.argv
     mode = args[0] if args else "scan"
     now = now_et(); today = now.date()
-    if not trading_day(today) and not force and mode != "radar":
+    if not trading_day(today) and not force and mode not in ("radar", "rollover"):
         print(f"{today} is not a TSX trading day; nothing to do."); return 0
     if not force:
         if mode == "scan" and (now.hour, now.minute) < (9, 45):
@@ -1043,9 +1081,22 @@ def main():
     game = json.load(open(GAME, encoding="utf-8"))
     log = json.load(open(LOG, encoding="utf-8")) if os.path.exists(LOG) else {"rejected": []}
     ensure_players(game)
+    stamp_round(game)
+    set_floor(game)
     before = json.dumps(game, sort_keys=True)
     nrej = len(log["rejected"])
 
+    if mode == "rollover":                     # archive a finished round and reset the game (tools/rollover.py)
+        import rollover
+        changed = rollover.run(sys.modules[__name__], game, now, dry, force)
+        if changed and not dry:
+            if GAME_NAME == "regular":
+                update_votes(game, now)
+            with open(GAME, "w", encoding="utf-8") as f:
+                json.dump(game, f, indent=1, ensure_ascii=False); f.write("\n")
+        elif changed:
+            print("(dry run, nothing written)")
+        return 0
     if mode == "prices":                       # 15-minute price-only refresh: no trades, orders, reports or alerts
         if not force and not ((9, 30) <= (now.hour, now.minute) and now.hour * 60 + now.minute <= close_hour(today) * 60 + 15):
             print("Market closed; price refresh skipped."); return 0

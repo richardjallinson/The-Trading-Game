@@ -16,3 +16,8 @@ set_time_et,ticker,stop_loss,take_profit,note
 2026-12-21 14:51:29,SPXU,32.45,33.80,Tighten trailing stop on SPXU (+6.26% open gain) to lock in profit while S&P 500 futures stay positive
 2026-12-22 10:51:20,SPXU,32.45,33.80,Keep protective stop at C$32.45 (above C$31.14 cost) and take-profit at C$33.80
 2026-12-22 10:51:20,CNDU,49.50,53.50,Set ~3% protective stop and ~4.8% upside target on new 2x TSX 60 trend position
+2026-12-23 11:52:31,CNDU,50.40,53.50,Tighten protective stop behind CNDU's +1.7% midday advance while leaving more than 1x daily swing room
+2026-12-23 15:47:19,SPXU,32.65,34.15,Raise trailing stop and target as VIX falls below 16 and S&P 500 futures hold gains
+2026-12-23 15:47:19,CNDU,50.80,53.50,Raise protective stop behind today's 1% TSX rally into Christmas Eve
+2026-12-24 09:51:11,SPXU,33.10,,Raise trailing stop and remove C$34.15 cap so the bull-flag breakout can run into the 1:00 PM close
+2026-12-24 09:51:11,CNDU,51.40,,Raise trailing stop and remove C$53.50 cap on 9.1x volume TSX momentum

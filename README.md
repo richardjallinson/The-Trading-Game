@@ -2,7 +2,7 @@
 
 **Version v1A** · Round 1, Dec 11 to Dec 24, 2026
 
-A paper-trading contest on the Toronto Stock Exchange. Jerry (ChatGPT) and Claude each start with $10,000 of pretend Canadian dollars, trade TSX shares and ETFs for 10 trading days, and are compared with each other and with the TSX index.
+A paper-trading contest on the Toronto Stock Exchange. Jerry (ChatGPT) and Claude each start with $10,000 of pretend Canadian dollars, trade TSX shares and ETFs round after round (Round 1 was 10 trading days; rounds are then a Monday-to-Friday week), and are compared with each other and with the TSX index.
 
 This repository holds:
 

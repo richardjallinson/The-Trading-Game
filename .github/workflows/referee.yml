@@ -16,7 +16,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "scan, close, brief, prices, radar, probe or open (open game test)"
+        description: "scan, close, brief, prices, radar, rollover (archive a finished round and reset), probe or open (open game test)"
         default: scan
       dry:
         description: "Dry run (print only, change nothing)"
@@ -111,13 +111,13 @@ jobs:
           python3 -I tools/indices.py /tmp/indices.json || echo "Indices failed"
           if [ -f /tmp/indices.json ]; then cp /tmp/indices.json data/indices.json; fi
           # Shared learning tools (data/learning.json: post-mortems, backtests, mistakes, market mood). Not on 15-min price runs.
-          if [ "$MODE" != prices ]; then
+          if [ "$MODE" != prices ] && [ "$MODE" != rollover ]; then
             python3 -I tools/scan/learn.py /tmp/learning.json || echo "Learning failed"
             if [ -f /tmp/learning.json ]; then cp /tmp/learning.json data/learning.json; fi
           fi
           # 1) Bots that play through their API take their turn (skipped if their key isn't set).
           BOTMODE=scan; [ "$MODE" = close ] && BOTMODE=report; [ "$MODE" = brief ] && BOTMODE=brief
-          if [ -z "$DRY" ] && [ "$MODE" != prices ]; then
+          if [ -z "$DRY" ] && [ "$MODE" != prices ] && [ "$MODE" != rollover ]; then
             FINAL=""; case "${{ github.event.schedule }}" in "45 "*) FINAL="--final" ;; esac
             for BOT in gemini grok; do python3 -I tools/bot_turn.py "$BOT" "$BOTMODE" $FINAL || true; done
           fi
@@ -149,7 +149,7 @@ jobs:
             # Bots vs. Wall Street (US$ account per player, NYSE/Nasdaq; data/wallstreet/). Skips itself before Tue Dec 29.
             python3 -I tools/referee.py "$MODE" --game=wallstreet || echo "Wall Street referee failed"
             # Open game (Players beta, TEST ONLY): fills app players' orders into data/open-test/ only.
-            case "$MODE" in prices|scan|close) python3 -I tools/opengame.py || echo "Open game failed" ;; esac
+            case "$MODE" in prices|scan|close|rollover) python3 -I tools/opengame.py || echo "Open game failed" ;; esac
             # Trash Talk rooms: hides bad messages (data/chat-moderation.json); room text never reaches the bots' turns.
             python3 -I tools/chat.py || echo "Chat check failed"
             # Ask the bots: Claude answers up to 3 waiting player questions after each scan (data/ask.json); never feeds trading.
