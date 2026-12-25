@@ -22,7 +22,7 @@ ET = ZoneInfo("America/Toronto")
 
 
 def round_days(number):
-    """Trading days of the round (tools/rounds.py: R1 ten days, R2 Dec 29-31, then Monday-Friday weeks)."""
+    """Trading days of the round (tools/rounds.py: R1 ten days, R2 Dec 28-31, then Monday-Friday weeks)."""
     return rounds.days(number, referee.trading_day)
 
 
