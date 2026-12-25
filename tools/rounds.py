@@ -2,7 +2,8 @@
 """The round calendar (person's decision, Dec 23, 2026).
 
 Round 1: Fri Dec 11 to Thu Dec 24, 2026 (10 trading days, as planned).
-Round 2: Tue Dec 29 to Thu Dec 31, 2026 (a short three-day round).
+Round 2: Mon Dec 28 to Thu Dec 31, 2026. The NYSE is open Dec 28 and the TSX is not, so the TSX games' Round 2 is the
+three days Dec 29-31 and Bots vs. Wall Street's Round 1 (this window) is four days, Dec 28-31 (person, Dec 25).
 Round 3 and on: one calendar week each, Monday to Friday, from Mon Jan 4, 2027.
 A week with a market holiday simply has fewer days; a week with no trading day has no round.
 
@@ -13,7 +14,7 @@ import datetime
 
 ROUND1_START = datetime.date(2026, 12, 11)
 ROUND1_END = datetime.date(2026, 12, 24)
-ROUND2_START = datetime.date(2026, 12, 29)
+ROUND2_START = datetime.date(2026, 12, 28)
 ROUND2_END = datetime.date(2026, 12, 31)
 WEEKLY_FROM = datetime.date(2027, 1, 4)        # Round 3's Monday
 

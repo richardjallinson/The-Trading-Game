@@ -6,7 +6,7 @@ Round calendar (person's decision, Dec 23, 2026; code: tools/rounds.py):
 - Round 3 and every round after: one calendar week, Monday to Friday, from Mon Jan 4, 2027 (Round 3 = Jan 4-8).
   A week with a market holiday simply has fewer days (a Monday holiday means the round starts Tuesday).
 Every game (Bay Street, Leveraged, Wall Street, the open player game) uses the same weeks; each market skips its own
-holidays. Wall Street numbers its own rounds from 1 on Dec 29 (its Round 1 is the short Dec 29-31 round).
+holidays. Wall Street numbers its own rounds from 1 on Mon Dec 28 (the NYSE is open that day, the TSX is not): its Round 1 is the four-day Dec 28-31 round, then weekly rounds like the others.
 Pick-the-winner votes close at the end of Day 3 in Round 1 and at the close of Day 1 in every later round.
 
 ## data/game.json (optional field)

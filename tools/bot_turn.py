@@ -166,9 +166,9 @@ about the oil game only):
 
 
 WS_GAME = os.path.join(REPO, "data", "wallstreet", "game.json")
-WS = None   # Bots vs. Wall Street (data/wallstreet/game.json), loaded in main() from its start (Tue Dec 29) on US trading days
+WS = None   # Bots vs. Wall Street (data/wallstreet/game.json), loaded in main() from its start (Mon Dec 28) on US trading days
 
-WS_RULES = """THIRD ACCOUNT: BOTS VS. WALL STREET (separate US$10,000 account, separate scoreboard, from Tue Dec 29)
+WS_RULES = """THIRD ACCOUNT: BOTS VS. WALL STREET (separate US$10,000 account, separate scoreboard, from Mon Dec 28)
 - NYSE and Nasdaq stocks and ETFs (NYSE Arca / NYSE American ETFs too), in US dollars. Plain US tickers: AAPL, BRK.B, SPY.
   No OTC/pink sheets, no stocks under US$1, the stock must trade at least US$1 million a day (20-day average),
   and no 3x leveraged funds (2x funds such as SSO, QLD, SDS, QID are allowed).
@@ -186,6 +186,38 @@ ASK_WS_REPORT = """Also add, in the same JSON object, a SEPARATE report for your
 about the Wall Street game only):
  "wallstreet": {"quote": "one short, friendly trash-talk line about the Wall Street game", "lesson": "one lesson from today's Wall Street trading",
   "evidence": "what happened in the Wall Street account today", "action": "what you'll do differently there tomorrow"}"""
+
+
+ASK_WS_ONLY = """It is the {when} scan, and the TSX is CLOSED today (holiday): the Bay Street and Leveraged accounts cannot trade, so decide ONLY the WALL STREET account.
+Answer with ONLY one JSON object, no other text:
+{{"wallstreet": {{"trades": [{{"action": "Buy" or "Sell", "ticker": "NYSE or Nasdaq symbol, e.g. AAPL or BRK.B", "shares": whole number,
+   "reason": "one plain sentence"}}], "orders": [stop_loss / take_profit orders as in the rules above, US$ prices, optional]}},
+ "summary": "one or two plain sentences on what you saw and why you did or didn't trade"}}
+Use "wallstreet": {{"trades": []}} to hold."""
+
+
+def ws_round_line(now):
+    r = (WS or {}).get("round") or {}
+    days = [d for d in r.get("Days") or []]
+    if not days:
+        return ""
+    k = sum(1 for x in days if x <= now.date().isoformat())
+    return (f"THIS ROUND (Wall Street Round {r.get('Number', 1)}): {days[0]} to {days[-1]} ({len(days)} trading days). Today is day {k} of "
+            f"{len(days)}. Everyone starts at US$10,000; the winner is whoever leads at the round's last close.")
+
+
+def ws_only_prompt(player, bot, now):
+    """TSX holiday that the NYSE works (Mon Dec 28, 2026): only the Wall Street account plays, with a short prompt
+    (no TSX scan, playbook or leveraged block), so the paid API turn is as small as it can be."""
+    lines = [f"You are {player}, one of five players in 'Bots vs. Wall Street', a NYSE/Nasdaq paper-trading contest "
+             f"(Jerry = ChatGPT, Gemini, Grok, Claude, and a human player). Time now: {now.strftime('%a %b %-d, %Y %-I:%M %p')} ET.",
+             "The TSX is closed today, so there is no Bay Street or Leveraged trading; only the Wall Street account plays.",
+             ws_round_line(now)]
+    lines += ws_block(player, bot)
+    lines += ["", market_news(), "",
+              "Use web search for news on the big movers and your holdings: at most 2 searches this turn (the referee pays for each one).",
+              "", ASK_WS_ONLY.format(when=now.strftime("%-I:%M %p"))]
+    return "\n".join(lines)
 
 
 def ws_block(player, bot):
@@ -327,14 +359,16 @@ def round_line(now):
     left = len(days) - k
     return (f"THIS ROUND: Round {n}, {days[0]:%a %b %-d} to {days[-1]:%a %b %-d} ({len(days)} trading days). Today is day {k} of "
             f"{len(days)}" + (f"; the last day is today." if left == 0 else f"; {left} trading day{'s' if left != 1 else ''} after today.")
-            + " After Round 1 and the short Round 2 (Dec 29-31), rounds are one week each, Monday to Friday (a holiday shortens "
+            + " After Round 1 and the short Round 2 (ending Dec 31), rounds are one week each, Monday to Friday (a holiday shortens "
             "the week). Everyone restarts at the start of a round, and the winner is whoever leads at the round's last close.")
 
 
-def build_prompt(player, game, scan_text, mode, now, bot=""):
+def build_prompt(player, game, scan_text, mode, now, bot="", ws_only=False):
     import scorecard
     me = next(s for s in game["standings"] if s["Player"] == player)
     mine = [p for p in game["positions"] if p["Player"] == player]
+    if ws_only:
+        return ws_only_prompt(player, bot, now), me, mine
     others = [p for p in game["positions"] if p["Player"] != player]
     lessons = [l for l in game.get("lessons", []) if l.get("Player") == player][-5:]
     playbook = open(os.path.join(HERE, "scan", "PLAYBOOK.md"), encoding="utf-8").read()
@@ -461,10 +495,17 @@ def main():
     model = os.environ.get(cfg["model_var"]) or cfg["model"]
     now = now_et()
     today = now.date()
+    ws_only = False
     if "--force" not in sys.argv:
         ch = referee.close_hour(today)
         if not referee.trading_day(today):
-            print("Not a TSX trading day."); return 0
+            # A TSX holiday the NYSE works (Mon Dec 28, 2026): only scans, and only the Wall Street account.
+            ws_start = referee.SIDE_GAMES.get("wallstreet", {}).get("start", "9999")
+            if (mode == "scan" and os.path.exists(WS_GAME) and today.weekday() < 5 and today.isoformat() >= ws_start
+                    and today.isoformat() not in referee.US_HOLIDAYS):
+                ws_only = True
+            else:
+                print("Not a TSX trading day."); return 0
         dl = referee.trade_deadline(today)
         if mode == "scan" and not ((9, 45) <= (now.hour, now.minute) and now <= dl):
             print("Outside trading hours (first scan 9:45, last trade time %s ET)." % dl.strftime("%-I:%M %p")); return 0
@@ -506,10 +547,10 @@ def main():
     player = cfg["player"]
     me0 = next(s for s in game["standings"] if s["Player"] == player)
     hold = ",".join(f"{p['Ticker']}:{p['Shares']:g}" for p in game["positions"] if p["Player"] == player)
-    scan_text = subprocess.run([sys.executable, "-I", os.path.join(HERE, "scan", "scan.py"),
+    scan_text = "" if ws_only else subprocess.run([sys.executable, "-I", os.path.join(HERE, "scan", "scan.py"),
                                 f"--hold={hold}", f"--value={me0['Total value']}"],
                                capture_output=True, text=True, timeout=400).stdout
-    prompt, me, mine = build_prompt(player, game, scan_text, mode, now, bot)
+    prompt, me, mine = build_prompt(player, game, scan_text, mode, now, bot, ws_only)
     ask = ask_gemini if bot == "gemini" else ask_grok
     try:
         text, usage = ask(model, key, prompt, search=(mode != "report"))
@@ -558,9 +599,9 @@ def main():
                                                                   "0.00", f"{lm['Total value']:.2f}", f"{sub} game"]])
         return 0
 
-    n = place(bot, player, game, ans.get("trades"), ans.get("orders"), now, "")
+    n = 0 if ws_only else place(bot, player, game, ans.get("trades"), ans.get("orders"), now, "")
     for sub, G, allowed in (("leveraged", LEV, referee.LEVERAGED), ("oil", OIL, referee.OIL), ("wallstreet", WS, None)):
-        if not G or not isinstance(ans.get(sub), dict):
+        if not G or not isinstance(ans.get(sub), dict) or (ws_only and sub != "wallstreet"):
             continue
         side = ans[sub]
         bad = [t for t in side.get("trades") or [] if not isinstance(t, dict) or

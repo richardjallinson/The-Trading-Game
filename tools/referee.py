@@ -46,9 +46,9 @@ SIDE_GAMES = {
     "leveraged": {"allowed": LEVERAGED, "start": "2026-12-15", "end": "2026-12-24", "hold": "CNDU",
                   "hold_label": "Hold CNDU (2x TSX 60)",
                   "note": "Leveraged game: oil, TSX 60 and S&P 500 2x funds only"},
-    # Bots vs. Wall Street (person said build it Dec 18; starts with Round 2 on Tue Dec 29): NYSE/Nasdaq stocks and
+    # Bots vs. Wall Street (person said build it Dec 18; starts Mon Dec 28, the person's Dec 25 change): NYSE/Nasdaq stocks and
     # ETFs, US$10,000 each, US market hours and holidays, benchmark S&P 500 + "Hold QQQ". Spec: WALLSTREET-SPEC.md.
-    "wallstreet": {"allowed": None, "market": "US", "start": "2026-12-29", "end": "2026-12-31", "hold": "QQQ",
+    "wallstreet": {"allowed": None, "market": "US", "start": "2026-12-28", "end": "2026-12-31", "hold": "QQQ",
                    "hold_label": "Hold QQQ (Nasdaq 100)", "round": 1, "round_offset": 1,
                    "note": "Wall Street game: NYSE and Nasdaq stocks and ETFs, US$"},
     # "oil" (HOU/HOD only) was built Dec 16 and taken out the same evening at the person's ask; it may come back
@@ -982,9 +982,9 @@ def close_before(ticker, date_iso):
 
 def stamp_round(game):
     """From Round 2 on, write the round's Start, End and Days (trading days of THIS market) into game["round"], from the
-    shared calendar in tools/rounds.py (R1 ten days, R2 Dec 29-31, then Monday-Friday weeks). The apps and the website
+    shared calendar in tools/rounds.py (R1 ten days, R2 Dec 28-31 (Dec 28 only where the market is open), then Monday-Friday weeks). The apps and the website
     read these instead of counting ten days. A game whose file has no "round" field (Round 1 of the Regular game) or is
-    still in Round 1 is left exactly as it is. The Wall Street game numbers its own rounds from 1 on Dec 29 (offset 1)."""
+    still in Round 1 is left exactly as it is. The Wall Street game numbers its own rounds from 1 on Dec 28 (offset 1)."""
     r = game.get("round")
     if not isinstance(r, dict) or not r.get("Number"):
         return
