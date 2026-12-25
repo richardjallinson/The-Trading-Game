@@ -8,8 +8,8 @@
   // The side games: each has its own data file, first trading day, allowed funds and labels.
   const SIDE = {
     leveraged: {file: 'data/leveraged/game.json', start: '2026-12-15', kicker: 'Leveraged game · ', sub: 'Oil, TSX 60 and S&P 500 2x funds only'},
-    // Bots vs. Wall Street: NYSE + Nasdaq stocks in US$, judged against the S&P 500 (and Hold QQQ). Its Round 1 = the Canadian Round 2 (Dec 29-31); weekly rounds from Jan 4.
-    wallstreet: {file: 'data/wallstreet/game.json', start: '2026-12-29', end: '2026-12-31', round: 1, bench: 'S&P 500', cur: 'US$',
+    // Bots vs. Wall Street: NYSE + Nasdaq stocks in US$, judged against the S&P 500 (and Hold QQQ). Its Round 1 is Mon Dec 28-Thu Dec 31 (NYSE open Dec 28; person's change Dec 25); weekly rounds from Jan 4.
+    wallstreet: {file: 'data/wallstreet/game.json', start: '2026-12-28', end: '2026-12-31', round: 1, bench: 'S&P 500', cur: 'US$',
       kicker: 'Wall Street game · ', title: 'Bots vs. Wall Street', banner: 'banner-wallstreet.jpg', poster: 'poster-wallstreet.jpg', bannerAlt: 'Bots vs. Wall Street poster: Jerry, Gemini, Grok and Claude in suits in a Wall Street trading office, with the New York skyline at sunset behind them.', sub: 'NYSE and Nasdaq stocks', money: 'US$10,000'},
   };
   const GAME = SIDE[asked || saved] ? (asked || saved) : 'regular';
