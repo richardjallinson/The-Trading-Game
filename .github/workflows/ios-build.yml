@@ -30,6 +30,20 @@ jobs:
             CODE_SIGNING_ALLOWED=NO | tee build.log | grep -E "error:|warning:|BUILD" || true
           grep -q "BUILD SUCCEEDED" build.log
 
+      - name: Build a second copy for the pictures (no real name, no iCloud)
+        run: |
+          python3 tools/screenshot_mode.py ios/TradingGame
+          xcodebuild build \
+            -project ios/TradingGame.xcodeproj \
+            -scheme TradingGame \
+            -configuration Release \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO > shots-build.log || true
+          grep -E "error:|BUILD" shots-build.log
+          grep -q "BUILD SUCCEEDED" shots-build.log
+
       - name: Take App Store screenshots (iPhone 6.9-inch and iPad 13-inch)
         run: |
           set -x
@@ -52,6 +66,7 @@ jobs:
               xcrun simctl launch "$DEVICE" $BUNDLE "$@"
               sleep 14
               xcrun simctl io "$DEVICE" screenshot "screenshots/$PREFIX-$NAME.png"
+              xcrun simctl spawn "$DEVICE" launchctl list | grep -q "$BUNDLE" || echo "SHOT-APP-CLOSED $PREFIX-$NAME"
             }
             snap 01-scoreboard        -startTab scoreboard -league regular
             snap 02-race-and-picks    -startTab scoreboard -league regular -scrollToEnd YES
