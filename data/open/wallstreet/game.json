@@ -1,0 +1,182 @@
+{
+ "game": "open-wall",
+ "test": false,
+ "currency": "USD",
+ "updated": "2026-12-28T09:21:17",
+ "standings": [
+  {
+   "Player": "Richard test",
+   "Player id": "p-c9801afe1428",
+   "Total value": 10000.0,
+   "Return": 0.0,
+   "Cash": 10000.0,
+   "Shares value": 0.0,
+   "Vs TSX": 0.0,
+   "Note": "Joined Fri Dec 18",
+   "Joined": "2026-12-18T10:44:37",
+   "Name key": "0992418990c2",
+   "Name since": 1798467677.974338,
+   "Status": "active",
+   "Share": "everyone",
+   "Hidden": false,
+   "Vs index": 0.0,
+   "Today": 0.0,
+   "Today %": 0.0,
+   "Today date": "2026-12-28",
+   "Rank": 1
+  },
+  {
+   "Player": "Warren Buffett",
+   "Player id": "p-a6df2236207c",
+   "Total value": 10000.0,
+   "Return": 0.0,
+   "Cash": 10000.0,
+   "Shares value": 0.0,
+   "Vs TSX": 0.0,
+   "Note": "Joined Fri Dec 18",
+   "Joined": "2026-12-18T20:55:26",
+   "Name key": "ca0334807d5b",
+   "Name since": 1798467677.974338,
+   "Status": "active",
+   "Share": "off",
+   "Hidden": false,
+   "Vs index": 0.0,
+   "Today": 0.0,
+   "Today %": 0.0,
+   "Today date": "2026-12-28",
+   "Rank": 2
+  }
+ ],
+ "positions": [],
+ "trades": [],
+ "rejected": [],
+ "race": [
+  {
+   "Date": "2026-12-28",
+   "Series": "Richard test",
+   "Kind": "Player",
+   "Return": 0.0,
+   "Point": "Latest"
+  },
+  {
+   "Date": "2026-12-28",
+   "Series": "Warren Buffett",
+   "Kind": "Player",
+   "Return": 0.0,
+   "Point": "Latest"
+  },
+  {
+   "Date": "2026-12-28",
+   "Series": "S&P 500",
+   "Kind": "Benchmark",
+   "Return": 0.0,
+   "Point": "Latest"
+  }
+ ],
+ "leaderboard": [
+  {
+   "Name": "Richard test",
+   "Player id": "p-c9801afe1428",
+   "Kind": "Player",
+   "Return": 0.0,
+   "Total value": 10000.0,
+   "Today %": 0.0,
+   "Joined": "2026-12-18T10:44:37",
+   "Rank": 1
+  },
+  {
+   "Name": "Warren Buffett",
+   "Player id": "p-a6df2236207c",
+   "Kind": "Player",
+   "Return": 0.0,
+   "Total value": 10000.0,
+   "Today %": 0.0,
+   "Joined": "2026-12-18T20:55:26",
+   "Rank": 2
+  },
+  {
+   "Name": "Jerry (ChatGPT)",
+   "Player id": null,
+   "Kind": "Bot",
+   "Return": 0.0,
+   "Total value": 10000.0,
+   "Today %": null,
+   "Joined": null,
+   "Rank": 3
+  },
+  {
+   "Name": "Richard",
+   "Player id": null,
+   "Kind": "Human",
+   "Return": 0.0,
+   "Total value": 10000.0,
+   "Today %": null,
+   "Joined": null,
+   "Rank": 4
+  },
+  {
+   "Name": "Claude (AI)",
+   "Player id": null,
+   "Kind": "Bot",
+   "Return": 0.0,
+   "Total value": 10000.0,
+   "Today %": null,
+   "Joined": null,
+   "Rank": 5
+  },
+  {
+   "Name": "Grok",
+   "Player id": null,
+   "Kind": "Bot",
+   "Return": 0.0,
+   "Total value": 10000.0,
+   "Today %": null,
+   "Joined": null,
+   "Rank": 6
+  },
+  {
+   "Name": "Gemini",
+   "Player id": null,
+   "Kind": "Bot",
+   "Return": 0.0,
+   "Total value": 10000.0,
+   "Today %": null,
+   "Joined": null,
+   "Rank": 7
+  }
+ ],
+ "benchmark": {
+  "Index": "S&P 500",
+  "Start": 7430.93,
+  "Start date": "2026-12-28",
+  "Latest": 7430.93,
+  "As of (ET)": "2026-12-24T13:41:06",
+  "Return": 0.0,
+  "Source": "Yahoo Finance (^GSPC)"
+ },
+ "quotes": [],
+ "lessons": [],
+ "picks": [],
+ "round": {
+  "Number": 1,
+  "Start": "2026-12-28",
+  "End": "2026-12-31",
+  "Days": [
+   "2026-12-28",
+   "2026-12-29",
+   "2026-12-30",
+   "2026-12-31"
+  ]
+ },
+ "referee": {
+  "Last run (ET)": "2026-12-28T09:21:17",
+  "Filled": [],
+  "Refused": 0,
+  "Waiting": 0,
+  "Missing quotes": []
+ },
+ "private": {
+  "p-c9801afe1428": "IC0w7VoE7s20RHP3wLWVhaw6k6C6VkxQAamwDez9rYD4a5D1UGZZGFxlG+OWDu415u0f9srEOEuEr0/wCPn1oYncfPBuSlBiMAY0IBYxkXzrIfg8IbNyCE1eiXwAzK4=",
+  "p-a6df2236207c": "gJBJD2KFbGvp+jlzfgBbINb3tak4QxRTjWtrVsIBB1WlvzC0VygXbvVSzJGbkHz4UyaV+kH7DppzEqBJ2SlvDgmMAOaBXg9ABpMvYyUBt8BSUkIDQOAZPQ2YbWNrVRE="
+ }
+}

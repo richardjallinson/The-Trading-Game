@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-25T21:56:47",
+ "updated": "2026-12-28T09:21:06",
  "prices": [
   {
    "Name": "WTI crude",
    "Symbol": "CL=F",
-   "Price": 80.93,
-   "Change %": 0.0,
-   "As of (ET)": "2026-12-24T13:44:59"
+   "Price": 80.96,
+   "Change %": 0.04,
+   "As of (ET)": "2026-12-28T09:11:04"
   },
   {
    "Name": "Brent crude",
    "Symbol": "BZ=F",
-   "Price": 88.22,
-   "Change %": 0.0,
-   "As of (ET)": "2026-12-24T13:43:37"
+   "Price": 88.65,
+   "Change %": 0.49,
+   "As of (ET)": "2026-12-28T09:10:12"
   }
  ],
  "brief": {
-  "Time": "2026-12-24T09:03:28",
-  "Date": "2026-12-24",
-  "Text": "WTI crude 80.52 (-0.95% vs the last settle).\nBrent crude 87.72 (-0.83% vs the last settle).\nNext: API weekly crude inventories (industry estimate), Tue 4:30 PM ET.\n- Bitcoin tops $48,000 as oil prices fall, quantum fears ease (Anadolu Ajansı)\n- Oil Extends Losses as Middle East Supply Concerns Ease (WSJ)\n- HALLIGAN: Which way global oil prices in 2027? (Yahoo Finance)\n- Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen (The Economic Times)\n- Canadian Dollar recovery stalls amid hot US inflation, lower Oil prices (FXStreet)"
+  "Time": "2026-12-28T09:21:06",
+  "Date": "2026-12-28",
+  "Text": "WTI crude 80.96 (+0.04% vs the last settle).\nBrent crude 88.65 (+0.49% vs the last settle).\nNext: API weekly crude inventories (industry estimate), Tue 4:30 PM ET.\n- Farm fuel costs stay high despite falling oil prices, adding pressure on farmers (The Scottish Farmer)\n- Asia Bargains for Better Term Oil Supply Deals for 2027 (OilPrice.com)\n- MCX Gold and Silver Fall, Crude Oil Gains in Evening Trade (alivenews.co.in)\n- If You Own Devon Stock, Watch Oil, Not Gas (Yahoo Finance)\n- Oil stocks in US strategic petroleum reserve fall to lowest level on record (Reuters)"
  },
  "calendar": [
   {
@@ -97,217 +97,239 @@
    "Headlines": [],
    "Status": "Upcoming",
    "Note": "EIA report Wed Dec 30 at 10:30 AM ET. A bigger crude draw than expected usually lifts oil (good for HOU); a surprise build usually pushes oil down (good for HOD)."
+  },
+  {
+   "Time": "2027-01-05T16:30:00",
+   "Event": "API weekly crude inventories (industry estimate)",
+   "Kind": "API",
+   "Actual": null,
+   "Expected": null,
+   "Previous": null,
+   "Headlines": [],
+   "Status": "Upcoming",
+   "Note": "API report Tue Jan 5 at 4:30 PM ET. A bigger crude draw than expected usually lifts oil (good for HOU); a surprise build usually pushes oil down (good for HOD)."
+  },
+  {
+   "Time": "2027-01-06T10:30:00",
+   "Event": "EIA Weekly Petroleum Status Report (official)",
+   "Kind": "EIA",
+   "Actual": null,
+   "Expected": null,
+   "Previous": null,
+   "Headlines": [],
+   "Status": "Upcoming",
+   "Note": "EIA report Wed Jan 6 at 10:30 AM ET. A bigger crude draw than expected usually lifts oil (good for HOU); a surprise build usually pushes oil down (good for HOD)."
   }
  ],
  "headlines": [
   {
-   "Time": "2026-12-25T18:31:52",
-   "Title": "Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand",
-   "Source": "FXEmpire",
-   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0JQSk80NDBaOXlkTnNiMUNhUVhrRHNzN3lFUU5ya2g3bHEwM2NPZHRQZ2UwMFZ2VFFqekxoRDcxbzVfSGhuZFEzVnpTTjhCdjgzT0Q3T1pVX29ZSWFoa0hiMHF0ajdoLWpzbmZqTFkxUHlvWjBrODdpTFlsOVJrMy03aEhPT2R0aWlpWlRLZFFiejhDa0tQbTRlMmpPOXVmTTlTOUpESVFTbm8?oc=5",
+   "Time": "2026-12-28T09:00:00",
+   "Title": "Farm fuel costs stay high despite falling oil prices, adding pressure on farmers",
+   "Source": "The Scottish Farmer",
+   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPejY3cmEzYkVQMjlHOE04NjhBWENpR2d4QVFrMG5QR0hlbzMtamFtUVVCQVdzMHVJaVdKNW0taGdaT3hiM1M5bW8tdTZqWS16cFRxb3B1UEFMS3ZoS2RneWdhVFRzdlc5WU4xMWR0QU9fZlpWbEVkbTRNb0w5ZThNdkg0dkFXQW84Qjg5WUU4VTZxV3ZLTDYtNWNuOFc4MjAzR1B5ME9iZWJjZw?oc=5",
    "Tag": "Price"
   },
   {
-   "Time": "2026-12-25T17:39:00",
-   "Title": "Home heating oil prices are still more than a Dollar a gallon higher than at the same time last year",
-   "Source": "WUSA9",
-   "URL": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNV2k2clJva0VReWpMRDZNVXdlRHJzSWZ4Z3REbF9QNkpnY3R1QVBCbWJ5NVRzZXVOLXBWZXdiN2FyZURkeWlhTVZhTmVaNnI0bHIzelB5cjJsNjZDWm1TS1hmalA4T0pyUE9TTG10dUFUdndISXpuYi1QNFhQeGd1a1VlUjBnNnhMNlpIT0hTMENScE9BcjEzZy1wcERLOE1kazQzLVhVYnVwem1lZ09VZDQ3aURTZ09FMTJTaldwQ0ctLU5lNVpsSVM1MUVNZzgwT08yM1Q3NmtlNE90R3BJbWVZUDM4LWVCMEoxNzNBX1VhRGxaN2h4cDdtUVRfUHdWSXpLWXN5aGhndEtPQWlnd2hCYUR6QVBnNW5Ta0NySQ?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-25T16:55:00",
-   "Title": "Chinese, Japanese Short-Haul Routes Defy High Oil Prices… LCC Landscape Set for Reshuffle as 'Integrated Jin Air' Launches in March Next Year",
-   "Source": "BigGo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BTC1Vbm16aHdJdUh2TFpjSnIxS29BMTAtdDJiS0c2VzNYUHBGSTZyWVUtZkY2OUlmNXh0YVZWaFVVRlRNVEl4eEtmbzR1Qm1MY3U1SklLWS1NOFd6NjJsY0dKNk9FM0xIeDd2Y3c2bm9kUkIxWUE?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-25T15:00:00",
-   "Title": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
+   "Time": "2026-12-28T09:00:00",
+   "Title": "Asia Bargains for Better Term Oil Supply Deals for 2027",
    "Source": "OilPrice.com",
-   "URL": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
+   "URL": "https://oilprice.com/Latest-Energy-News/World-News/Asia-Bargains-for-Better-Term-Oil-Supply-Deals-for-2027.html",
    "Tag": "Price"
   },
   {
-   "Time": "2026-12-25T12:49:48",
-   "Title": "Nigerian oil ministers hail contributions of workers to rise in crude oil production",
-   "Source": "APAnews - Agence de Presse Africaine",
-   "URL": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQUhGTEJKSHplR3NKVDBuQmVkd28wejVmSEtNdGtka3lwcDh6SUFzTnVsSDIyRThrTy1LNG5yRlpNeHhvM2ZOWTg1aHlaN2xDTlJMWDhfa19DVnVSOFB3NkFrb1d1N1oyaVhieWFmMVVkWWZmbUZwZ2JzSHZkOXd2X3pNNkluZkNKdklpamM1S1FnbWhsOXAwTWhJMUZWVDRfUEloRWFMbGw?oc=5",
+   "Time": "2026-12-28T08:18:37",
+   "Title": "MCX Gold and Silver Fall, Crude Oil Gains in Evening Trade",
+   "Source": "alivenews.co.in",
+   "URL": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZVg1Z1RVU3E2aW00WEc4MTNpWk5TOUc3OFlYdUZ0SUJxZkpqTF9BMDNFcXVtanB1dHdGaF9Ua0pONU5HMzNDdzJHODg4eEQ2Sk9TR1ZUbVBOOHg3MTVVN0ZLRG1JaTg1MThfcEI3Qml5V0h0b1lzbmFOS0VBeTk3SA?oc=5",
    "Tag": "Price"
   },
   {
-   "Time": "2026-12-25T09:42:59",
-   "Title": "Oil Prices Steady At $90 As Brent Eyes 48% Annual Gain",
-   "Source": "Arise News",
-   "URL": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nVktWYVAydVNsNjRwRWYtSEhGaVZfNXd3Z3I4MDEzeWFNaGJsQ2toRDBkUjRwQmVnQ3N1eXFsVWg1SURrb1RyaXc2SkM2dkJWT2pNSHhIcmVZbmp5aEx5Y3J6MjFOcXpZUi00YVIyR3V5ZGw2aHhxRmdUZi1MaUk?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-25T09:10:26",
-   "Title": "Crude Oil Prices Mixed as Iran Fears Ease",
-   "Source": "Business Post Nigeria",
-   "URL": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Rb3BhaVV4SlJ0V0ZpNUhqNGM2LU5SeGlWcmhma3RubVdJUk5kcDVHRXlkV2hKN3RfSW1fcDloWDlIVnhyMDdCWVhRSDZKZkJ4Uzc0Qkd4cmFqTWlMNGpid3ZmSjNQUWVMc3VpUE9VRUpMX0IyLWkwUGVoTmIyUkE?oc=5",
-   "Tag": "Geopolitics"
-  },
-  {
-   "Time": "2026-12-25T09:05:23",
-   "Title": "India’s oil demand likely to grow by 410,000 barrels/day in 2027: OPEC",
-   "Source": "BusinessLine",
-   "URL": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORnNucnFrZXp3LXV6dWlOYVVqbE1MNGRDMEw1ZFRGeVg5bWxQcE0tYTIzc3ZkbGFHWXgwQ3NNSWxrUjdJUEotTGRIR0x3eUpZUS13RG0zNzNINi04VGtuSm4td2hDT3hmU09rX19HVDdjZ2RUM0Z1YkxxX0FTbGVwNFRoeVZJTEctR3lsRWlybE1JMGpldEZWa0ItV2VKVkFMMHI5bVNuMW94RHRNMFNxSWk1clFRQWhqZmRMX2loQm1zZnZCZEVqblNtdjRfYkNldWtSOVZ2R1dHaGPSAeIBQVVfeXFMTTJsVVJZMVV1YXp5T0hMMDdIX3htWWl6Smt6RVdIanJUYkJOUUFuNVJMWE5MNldTakhZVUsyUVl3RGpIVmw4S2tzeElyaDBFemFTY1ZfUjNIWmpaX3h4WC05VXlsV2RRM3BlY3V2YUpWdUxnVDVobVBoMXA3X05lS1BpZ0U1TkZaQXJSRUZ5dDJzRk9tMmYzYUk5RUdfYmZtNDNlLWFDdGxuc29RWGtQWFA1WEdEUW02dVVtMWc0dFBESkcybmVEZHlJc2xzTmRJQkpteWlqbkJsaWRNU0hnMkxSQQ?oc=5",
-   "Tag": "OPEC"
-  },
-  {
-   "Time": "2026-12-25T08:43:02",
-   "Title": "Mini Dubai Crude Oil (Platts) BALMO Futures (Dec 26 D01) Trade Ideas — NYMEX:DBT01Z2026",
-   "Source": "TradingView",
-   "URL": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nUF9RejFTR1RvdXdxUHVmbUVCdUdIM2FtQlFDaUEtTzFqU1lMN1BVWXBIbFMwUG9zS1ZjdnVyR0F0bXFrZUlRQ3JhOUk2UDE0T1laQjY2TG5YZ2NVbmpSZm5rcUw5Uk5rS0FMaG5xSVNvbmpidEhBbHYydEVMd2c?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-25T08:04:44",
-   "Title": "Oil prices stabilize amid Christmas holiday closures",
-   "Source": "Economies.com",
-   "URL": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd0RhUW53NUV0ZkROMTYxLUdPbTc0YzJXMDcycnNvSEE4X0N1LVpRUUo1bTNDZ0I1VUliUjlWM1JWbnVvRlVESjR3X0FaZlh3RGwtWXd6OU5DdG1GNVJwTjNscklhQnV5RjNKVFd3NFZfZHB2OGxjT2Z0MGI3NURRU0tnUk9EVFlKaWhJSjdJb25tU1BWaDM0VU5UTEZGOG1RcW8wMUlaYUc?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-25T07:20:50",
-   "Title": "Dow Jones-UBS WTI Crude Oil Sub (I:BUCLDE) Seasonal Returns Chart - Yahoo Finance",
-   "Source": "Yahoo! Finance Canada",
-   "URL": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mMi1MMlJkQm9pVHN5emUzVC13ZzV1RXVVM1RaNXMxaGpzdFdlQnJJUWxCNnhFbmxELVB4OWlPTXpWUlY5NFpfdk1rMWN3Zzljem92dmlNamFHS1NwUXo3S0RwOXVjWjczMUE?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-25T06:29:37",
-   "Title": "The order marked the third time President Marcos suspended the excise taxes on LPG and kerosene to provide relief to sectors affected by high global crude oil prices. https://tinyurl.com/3vnyt9n4",
-   "Source": "Facebook",
-   "URL": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOFF6bmlSOE5HTVFXVXl1aHN1aHRBbEJMZG1tTERtaXFLUzJ5c1RqN2RzZ0VMODJQRTBMNnBpSktWNElVZnpQODJtcDFzQ1QtdEEyUUZ1TVd0RkRHN3lVcDZDVWZhcnNob1dIRHpzTklRdGZ6TUx3bHZyRHVpRndmZXgtQVB0NDBuSm5GSGFKc1FkWWVwa3JnNDJrMnVKRW52ZmhvbmswZ0RtaV9CeWFKdDcwTnVPUDVhb2RKX01URWh1bk14RUpRSzhpV29ZUjRHMDh3dXg3cDlWWjNi?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-25T06:14:00",
-   "Title": "Oil Majors Face Growing Investor Interest in New Projects as Combined Cash Holdings Reach $138.6 Billion",
+   "Time": "2026-12-28T08:15:22",
+   "Title": "If You Own Devon Stock, Watch Oil, Not Gas",
    "Source": "Yahoo Finance",
-   "URL": "https://investorshub.advfn.com/market-news/article/42228/oil-majors-face-growing-investor-interest-in-new-projects-as-combined-cash-holdings-reach-138-6-billion?.tsrc=rss",
+   "URL": "https://www.trefis.com/stock/dvn/articles/639066/if-you-own-devon-stock-watch-oil-not-gas/2026-12-28?.tsrc=rss",
    "Tag": "Price"
   },
   {
-   "Time": "2026-12-25T06:12:59",
-   "Title": "Watch Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjA2MmRaRHBERlFOUk54eHB3dmlZTjRKUmtOa3BKbXI4MW9CYWZKaXY4empBMUthOExaa0luZkIxU3dtYmZjUFhncnA5dHJ2YzZaLUcwamJGdVhiREJFRXJ6UzJVVmp1dmVWb0doX29CemxTVG9WemdDWG84aGpDTjZGQnhoSmtIaGF4cFMxLUlOYWM2OWxpWl9QLTJhVzZTSXAw?oc=5",
+   "Time": "2026-12-28T08:13:25",
+   "Title": "Oil stocks in US strategic petroleum reserve fall to lowest level on record",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMjRVeUpXa2ZEbzI3TkVpWnlYcUd1RlR3OUxKSEE3NE9oSE5FbFVhWGlUOV82aGoyekphcWYxVzFBdU9tMk1jdEU4UENucDJGdEhJTXlmeGZha1M5WWdheDY4ZHZMalA2ODRLQVE5WkREQmtPS3ZHZzdmM0Z4MnRRc0g5QUFFV0t5VXl0bTM1cGpyZ1VTUmxVQ0h1RlVual8zWDk0NmR4RVJpejFBZTBNaVVnS0R1aUtITXc?oc=5",
    "Tag": "Price"
   },
   {
-   "Time": "2026-12-25T05:18:19",
-   "Title": "Brent crude oil price on Dec 28, 2026 at 5:00 PM EST",
+   "Time": "2026-12-28T07:47:14",
+   "Title": "Palm oil prices continue to rise in Malaysia",
+   "Source": "УкрАгроКонсалт",
+   "URL": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0pqZklTdHdLWlByZU81LXJERWtCVGUtOENybG9heEFiOEEyaXQ2MENKbTZaang1aGVfT0pSMkZVTEVQajRzQ0F5WmotaGF0MkZLekdNdENvcFhSbHFJUzBqeW1JR2NNYzJQdHJXYzRSM2tnaDJGUHFGdXVzdm5iS3VneHVVMkk?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-28T07:45:04",
+   "Title": "International oil prices remain steady despite airstrike on Cuba; global financial market impact limited",
+   "Source": "재경일보",
+   "URL": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14bEhIOWdIWkxaeUxud2FfZHJLWjR6d19IbzBzMWZ1R0dlUXhtSUdwUVRZT0JEa2l5SVhONDRrYmhwa3JwVjdNbG5ta2NNSVcwZnBVU1BsV0lzUzVtOUJWSjZB?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-28T07:23:00",
+   "Title": "European markets on edge after US attack on Cuba – US futures under pressure, oil prices fluctuate",
+   "Source": "ProtoThema English",
+   "URL": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcm9HS1VlUGpiVnRPa3ctY0dkY3ZtV28taHlBVDRKdzdrcXB0VFdqcjVTdjdtZHZlbHFvZU91aGZlaEVzMnlveERhWTM2b1JfWjR4d2ZZY0pHalV2TUxKT01JV05KYnFvWF9aN1NTNXRmNDdVZ0JNQmRaNDR0RUpmbE5WMjN1MjQ5SGR0N3FFTUdIQjV4UnVOSlZoeXlCLUh3ZVdKZVlNLWpqYWs0ZXFaUG14UlIzQ0NVdktDbXFXNFdZYmhXQzJ6YXQyZ3o?oc=5",
+   "Tag": "Geopolitics"
+  },
+  {
+   "Time": "2026-12-28T07:08:37",
+   "Title": "Oil Prices Stay Firm as Baker Hughes Stock and Peers Face a New Drilling Cycle",
+   "Source": "Simply Wall St",
+   "URL": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ2ktQ19LYl9BQnZVMFVxNFRfWnZ1RnN5MUdQNHNrZUpGdDZXeHFSSjNzRjNtaGdoRHZvRVZNREFuNkZyNng5d0NIT19wZ2V3NU1oVVNSVTAxTkRDNkdpOUVmWXljOXlLejM1dF9iRnB0Rl93Yk1vdHNYZE9kNENrLU5PZktjVFVTVVo0bEQyREpZWFR3akNFRzR0TzlWYk5PamNBTjY2M0pIZGtmUFctQUw5ZHRsYm9vaEdMRHNNakdaTVdkR3fSAcsBQVVfeXFMTnZSa05rUThSVXRMT04xbk93bGhsZEw0V1pMcjhfRV9zbFpUeUhUYk5yTlQyQWd3ZFIwazdyeF83UktrOVZ2TGVrenR3OUgteU1Kc0x1WXFGSml0TnlrNjZRdEVCb1JFOHRaS1lYUVJsVExxd3A0WU51NXlMU3JoRHBESEZyR204V2ZGN3k3QWFjTVBJOHUtXzBpWXhQUGI3cXhhMFFJSEVxM2JFSzdWUDJWZzNHUDl2RjcyUGs1aGVJSXBqb0MyS0dFckU?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-28T07:07:23",
+   "Title": "Murphy Oil or Devon Energy: The One Dividend Stock I’d Hold for the Next 20 Years",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.tikr.com/blog/murphy-oil-or-devon-energy-the-one-dividend-stock-id-hold-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261228-ghfr72p8&.tsrc=rss",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-28T07:06:50",
+   "Title": "Chevron Stock And Other Oil Giants With More Ways To Profit From Crude",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/energy/articles/chevron-stock-other-oil-giants-120650733.html?.tsrc=rss",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-28T07:03:42",
+   "Title": "Iran Crude Exports Nearly Halt Under U.S. Blockade - News and Statistics",
+   "Source": "IndexBox",
+   "URL": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWTVRNllmT1ZHb2lwLXJmS2duU0dabHY1bVB4VGtTZWxESWR2akVEREkwZl9KaEdIVEFUcE1rVFBLb2RXb3YzV041anZ5YVNCTFZnM0p3N0Jlck5QVndMNWhFUUlTOE00VktoaU9DLVBsRXF2WXpjbmdCcnJxVS1xeUt1a2swcG1GaDFuQ2VpVEdfQ0E?oc=5",
+   "Tag": "Geopolitics"
+  },
+  {
+   "Time": "2026-12-28T07:00:00",
+   "Title": "Oil Prices Rise After Trump Says U.S. Launched Strike on Cuba",
+   "Source": "WSJ",
+   "URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYVhIeFd3TWdoWE5jOW40VDktZ1dSSnlseXJzNUh5dExoY2pCU3hGWVU4QU1GMWpZNHBMV0dnZ0NGV2J3WnlMLXdUN2hrR2tqRDJ1SWktRDB6YXRkQUdGU3owOG9SVmJJd0JmOW5ZSEJkczVVUnJyNHQwTnROOFZPLUgtZVZ6OE1fY0c3ZUp2VURJVUhOc2kweEFHUGZfV25J?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-28T06:39:42",
+   "Title": "Oil futures stabilise after spike from US strike on Cuba",
+   "Source": "KLSE Screener",
+   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUE9CVGRqRGppckVTNDl0MFQtWUVVSUNBa3RMRFRhODNjNlBnOVQ4R3dWcVFUWENKSmJCUXFjUUpBWTVJc2dpTWlvcDVWRmd3Y1pJTHFyaTJpMUlrZVlUQ0ZhMlU2OGo1RE00TU80NGRuOG5EbVN5dXVNQTY1T0ZNc05MUW5PRWswRkxvakFKcl9MZ1MxOU44LTdOOFAxQURzYWsyZXF0bDJwZw?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-28T06:36:49",
+   "Title": "Forecast update for crude oil -28-12-2026",
+   "Source": "Economies.com",
+   "URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNmw1ZEQxSnlXal9hRkNSTnZhUzJib0o5UnFSb0pvbzByLVh0LS11MF8yRTdjRHFmUTRwUTE1QlZEa3ZKeFVHRUVOWmpUS3hVNVVXaWJHcFlZU2thTUM0bzV0clFoZkR5Y1paaWdocUtPeVZEcm1fSkhackZDZG1hMU9LVmVYY0toMVNYNU9reml0bGIwMDFZemt6bHZyb0Fr?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-28T06:26:00",
+   "Title": "Oil Prices Stabilize After U.S. Strikes on Cuba as Prospects for Iran Talks Offset Middle East Supply Risks",
+   "Source": "EnergyNow.com",
+   "URL": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUkM4RzJ5LVRGMHlQb29wMFd2QWtmQ2V1amZwYWR4b1VBMmRaZmZWOE1JcXZ1aG85NFRleVdrS1pORGlvWnN1T0VMaUdibTJ2ZGZhV2JWM3F4dFV2OGJrOXdaYVR2YWFlODB0NThuX2o1dkdTWFpBUWg3SW04SE9iUUc2SlFjZy15MDZMQzUxUjFKX3A0aTdrU0N4b2VhOE1mRS1GbXgwSGJQNzM2TTdIa0xkOFJwSGMyQ1oycFNuUlZWZXdRNFA0OUVDQzNVVXdZQ01Z?oc=5",
+   "Tag": "Geopolitics"
+  },
+  {
+   "Time": "2026-12-28T06:17:50",
+   "Title": "Oil futures stabilize after spike following U.S. strike on Cuba",
+   "Source": "CNBC",
+   "URL": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSmNncWkxa1lhRHNmQW4zbDlFRnZ1YTdibTVPZ0FFMU93LXhYTGw1UmxfQVoyQ2pIcEoxWXh5RnIweVBKejVFV3R3TEpQdVd5TnlaZ29QS0xpMXFZeWY0T18yME9kRFVSUGJvSEpUZDU0Tk1qelBhZ3Flc3dFVUwtT01iZDRQV25lMnc3cFB3R3pyVkQtWkZnSXRObEVMZG_SAaQBQVVfeXFMTlZocXdWalRZLTVGbHdGdnpucUVOczAzOWItczJRUFh5WkRPR0I4Z1RqaGRkV0xmSnVWTnkxaGllUGs5UVlMQ0Q1dXg2azdiN1hXaWo0endNM3Vkb2RzOFpZM1R2UFpZekxOdEplYThVV2dBeXBLbEFVQkhKT3V0d1BBM09XekJoa2RXZ1JYYkRlX2JhMS1SdEJJTEZiT0UwN1M1elM?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-28T06:09:18",
+   "Title": "Oman Crude Oil Price Increases by 52 Cents",
+   "Source": "وكالة الأنباء العمانية (العمانية)",
+   "URL": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ENmx4UTNhemhhbU5UbXh5UnhnaUd6SjBiQXVBbjVZZTVQNmxWV1FqWlZhY3ZOZVlqVFQ3bVFFVVgxT1RfX2p3NlhqSkdRSUVZVVRZY3AtNS1yeDdDMmlkNTZn?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-28T05:50:01",
+   "Title": "PSEi plunges below 5,900 as oil prices stay above $100",
+   "Source": "Manila Standard",
+   "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRjM0RGZMNVg4eFZHbHRBWXRkUm80MjdrOEJfOVRjSVVxU3pERkpEenhzcWVuUmM2cUJjeUhxVUg4Qlkza0pfOFRKdnB4S1hMb2VQNU04N3JXNE9UYndUNF9feVhtYlRyZndoU2p4c1duMm1aMGl0cW5Jdk1sSmd6Y2pwVlR5ZjFzZlppV1hEUzVjQQ?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-28T05:42:00",
+   "Title": "Oil Prices Shrug Off Cuba Strikes",
+   "Source": "Rigzone",
+   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObkl4TjZQQUhQdUtJeWItNUVyLXFiRGtqZkgzb0dfQ2NYbFdjR1gzTGNqRGdJclktUGN1R0JfSGlRTGh2OWdoZnRwclVXWTdtZk1jQzJqZUpWOWJDaG1hYnNMTmVMajlXYUJUc29wTUlwdm9XalZINE1vUXIzS2NPbHZyZ0lWalZZU3Bya2dtUFFuN21y?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-28T05:31:00",
+   "Title": "Trump Attacks Cuba After Nearly a Year of Oil Blockade",
+   "Source": "OilPrice.com",
+   "URL": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Attacks-Cuba-After-Nearly-a-Year-of-Oil-Blockade.html",
+   "Tag": "Geopolitics"
+  },
+  {
+   "Time": "2026-12-28T05:30:08",
+   "Title": "Crude oil prices may slide in 2027 as supply exceeds demand: Dinesh Somani",
+   "Source": "CNBC TV18",
+   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR0xZZXE0NGVIdElCT0lZNkRRTWpGeF9zVE16V2pGS3pEZG1aYjc0U0Z5VDlkbnZLcEI5WUxoOGUtaXFjLVMxUDItVmFhcGdsVlpLVkJjUXd3YkVucnI2RkVfYVctTldGUGFWNU5VN3VNM0EzS3Bac1g5SGlSSnA3Y3pRT1BlN0NaY1ZJNEJpMl9RTmt3ckxWWnVWUk1pWHNYTVdNYUoxZkhFSThXY1ZjTW94ZFR0U1nSAbwBQVVfeXFMUGRReEVicDJRRzNUODktN3F4MlB3cEZnWDlVYTlpVXlHampSTXl6VTFGMzJrX0pWUDd4LUNsUVFOZzVYWlRfVjR1NmlIMTlHeW9uMnhqeGpvU3RKb3JFcTBOa1FYYmlPNkh6ZV8xZjBpRnFWVVZpTnJySF9KeEF5bjBNU0l3UG5ORFdKWmNmLW53SmtlZ3g0MVgzbUN2QmJ1Mnp6VDRlRkpVS3dwUHl2THNLRE1SWDNJRXdPRUM?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-28T05:22:55",
+   "Title": "Brent crude oil price on Dec 29, 2026 at 5:00 PM EST",
    "Source": "Robinhood",
-   "URL": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYWFhRWRWQ2dZQjRGTUdpaUljWHNyQnFoNVZSbTliQURwVl9xZXRRTDVpM1VHWnVzMnQ0ZjBuaXZuRUlKVWhxQnIwWUtKZ2FvQ24zQU5TdFFJWTZNRGtUZnk4R015dlk2d3R5c1hRa2pmWGh3cDFxZC1BNnBlbFVxLVo1TVZ1eXFLUy1EVVN1ZjlTUS1XN3FickhyOU9RV3dQOVhvTV82dkdfQUlpenUxOXNMNkMxanhYckp5VGdNMEx3cFo5QlFkWkhn?oc=5",
+   "URL": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPazdncjd3RXFOZmtPMzhrTUFfTHAxM1NzS2ZxbllzVlNDX3JNc2liajU3TUxHblEwakM4TzBlalk2c0VBekVUei14OXRVM3BCQklNb2JUSW0tZzVCbTJ6M3RUVVZnbmtOUnFYVERReVJQcFNFN3AtaGFtNVNZa0hBdFdvZ0FWZ1FnZkJTdEY4UXl5YVdGai01VjhYaDNyTkNRLUtDMlFNMGJqbWNDaWd0M1hpX1ZqNGt3QzBSYVJhdVg5NDNxVDgtRFpR?oc=5",
    "Tag": "Price"
   },
   {
-   "Time": "2026-12-25T05:01:20",
-   "Title": "Will oil prices fall back to $70? Wall Street turns collectively bearish on 2027, but the real wildcard lies in refineries.",
-   "Source": "富途牛牛",
-   "URL": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcEN4T0FXNFdhZVNTal91eE8yQlVJakFHYVkzWFZOXzdyb01IOVh5M3UyQ1oxNGtBbm5jMU9WWGF4eXRzOWxpX2M4YUJ2MHIxR1VRSVY5YmRiaFVFNFBrLWVpcnphTFRESnlCRjZrd3pXQTNMb3dybDRvUzdIUmF0dXNWazBQRTdfTmg4S1pXR2xwMmhuQzBN?oc=5",
+   "Time": "2026-12-28T05:21:21",
+   "Title": "Crude oil futures rise tracking global trends",
+   "Source": "DD India",
+   "URL": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaG1QQ2RMdTBEdmxDTUJNNmJMbHFqdFBGUXVycXl1U0tyaDBLNnJpeW1NTmRqTFpzOU5lQ3ZrcER2M1c5YWNlZUhoN0ltUVp3LVJiYnpqV0RCYXg4cW1pYURjbEh5ckdZV1ZINW1KaDlHaU9MdWxjLVI3bUhLUkNGVWpTeTQ?oc=5",
    "Tag": "Price"
   },
   {
-   "Time": "2026-12-25T05:00:27",
-   "Title": "The Global Oil Shock That Wasn’t",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd21zMHZ6V1YyeUZHMjFPU1o2RTdkZ0FZd2I3LUU0ajRpdWR2SmdjR3l5X3VIYkJ0d3Y4cGdKMzRTWk9rajdsM0kzMWJVejZZNU5EOEV5Y2NfVHZ5LWk4VHlDTm9hYlNzcW5MdVhCUlI4cFQ4eGFYbTlMUThjSDJuOTd2NmhJWGhYVGZN?oc=5",
+   "Time": "2026-12-28T05:02:55",
+   "Title": "Shares, peso tumble as global oil prices soar",
+   "Source": "Manila Standard",
+   "URL": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSG5iUDRGNFdXby1JQ2V0NHVYYnBvMDFKODNUOFNIVElJLU5yVG1YVVZCNmVablNnMnRsR3J0T2JhUEo5eDFJNHFjQ0R2TG5NaWdMSGFUOXFNd3FWRU05YXVFaGRyZEtIRkh3WHZ2WGFibHdiVVhvbVJtdnpac0o3YTVPckR4bEE?oc=5",
    "Tag": "Price"
   },
   {
-   "Time": "2026-12-25T04:30:37",
-   "Title": "Will wTI crude oil avoid deeper losses amid mixed technical signals?",
+   "Time": "2026-12-28T05:00:00",
+   "Title": "$80 Oil Could Be the New Normal in 2027",
+   "Source": "OilPrice.com",
+   "URL": "https://oilprice.com/Latest-Energy-News/World-News/80-Oil-Could-Be-the-New-Normal-in-2027.html",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-28T04:45:33",
+   "Title": "US Strikes Cuba: How Crude Oil, Gold, Sensex, Rupee, Bitcoin Reacted To Fresh Geopolitical Tensions",
+   "Source": "News18",
+   "URL": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN3VselJONDNRemxteXc0NFpzZThkSXJDVFBMSnVtSk9qZWhqX0phU25MUWRJN0ExY2praEFoQmhrVWhyREo3bXdYejBib2UydDNLRk9XMFMxU0thVzFMRFByX1pIWWpoR0ZkbkxGYWsyRDZRdzU1OS1CZjd1WTlrMHhhcW12UTRsSGpCU3Z3UFhoMmp6ODctWXk5YUNJUGh6cmpBMGdWNlFkclZPNFRCMXQzcl9aOV9XbDlnaG9qczgtM00xckRpelMtbGVWQjlNTXJOZ1NBMGdxNGItYlp3S3hR0gHnAUFVX3lxTE9ZUkgzd24zQ2hhYkVxbHJxU0x2Y3gxeVIwY3RMMzR6RXI5c3Fvd2xNOXk3WGJ3RGZ2NGJWN0F0aFdUTXdlTFduV3VkLXJqQUV4anJiMUNCZ1VleGZMMkFTamFEQno3TW5WNDhMTURPV0c0WlJyRFR3ZngzLUdxd3ZrNHRHZExXMmd0YVpjQUMtSkFXNk83MWRhcmhuUnNrdFNqS0FEZHcyaEtxSzVUeWs0M0gxUXJYVTBnUk5hMWxoZWtoV0ZHVlFPWDJUenUzYkIycGtBMVYtUFRyTFJJdmlGQlpzbHczMA?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-28T04:39:16",
+   "Title": "Global shares mixed, US futures fall as Cuba strikes lift oil prices",
+   "Source": "United News of Bangladesh",
+   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVE5rbkUtbm1weGpaTTc1T0tJYkJZMzB3R0ZyNDJrSURFMk9YSGdoR3E0RzJXeFRscnIydTBMMWNjT3EzZFZlOEx5TzBhaGZqNkw3dmRKNzVGZ05QdkJHVjd5WjNEQzI3djdHMmh1d3V6MnNTN1M2T09pQ1ZQNk41YTI4TEh6V0pRMWJzdnpfekhGUHdrci16YUFaQVAyX1llQ0djdC1GMlR3b0VoMHhQSg?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-28T04:30:23",
+   "Title": "DOTr readies fuel subsidy as oil prices continue to rise",
+   "Source": "Manila Standard",
+   "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa0tNZDBaWXBSQ1BmNDAtWFZGY2tmZUc5dm9OVjRZVl9vWHRLOGR6czFDc0Ixa1pPMmJFMXlRVUFOQ0JxNjA1cXFBaDBYSjg3MmI1b2haeTFrSDBJbWNoWHVvdGVLVGtMaURUamlXWDF4d2tpUG4zcnhTR3h2Tm9mcTJHc3NqdWZiUnlBa0gxVU5YZw?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-28T04:29:42",
+   "Title": "WTI crude oil holds steady amid consolidation near key resistance",
    "Source": "Traders Union",
-   "URL": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ2h3ZWNVcUNiUGtLSldHMy1OZG5zT3JuZDFORnN5UWJyeHBvYzdaOTdLVmptSlNvMXlWNVZ6X1VSZ2tIc0hOcGNQVnZCQlhDSUFJRkNXRkJyNWQtVHhtMC0yaHk2VmhTazVjbmE1ekQyZDJfOURUdEpMVnNmb1p1ckF6TlVWdw?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-25T04:20:36",
-   "Title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank",
-   "Source": "EnergyNow.com",
-   "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-25T04:13:50",
-   "Title": "US Crude and Gasoline Inventories Fell Last Week on Strong Demand, EIA Says",
-   "Source": "EnergyNow.com",
-   "URL": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVVBXTDFwcUUyX2NoS3hTdkU0Z1YtRDkyMmtNMDJBbVJoLXF4a1VxS1JtS1MwenZLSHdlRWRyZW4yY21VTEVqelFybmJ5LVRuOTlnZlFRQy1Sc2VJdXRTQy02bmZLRWZacHRSSnFJN1ViTnBjcDFUSUhWT0REdHl5OVU4ZzRFR2VlTHJWTU1TdWVzMGtqTk1IZEd1Z2F6NFdvaGNQRGtUejI?oc=5",
-   "Tag": "Inventory"
-  },
-  {
-   "Time": "2026-12-25T03:56:36",
-   "Title": "Bitcoin rebounds as oil prices fall and tech stocks recover",
-   "Source": "Latest news from Azerbaijan",
-   "URL": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNTN3cFlyVWtnNHBXTm1NbFpJRkIwOU9NZkF4SzBmalVIVV9EdGxtUkg0aVpScjdubERRTzdWRkNFUmFVNE1wanBCZXlrT2J6UWNhYW9EQktxaWp5OXZJbkJYWXppTkpwNVNIWmhsNkt4eW56bHpqdXRfVFBEc0JjeFBFWjI4WVU?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-25T02:57:38",
-   "Title": "US Crude Oil Inventories Rise by 800,000 Barrels Despite Expected Decline — New Turk Post",
-   "Source": "نيو ترك بوست",
-   "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRW9WSGhEdzRsNG9QMGRBSFZYZEZEOEd3eWFYcE9GYllEOWJOdGVFb0pVRWNEWGJnclBXS1ZWb2E4TGFkSUFTWmZRQzhUaGhubV9vOGZ4MDgxQTlzX0JucmdYWVBVNUcxMUdjYS1WVUZBUmJWbjlzQ1JxWl9XS1U0RnA2Vjl2N1dkQi1Ga3gzcVB1TVpuS05tR1B4aHlueHY0eGwtZ2pVdkZOd3lGWmpHUW1WcmdkcWIzNWc?oc=5",
-   "Tag": "Inventory"
-  },
-  {
-   "Time": "2026-12-25T02:26:10",
-   "Title": "Crude Oil: Prices Remain Stable; Iranian Attacks Have Limited Impact on Shipments Through the Strait of Hormuz",
-   "Source": "Sunsirs",
-   "URL": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRVlNxc0RWSFJtU0YwVzItMVVqeFE2S2U4NmtBbWh3WVBBakdHU0sxMW01SmpweG91WGZzTWlhTXdSWFBIZ3lITmtBVXRoWWlTSUV4NjRQTEFtR2Rod3c?oc=5",
-   "Tag": "Geopolitics"
-  },
-  {
-   "Time": "2026-12-25T01:36:45",
-   "Title": "Bitcoin nears $50,000 in holiday rebound as oil prices slip, tech fears ease",
-   "Source": "Anadolu Ajansı",
-   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbmhKckEtQng0VWkyc2pxc2FSUUJXNldCdFRyWmJUQjYzLVgxSU9QdUYzMFN1N3h6NTRqaG82RlN4ZW84SktBYnVTYzBSMzR6TjRackh6eGFzNzE5c3g1c0VQZmV1bE9qZGs1LVVONlg0V0ZleFFZZW45RGVvMFpGcFF2czdrMEJlTzAzUkRRZWhQUEdhQ0s0OWRwTHFBSmdWVmQybER4Y2d5SGxscWtqWA?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-25T00:57:00",
-   "Title": "WTI Price Forecast: Failed Breakout Raises Downside Risk",
-   "Source": "FXEmpire",
-   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOemwxZ2d6VFNkMTJyYWhtbkdBbS1iV0ZrUDRuLXZTOTBtaGEzZDdyRlRWTzFHOVdLZ3lSd0N5OTAzRzhtRHpPUnpqTkt5Y29WLVMzQVIwcENCbldodndzMzVYMy1mWTQzcnFEMGZzMTNmZjlERENUMTRjREdfeEN2N1MwdzlfbHBFZjdoalJOSVY3LUFONU8weC1wSFdKeEJJeTgtWUFETmd1QQ?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-25T00:52:35",
-   "Title": "Palm Oil Prices Firm in Southeast Asia, 25 Dec 2026",
-   "Source": "CMB News",
-   "URL": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTi1UU0pxem44eHk4VUN4TkFiMzBrSXdxc3dxcVZOTGh0ZERyTmNEMHdRTWFVaHU4VldBYUVFc2lMcE5JUjdwMGhESnFSaWxoOGpZLWpxSXR2THhxZVotZ0xEVEliTjNOM1dZYktGdkFLUTVudjFLbWxpNW04ZjFMajNvdG45d3BtT0NpcTVTNUJhV3M5U0dBWDJuNk8?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-25T00:43:41",
-   "Title": "Why oil prices face a supply-versus-war test in 2027",
-   "Source": "Invezz",
-   "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbG5Cem9nODZacGNoY2RTVk9XbWE0Z1BxMjgyNFNTUGZSRUplaTF5NTJMc09yVnlONVBKeEdEZXUwQ3FHTEhYdURwN29OaW85RE9CNkdOVW9qVk5YZVMxNTlob0hGRENfNjR6cHhucVRQLVczamR2VEhudTRaY1NyZmdzcy1KTHhwb2RZWmpZYVRfbHg4bVE?oc=5",
-   "Tag": "Geopolitics"
-  },
-  {
-   "Time": "2026-12-25T00:28:00",
-   "Title": "Oil Prices Up - 24-12-26",
-   "Source": "Armenpress",
-   "URL": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55MVV4MFczTnBvb2RaWU1NMFBWaTVabTN3M0xXcW9DR010WDFSM0s0Vy1NTEdPZXZEOWFYX2k2bTVEbjNyZlFwRnNOVEFENzNuTGfSAVdBVV95cUxOWktJa3ZXTXVDdFUtajR5V2kzY2lHSjdFRnNqQXFKQWxWSlpGYmg2cEl2dmJRREVZNkNWenVCbDRiYk5UTGVSdGRQa05RZFd0a1ozTWJWNWc?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-25T00:21:58",
-   "Title": "Crude Oil: Prices Stabilize as Iranian Attacks Have Limited Impact on Crude Shipments Through the Strait of Hormuz",
-   "Source": "富途牛牛",
-   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeFJDOGRuTnFSYlZMT2xnbXRxWlV1T2twcEhnWGFzeDVoNGtLdXh4LVY0b0VNWmlzRnhua0ZpbFNkSE1VMi0xbDVOQWtoVEx0cm9INkVhajFpVU80RUhISTdST0pVV3NyTFpUQ05XQ05ZVjhGX3MySjNRQVAza3dpV0ltY0EtSFUyQmVyaWEyenNNVXN5dWVzN2lYV29pSjdkUk4xUzVtajhDeURB?oc=5",
-   "Tag": "Geopolitics"
-  },
-  {
-   "Time": "2026-12-24T21:19:07",
-   "Title": "World's First 114,000 DWT Methanol Dual-Fuel Aframax Crude Oil Tanker \"Fu Neng Bei Jing\" Embarks on Maiden Voyage",
-   "Source": "iMarine",
-   "URL": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01ajRDNzlYUGtNZVVTTkZ6RjFJWlVGTUdxNnlhNmtia0tkRnFENWpQMElhMExNTWFEbC0xR0NiTGN1RXdfcGJucVJHaXlXRXc?oc=5",
+   "URL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZWh5SUt3Q3l3ZUdRdWRrS2RvWk9ETmdkR0tub2xTVEpHcmpCdV9jRk9TeHpaTC05U294S3phaldnNk9OV0VPV3RSS0Rtd2NQYXByeGQtRGVGbC05eHFKZkdVNXhlNk9XYXB5N1lZLUdkai1YajNPbUdpa25LeEhhX0VRaFJfcWpOLUpZRGJpTzg?oc=5",
    "Tag": "Price"
   }
  ],
