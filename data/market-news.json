@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-28T10:21:01",
+ "updated": "2026-12-28T10:36:07",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7461.75,
-   "Change %": -0.43,
-   "As of (ET)": "2026-12-28T10:11:03"
+   "Price": 7463.5,
+   "Change %": -0.41,
+   "As of (ET)": "2026-12-28T10:26:07"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28081.75,
-   "Change %": -0.67,
-   "As of (ET)": "2026-12-28T10:11:01"
+   "Price": 28068.0,
+   "Change %": -0.72,
+   "As of (ET)": "2026-12-28T10:26:07"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50761.0,
-   "Change %": -0.23,
-   "As of (ET)": "2026-12-28T10:11:00"
+   "Price": 50813.0,
+   "Change %": -0.13,
+   "As of (ET)": "2026-12-28T10:25:57"
   },
   {
    "Name": "S&P/TSX Composite",
@@ -32,23 +32,23 @@
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 16.63,
-   "Change %": 12.21,
-   "As of (ET)": "2026-12-28T10:06:01"
+   "Price": 16.07,
+   "Change %": 8.43,
+   "As of (ET)": "2026-12-28T10:21:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 5.03,
-   "Change %": 0.04,
-   "As of (ET)": "2026-12-28T10:05:53"
+   "Change %": 0.0,
+   "As of (ET)": "2026-12-28T10:21:03"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6968,
-   "Change %": -0.07,
-   "As of (ET)": "2026-12-28T10:21:02"
+   "Price": 0.6969,
+   "Change %": -0.06,
+   "As of (ET)": "2026-12-28T10:36:07"
   },
   {
    "Name": "Nikkei 225",
@@ -60,9 +60,9 @@
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 6280.09,
-   "Change %": 0.37,
-   "As of (ET)": "2026-12-28T10:06:00"
+   "Price": 6285.76,
+   "Change %": 0.46,
+   "As of (ET)": "2026-12-28T10:21:00"
   }
  ],
  "brief": {
@@ -165,11 +165,39 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-28T10:33:47",
+   "Title": "Inflation Fears Drive 66% of Older Americans to Prioritize Wealth Protection over Growth",
+   "Source": "FF News",
+   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZVFDZzBQTmQxY0Noc3hETGdSRlpCa1J2cnVWcWlNRnhxcWxQWE85dWhfUHJrbEpRYWx0SUs2a241ck9wbHVzMTRDZ3BtVFlXOEJSTjRCRzgzdlg3SG9yOWNRNHFRNFZRRFUxcnB4dlpWZmEtRUVDT1pDUGlZWGpwODdpbXd1dnpUdVlESUVHTklyWmJPSFRqYnFZUjdwejliQWwzdXg4eE5jNmFMcTF6b3NoMA?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-28T10:20:00",
+   "Title": "Fed’s Inflation Dilemma: Economics vs. Politics",
+   "Source": "Palisadian-Post",
+   "URL": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GbGxQSGZHZkJXdmN0ZFQ0TmpKMF9BZFZEblktSDdlLW53Tm9UMFN5UmNZa0FXZE1oSnZ2eWlqNWdFN1d3bUhMUmhnMVQ1N0U2NUtpTnAwbDFHSWNlYXBwNTFfdkhvMjBTUDFCWmE4UHJHZTlp?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-28T10:11:49",
+   "Title": "Wall Street slips, dollar strengthens after U.S. strikes on Cuba",
+   "Source": "www.dukagjini.com",
+   "URL": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORUlpSW9Mdno2VzZtSlBZR0RDSDdrOWh0WGwwclRqMEcxQTdNSzEzOXppZnRLLXhUdDhyVktzdHZZU1ZjLVlLSUVOQXhFVHpMUDVzYlhGR0N5b2VLa2xXSGk5aFdxUGRlQk96WVJ0Z0FMUU92d0lFdnlsQ2xIVVZVRkczam1MbGRhSTc2UnpEdzd6SFQzNWJiRmI3YVI3cjRGVnc?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-28T10:09:55",
    "Title": "CT DOL to distribute $760K in unemployment benefits as cyberattack recovery continues",
    "Source": "Hartford Business Journal",
    "URL": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQelo2RC1RSE5pQTJKLUxVZjN3UWtGTjlfdmdNaC1JSnY4czJZYkMwdXk5MW10ak1UbUpqVTZQejlCdmN2MGh6ZHJSZ09nOG9IZkZYNEx6cnc0c0xIVlYxRUhTS1VVcENLblhpeks2U3Yybldib1hVaWZFakFjSjViMmVwdWdselYwcHUzWkg3czJ4VTJGQzJqaE1fNEJfZFV0YV9kdF9hS0ZFZEpGcmlxUDJiTzdMem04SU5HbS1FOA?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-28T10:05:51",
+   "Title": "Why I Buy Stocks: 3 Things I Wish I Could Tell All Investors in 2027",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTkRTbEY5LTJ4ZnoxQjR1Rms5dm5XeUZBR3RXb1JoZGR6V0NXSmsxMjFVZlAyUmNVRDZiWU41U3BwWE5wMkNrT0pBc0lQMHRpZ3BPTkRfR2xvTUM5Z0ZOWTBGaF9CenpQa0s1Mk9tVnRaSWI4TmdUaV92QWN3RUx2QXRORjZFNFY1Q0JqSGNEaVk2M3F6eWtGYWtkWmJ5YWVpNzY5cVphb2Fob3MxTU9TeFBYS0tPY1NYbTlqTG01SVNhV0ZxWVZPR1VpQVJVbXZCaFFpVkg4c09BNWtGaVRCaG11MHJodG5QT0E?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-28T10:02:42",
@@ -232,6 +260,13 @@
    "Title": "Wall Street slips and dollar rises after US strikes on Cuba",
    "Source": "Euronews.com",
    "URL": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTjdjRTBOM1BHLUhWY2NUQzBYeDJRVDh1NUNUM1lScFo4bHhhc2dVMlBGNW9JdVJMT2EyZHlrU0thNS1vRTlvUWhDaHoycE11ZGZWVzE0dWw3aTc3M2FqdTJMLW9Yc1B3aVVieThZNWJORmt5dzN6aWtGZDBzT2ZPWTlaM0dvd01PeERQZzZsSmJtT3pXeXl3X1k5cw?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T09:45:00",
+   "Title": "Stocks Slip, Dollar Strengthens After U.S. Strikes Cuba",
+   "Source": "WSJ",
+   "URL": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUpkeFRleENEbUVaajFwcGFHVmo0UndTY0NfREYxLXBOUVBOenRpTmY2aU1aZ092ZEhJWjcyX2stRHRyQzRTYlFiYkpGd0xUQTNzM2YxY2dsS3pZZi1JTDU2alVRWXRuV0NvdU5TMXBiQm9fS05vRjBKQ0U5cmVIXzAyWEtPZ21vYmRoTXVGd0hxei0xVTFtbGV5NA?oc=5",
    "Tag": "Markets"
   },
   {
@@ -312,6 +347,13 @@
    "Tag": "Markets"
   },
   {
+   "Time": "2026-12-28T09:32:18",
+   "Title": "Defense Stocks Move on Cuba Strike; Nvidia Falls on Chip Curb News | Stock Movers",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/video/defense-stocks-move-cuba-strike-143218644.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-28T09:31:36",
    "Title": "Wall Street in red after U.S. strikes Cuba (COMP:IND)",
    "Source": "Seeking Alpha",
@@ -331,48 +373,6 @@
    "Source": "Realnews Magazine",
    "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWTllcUZDakwzdXZlSThQdjNjLVpGaUhZdlYwYTBLSnp0d3pHa3Btd05nT0xIcV9EbGhkYTg0enRJbFFnakxMaXdRWHlEVzhXRF96T1hreWNmaWQxSXlSZFJpWUhqYVBMUmlZaldUYV9DWENMMnZHV2xQbTFrTElqTWdiUTdhSTFmenZkNXdUZWNyM2p0ZExiUld1Y3lzV1lEUGlN?oc=5",
    "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-28T09:15:00",
-   "Title": "Oncolytics Biotech(R) Announces Reverse Stock Split to Regain Nasdaq Compliance and Advance Clinical Strategy",
-   "Source": "Yahoo! Finance Canada",
-   "URL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZjVVNERQb2Y1OHdpNjI0ZGx5Z2hoZlpKTHRpZm9tdTNGZGJURHRpdnFBcmpsY1dJY05pcVNaQk5kMEFuUnQ1d1M1enlCYjVSWmZ5X3NaLTY4cFdaY01vbEpnUXNJdzh5SzBOTzhSMEZmMVpIQzgwQTlSZWJZUDhObDRjUy1sU1ktcUpvZXNlQ2k?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T09:08:22",
-   "Title": "Davao City inflation dips to 6%, still below nat’l rate",
-   "Source": "SunStar Publishing Inc.",
-   "URL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVDRnNlJmMjFRYmVtVk5Sak9yVkx5aTNrdjhGM3BSZlI4cFRWZGx3UElDOE1BcHk5T3ExVVM0bWkxMWZpQUwyeW5yS3FEQ19FN0FRZlVrb2YxbThiRFJfOVVlVHY3bEFIeGc3dGY2UmplclVQc0FFQUxmNWpXdDYzZGFsX1BtU2NESWpuZk9tZFBIcUNBYlFLRk1B0gGnAUFVX3lxTE5hTlEtZVNYNGF6cThwdFRRQ0oyQ3dBZVJQRklva1BzZms3aGlHdWhJUklrTi1DWF9MWFdnb0MwQUZYZnliSTBrdWNxYWxuWUVyOHV4eXlmX3ZnU0dKTDZ3WkJRbXM4QnFhdW15ZGt3djYybTlrcjh6R09FS0k1QTNwRkZuNDJTbkNTRUNkbHpGSGZCaU1xNXpJa0g1dHV4X0MzU256Mk9n?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-28T09:08:01",
-   "Title": "Egypt’s Economy Eyes Growth of Up to 5.4% in 2027/2028 as Inflation Declines",
-   "Source": "Sada Elbalad English",
-   "URL": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQVJUY3pyeUMzcko0cnNiRXZPU2oxVjdXM3RYT2U0a3JJQ2E0VzZMVXFGd1pBaUVhVDJFTl8wakFsbm02d1RIUGlYYnduU3ZreDVnNnZEa3ZjejBLTDFNbWN3eGUxbndBWkNhaXlGQUxnZnZDRVVXR0VGTlhFcnRhZUdnVS15X2VGYndyWEx0cFh1VWM?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-28T09:07:00",
-   "Title": "7 Things Nvidia Stock Investors Should Look Forward To in 2027",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTXFGRFQ1X2Y5Y002QnNRNGdNMmJ0dFRQUWdOS1pQcGdLbVZxV3JNZDdJTDBzZU94dFBkTzMwbVprSllaUVBfbWVUZnozNFJSZjJ3RmxsN2lieTNpZjBqcVQ0RndpMVhFR0Nuc1ZKOWtuaTFaaWQ4dHpUTkYtVnVYSGR2WE9jM0UyZWZYRkJ6ck1kdw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T09:06:00",
-   "Title": "The S&P 500 Could Be in for a Big Fall, According to Buffett’s Rule",
-   "Source": "Barron's",
-   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSEd4TURTNEVXd3E3cGwyZEdmMFNZZFBRdTktcUtOdXhjdFZxTGxOUXFMcGNIa1E0VFcxV1l3aUpNU2g1U01CRGwtY1FBejN5Y0xvRDFjUk1tVHk1SUM0YlFST001XzFwb0dMMmRPZF9ZN3J6ZnRjQVg3UVJVeWthWng4TDhLd1VkeTJYc19oeDFCTXhMMU9YREFMMDNxdmdaUUpvVS1jdjNxM082VHc?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T09:06:00",
-   "Title": "Short Week Will Offer Insight Into Fed Moves as Trump Makes Limited Strike on Cuba | National News | U.S. News",
-   "Source": "U.S. News & World Report",
-   "URL": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWWRDeTBia2xoeGZuVlZRV19LOWV2UkVXUndQZkNyRnNjMGtjRWxaTzMtTm1JQjhuTHN6YUZFZk9HRzZ0YktWNDdkTS1XRTNFM2lsQll1Znk4Ry15cHpPM01iVHJDV2k3d204WXkzTGJVV0UxNFFZczRFYXBpZF80LThWLVd3SXZTNWZNR3RsWmszdFdwVVZTclVRYTNnTWpESURUZ0dNcG5nMXdNUDlST25aSXZaRnRyRkpBRGt4SG5aMG9LRG5PRGc4WmNNYVM0aTlOZXFrM2syRkw0?oc=5",
-   "Tag": "Central banks"
   }
  ],
  "sources": [

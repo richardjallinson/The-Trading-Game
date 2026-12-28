@@ -2,7 +2,7 @@
  "game": "open-wall",
  "test": false,
  "currency": "USD",
- "updated": "2026-12-28T10:21:09",
+ "updated": "2026-12-28T10:36:14",
  "standings": [
   {
    "Player": "Richard test",
@@ -11,7 +11,7 @@
    "Return": 0.0,
    "Cash": 10000.0,
    "Shares value": 0.0,
-   "Vs TSX": 0.003391230976472759,
+   "Vs TSX": 0.003831283567467314,
    "Note": "Joined Fri Dec 18",
    "Joined": "2026-12-18T10:44:37",
    "Name key": "0992418990c2",
@@ -19,7 +19,7 @@
    "Status": "active",
    "Share": "everyone",
    "Hidden": false,
-   "Vs index": 0.003391230976472759,
+   "Vs index": 0.003831283567467314,
    "Today": 0.0,
    "Today %": 0.0,
    "Today date": "2026-12-28",
@@ -32,7 +32,7 @@
    "Return": 0.0,
    "Cash": 10000.0,
    "Shares value": 0.0,
-   "Vs TSX": 0.003391230976472759,
+   "Vs TSX": 0.003831283567467314,
    "Note": "Joined Fri Dec 18",
    "Joined": "2026-12-18T20:55:26",
    "Name key": "ca0334807d5b",
@@ -40,7 +40,7 @@
    "Status": "active",
    "Share": "off",
    "Hidden": false,
-   "Vs index": 0.003391230976472759,
+   "Vs index": 0.003831283567467314,
    "Today": 0.0,
    "Today %": 0.0,
    "Today date": "2026-12-28",
@@ -69,7 +69,7 @@
    "Date": "2026-12-28",
    "Series": "S&P 500",
    "Kind": "Benchmark",
-   "Return": -0.003391230976472759,
+   "Return": -0.003831283567467314,
    "Point": "Latest"
   }
  ],
@@ -138,9 +138,9 @@
    "Name": "Gemini",
    "Player id": null,
    "Kind": "Bot",
-   "Return": -0.004819000000000018,
-   "Total value": 9951.81,
-   "Today %": -0.48,
+   "Return": -0.0003549999999998832,
+   "Total value": 9996.45,
+   "Today %": -0.04,
    "Joined": null,
    "Rank": 7
   }
@@ -149,9 +149,9 @@
   "Index": "S&P 500",
   "Start": 7430.93,
   "Start date": "2026-12-28",
-  "Latest": 7405.73,
-  "As of (ET)": "2026-12-28T10:21:09",
-  "Return": -0.003391230976472759,
+  "Latest": 7402.46,
+  "As of (ET)": "2026-12-28T10:36:16",
+  "Return": -0.003831283567467314,
   "Source": "Yahoo Finance (^GSPC)"
  },
  "quotes": [],
@@ -169,7 +169,7 @@
   ]
  },
  "referee": {
-  "Last run (ET)": "2026-12-28T10:21:09",
+  "Last run (ET)": "2026-12-28T10:36:14",
   "Filled": [],
   "Refused": 0,
   "Waiting": 0,
