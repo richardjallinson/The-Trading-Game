@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-28T14:06:15",
+ "updated": "2026-12-28T14:21:02",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7475.0,
-   "Change %": -0.26,
-   "As of (ET)": "2026-12-28T13:56:15"
+   "Price": 7472.0,
+   "Change %": -0.3,
+   "As of (ET)": "2026-12-28T14:11:01"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28129.5,
-   "Change %": -0.51,
-   "As of (ET)": "2026-12-28T13:56:16"
+   "Price": 28118.0,
+   "Change %": -0.55,
+   "As of (ET)": "2026-12-28T14:11:03"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50880.0,
-   "Change %": 0.0,
-   "As of (ET)": "2026-12-28T13:56:15"
+   "Price": 50861.0,
+   "Change %": -0.04,
+   "As of (ET)": "2026-12-28T14:10:56"
   },
   {
    "Name": "S&P/TSX Composite",
@@ -32,23 +32,23 @@
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 15.68,
-   "Change %": 5.8,
-   "As of (ET)": "2026-12-28T13:51:16"
+   "Price": 15.8,
+   "Change %": 6.61,
+   "As of (ET)": "2026-12-28T14:06:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.04,
-   "Change %": 0.24,
-   "As of (ET)": "2026-12-28T13:51:13"
+   "Price": 5.03,
+   "Change %": 0.12,
+   "As of (ET)": "2026-12-28T14:06:03"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6963,
-   "Change %": -0.14,
-   "As of (ET)": "2026-12-28T14:06:16"
+   "Price": 0.6967,
+   "Change %": -0.09,
+   "As of (ET)": "2026-12-28T14:21:03"
   },
   {
    "Name": "Nikkei 225",
@@ -165,6 +165,48 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-28T14:16:50",
+   "Title": "Brazil’s Treasury sees debt-to-GDP ratio rising through 2031",
+   "Source": "WHTC",
+   "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZmdNZVRLUWhlUnJMWGI1NE41ZVN3cks4VldzQnNzSkxpb3Y0TXcyT3VtY0Z4M2pwVTlYYUtDNXByN1ctNUt1NGVpSWVKaFN2VVRUSzl5cUExQW1Gemc0bzczenhqalRxUGwtaS03ZnpEay1YM0NWZC12a05KendPUFRnRXctRmkweEhDOUN6WHV6Zw?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-28T14:12:17",
+   "Title": "Lamb Weston's Raised Outlook Faces Its First Real Test As Inflation And Europe Collide",
+   "Source": "Finviz",
+   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSU1uanZlYTYtcjhWMHJOUEFsZWN3SEs0aWxlLUZSalgtX0lDQ1AwczZHUzdMcjdtQ0xnUnFVZFQwZGR5U2hZQVdzbDNTNXgtOEluTzB5cThpakN2Y1VFeUtITURkLWI2c1lyQXJkaWdyN1Z5dmU1MGpqakhkZ1B3Y2p6am9ydWFZZ2xMN0Y4ekUxMzlBNkVHRDI1Tm1QeWhzcGJNZnFVU3V3NGMzSmpYTEZCMGJOWEU?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-28T14:12:17",
+   "Title": "Conagra's Half-Year Checkpoint Tests Whether Frozen Pricing Can Outrun Freight Inflation",
+   "Source": "Finviz",
+   "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSzJXX2JzX0lReldtUFVwbW5COUIyeHZFZERSU0dONUV5SEZRS1BXYWdfLUtTbVZBTENKQUcyQnhlQlJ2cDUyc0F3dl9Bbl9KMElHQ3RDdTA0MV92ektUSWpCcVlsRG5Id1BGV1lSX0R5QjNtQ0plb3I2YmNJd1NJVF9tNFlzbEVBbmI2SzQyOHFFZWxrT1JaZXdCTWUtVS1VS21HR1ZXT2NOUGpROXBRMC1fNDcyMnN1akE?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-28T14:10:38",
+   "Title": "Trump demands lower rates, says the Fed – not China or Russia – is the country’s ‘most dangerous enemy’",
+   "Source": "Deseret News",
+   "URL": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWXFDamFZZ3NsSTluOFBwUExFT19HdGVib3hiVVhGR1RZMGppTVBNNHlQeUc4TTc1alNIazU1bG1ucjBLMWhmOXdOOGxnMlUzTDFucW5wczFVX1JvVFZqOGFHN0FZbk9LNlYzV2NOa3BiSEwzUS1YRkwtWjJjS0g5ZGY4cHJiX2UwUndLcjI3S19GRElHNlRUQl9JSXN2OXdRdjc4ODBTR0JfdUlWblRtSXJyWnpoWjlyRVZRMVVMTjlSU0ljNm9DY19TQm9YU2tKc3d3eFNZVWtSQm5ZdjdySkx2bDlUaXEwZHA2SzNYc2ZZSUdLb1hV?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-28T14:07:30",
+   "Title": "Every interest rate move ‘is live,’ Macklem tells Globe and Mail",
+   "Source": "Canadian Mortgage Trends",
+   "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTm9lakJ1OUxHcmJTd0JqTmIwUGc1ZzVNalhTUkI2VzZ6RHp2d25TU3FQa1VpZFVJUDBZcEVJZlJwN1FneWVKYWJaWklJcDg2SHhEdTMyaUt2VjhDZzhSNUdzRG5YMVQxZHZtQ0N6My0waU1Fb25LWWVDckpkNlIwdmJfbkZUOEJnajFubS1pU0ZHcnhOQnhuU2xHX2thY2Y3bWdkNjZQQ1EtNzd4a19ONnlTOG9COVRScUEtWG53?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-28T14:05:30",
+   "Title": "Most-Active S&P 500 Stocks: NVIDIA Leads Today's Session Volume",
+   "Source": "ChartMill",
+   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdV8yS0pZN1BVTmNMMFF4aFprd1JqVGdISmtEMkxTbnRNTzdzeFpMOWc4QWprSnJ4eF9oYzU2YmRZYmxtcW5MOFVFWWp0eU1sTzJtU2hBbDUtT2RWQ1FJMktDSS13dVNndEhpeG9pSGlLQXdNZVh4S0FVWjI5OWtvUHFZcjRxemtIdEdDd09qN3VKTTl4MFQyejI5YTlRb1lYbnFlRll4QjRVZkFVcW0wTkRB?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-28T14:01:52",
    "Title": "Brazil’s Treasury sees debt-to-GDP ratio rising through 2031 By Reuters",
    "Source": "Investing.com",
@@ -172,11 +214,18 @@
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-28T13:58:00",
-   "Title": "Brazil's Treasury Sees Debt-To-GDP Ratio Rising Through 2031",
-   "Source": "U.S. News - Money",
-   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQampVQ0ZOUEJiRmFWOXBnNy1hZEdSYTdzNlA4RFRtZTlzdnJTZ2szWllHeW00M3ZSQlk3YUtsQTFtOGp6MDRZY2N4VzgzbXV6UVpESXJZN2lwWXJ3LXotNnVBU1l6RVlaOTZqeGhOQ0tJQWhYVlU4S3VhSjY2cXIwb1A1TjZwRzRKWllxa25qYnZTUU5uQlV4TXFCMVBBeGFfZkl1Z25kZnp2RHl6SmRRTm43MTVCalZpcG13?oc=5",
+   "Time": "2026-12-28T14:00:00",
+   "Title": "Rising prices and unemployment squeeze households across Indonesia | My story",
+   "Source": "Modern Ghana",
+   "URL": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UbkMyeUstaVhGakFXc0ZBdDhlYTkxTkRvY2l0T2lSazNTMXZHMjZMb3N4UDBCLVQtUUwzcmtocVRjcUsxUkxKSzNIdlhsRGd4Y3NxaHQ0OWF0Nlo1QVU2ejB2TEJvWWfSAVxBVV95cUxONm9RaG5yZXNKV2NERWJZMkt1TkZDQjhwaEE0MXdPZWFmdWxjaHdZMEV2VDBwNWNKWUN6VzNZNDJ3OS1QVDBGMkx1MVV2RjQ2VnB2NXlIZ1U2V21lYQ?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-28T13:57:38",
+   "Title": "Trump calls Federal Reserve 'most dangerous enemy' of United States",
+   "Source": "upi",
+   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVTBsQ2ZUVzd5dXRvbVRydzA1WjBSLV9yV2Utc1ZUZmJ2NndNeXhULWIwSmxwNXM3bDRkUzMxdnBkM3RMa0xaTTd0XzA5eUxUSW5oRGd1X2dGUFNXSW1vQVNkWTl0VXdVSTYxNWdyc2tVQ2Q2amd6OHB4cnZCejVtQ3BLSko5RVNRMlhBZVNzd0hCRTl3WGlOMmxlbDZKVHZ0SjNkVTJZaGNIX0ltMkk1ZGF30gG3AUFVX3lxTE1DMzZDRXNiT1JwVHZMM1M0dDVzVEQ0VzRqLWdESVhCcW1ZMUFKRERPT1dyWVRMVktOSEZvcVJOOU9tNUxGR1VSMHN6a0JIZHAzS0pYSm95dFMzZElSOTZQT1dVX1hMbjJKZ0dQc2RpbE82Y0JpMmVpbXJVZjZDcEJ6a1VXRm9CQ29acGVzTm1scDYtVUtvR1lPeXhUNk9QZlprYk5INU9PZmFSNXJfUXRZZGl1b000MA?oc=5",
+   "Tag": "Central banks"
   },
   {
    "Time": "2026-12-28T13:43:04",
@@ -323,55 +372,6 @@
    "Title": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment",
    "Source": "Bloomberg.com",
    "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXFuMkUxR1dGNHNhaUVzODdCbHpid0Mwcm92Z3J5dTNReEh3S2ZERHlXRGY5VG9rUzJ5TlF1eGg0OFV1Q1FCUFk3ZDNBUlFlc1VkMEh3RmlIQ2VlR25HTGYxemlBbXFNdEd5LXYtRDBsejdOQWU0SVowUlNwTGlJdkRpbnJPcERwZ3hJN09kQkxmTUtlZnpyVFdxYktLT0ZqVVFfNnNGUlhTLWtNeS1XT1Rrdw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T12:26:04",
-   "Title": "In a Weird 2026, Gold Often Traded More Like a Stock Than a Safe Haven",
-   "Source": "WSJ",
-   "URL": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWVpLOEtmNFBxVFpCWkNuVnRWbDFjY0RjV1ctZFc3QjhwRWp4VlVEbXZVanRKb2JvMjB1T3U3YWJlV3RnVnAwLWpWLTNkbk1tQ29qME9MdnZNWFF5UVVtY1R1c1dOYlM5VWtwQVV1SUZWYzI3X3pqeGFkZmdRU1ZkMXM5ZmxhNUJtWVpzX0htS2JyNkdfaGJoMWlIQTlNaWxUenhOWThUM2FhdnRqS3JmVkFVVUp6MG93NVRrMHdxZml6NVEx?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T12:24:48",
-   "Title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
-   "Source": "WSJ",
-   "URL": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX0duX3RhWWlhZk8wbXQzQmg1SWszY3hHRHBaOENrTlZOeVdCUGRHTXRKbmxRTDhiR2cxMndFa2pCLWNSaEpiRUoxS2RVV1ZUbkQwMzRoNlNabjdiaDVRUFVFMkdPMkd5Rm54VlA5VldldVZveEM4VnRBWjhEcnRxdl9ZQVlqdjR3SGo1SWN1dWdVVWZJR1NhS19aZm4yc1RMVzJodl9nNXlOU1lsRUFObFFHd0tKVEJ3RG5VM3dLMA?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T12:21:00",
-   "Title": "Cuba Strike, Chip Bill Send Nasdaq Lower",
-   "Source": "WSJ",
-   "URL": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUpkeFRleENEbUVaajFwcGFHVmo0UndTY0NfREYxLXBOUVBOenRpTmY2aU1aZ092ZEhJWjcyX2stRHRyQzRTYlFiYkpGd0xUQTNzM2YxY2dsS3pZZi1JTDU2alVRWXRuV0NvdU5TMXBiQm9fS05vRjBKQ0U5cmVIXzAyWEtPZ21vYmRoTXVGd0hxei0xVTFtbGV5NA?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T12:20:00",
-   "Title": "Why The Federal Reserve Cannot Tame US Inflation - TalkMarkets",
-   "Source": "Howl.Link",
-   "URL": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE41dU1mSlEyUzZxbklXNkRzNXNvRmlCOFJDZU9YbWhPWmlicEx3T3o0MGxyUGlpRVZCcE1v?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-28T12:18:00",
-   "Title": "Bragg Gaming Group Common Shares Begin Trading on OTCQB Following Voluntary Nasdaq Delisting",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNThVTDdNcVlRcmNSTGhMWm1IQ3BVcldYR0htLVh3Q3NkbzhHamZWbHFycUdXWVg4S29fWnNTcUVUT010Q2lqdzVGWHJ1ZlJ2aC1jZW83WWZGSVY3UFlQeWZuN3VYQ0FHdHlnbGJETi1RZE9zdUZDREdVd2F1Q2ZfZVRNR1Y3Vm1HSUVGSGQ2YWxEVVRHdXBQb0NwNUN3NTJ2cVZsN1pVbHlITlROcFpTYm1VVFpTcDZYMDg1eWVB?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T12:17:11",
-   "Title": "Unemployment rates for West Tennessee counties",
-   "Source": "Talk-N West TN",
-   "URL": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oY3JSV3h0V1lPQXhIUmpQUE5TZVJKYlNoZlh6R0FVOUVPNzJfU2h5ZEtjczc4S0p2OFRUMDNFTUtIaUJETHdHcWJyMHJvVlYwSl9lcXBjUF9SbEY4bVdvNXBzVDNxd25tV1dueHB4VkcxX21vMEs0TUpzM0lUNVE?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-28T12:08:00",
-   "Title": "Here's Why Investors Should Hold Ryan Specialty Stock for Now",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/heres-why-investors-hold-ryan-170800035.html?.tsrc=rss",
    "Tag": "Markets"
   }
  ],
