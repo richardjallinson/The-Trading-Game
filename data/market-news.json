@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-28T13:21:54",
+ "updated": "2026-12-28T13:36:05",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7465.25,
-   "Change %": -0.39,
-   "As of (ET)": "2026-12-28T13:11:52"
+   "Price": 7469.0,
+   "Change %": -0.34,
+   "As of (ET)": "2026-12-28T13:26:02"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28062.25,
-   "Change %": -0.74,
-   "As of (ET)": "2026-12-28T13:11:53"
+   "Price": 28088.25,
+   "Change %": -0.65,
+   "As of (ET)": "2026-12-28T13:26:05"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50844.0,
-   "Change %": -0.07,
-   "As of (ET)": "2026-12-28T13:11:51"
+   "Price": 50856.0,
+   "Change %": -0.05,
+   "As of (ET)": "2026-12-28T13:26:00"
   },
   {
    "Name": "S&P/TSX Composite",
@@ -32,23 +32,23 @@
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 15.87,
-   "Change %": 7.09,
-   "As of (ET)": "2026-12-28T13:06:46"
+   "Price": 15.82,
+   "Change %": 6.75,
+   "As of (ET)": "2026-12-28T13:21:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.05,
-   "Change %": 0.36,
-   "As of (ET)": "2026-12-28T13:06:53"
+   "Price": 5.04,
+   "Change %": 0.28,
+   "As of (ET)": "2026-12-28T13:21:03"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
    "Price": 0.6958,
    "Change %": -0.22,
-   "As of (ET)": "2026-12-28T13:21:55"
+   "As of (ET)": "2026-12-28T13:36:06"
   },
   {
    "Name": "Nikkei 225",
@@ -165,6 +165,34 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-28T13:33:20",
+   "Title": "Trump calls Federal Reserve ‘most dangerous enemy’ over rate hikes",
+   "Source": "Crypto Briefing",
+   "URL": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS1VETm1VaVB0TFJlT2NHbEJYMkdkVkJVSWh6T0lnLXo3OTN5ZHg4ZERUZ2Nucmp5R2xpb3NOVUNDTlZuNHNnb2tMbVM3RFkxamJRaDBQaGZKLW8tdjJMTTlxb2tPYmtEdGVyN0l6a2h5b3NQU25JenVER1l1YzltMERkcmxObEY0RzR1bVI2SkNxbzl0cVBn?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-28T13:29:23",
+   "Title": "Wall Street sees 2027 stock gains but warns of AI, rate risks",
+   "Source": "The Journal Record",
+   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjdpak5oNEgtVml3N25CRmljMEY0VjRMcGJOYXBzei0zYWdweV9JclIzSmlscU55Q2xiZXdtQS0ySWJDX3R6ZFd0VWZpUl95YWcybjRTWlVLd1VZa2NUUU8tb0E5VmJpcm1DOG4tS3Zick5BLTZ0b0FVM1VRZk5QODJLWVZJdE1MZHRUZWxUc19wTTNJ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T13:25:20",
+   "Title": "Wall Street Is Divided on Tesla Stock. Here’s What Could Settle the Debate.",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeGtrVTI4U19uRnBCaXpEQlZWRWJXcVRkRXAyUmxSM1ExZmowQ00yQ1kxV3ZvNWxyNU1pSDA5R2E1YTRmbjJqR09KaWZYNDNNS1l5ZzNsR0ZldnBINjlRTFVuRE53Vm5rdkI2YVpTeGRPY0tfNGZBaTFFRzJVMFd1RnBVTG53bGF5bHQ0V0d4R1VYbVpONzVQOW5tUE5YNW83Wnh5RWZaRHZxSDRPcHJpRU9RSXl1Tmpia1Z5N2JqNkFzR0g3LTFyMVUzXzN5eWtlRFJyODItZUZnbHl2S2c4YS0yZkxBczA5OTAzTW1R?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T13:19:00",
+   "Title": "Stocks Fall on Chipmaker Weakness and Geopolitical Risks",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQnh0ajFKUEN1N245WTlkWFBCUjhDczZHOWx0enBIejl0Nm9GdDdvamxMbWhWeHJ3MmpKSGswNWFQVnE3ZXMxd2w4MnRDYWM5NU1ZOUtNMkplRG4tYk1IcmxLOXNqUmRJWGp6eHdpaEs4cmRnX2NkM2FENW1OVVc2SXpjZ2I0LXJjNURkTktR?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-28T13:11:41",
    "Title": "President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With",
    "Source": "The Motley Fool",
@@ -179,18 +207,18 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-28T13:03:00",
-   "Title": "Wall Street Is Divided on Tesla Stock. Here’s What Could Settle the Debate.",
-   "Source": "24/7 Wall St.",
-   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbHBVZ0UtdjRUMUV6YnN3aklIdm13TU5ncFB5TkFHSTBsbTB4QVRVdnNxdEhxRFlVTFlMMkVBMEd3UHhlWmZSRDE4T0lDWEZuQWF4MEZFcGN5TVUtc2NERERlS0RfTlhDRmRGcmYyR0ZuLVNDWVo1TGNYdU1pYVRyUWRSN09tUE1MQV95U3R6MWpmS0dEX3pRS0FJcWJuNXY1SUh0NkMyMmhMeDFhMFk2eUU0SURPWUk?oc=5",
-   "Tag": "Markets"
-  },
-  {
    "Time": "2026-12-28T13:00:00",
    "Title": "Proposed state law would ensure locked out BP workers qualify for unemployment benefits",
    "Source": "nwitimes.com",
    "URL": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ3JKTk9IbmE4VkxzOTVxYWlRQVVvNEM5SVRTUld6XzhQdjRzTFRvcHdOZnZELUpCLWlRd0tmRmswV2lUb0pNTkRPcDhhZ1g4YkFaX2ZHc3FBNWZMRmY0OE9LUDduUy1xZXQtbWJENHR3c1F1b3JqdDV6MHlMTmI2ZG5SV1czYXJFZWVYQm1BN2NyMmVybFJ2SFdTWlFGcnlUVkxZVGg2UFBiX3dYMXdr?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-28T12:53:25",
+   "Title": "Alphabet Stock Has Plenty of Wall Street Support. But There’s a Catch.",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNS2JUcS1TTXB3RHlFendkdWtOU0lTLXNBdFd5anBwRlVjTWVMa3plWlBQYWgzNWpqNFFuTFVhMFIwM1BZaHNfX3pwdGdFYUZDTllrYkdkM2ZNeHd1dS03azlDWFRMbVp1MkRqdVZUa0QwOHllMFNZN2RvaTNuZXVSLWRQSkkydlBJMlFSUmFPbzJSNm9ra3JOcjMyMzNMZFlVWnBsZ0hncl9DLTZkZEc3b0oyWnZ2Z1JYYkFVYmhfNjZpSzF5eWtlUFFqOXhaT3FlakJ4bUtKdDkxNnZnUHU5SGNRLW5icnc?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-28T12:53:14",
@@ -249,11 +277,18 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-28T12:33:44",
-   "Title": "Alphabet Stock Has Plenty of Wall Street Support. But There’s a Catch.",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYjFUWVFoNmdzOFJXdndUVE16ckNJdnFHMnViUTRXRHktOENKcGc0MUpqa21PQlZVdHhibXlwd0l3RWVna3hEME5vWFh0RFJYN2VqWW1TUElUeGRBWDFsNlc5eFlhamhtelJ2Si1ReGFVLU5vQlVZU3k4SVN2anlJNVZsMmVlSnlkMExzY0RiZ0ZhUi1uYkREUEk1aklpaVE?oc=5",
+   "Time": "2026-12-28T12:21:00",
+   "Title": "Cuba Strike, Chip Bill Send Nasdaq Lower",
+   "Source": "WSJ",
+   "URL": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUpkeFRleENEbUVaajFwcGFHVmo0UndTY0NfREYxLXBOUVBOenRpTmY2aU1aZ092ZEhJWjcyX2stRHRyQzRTYlFiYkpGd0xUQTNzM2YxY2dsS3pZZi1JTDU2alVRWXRuV0NvdU5TMXBiQm9fS05vRjBKQ0U5cmVIXzAyWEtPZ21vYmRoTXVGd0hxei0xVTFtbGV5NA?oc=5",
    "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T12:20:00",
+   "Title": "Why The Federal Reserve Cannot Tame US Inflation - TalkMarkets",
+   "Source": "Howl.Link",
+   "URL": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE41dU1mSlEyUzZxbklXNkRzNXNvRmlCOFJDZU9YbWhPWmlicEx3T3o0MGxyUGlpRVZCcE1v?oc=5",
+   "Tag": "Central banks"
   },
   {
    "Time": "2026-12-28T12:18:00",
@@ -273,7 +308,7 @@
    "Time": "2026-12-28T12:07:31",
    "Title": "If the U.S. Enters a Recession in 2027, This Is My Top ETF Recommendation",
    "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONVV0YWpZYmdfeE1pWGN6OWFUS3NWTDIxZktQWk5zazJXRmhWNEREbDBQYW9OdUc1WHVYS19ENXlfanBIdVBiaV9ZWTMyRElUekFGQ3dCQzkzS1FXNzdLb3NLYXcxM2tKSmVpVFlnMzN3X3dHcDhjWVc0bmZ4bXZORWp3dDFicGdCN3ZhYndreGg2OVFvVmxEWHVkWDluZGhzTTg2RGptclFkS3dkdFRUZWFaeE03eFVQT0dFblpoS3dhc0tWLTdBZ3AtWWhXWkVGZ0h0MmRGU2d0dEFCX3cyRy1WUE1uUG9QT0IxUmM2WQ?oc=5",
+   "URL": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNWh6STJYSVZmSmRhQl8tRHB6c2hSY0lzMG05UnRPdVptM1d0cDYxTFNxclFGZm5IVUFlTTNkRU8tSmpLTGRCQ3g4LXZtWkV1UHh2NWc4aFFDRVoxSjhJOTJjMEtQT0EwNjBJZnljZzh3XzJYMzZnS2xBZUJ4V2QxM3lIdWc2clMtWHJvTkdVbFdSUVE5cldDQU5ST2RERXBDRVF0ZTBPaEViZVdwZ1pMTmdaNi1Gc2tDc0M0RGVJS0NyTlRDcFJrc0hYZ2Nha08yUEdsUFN5V3NsVkNiWE5GX3loRHdIZmxpQTF5VlV3?oc=5",
    "Tag": "Economy"
   },
   {
@@ -337,41 +372,6 @@
    "Title": "Why Sandisk Stock Dropped on Monday",
    "Source": "Nasdaq",
    "URL": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xcGp6Nk5lR3Fld1ZPWTA2ckxQYzZ1RWZpXy1CR3I5QUZrSzVtSG5WTUdiNWVWWjZ2WnJMaWdJTkdkckJhR0xldjBVSUN2WFdYc1g2T2l0WGxicVlmN1BXTURvbkR6dDBHTDBfdGtVQy1KMGxE?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T11:57:09",
-   "Title": "Nasdaq and S&P 500 Falls as Cuba Strike Sends Shockwaves Through Global Markets",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-p-500-falls-cuba-165709158.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T11:55:19",
-   "Title": "Warren Buffett's Playbook for Stock Market Crashes: How to Apply It to AI Stocks",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSXY4MUVUYkxtZjAtRFJval9XSG5UR1BYZ2hJZldOTDU1anFpcVpqcVZ3RmhKSndMdmVNb2t2V3hYM1RnWDl2MExlV21obWF3bU1aOGVteXJBRG45VERFbWdFWW5pV0pRTWNXQV8tYWlaVGJqOENTREROVHdiLXFfVHpGaXdKNlc5T1lZak5jbDV3VGxGRGxKZ3U0QS1hT25POE82aHZ3cGFja2tobG9hbmk4cFExSjFIVEdoN2F3ZENaLXJQLWExWDZ6cXNwT1lFOEt1RUlVVmZrcHdJSl9zN0U5QXp3OHBsTFNSQktPUGl2dlotQWVQaGNB?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T11:55:00",
-   "Title": "S&P 500 Analyst Moves: HPE",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RaEtFTkg3ZHQ0UnQyNGduV1Npbl9kRHpxZ2laYU54Vm5tSnlVUVV0eWJxc2o5ZFZfNF9mNWZuVFJ5aEFpdWFfZVZQTVRXRjFWVVpRYTJhYzRMVWRwUTAydkQyZGtYeUU?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T11:55:00",
-   "Title": "Fed Minutes Loom as 2027 Hike Bets, Record Debt and Housing Slump Test U.S. Economy",
-   "Source": "BigGo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52UW94TF9zazBKZGFpNU95WFQ4RjdGN2ZaVzRHWkpIUTBxRmRHa3I3Ykg5SGFQS0dQVzhjUFE5YTl6M2NaYW5fTWwxRGFsaVlMTmd4RjRXRExsZmxmc1Nwb0ZVQTJWTm1jX3QwaXV3WjJ3SmN4V3c?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-28T11:54:34",
-   "Title": "Wall Street's Consumer Staples Trade Takes a Surprising Turn",
-   "Source": "TradingView",
-   "URL": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZEpvWGh4UVlxRFVMRGZaWjZndDgweWtLNW5MaEJYeWJpZExDcE1vQlBNdy1WcmNSUGpDRGJiWW9fdEpQbkJzVWwxampJc0VoZEk4b19RT1pERVhYN2VuZV9YcGxJSVhLYWFKUTBrZWNSbkNyVHdtVHBWM1Uxb0o4Yk5jdGJYZWtTTl9lbkdSTjR6RS01ck90SUZLX0F4SEZxeVhkeEowMjVuSkdZOXNWcEl4enZtaEl4cVdMYg?oc=5",
    "Tag": "Markets"
   }
  ],
