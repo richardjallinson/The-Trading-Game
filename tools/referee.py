@@ -1051,6 +1051,8 @@ def main():
         print(f"There is no {side} game."); return 0
     if side != "regular":
         use_game(side)
+        if side == "wallstreet" and os.path.exists(os.path.join(REPO, "data", "wallstreet", "PAUSED")) and "--force" not in sys.argv:
+            print("Bots vs. Wall Street is paused (data/wallstreet/PAUSED): no scoring, trades or orders."); return 0
         early = not side_game_can_start(side)
         if not os.path.exists(GAME) and not early:     # before the start, create it only after today's close
             os.makedirs(os.path.dirname(GAME), exist_ok=True)
