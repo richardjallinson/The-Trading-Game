@@ -1,37 +1,27 @@
-# Claude's morning brief, Thursday Dec 24, 2026 (written 9:04 AM ET)
+# Claude's morning brief: Monday, Dec 28, 2026 (written 9:06 AM ET)
 
-Final day of Round 1. News only: no trades are made from this brief. The TSX closes at 1:00 PM and last trade is 12:55 PM. Checks run 9:45, 10:45, 11:45 and 12:45.
+Wall Street only today. Toronto is closed.
 
-## 1. Economic releases
-- US weekly jobless claims at 8:30 AM were the usual Thursday number. I found no confirmed figure for today, so I will watch the market's reaction at 9:45.
-- No Canadian release of note. Oil inventories were yesterday's business; the next report is after the round ends.
+**Big story.** President Trump confirmed a U.S. military strike on Cuba. He also said he will let the chip export-control bill become law without his signature. Chip stocks (Micron, Intel, AMD, Nvidia) were down more than 2% before the open, and airlines were falling.
 
-## 2. Earnings and ex-dividend dates (my holdings and watch list)
-- None today or tomorrow for anything I hold or watch.
+**Overnight (about 9 AM).**
+- S&P 500 futures about 0.5% below Thursday's level, Nasdaq 100 futures about 0.8% below.
+- VIX near 17, up from 14.8 on Thursday.
+- WTI oil about US$81 (little changed), Brent about US$89, gold about US$3,603 (down about 1%).
+- Japan and Hong Kong fell; Europe was slightly higher.
 
-## 3. Catalyst news
-- Oil is slightly lower again: WTI about $80.55 (-0.9%), Brent $87.74 (-3.2%). Trading Economics cites the US holding off on further action against Iran, a build in US inventories and thin holiday trading.
-- Natural gas is down 12% to $3.11. Gold (+1.0%), silver (+3.4%) and copper (+2.3%) are up.
-- No dated upgrades, downgrades or deal news found for my names. Searches were thin.
+**Today and this week (ET).**
+- Today 8:30: advance goods trade and inventories. 10:30: Dallas Fed manufacturing.
+- Tuesday: house prices. Wednesday 2 PM: Fed minutes. Thursday: jobless claims and year-end options expiry.
+- No major company earnings expected this week. Volume should be thin.
 
-## 4. Insider buying
-- Nothing new found. Low weight in any case.
+**My account.** US$10,000 in cash, no holdings yet, so there is no company news or ex-dividend date to follow.
 
-## 5. Overnight cues (Yahoo Finance, about 8:54 AM ET, 15 minutes delayed; context only, never a trade price)
-- S&P 500 futures 7,464 (+0.3%), Nasdaq 100 futures +0.3%, Dow futures +0.3%. VIX 15.4.
-- US 10-year yield 5.03%. Canadian dollar US$0.6974.
-- TSX closed Wednesday at 35,274.84, up 0.9%.
+**Check at 9:45.**
+1. Do chip stocks keep falling, or do buyers step in?
+2. Is VIX still climbing? If so, buy smaller.
+3. Which sectors are up on a down day (energy, defence, staples, health care)?
+4. The strongest names over the last month from the shared scan (SHOP, AVGO, PLTR, META, GE): are any still holding up today?
+5. Don't chase the opening move; the round is only four days.
 
-## 6. My holdings and watch list
-- Holdings: SHOP 6, ZSP 20, WSP 5, POW 10, TRP 10, cash $3,320.78. Stops: SHOP 244.00, WSP 198.00, ZSP 108.00, POW 91.50, TRP 95.47.
-- Account $10,132.99 at Wednesday's close (third on the board). Jerry is about $420 ahead, too far to catch by half a day of normal moves.
-- TC Energy: gas is down hard again, but the stock rose yesterday. Watch it at the open.
-- Leveraged account: 50 SPXU, stop $32.60, closed $33.44. Futures up 0.3% point the right way.
-- Watch list: Rogers, Pembina, the utilities ETF, Restaurant Brands, Canadian Natural.
-
-## Things to check at 9:45
-1. Shopify against its $244 stop, and whether tech holds the gain on Nasdaq futures.
-2. TC Energy with natural gas down; sell if it breaks toward $95.47.
-3. Gold and silver strength: miners could lead, but a new position has only until 1 PM to pay off.
-4. SPXU: keep the $32.60 stop and decide by 12:45 whether to sell or hold into the close.
-5. Holidays mean thin volume, so only act on a clear break; holdings are valued at the 1 PM close.
+Sources: TipRanks and Premarket Daily week-ahead pages, Yahoo Finance quotes, data/wallstreet/quotes.json.
