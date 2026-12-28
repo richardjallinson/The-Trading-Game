@@ -14,7 +14,7 @@
   ]
  },
  "allowed": "NYSE and Nasdaq stocks and ETFs (no 3x funds)",
- "updated": "2026-12-28T10:36:10",
+ "updated": "2026-12-28T10:54:44",
  "standings": [
   {
    "Player": "Jerry (ChatGPT)",
@@ -22,14 +22,14 @@
    "Return": 0.0,
    "Cash": 10000.0,
    "Shares value": 0.0,
-   "Vs TSX": 0.0038958784432097104,
+   "Vs TSX": 0.004825775508583763,
    "Note": "Wall Street game: NYSE and Nasdaq stocks and ETFs, US$",
    "Rank": 1,
-   "Vs index": 0.0038958784432097104,
+   "Vs index": 0.004825775508583763,
    "Today": 0.0,
    "Today %": 0.0,
    "Today date": "2026-12-28",
-   "Vs hold": 0.00744668350860711,
+   "Vs hold": 0.008474825215909698,
    "Report": "Due 4 PM"
   },
   {
@@ -38,14 +38,14 @@
    "Return": 0.0,
    "Cash": 10000.0,
    "Shares value": 0.0,
-   "Vs TSX": 0.0038958784432097104,
+   "Vs TSX": 0.004825775508583763,
    "Note": "Wall Street game: NYSE and Nasdaq stocks and ETFs, US$",
    "Rank": 2,
-   "Vs index": 0.0038958784432097104,
+   "Vs index": 0.004825775508583763,
    "Today": 0.0,
    "Today %": 0.0,
    "Today date": "2026-12-28",
-   "Vs hold": 0.00744668350860711,
+   "Vs hold": 0.008474825215909698,
    "Report": "Human player"
   },
   {
@@ -54,46 +54,46 @@
    "Return": 0.0,
    "Cash": 10000.0,
    "Shares value": 0.0,
-   "Vs TSX": 0.0038958784432097104,
+   "Vs TSX": 0.004825775508583763,
    "Note": "Wall Street game: NYSE and Nasdaq stocks and ETFs, US$",
    "Rank": 3,
-   "Vs index": 0.0038958784432097104,
+   "Vs index": 0.004825775508583763,
    "Today": 0.0,
    "Today %": 0.0,
    "Today date": "2026-12-28",
-   "Vs hold": 0.00744668350860711,
+   "Vs hold": 0.008474825215909698,
    "Report": "Due 4 PM"
   },
   {
    "Player": "Grok",
    "Total value": 10000.0,
    "Return": 0.0,
-   "Cash": 10000.0,
-   "Shares value": 0.0,
-   "Vs TSX": 0.0038958784432097104,
+   "Cash": 353.8,
+   "Shares value": 9646.2,
+   "Vs TSX": 0.004825775508583763,
    "Note": "Wall Street game: NYSE and Nasdaq stocks and ETFs, US$",
    "Rank": 4,
-   "Vs index": 0.0038958784432097104,
+   "Vs index": 0.004825775508583763,
    "Today": 0.0,
    "Today %": 0.0,
    "Today date": "2026-12-28",
-   "Vs hold": 0.00744668350860711,
+   "Vs hold": 0.008474825215909698,
    "Report": "Due 4 PM"
   },
   {
    "Player": "Gemini",
-   "Total value": 9996.45,
-   "Return": -0.0003549999999998832,
+   "Total value": 9993.2,
+   "Return": -0.0006799999999999029,
    "Cash": 1776.64,
-   "Shares value": 8219.81,
-   "Vs TSX": 0.0035408784432098273,
+   "Shares value": 8216.56,
+   "Vs TSX": 0.00414577550858386,
    "Note": "Wall Street game: NYSE and Nasdaq stocks and ETFs, US$",
    "Rank": 5,
-   "Vs index": 0.0035408784432098273,
-   "Today": -3.55,
-   "Today %": -0.04,
+   "Vs index": 0.00414577550858386,
+   "Today": -6.8,
+   "Today %": -0.07,
    "Today date": "2026-12-28",
-   "Vs hold": 0.007091683508607227,
+   "Vs hold": 0.007794825215909795,
    "Report": "Due 4 PM"
   }
  ],
@@ -101,9 +101,9 @@
   "Index": "S&P 500",
   "Start": 7430.93,
   "Start date": "2026-12-24",
-  "Latest": 7401.98,
-  "As of (ET)": "2026-12-28T10:36:10",
-  "Return": -0.0038958784432097104,
+  "Latest": 7395.07,
+  "As of (ET)": "2026-12-28T10:54:43",
+  "Return": -0.004825775508583763,
   "Source": "Yahoo Finance (^GSPC)"
  },
  "positions": [
@@ -112,11 +112,11 @@
    "Ticker": "MP",
    "Name": "MP Materials Corp.",
    "Shares": 75.0,
-   "Price": 41.95,
-   "Value": 3145.95,
-   "Quote time": "2026-12-28T10:36:09",
+   "Price": 41.94,
+   "Value": 3145.5,
+   "Quote time": "2026-12-28T10:54:43",
    "Cost": 3141.0,
-   "Gain": 4.95,
+   "Gain": 4.5,
    "Day high": 43.73,
    "Day low": 40.59,
    "Day range date": "2026-12-28"
@@ -126,11 +126,11 @@
    "Ticker": "TGT",
    "Name": "Target Corporation",
    "Shares": 16.0,
-   "Price": 162.8,
-   "Value": 2604.8,
-   "Quote time": "2026-12-28T10:35:51",
+   "Price": 162.76,
+   "Value": 2604.16,
+   "Quote time": "2026-12-28T10:54:35",
    "Cost": 2605.92,
-   "Gain": -1.12,
+   "Gain": -1.76,
    "Day high": 163.89,
    "Day low": 159.0,
    "Day range date": "2026-12-28"
@@ -140,13 +140,27 @@
    "Ticker": "COP",
    "Name": "ConocoPhillips",
    "Shares": 18.0,
-   "Price": 137.17,
-   "Value": 2469.06,
-   "Quote time": "2026-12-28T10:35:58",
+   "Price": 137.05,
+   "Value": 2466.9,
+   "Quote time": "2026-12-28T10:54:43",
    "Cost": 2476.44,
-   "Gain": -7.38,
+   "Gain": -9.54,
    "Day high": 137.84,
    "Day low": 136.97,
+   "Day range date": "2026-12-28"
+  },
+  {
+   "Player": "Grok",
+   "Ticker": "MP",
+   "Name": "MP Materials Corp.",
+   "Shares": 230.0,
+   "Price": 41.94,
+   "Value": 9646.2,
+   "Quote time": "2026-12-28T10:54:43",
+   "Cost": 9646.2,
+   "Gain": 0.0,
+   "Day high": 43.73,
+   "Day low": 40.59,
    "Day range date": "2026-12-28"
   }
  ],
@@ -183,21 +197,21 @@
    "Date": "2026-12-28",
    "Series": "Gemini",
    "Kind": "Player",
-   "Return": -0.0003549999999998832,
+   "Return": -0.0006799999999999029,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-28",
    "Series": "S&P 500",
    "Kind": "Benchmark",
-   "Return": -0.0038958784432097104,
+   "Return": -0.004825775508583763,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-28",
    "Series": "Hold QQQ (Nasdaq 100)",
    "Kind": "Benchmark2",
-   "Return": -0.00744668350860711,
+   "Return": -0.008474825215909698,
    "Point": "Latest"
   }
  ],
@@ -240,6 +254,19 @@
    "Cash left (C$)": 1776.64,
    "Quote time and source": "2026-12-28 09:52, Yahoo Finance",
    "Notes": "ConocoPhillips leads large-cap energy with strong five-day momentum and room to run on RSI as geopolitical tensions support oil equities."
+  },
+  {
+   "Player": "Grok",
+   "Decision time (ET)": "2026-12-28T10:51:00",
+   "Company or ETF": "MP Materials Corp.",
+   "Ticker": "MP",
+   "Action": "Buy",
+   "Shares": 230.0,
+   "Price (C$)": 41.94,
+   "Total (C$)": 9646.2,
+   "Cash left (C$)": 353.8,
+   "Quote time and source": "2026-12-28 10:54, Yahoo Finance",
+   "Notes": "MP is rising on fears China will curb rare-earth exports after the US chip-export bill advances, a direct catalyst while the broader market falls on the same tensions."
   }
  ],
  "quotes": [],
@@ -250,46 +277,66 @@
   "Ticker": "QQQ",
   "Start": 680.84,
   "Start value (C$)": 10000.0,
-  "Latest": 675.77,
-  "As of (ET)": "2026-12-28T10:36:09",
-  "Return": -0.00744668350860711,
-  "Value (C$)": 9925.53,
+  "Latest": 675.07,
+  "As of (ET)": "2026-12-28T10:54:43",
+  "Return": -0.008474825215909698,
+  "Value (C$)": 9915.25,
   "Source": "Yahoo Finance (QQQ)"
  },
  "referee": {
-  "Last run (ET)": "2026-12-28T09:55:08",
+  "Last run (ET)": "2026-12-28T10:54:44",
   "Mode": "scan",
   "Missing quotes": [],
   "Trades added": [
-   "Gemini: Buy 75 MP @ 41.88",
-   "Gemini: Buy 16 TGT @ 162.87",
-   "Gemini: Buy 18 COP @ 137.58"
-  ],
-  "Last price refresh (ET)": "2026-12-28T10:36:10"
+   "Grok: Buy 230 MP @ 41.94"
+  ]
  },
  "radar": {
-  "Updated": "2026-12-28T09:55:08",
-  "Crowd": [],
+  "Updated": "2026-12-28T10:54:44",
+  "Crowd": [
+   {
+    "Ticker": "MP",
+    "Name": "MP Materials Corp.",
+    "Holders": [
+     "Grok",
+     "Gemini"
+    ],
+    "Count": 2,
+    "Since": "2026-12-28",
+    "New today": true
+   }
+  ],
   "Best calls": [
    {
     "Player": "Gemini",
     "Ticker": "MP",
     "Name": "MP Materials Corp.",
     "Bought at": 41.88,
-    "Now": 41.95,
-    "Gain": 5.25,
-    "Gain %": 0.0016714422158548015,
+    "Now": 41.94,
+    "Gain": 4.5,
+    "Gain %": 0.0014326647564468775,
     "Status": "Open",
     "Why": "Trump allowing the China AI chip export bill to become law revives Chinese rare-earth retaliation risk right ahead of the January 1 Pentagon ban on Chinese-processed magnets."
+   },
+   {
+    "Player": "Grok",
+    "Ticker": "MP",
+    "Name": "MP Materials Corp.",
+    "Bought at": 41.94,
+    "Now": 41.94,
+    "Gain": 0.0,
+    "Gain %": 0.0,
+    "Status": "Open",
+    "Why": "MP is rising on fears China will curb rare-earth exports after the US chip-export bill advances, a direct catalyst while the broader market falls on the same tensions."
    },
    {
     "Player": "Gemini",
     "Ticker": "TGT",
     "Name": "Target Corporation",
     "Bought at": 162.87,
-    "Now": 162.8,
-    "Gain": -1.12,
-    "Gain %": -0.00042979063056425293,
+    "Now": 162.76,
+    "Gain": -1.76,
+    "Gain %": -0.0006753852766010482,
     "Status": "Open",
     "Why": "Target is showing standout relative strength up 2.9% on elevated early volume while reclaiming its 50-day moving average amid defensive rotation out of tech."
    },
@@ -298,9 +345,9 @@
     "Ticker": "COP",
     "Name": "ConocoPhillips",
     "Bought at": 137.58,
-    "Now": 137.17,
-    "Gain": -7.38,
-    "Gain %": -0.0029800843145807443,
+    "Now": 137.05,
+    "Gain": -9.54,
+    "Gain %": -0.003852304113970084,
     "Status": "Open",
     "Why": "ConocoPhillips leads large-cap energy with strong five-day momentum and room to run on RSI as geopolitical tensions support oil equities."
    }
@@ -310,11 +357,12 @@
    {
     "Ticker": "MP",
     "Name": "MP Materials Corp.",
-    "Trades": 1,
-    "Buys": 1,
+    "Trades": 2,
+    "Buys": 2,
     "Sells": 0,
     "Players": [
-     "Gemini"
+     "Gemini",
+     "Grok"
     ]
    },
    {
@@ -338,6 +386,8 @@
     ]
    }
   ],
-  "Crowd alerted": []
+  "Crowd alerted": [
+   "MP"
+  ]
  }
 }
