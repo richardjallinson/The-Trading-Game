@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-28T14:36:01",
+ "updated": "2026-12-28T14:50:56",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7481.25,
-   "Change %": -0.17,
-   "As of (ET)": "2026-12-28T14:26:00"
+   "Price": 7483.5,
+   "Change %": -0.14,
+   "As of (ET)": "2026-12-28T14:40:55"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28166.75,
-   "Change %": -0.37,
-   "As of (ET)": "2026-12-28T14:26:00"
+   "Price": 28178.0,
+   "Change %": -0.33,
+   "As of (ET)": "2026-12-28T14:40:55"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50891.0,
-   "Change %": 0.02,
-   "As of (ET)": "2026-12-28T14:25:51"
+   "Price": 50907.0,
+   "Change %": 0.05,
+   "As of (ET)": "2026-12-28T14:40:51"
   },
   {
    "Name": "S&P/TSX Composite",
@@ -32,23 +32,23 @@
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 15.71,
-   "Change %": 6.01,
-   "As of (ET)": "2026-12-28T14:21:01"
+   "Price": 15.6,
+   "Change %": 5.26,
+   "As of (ET)": "2026-12-28T14:35:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.03,
-   "Change %": 0.04,
-   "As of (ET)": "2026-12-28T14:20:53"
+   "Price": 5.04,
+   "Change %": 0.16,
+   "As of (ET)": "2026-12-28T14:35:53"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6968,
-   "Change %": -0.07,
-   "As of (ET)": "2026-12-28T14:36:02"
+   "Price": 0.6967,
+   "Change %": -0.09,
+   "As of (ET)": "2026-12-28T14:50:56"
   },
   {
    "Name": "Nikkei 225",
@@ -165,6 +165,27 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-28T14:31:14",
+   "Title": "Stock market sinks after U.S. airstrikes against Cuba",
+   "Source": "CBS News",
+   "URL": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T14:30:00",
+   "Title": "Q3 Real GDP Was Unrevised at 4.3% With Corporate Profits at a Record",
+   "Source": "RealMoney Pro",
+   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeThvZTJ4SnpVN1Z2RE0tWE8zVFp1MkRSOXRoeFU3YTd5XzJMMlRWV1psS2Q3OGdkQXV4ZERKeFBfRDNOT0VqQ2diZXVUbng4VC1DdGg5aGdXUl8zbzhNX0REblcyWWM5dzlmMmxXNmdSTlowaHRUWVNMNzk1VnVTUUw4UklzS294LWpFdFVJb1pzSDhsTFRVSGRCU3F0b1g1SnB1MDl6OEFVbGlQNzJKOQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-28T14:26:00",
+   "Title": "Phone access returns for Kansas unemployment claims after cyberattack",
+   "Source": "KCTV",
+   "URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS0Fhdm9OT015RXVtTFB4cFFnRVJtWEY1RG1sWWFKTy15WlJBcGhER3N6TFRXUDh0YWZfRlpYTi10TnNDSEpHRHVpUjBhYXFCZGtYUTZueWtFVmkyQWJ4OGlOZG9yTjEwOGU0ZThHTWVlaXZFMWp6cE9RN2V5V3A4ODItS2ZDLXI1WVRBbXR0TXdWb0dVLTVCS04tVzFZRksx?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-28T14:16:50",
    "Title": "Brazil’s Treasury sees debt-to-GDP ratio rising through 2031",
    "Source": "WHTC",
@@ -191,6 +212,13 @@
    "Source": "Deseret News",
    "URL": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWXFDamFZZ3NsSTluOFBwUExFT19HdGVib3hiVVhGR1RZMGppTVBNNHlQeUc4TTc1alNIazU1bG1ucjBLMWhmOXdOOGxnMlUzTDFucW5wczFVX1JvVFZqOGFHN0FZbk9LNlYzV2NOa3BiSEwzUS1YRkwtWjJjS0g5ZGY4cHJiX2UwUndLcjI3S19GRElHNlRUQl9JSXN2OXdRdjc4ODBTR0JfdUlWblRtSXJyWnpoWjlyRVZRMVVMTjlSU0ljNm9DY19TQm9YU2tKc3d3eFNZVWtSQm5ZdjdySkx2bDlUaXEwZHA2SzNYc2ZZSUdLb1hV?oc=5",
    "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-28T14:09:09",
+   "Title": "Cuba strike market jitters likely to fade unless conflict widens, deVere CEO says",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/cuba-strike-market-jitters-likely-190909762.html?.tsrc=rss",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-28T14:07:30",
@@ -222,9 +250,9 @@
   },
   {
    "Time": "2026-12-28T13:57:38",
-   "Title": "Trump calls Federal Reserve ‘most dangerous enemy’ of United States",
-   "Source": "Yahoo! Finance Canada",
-   "URL": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObVpxYVo4T0lUVHVLVVRHVEZWX1BNXzlTaUZ2bXdtZjlnUzNNbkFFYTE3eHJYaUk5NmYzQVhnM2N6V2g0TmRNcTdLQ29ZaEY4c01ERnpLR0haUlprbWppdlVKTS1GTW1BdW5RMFlKTW1qaWdNQlhEb2lXbnpvcllFUFRXcVdiVFpqbmpv?oc=5",
+   "Title": "Trump calls Federal Reserve 'most dangerous enemy' of United States",
+   "Source": "upi",
+   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVTBsQ2ZUVzd5dXRvbVRydzA1WjBSLV9yV2Utc1ZUZmJ2NndNeXhULWIwSmxwNXM3bDRkUzMxdnBkM3RMa0xaTTd0XzA5eUxUSW5oRGd1X2dGUFNXSW1vQVNkWTl0VXdVSTYxNWdyc2tVQ2Q2amd6OHB4cnZCejVtQ3BLSko5RVNRMlhBZVNzd0hCRTl3WGlOMmxlbDZKVHZ0SjNkVTJZaGNIX0ltMkk1ZGF30gG3AUFVX3lxTE1DMzZDRXNiT1JwVHZMM1M0dDVzVEQ0VzRqLWdESVhCcW1ZMUFKRERPT1dyWVRMVktOSEZvcVJOOU9tNUxGR1VSMHN6a0JIZHAzS0pYSm95dFMzZElSOTZQT1dVX1hMbjJKZ0dQc2RpbE82Y0JpMmVpbXJVZjZDcEJ6a1VXRm9CQ29acGVzTm1scDYtVUtvR1lPeXhUNk9QZlprYk5INU9PZmFSNXJfUXRZZGl1b000MA?oc=5",
    "Tag": "Central banks"
   },
   {
@@ -345,34 +373,6 @@
    "Source": "Business Standard",
    "URL": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS0wtdFl3emlpSGg2R2l4dko2blk5WjMzV291MS1ZQzZpSHlabVNjWnhEaG1xNDZ0cVN6QTJzSGlzaDYzdHpqY1NGWHdvQURzYU5HWjZYOWhqOGotMmlBUVNPZzRGTHRZdThrdFR0YTJKR1ZvVGQwVjZ1WkFtM1p5QmQxU2xHcHBhWkUyM0pPVW9XWWtpQ3RvbDl3SkJJZDJOcWU4VFlNQmRLQ2ZEdlZTNzVoSkFFRWN1U2dJb3A2QlA5dmtJT09SYWJWTDZ4bGVnX0JzQ9IB2gFBVV95cUxPamJTcC1jTHBVSDBYNm81dF93WlIyQUxKS1dxR3M2ek1CN0IxRXQ1RUdBenMxSkZZYmxsSWdUQkNWMEhfUGx2M0hpNTJMaUljbnNSVjFnZHNhYTNEMUZNd0N6Sl9LTkxkMnJ2M29ocHJzZWhDMXhIblpLYVE1aHJid281ZGFPQ1RwU0gzd1Z0cDNRaV9VbjVKUGFrX2FFZVZIVGkxcm84RFNuTU9vam9NRW02d0ROWi1ST2RIeW45OU83RjJ6bXkzazVzbmhMQ2ZFRVlrdWMxeFg3UQ?oc=5",
    "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-28T12:42:00",
-   "Title": "Trump says Fed a bigger enemy to US than China, Russia",
-   "Source": "The Hill",
-   "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZkxlZ2YtWkdqSnBVdzFVa3ZYYXM3VzBORDRZS0F5cFZiclpQaEg0ME00Tko0UGZ5NElJdmNoQnNDUHM1SlFaVmZGNUJBeWh5RGJsUjNFYnhxaVRia1dnWGdXaWFsSjVyZ3c4UnFmOEFhcm9yU2hLOElFcXh2THItaU9IUnRYSFI5WTlaeUVpMzBVRGowYWxrcHFfUTgzSUFwR05vbNIBqgFBVV95cUxOaVlMS0hIdzRCRUdMN2RRSmpYNE1IY3lQbVBablF0TnFRd2FsZ0o0Q2xuajRWZE5ScnlxUGRqYnlxVFY4RmZ1NW1JcFVOQm52Vm9YdXZRd0VvaTltYWVQRjNvRnVnUGZjY1ljeTllU2J0YzJUcmpabHkxeElkc1ZnSV90N1VLWS1rQ05BNXF3eEhIMjZNMXh4Qlg0MFE4Z0JLdDFuaUU2anhCZw?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-28T12:34:00",
-   "Title": "Swiss Market Ends Higher For 5th Straight Session",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUW4tM2pNbkIwbTh6UGR6UnpqZFVMTHROS1ZkQ1ppV2dVYXJDUUg0aFpmQjNJUjQwaWlDSVhuZUVZYS1hWV9FM0pmWUNBdjdNV0hMVnF1OThGOGp3aUJQaUpranFidXBOZnRPcmdQOXo5R2RhV210MnVtZGJ1M3BEbV9xWGQzZw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T12:31:28",
-   "Title": "Financial predictions: What's next for inflation, interest rates, home prices and credit scores",
-   "Source": "Hot Springs Village Voice",
-   "URL": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOR2Y3YUVfWk1NWXExeVZLUW45QzVsN2Njc2YyVS1CcUtEZ3FQbHRsYnVIN3dtZ05EMElCNFd0Q04wZVJXTkxiZ1QxbFJZUUxqRUV6dGxJVjd4d1RvRW9BdWNoTmNOX2o2Sll2R3RmeURiQ0dRalFpaGxaYnFudkxMTnJieGhmYUtnRWx1YlFWYVRTTkVhRmhSbW1JMnNsQkd5UnhTN29LVXZrSGVBVUM0aFp0YlRVczBLdGVsS2FDYkdEVHJZNUtxZDcyWS1TUS03amV0RExkaWtsSk1J?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-28T12:28:16",
-   "Title": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXFuMkUxR1dGNHNhaUVzODdCbHpid0Mwcm92Z3J5dTNReEh3S2ZERHlXRGY5VG9rUzJ5TlF1eGg0OFV1Q1FCUFk3ZDNBUlFlc1VkMEh3RmlIQ2VlR25HTGYxemlBbXFNdEd5LXYtRDBsejdOQWU0SVowUlNwTGlJdkRpbnJPcERwZ3hJN09kQkxmTUtlZnpyVFdxYktLT0ZqVVFfNnNGUlhTLWtNeS1XT1Rrdw?oc=5",
-   "Tag": "Markets"
   }
  ],
  "sources": [
