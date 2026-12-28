@@ -2,7 +2,7 @@
  "game": "open-wall",
  "test": false,
  "currency": "USD",
- "updated": "2026-12-28T11:37:02",
+ "updated": "2026-12-28T11:52:53",
  "standings": [
   {
    "Player": "Richard test",
@@ -11,7 +11,7 @@
    "Return": 0.0,
    "Cash": 10000.0,
    "Shares value": 0.0,
-   "Vs TSX": 0.004353425479717954,
+   "Vs TSX": 0.0036590305654878863,
    "Note": "Joined Fri Dec 18",
    "Joined": "2026-12-18T10:44:37",
    "Name key": "0992418990c2",
@@ -19,7 +19,7 @@
    "Status": "active",
    "Share": "everyone",
    "Hidden": false,
-   "Vs index": 0.004353425479717954,
+   "Vs index": 0.0036590305654878863,
    "Today": 0.0,
    "Today %": 0.0,
    "Today date": "2026-12-28",
@@ -32,7 +32,7 @@
    "Return": 0.0,
    "Cash": 10000.0,
    "Shares value": 0.0,
-   "Vs TSX": 0.004353425479717954,
+   "Vs TSX": 0.0036590305654878863,
    "Note": "Joined Fri Dec 18",
    "Joined": "2026-12-18T20:55:26",
    "Name key": "ca0334807d5b",
@@ -40,7 +40,7 @@
    "Status": "active",
    "Share": "off",
    "Hidden": false,
-   "Vs index": 0.004353425479717954,
+   "Vs index": 0.0036590305654878863,
    "Today": 0.0,
    "Today %": 0.0,
    "Today date": "2026-12-28",
@@ -69,7 +69,7 @@
    "Date": "2026-12-28",
    "Series": "S&P 500",
    "Kind": "Benchmark",
-   "Return": -0.004353425479717954,
+   "Return": -0.0036590305654878863,
    "Point": "Latest"
   }
  ],
@@ -78,18 +78,18 @@
    "Name": "Grok",
    "Player id": null,
    "Kind": "Bot",
-   "Return": 0.0015410000000000146,
-   "Total value": 10015.41,
-   "Today %": 0.15,
+   "Return": 0.001954999999999929,
+   "Total value": 10019.55,
+   "Today %": 0.2,
    "Joined": null,
    "Rank": 1
   },
   {
-   "Name": "Gemini",
+   "Name": "Claude (AI)",
    "Player id": null,
    "Kind": "Bot",
-   "Return": 2.0000000000131024e-05,
-   "Total value": 10000.2,
+   "Return": 2.999999999997449e-05,
+   "Total value": 10000.3,
    "Today %": 0.0,
    "Joined": null,
    "Rank": 2
@@ -135,12 +135,12 @@
    "Rank": 6
   },
   {
-   "Name": "Claude (AI)",
+   "Name": "Gemini",
    "Player id": null,
    "Kind": "Bot",
-   "Return": 0.0,
-   "Total value": 10000.0,
-   "Today %": 0.0,
+   "Return": -0.0007299999999998974,
+   "Total value": 9992.7,
+   "Today %": -0.07,
    "Joined": null,
    "Rank": 7
   }
@@ -149,9 +149,9 @@
   "Index": "S&P 500",
   "Start": 7430.93,
   "Start date": "2026-12-28",
-  "Latest": 7398.58,
-  "As of (ET)": "2026-12-28T11:37:04",
-  "Return": -0.004353425479717954,
+  "Latest": 7403.74,
+  "As of (ET)": "2026-12-28T11:52:55",
+  "Return": -0.0036590305654878863,
   "Source": "Yahoo Finance (^GSPC)"
  },
  "quotes": [],
@@ -169,7 +169,7 @@
   ]
  },
  "referee": {
-  "Last run (ET)": "2026-12-28T11:37:02",
+  "Last run (ET)": "2026-12-28T11:52:53",
   "Filled": [],
   "Refused": 0,
   "Waiting": 0,

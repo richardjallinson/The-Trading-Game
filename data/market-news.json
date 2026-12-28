@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-28T11:36:44",
+ "updated": "2026-12-28T11:51:16",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7454.25,
-   "Change %": -0.53,
-   "As of (ET)": "2026-12-28T11:26:45"
+   "Price": 7458.0,
+   "Change %": -0.48,
+   "As of (ET)": "2026-12-28T11:41:17"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28005.75,
-   "Change %": -0.94,
-   "As of (ET)": "2026-12-28T11:26:45"
+   "Price": 28038.25,
+   "Change %": -0.83,
+   "As of (ET)": "2026-12-28T11:41:17"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50813.0,
-   "Change %": -0.13,
-   "As of (ET)": "2026-12-28T11:26:44"
+   "Price": 50790.0,
+   "Change %": -0.18,
+   "As of (ET)": "2026-12-28T11:41:12"
   },
   {
    "Name": "S&P/TSX Composite",
@@ -32,23 +32,23 @@
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 16.19,
-   "Change %": 9.24,
-   "As of (ET)": "2026-12-28T11:21:46"
+   "Price": 16.09,
+   "Change %": 8.57,
+   "As of (ET)": "2026-12-28T11:36:16"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.02,
-   "Change %": -0.08,
-   "As of (ET)": "2026-12-28T11:21:43"
+   "Price": 5.03,
+   "Change %": 0.0,
+   "As of (ET)": "2026-12-28T11:36:13"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
    "Price": 0.6962,
    "Change %": -0.16,
-   "As of (ET)": "2026-12-28T11:36:46"
+   "As of (ET)": "2026-12-28T11:51:17"
   },
   {
    "Name": "Nikkei 225",
@@ -60,9 +60,9 @@
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 6284.66,
-   "Change %": 0.44,
-   "As of (ET)": "2026-12-28T11:21:45"
+   "Price": 6290.64,
+   "Change %": 0.53,
+   "As of (ET)": "2026-12-28T11:30:00"
   }
  ],
  "brief": {
@@ -165,6 +165,41 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-28T11:47:34",
+   "Title": "Stock market sinks after U.S. airstrikes against Cuba",
+   "Source": "CBS News",
+   "URL": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T11:41:15",
+   "Title": "Holiday Sales Rose on Paper, but Inflation and Returns Loom Large",
+   "Source": "WWD",
+   "URL": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcEZUdFd2NWoyNzgzM08tYVhRX3RUMFNXOF85eXFFOFYxM0lzUkZxNE11V3VnQUdKRGM3WFpQVDVlbDhDRVBKN1VXb0N6TkVHWHdwM0hhM2kwakU2YUpSN01CWHZnQ0ZRaE55UEFCOUR2N1E1dklkVG10ajN0YV9SUWxzTUhTaTItYl85TE5MM3psbUNjTC04T3dBLXd0YUxMVkVSQ19GckdPQ0FocjZ0SG94OTVraG9l?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-28T11:40:00",
+   "Title": "Stocks Retreat on China Chip Curbs and Cuba Airstrike",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQjBrb2lfQjdpOTZPaUtHNGhGR1pWenRRUTVWOHFZZTdpTkhxWHNRcFpDNmlSaXYydGRoVXJTWVBiYWx4bzJfQmxrN3JFUzAwMlVFR0t3eDNDNEtaNG9NekU2bUdka2hvZ1J4UGJhYlNBY3lJVWlVVE1JNWNXZ2NJS3NPU1Rva2dqdHc?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T11:37:00",
+   "Title": "Missiles Hit Havana, and the Stock Market Barely Blinked. Why the Rally Is Still at Risk.",
+   "Source": "Barron's",
+   "URL": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTXdyVEQ3MlVKdTRuVTR3c1ZCdXcxalZvd01fejRuQ1EwTEttRUs1RWxLcGZSeVE4NzFOcTc0bGdIYWxEWHhZSTZSMHYzREVrMFBCbWRQcDJRSEUyNWo4aFlWMDZPSFB3YkFCUU9oSHMySHRGbllOQll4d1pGUWRUX19seVBqUQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T11:35:00",
+   "Title": "Ranking the Best Magnificent Seven Stocks for 2027",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VUkdYalp0Y3ZyQjI3Qkplcy1FSXVwUFdkb29PLS1tbzRzT01aaHk4Rzdrajh2U0ZXQ0x1YjZFWkRQT2prRUdaQ2Z1emd0X0ZPd1Y1TWxJN0duaHN4N3pOTE9xcGYzMV9vTlhrQzRmTDJoUnFPMS02QTZpcGFUUHc?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-28T11:32:57",
    "Title": "Cuba Cuts Diplomatic Relations With US As GDP Set To Shrink 12%",
    "Source": "Forbes Middle East",
@@ -172,10 +207,24 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-28T11:30:38",
+   "Title": "This Strategy Beat the Market by Almost 2-to-1 in 2026. Here’s Why You Shouldn’t Use It.",
+   "Source": "Yahoo Finance",
+   "URL": "https://247wallst.com/investing/etf/2026/12/28/this-strategy-beat-the-market-by-almost-2-to-1-in-2026-heres-why-you-shouldnt-use-it/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-28T11:30:01",
    "Title": "Warren Buffett's Playbook for Stock Market Crashes: How to Apply It to AI Stocks",
    "Source": "The Motley Fool",
    "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNGJhNmI1enZYODYtLTl6SW1JVXg4U0lQRUxBOWJQenYySGRZUXJBMXhCbGJET0FOUk00V25ueVVSZWh2dUFpLXFITmlCVzUtdHVHZm82b1FLdEVsa193Ml9wR3d5TlVhN2RUWFdxa0RTdzVzS0t0Yy1DYWU2STFLRmV0U1ZqSElrcjJ2dkFoNjE0czBRX19ZdnE1aEdlZkdVcV8tY2o4bXhTcDRMRThGeUQ2OFI1UjRRZnZ5MXR3?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T11:27:11",
+   "Title": "Why USA Rare Earth Stock Is Rising Today While the S&P 500 Falls",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQS2E2VUhPVHRHclpIWjdtUEczQjFuXzBPeE1fR3d5NW1EMWhJX0FIU0xwY0prZXVmY3p5U1R1S3JIS0x3YXlrQ3NWQXNSNGFXbTNqcS1DSXNiTUlwbDZ1X3pmQUZVQlVmZjZOaGMydFdXdmFNVl9saERrNnBDVFEwNUdSd0RyRzNzVXA4Y05FSEhVa0hxZUFJWUMyWWZ0a0JsNXhCVHNXU1ZIWGJFWjlHUVZ0QlRvU0w4RTJaWk9nQk5hZVJfaWpYTjZLTzY1Q3ZiVjhMZzFBMDU4WjU4WE9xTG5jU2Q?oc=5",
    "Tag": "Markets"
   },
   {
@@ -186,17 +235,17 @@
    "Tag": "Central banks"
   },
   {
-   "Time": "2026-12-28T11:20:03",
-   "Title": "Why USA Rare Earth Stock Is Rising Today While the S&P 500 Falls",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdFBOSzlmV282WmtBWUwzcGpGbW41MW5HczBHMENCcE9UektWODF6WVI0TkozTTQ0NmVhUV9zYWI3WVU4cXFRSlg1MHVHRkV6RGJJVXN2RkNSb1ZrUXpUMUVZaDBWSG1GTkRnVk9wRDRkTmdiWHhUNXJVVi05dFhnVW9FRWxSdW9XVXQ1bHAwRlhqejQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
    "Time": "2026-12-28T11:12:02",
    "Title": "Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years",
    "Source": "Yahoo Finance",
    "URL": "https://247wallst.com/investing/2026/12/28/forget-palantir-and-nvidia-comfort-systems-beat-every-sp-500-stock-over-5-years/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T11:11:24",
+   "Title": "US stock bull market under pressure as 2027 kicks off",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
    "Tag": "Markets"
   },
   {
@@ -324,55 +373,6 @@
    "Source": "Nasdaq",
    "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX01YYnI5TFE2aDNKeEtNWFF5OWhJdTVldGNfaTZHZURSRUkyOXdwUERlVTRreEJnTTVoc1JmU3ZkbmR2ZEJhS01aT3RCeS0wYkE5MDhNUHpXS2xGTXpfRlU0NnpEeGlodjNiVnFBZC1XU3BVSTNkYk9rTlhrYjN2SThVcWFFNlF5cU0yUEw3dGd4S3Q0TTU1aHA3aXV5bFFvYmJoeWNENzkwQ2ozaXBDUw?oc=5",
    "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T10:37:34",
-   "Title": "Every interest rate move ‘is live,’ Macklem tells Globe and Mail",
-   "Source": "Canadian Mortgage Trends",
-   "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTm9lakJ1OUxHcmJTd0JqTmIwUGc1ZzVNalhTUkI2VzZ6RHp2d25TU3FQa1VpZFVJUDBZcEVJZlJwN1FneWVKYWJaWklJcDg2SHhEdTMyaUt2VjhDZzhSNUdzRG5YMVQxZHZtQ0N6My0waU1Fb25LWWVDckpkNlIwdmJfbkZUOEJnajFubS1pU0ZHcnhOQnhuU2xHX2thY2Y3bWdkNjZQQ1EtNzd4a19ONnlTOG9COVRScUEtWG53?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-28T10:35:56",
-   "Title": "S&P 500 Gap-Down Movers in Today's Session: MRNA, NCLH, COIN Lead Declines",
-   "Source": "ChartMill",
-   "URL": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPczY5QlhBQXdsSjN4cm5JQkdMclB3aTAwQTN6Y3dOb1R5cUhvMW85QWVFQ2hya2xpaTNIYkYwUDBsSTNDS1Y1T0RzOGFmMDN6M1dYUno2MVZaNlhURXlIdnZpdlp3T29NOEJEblBBSGtTeFlkUks4LTc0NjVhYjBHaTVVQmoyTnhLMG81enJvaE9HOGsxaDhZdFN5SEtMT3luZkZiMU9GOWFrUkxjTEdwS2wxbF94VG9VWm5EYg?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T10:33:47",
-   "Title": "Inflation Fears Drive 66% of Older Americans to Prioritize Wealth Protection over Growth",
-   "Source": "FF News",
-   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZVFDZzBQTmQxY0Noc3hETGdSRlpCa1J2cnVWcWlNRnhxcWxQWE85dWhfUHJrbEpRYWx0SUs2a241ck9wbHVzMTRDZ3BtVFlXOEJSTjRCRzgzdlg3SG9yOWNRNHFRNFZRRFUxcnB4dlpWZmEtRUVDT1pDUGlZWGpwODdpbXd1dnpUdVlESUVHTklyWmJPSFRqYnFZUjdwejliQWwzdXg4eE5jNmFMcTF6b3NoMA?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-28T10:28:00",
-   "Title": "Chegg Announces Reverse Stock Split",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xNEtPQnZ3YnZXNFQwUmJjVDdYSkJvdUZRYzJjLURnME56MTM0THYtRkE3MFhYNVZGNG1nUU85c0g2QU1scGl0eUZyU0ZuYVF4RnlrTUdIaE9kZWVQcGNXckVlUGlvR3hjY3pPUmdhMi0tRXpXWHc?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T10:23:00",
-   "Title": "3 Dividend-Paying Stocks From the Railroad Industry You Can Count on",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/3-dividend-paying-stocks-railroad-152300281.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T10:20:04",
-   "Title": "Did Inflation Build UnitedHealth? Mostly Not",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.trefis.com/stock/unh/articles/631202/unitedhealth-s-sales-grew-from-94-billion-to-448-billion-in-15-years-how-much-was-inflatio/2026-12-28?.tsrc=rss",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-28T10:20:00",
-   "Title": "Fed’s Inflation Dilemma: Economics vs. Politics",
-   "Source": "Palisadian-Post",
-   "URL": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GbGxQSGZHZkJXdmN0ZFQ0TmpKMF9BZFZEblktSDdlLW53Tm9UMFN5UmNZa0FXZE1oSnZ2eWlqNWdFN1d3bUhMUmhnMVQ1N0U2NUtpTnAwbDFHSWNlYXBwNTFfdkhvMjBTUDFCWmE4UHJHZTlp?oc=5",
-   "Tag": "Central banks"
   }
  ],
  "sources": [
