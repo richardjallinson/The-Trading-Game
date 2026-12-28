@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-28T18:19:11",
+ "updated": "2026-12-28T18:33:16",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7479.5,
-   "Change %": -0.01,
-   "As of (ET)": "2026-12-28T18:09:09"
+   "Price": 7484.75,
+   "Change %": 0.06,
+   "As of (ET)": "2026-12-28T18:23:10"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28180.0,
-   "Change %": -0.02,
-   "As of (ET)": "2026-12-28T18:09:13"
+   "Price": 28230.25,
+   "Change %": 0.16,
+   "As of (ET)": "2026-12-28T18:23:16"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50856.0,
-   "Change %": 0.03,
-   "As of (ET)": "2026-12-28T18:09:09"
+   "Price": 50864.0,
+   "Change %": 0.05,
+   "As of (ET)": "2026-12-28T18:23:01"
   },
   {
    "Name": "S&P/TSX Composite",
@@ -46,9 +46,9 @@
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6968,
-   "Change %": -0.07,
-   "As of (ET)": "2026-12-28T18:19:11"
+   "Price": 0.697,
+   "Change %": -0.04,
+   "As of (ET)": "2026-12-28T18:33:17"
   },
   {
    "Name": "Nikkei 225",
@@ -165,6 +165,20 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-28T18:29:57",
+   "Title": "Cyberattack keeps Maine unemployment system offline; payments begin reaching claimants",
+   "Source": "WGME",
+   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMkpybC1HM0VNaW5FQ3JzcGNlbkdkRWU0R2pSbjUtQjlvM0lBN0tHU2pHNWszVmxCUE9sVWFXc3I2alFHT2ZjSkdoNHRUN1ZFMjRYLWpnWEFJMmRpc2dXU05DVkZ5U0RWN1pnVVF2b2I1WUdBQ3pnTTBTdlBid1k0TGhYOUhTb0hBWFNkVWNvOHV0Um9HZGRVaWlQR1A4dmd2VEszUTMza0JydUx4Y2N2OUEzOA?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-28T18:26:16",
+   "Title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
+   "Source": "ABC News - Breaking News, Latest News and Videos",
+   "URL": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9VWDRaVjBWaTlZeVZTd0tEaFJvaXVmdkI4X2hRenlaQzYzTHR2Z2IyYU5RaFN4N1RxanZmRUtUMkpGSzlVVXp1V2ZYV2syVXZJTEtZSFZVT0NYd3BWN2VlUGRLN2xqb3VyVGZ0ekhhR0Vha2tBTkNONUFYQnBfZHI4T2U2NzhWTkNkeW5rcW1wNFI2QVNhVmpUODHSAaIBQVVfeXFMTXprS1FCQUxHV0w4c2hjUkpvN2pDb0Q0UG93eVVSTEVPdDVMMG50OWQ1VC1GRVZWYk1mMlQyeUdKS0dVYm9kS3JZZVdoT20wVGpRUTZoUnJneFJYVV9yQ2hHUGFoQnJRek9fSHN0SlhZY3NWM1VoNEVRY0dNMmxiNE9OcFFjcndZWm82Y3dXbDVlOTJlUjh3N193THRRZzFtcTV3?oc=5",
+   "Tag": "Central banks"
+  },
+  {
    "Time": "2026-12-28T18:16:43",
    "Title": "Sanara MedTech completes merger with MiMedx Group and delists from Nasdaq",
    "Source": "Investing.com Canada",
@@ -195,7 +209,7 @@
   {
    "Time": "2026-12-28T18:05:00",
    "Title": "China's 2025 GDP Final Verification at 140.06 Trillion Yuan, 5.0% Growth Matches Preliminary Estimate",
-   "Source": "finance.biggo.com",
+   "Source": "BigGo Finance",
    "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UdnUzYlNmeFdJSzJrZmNMMTh2c0FOLUhUMU44ZExQbktUWGFob2RZWEh5MXVBTlRYaG42V1B2cERSWlhmNG9oOHdmNW4tWXpmU2lGR1NhSTFhTVNLbHE1R2xxSTVQbzNsOWktSVdJQmk0dGctUkE?oc=5",
    "Tag": "Economy"
   },
@@ -219,6 +233,13 @@
    "Source": "CU Today",
    "URL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVkVqZUY4T3hSS0pudkotYmxSWnZKSU9FcXV5ZUJzTDdOd0pma2R1eDdUSG14clo0TTZRcmE3M1lrWHEzRnNuNjFBaHptZldoMkZod0pjVUFTRDhEc2ZrUUgzTjFONzBMVUYzTW5PVjZsRGRSV2xvbEdzU2lEQ1U1MHdiMXhjVnFhdmlydktXaUprSExPRHFGNW9fLThVQW9TejE5dWNlNTNlWEhwYWYtRWVLOVhZV3c0V24xWVhheGNyRzA?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-28T18:00:00",
+   "Title": "South Korea Shares May Extend Monday's Losses",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa2ViRVA1WXJzWGkwYzhIR2hmNjZpM2t4OWNUVVZoMFR5R1JRS3ctY21tTmllMF9BLXdCaFNfMzhpSVBReHVvOHBfZEZ2VURhQW5VaTJ2ZnA2VUJoWGhEU09aVzVEQ19iSktSWmhOY0tXNWhSRENDWC1zWFd3bkJMTmZn?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-28T17:57:27",
@@ -256,6 +277,13 @@
    "Tag": "Markets"
   },
   {
+   "Time": "2026-12-28T17:43:17",
+   "Title": "Unemployment rate down, labor force grows in Heart of Georgia",
+   "Source": "The Courier Herald",
+   "URL": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRjNscmRfbmtTWVE5M3lncHFfaGhSLTljcG1NWTJSeEVsVzNSUm1DR2pJcFhQNWRfNDBOVHdpY080WUJFbm5TUlRqT3BPQUlGbngwdTgtWUtVTVFIMW5PdDM2RHFTbExWNkswYU9ZbVMtZ2Y1NWFzcGRHVV9JeTF3NjVnSGRrWWZoVUxtblR0MmlUVUp4TVlF?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-28T17:43:11",
    "Title": "US stock bull market under pressure as 2027 kicks off",
    "Source": "Reuters",
@@ -284,6 +312,13 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-28T17:32:00",
+   "Title": "Maine unemployment claimants face long waits as online portal remains offline",
+   "Source": "WABI",
+   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc2x4bDB6eG5XZ3dSTWhkbEtuaTFwa0UyYzR6eHhXQzZnd0FlYVZ2Z1ZSM2VCVkMtUEVhX1BSWVl6c2dDLXZHNS1CNU52Uk1ZaXJhWXpGLTBqUnVNVUgtdXk2M3Z1dlQ5bnF5SVh0MDdySzJOazFybVBockVFQlRmVk83cUdnM3ZKM1RvX1BmQ1lHekNEQnYyZkxWUVFNTTQ2WXFPbjZQbzc4QdIBvgFBVV95cUxOeGMzM3B0NGF2ZFFjVDhKcTBhWGtvVGFfRzlPdmhyTXZ4dUhCUFkwVXQ2c0xRX2tQdjB1Nmp2LVRXZ01WRFpOOGJBWmlDamFvOU5lZ2t1SmZOOVNiMzNCRERJV0xiOFlzSjc1MHpGNmUtYlE2d0ZzUEVkbWtwOXZMaTVGYTlDS01ZYjRTTHc5NWxtUjR5NkRmV1owZl94ZzRnYlZMRmNuM01pczVEQ1dvcjJBRFFsZ3gwRzBUeENn?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-28T17:31:00",
    "Title": "Dow Jones Futures: Trump's Cuba Airstrikes Spark Stock Market Losses",
    "Source": "Investor's Business Daily",
@@ -293,8 +328,8 @@
   {
    "Time": "2026-12-28T17:22:30",
    "Title": "Stock market sinks after U.S. airstrikes against Cuba",
-   "Source": "CBS News",
-   "URL": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/?.tsrc=rss",
    "Tag": "Markets"
   },
   {
@@ -337,41 +372,6 @@
    "Title": "Bruker's Sales Haven't Caught Up With Its Stock",
    "Source": "Yahoo Finance",
    "URL": "https://www.trefis.com/stock/brkr/articles/638979/bruker-s-sales-haven-t-caught-up-with-its-stock/2026-12-28?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T17:09:00",
-   "Title": "Royal Bank of Canada Amends Agency Agreement for U.S.$20,000,000,000 Global Covered Bond Programme",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQb2hmREN1T29HUWZJZE5YSWZnOFdvczVGWmhlajktSEt3UENSVFlTZG5lTDFuNlBtNVQzdmdnVHZyMFFxcWh0THFNbUhEb2RGa0hkaFgtanNSbVdRc3RWRG5MRUoyYXVwcm5HNDdDNkZIOGRkWDhnVWg1YUs2aW9hd1BxRGF2LVdEOXdiNlZaQkgxdjBSZUp3d0lJMk9aSUczUkh3bkRsbEN4azBnNFkxOGtrYkdPOEV2bFE?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-28T17:03:24",
-   "Title": "Kansas unemployment claims can now be filed by phone after AI-driven cyberattack",
-   "Source": "KSHB 41 Kansas City",
-   "URL": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX2R0dkZCeEFrdU93Y3R6MENWZ1BxOHotMTZlWEJvQjZqMHotMXZOUTZlUVpOMlBiUkNZclVrUTBUVWQ3ck9zOUhYUU02ampzZ0N0enl2Wm1XNEpRQmJjam9jaUt1Q2J4VzJjV2g1OXR1VVRKNWx4UFhsWnIycFUzM3VoOWhzSElySXFQaEtaSnRBNVhOVkxhM2JDRDVxODVlMzh5S2w0OVo3TlJvRTA2TmdlTk1jZVNs?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-28T16:59:00",
-   "Title": "Michigan unemployment aid site interrupted, adding to delays",
-   "Source": "The Detroit News",
-   "URL": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTmF2OEhva3NSTDhLWjVDUE9VY0NZdVFIRTcxTVFkVFdJUUpDV0NuOTRGd1FycnJVcWttMnRLVUlhdjJoM2xrcmZxc1ZTTjFEVkVoRVVkQ2M4S3gtTmZxRFlwTnhKMDlfYk80M3Y2ZTRMTml0b2tYelVYNjRfWGY0Mk9KRlpDVVBuQkctTy0xTXVNS0o1ZXRTQkpOakJkc1hvZ1VEV3hkaVgxZHplYlhXcmx2N0RTM0VNV0pGTTBuNl9qbG9TazJMQ2VEZGNkZTZQVHk4?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-28T16:58:28",
-   "Title": "Update: Big-Tech Wobble Pushes US Equity Indexes Lower After Trump Acquiesces to Chip Control Legislation",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/big-tech-wobble-pushes-us-215828643.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T16:56:45",
-   "Title": "Update: US Equities Fall on China Chip Export Curbs, Cuba Strike",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/us-equities-fall-china-chip-215645713.html?.tsrc=rss",
    "Tag": "Markets"
   }
  ],
