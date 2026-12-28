@@ -1,0 +1,182 @@
+{
+ "Updated (ET)": "2026-12-28T09:55:08",
+ "Sectors": [],
+ "Live cues": [
+  {
+   "Cue": "S&P 500 futures",
+   "Symbol": "ES=F",
+   "Price": 7442.0,
+   "Day %": -0.7,
+   "Time (ET)": "2026-12-28 09:45"
+  },
+  {
+   "Cue": "Nasdaq 100 futures",
+   "Symbol": "NQ=F",
+   "Price": 27935.5,
+   "Day %": -1.19,
+   "Time (ET)": "2026-12-28 09:45"
+  },
+  {
+   "Cue": "Dow futures",
+   "Symbol": "YM=F",
+   "Price": 50697.0,
+   "Day %": -0.36,
+   "Time (ET)": "2026-12-28 09:45"
+  },
+  {
+   "Cue": "VIX (fear index)",
+   "Symbol": "^VIX",
+   "Price": 16.95,
+   "Day %": 14.37,
+   "Time (ET)": "2026-12-28 09:40"
+  },
+  {
+   "Cue": "TSX Composite",
+   "Symbol": "^GSPTSE",
+   "Price": 35460.25,
+   "Day %": 0.53,
+   "Time (ET)": "2026-12-24 13:20"
+  },
+  {
+   "Cue": "WTI oil",
+   "Symbol": "CL=F",
+   "Price": 80.43,
+   "Day %": -0.62,
+   "Time (ET)": "2026-12-28 09:45"
+  }
+ ],
+ "Scorecards": {
+  "Jerry (ChatGPT)": {
+   "Player": "Jerry (ChatGPT)",
+   "Closed trades": 0,
+   "Wins": 0,
+   "Losses": 0,
+   "Win rate": null,
+   "Average win %": null,
+   "Average loss %": null,
+   "Realized gain (C$)": 0.0,
+   "Dividends (C$)": 0.0,
+   "By kind": [],
+   "Open": [],
+   "Last closed": []
+  },
+  "Gemini": {
+   "Player": "Gemini",
+   "Closed trades": 0,
+   "Wins": 0,
+   "Losses": 0,
+   "Win rate": null,
+   "Average win %": null,
+   "Average loss %": null,
+   "Realized gain (C$)": 0.0,
+   "Dividends (C$)": 0.0,
+   "By kind": [],
+   "Open": [
+    {
+     "Ticker": "MP",
+     "Kind": "Other",
+     "Gain %": -1.29
+    },
+    {
+     "Ticker": "TGT",
+     "Kind": "News/catalyst",
+     "Gain %": -0.13
+    },
+    {
+     "Ticker": "COP",
+     "Kind": "Commodity",
+     "Gain %": -0.13
+    }
+   ],
+   "Last closed": []
+  },
+  "Grok": {
+   "Player": "Grok",
+   "Closed trades": 0,
+   "Wins": 0,
+   "Losses": 0,
+   "Win rate": null,
+   "Average win %": null,
+   "Average loss %": null,
+   "Realized gain (C$)": 0.0,
+   "Dividends (C$)": 0.0,
+   "By kind": [],
+   "Open": [],
+   "Last closed": []
+  },
+  "Claude (AI)": {
+   "Player": "Claude (AI)",
+   "Closed trades": 0,
+   "Wins": 0,
+   "Losses": 0,
+   "Win rate": null,
+   "Average win %": null,
+   "Average loss %": null,
+   "Realized gain (C$)": 0.0,
+   "Dividends (C$)": 0.0,
+   "By kind": [],
+   "Open": [],
+   "Last closed": []
+  },
+  "Richard": {
+   "Player": "Richard",
+   "Closed trades": 0,
+   "Wins": 0,
+   "Losses": 0,
+   "Win rate": null,
+   "Average win %": null,
+   "Average loss %": null,
+   "Realized gain (C$)": 0.0,
+   "Dividends (C$)": 0.0,
+   "By kind": [],
+   "Open": [],
+   "Last closed": []
+  }
+ },
+ "Orders": [
+  {
+   "Player": "Gemini",
+   "Ticker": "MP",
+   "Shares": 75.0,
+   "Average cost": 41.88,
+   "Stop loss (C$)": 39.8,
+   "Take profit (C$)": 48.5,
+   "Set (ET)": "2026-12-28T09:52:05",
+   "Order": {
+    "stop_loss": "39.8",
+    "take_profit": "48.5"
+   },
+   "Note": ""
+  },
+  {
+   "Player": "Gemini",
+   "Ticker": "TGT",
+   "Shares": 16.0,
+   "Average cost": 162.87,
+   "Stop loss (C$)": 155.5,
+   "Take profit (C$)": 174.0,
+   "Set (ET)": "2026-12-28T09:52:05",
+   "Order": {
+    "stop_loss": "155.5",
+    "take_profit": "174.0"
+   },
+   "Note": ""
+  },
+  {
+   "Player": "Gemini",
+   "Ticker": "COP",
+   "Shares": 18.0,
+   "Average cost": 137.58,
+   "Stop loss (C$)": 131.5,
+   "Take profit (C$)": 146.5,
+   "Set (ET)": "2026-12-28T09:52:05",
+   "Order": {
+    "stop_loss": "131.5",
+    "take_profit": "146.5"
+   },
+   "Note": ""
+  }
+ ],
+ "Order fills": [],
+ "Help": "Sectors = TSX sector strength (tools/scan/sectors.py). Scorecards = each player's own trade record (tools/scan/scorecard.py). Orders = standing stop-loss/take-profit orders from <folder>/orders.csv; fills are logged by the referee as trades (data/order-fills.csv) - don't log them yourself."
+}

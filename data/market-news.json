@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-28T09:36:02",
+ "updated": "2026-12-28T09:51:57",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7461.75,
-   "Change %": -0.43,
-   "As of (ET)": "2026-12-28T09:26:01"
+   "Price": 7446.0,
+   "Change %": -0.64,
+   "As of (ET)": "2026-12-28T09:41:56"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28090.5,
-   "Change %": -0.64,
-   "As of (ET)": "2026-12-28T09:26:03"
+   "Price": 27967.25,
+   "Change %": -1.08,
+   "As of (ET)": "2026-12-28T09:41:57"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50746.0,
-   "Change %": -0.26,
-   "As of (ET)": "2026-12-28T09:26:00"
+   "Price": 50695.0,
+   "Change %": -0.36,
+   "As of (ET)": "2026-12-28T09:41:59"
   },
   {
    "Name": "S&P/TSX Composite",
@@ -32,23 +32,23 @@
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 16.86,
-   "Change %": 13.77,
-   "As of (ET)": "2026-12-28T09:20:46"
+   "Price": 17.02,
+   "Change %": 14.84,
+   "As of (ET)": "2026-12-28T09:36:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.02,
-   "Change %": -0.18,
-   "As of (ET)": "2026-12-28T09:21:03"
+   "Price": 5.01,
+   "Change %": -0.34,
+   "As of (ET)": "2026-12-28T09:36:53"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6967,
-   "Change %": -0.09,
-   "As of (ET)": "2026-12-28T09:36:04"
+   "Price": 0.6965,
+   "Change %": -0.11,
+   "As of (ET)": "2026-12-28T09:51:59"
   },
   {
    "Name": "Nikkei 225",
@@ -60,9 +60,9 @@
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 6262.66,
-   "Change %": 0.09,
-   "As of (ET)": "2026-12-28T09:21:00"
+   "Price": 6272.9,
+   "Change %": 0.25,
+   "As of (ET)": "2026-12-28T09:36:30"
   }
  ],
  "brief": {
@@ -165,11 +165,74 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-28T09:49:30",
+   "Title": "FOMC meeting schedule 2027: All Fed decision dates",
+   "Source": "Equiti Global",
+   "URL": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcFF0MkF4dktnX3RCd1dNVks1QU9MWG5feEo5a3VwYm9lRFM3YlhKcmlUOVJLX2JBRDBBaTYtV19BN25Ba21FZWQwN1BXLTdMX1ZVblZBdHhaU1k2cW1NbmVtclEyRkhGYmV5WEprM09FZk1xTU5QeEtFclB5MGRQZFBMTQ?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-28T09:45:40",
+   "Title": "Wall Street slips and dollar rises after US strikes on Cuba",
+   "Source": "Euronews.com",
+   "URL": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTjdjRTBOM1BHLUhWY2NUQzBYeDJRVDh1NUNUM1lScFo4bHhhc2dVMlBGNW9JdVJMT2EyZHlrU0thNS1vRTlvUWhDaHoycE11ZGZWVzE0dWw3aTc3M2FqdTJMLW9Yc1B3aVVieThZNWJORmt5dzN6aWtGZDBzT2ZPWTlaM0dvd01PeERQZzZsSmJtT3pXeXl3X1k5cw?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T09:44:46",
+   "Title": "Trump condemns the Federal Reserve as the United States’ ‘most dangerous enemy’",
+   "Source": "MS NOW",
+   "URL": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbS1kMU1CRXUtcGhYUm5JQnU2LXFtYzNZcFNFZVdRSTg4Y0FmdWxVMTZPQXliMEkwV0puVmhYWHFVeXNfVWxDVjluOXRYbkx1UXhQWEcwb0VtN1MyN3BMQjhHcGRFTDhVcUxmSE1pdi1UQjVzZ0U5Z3ZYZWFtaWhyU0RhV0ZNNThwZjVTaWp3OWxRdElvZ3VCU1A5VFZjZ3hZa1dkQjFGTkU?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-28T09:44:42",
+   "Title": "Nasdaq 100: Cuba Strikes Pressure Futures as Tech Stocks Face Resistance",
+   "Source": "FXEmpire",
+   "URL": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaGtTSXZpblNqR3FINmcwRWFDSTk5eFJBYTBGeXBhZGtNRUNkaWVLZDFBMDVxVm03dnBRRGY2cU9wY19vNHN4V0ZFWDBxTlZfUUNLMFdNUGs1bmw4ZVNZSVlsWkVXQ2FZTlpUNWVvRm1VTU5RTlJZaW41UWUyNTdHSHdvNkNwd2NuLW45WGMtYVhxVmpHYlFPOUoyUzIwakRRSk0zRGx4YzR6NmdXbVpzQlpMbDNrdURRbTFVS0Iwcw?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T09:43:14",
+   "Title": "Will household expenses rise in 2027? 5 factors to watch, including crude oil prices, food inflation and RBI policy",
+   "Source": "Livemint",
+   "URL": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNdHYxbFhOYVpZbEFWN1pMandpWjNkVzZaM1V5a0FMNlJRd3JNZjRtUC1Qc0Z1WUxPZDltSWNSTXJweGg4T2xiSFlpRmdXOHBxRVdTeU1VS2FQcmtHemwzV2g5NlRESGNHd01RLTJMLW5rMjFGNGJEN0o4T0xta3M5Sy1JalZxUlZXQVhreDBhNmtfU1Bvcm40RUNvRkxNRV9IQ1VhOVU3eW1CZ3BwWEpBMzZLaGdMN24zOTEyWnZJR1RNYk93YkVaZjNLdHFkVjFEU0Z1MEswbDMwblVzLUhCd28xMWVPMVdIXzZWdG14S1A5S3QyWmhlV1dYc0ZELVJ1R2x0Y09QUkdCaVhm0gGSAkFVX3lxTE1DT1RQTzAtUmMwVGRwalQ4M3RnSUJJYTZUS1U5V1JaRWFvVnhuR180eFFTRGZ2OFhQYzVEQWNJQ2JPdTE3N0dSc3NUZWdfVWVkaXExaDNMZk9EeFdLWEt5czhsUTJFejhxM1pJX1lKQmp5WkNtRFpKc2xKV2FHTTlJMW56LUx3Zm05aG9ENEZqVlJscDU0TDRKOVVKWFVKOWJiLWlpZEhjV0g4OHE1VGo4cy1TcnR2bHpNR1B0QkU5eWR4OUM5RldJUFNSMlRDVUp1ZElqREUzTW5WWUY3MHNnd3dsOGdFTjdWV3U1eHRxWmc5dzhkbGtPUVRmR01wQloyRnhrSTJKZmIxc0gtczBXUmc?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-28T09:40:05",
+   "Title": "Abdulazeez Kuranga: Inflation Patterns Have Been Hard To Forecast Since Rebasing",
+   "Source": "Arise News",
+   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOW5TNU84cGRMelBEQlZrblptVXZDWlNFQm5UamhyZUdmdFdfSzZtUGEtb2g0dklKc3lDUU9aRWNiVXBjc1hTeUhJeWEyYUVRei1GNkpFR2hOV3hIS19XSUFlY3BFdDlIeUh1Z1pvYi05dzJiWnpWU243NVRXYk1EZS14aFBneDBSSlNyNjNQc1kwUllmMXRuWlV6dVhvVW5DYmpn?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-28T09:37:28",
+   "Title": "Lite Strategy receives Nasdaq notice for minimum bid price deficiency By Investing.com",
+   "Source": "Investing.com Canada",
+   "URL": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX0lNN0FwYjFvMlRHTnpkZ0pRV2hwMjBrVHJpZVJ1dUxUZU00VXZOSURuSG1mTFF3Q2dfTGhTZjVaREwtNG1ySjV4VEprWk5DMXNMUVdWc0tmZGVvcWo4eEpKdmRIQ2dEYVc3V0o4Uk9JcW5QUHhIVXg4VFVsYmNXaXpUSXdodlFDMXRZTU02WHZUWFdjbDlCOFpXNGxxMXF3Wk5jV1ZrSFBLdFFtM0tNQ25STFZQcVhiMlNMSm5JM29NM1djdFF4S19n?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T09:33:32",
+   "Title": "Stock market sinks after U.S. airstrikes against Cuba",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-28T09:33:10",
    "Title": "Commission Proposes 911 Fee Hike to Combat Inflation",
    "Source": "State Affairs Pro",
    "URL": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVFdfalZJMEZLczJxVUxKRHBVTGFuYmNBVmo4R3ZfUVB1REppZjZxcENkUDBaMnhVV3Z3Q29iNnF6MTBWcWprMzBFX0JxWlNCcVY4Tm9iYUg3dFRfLWo4aS1lT2twMDQwcVhhYVB4R1BUUjc0c0lET1o1aGpfbDdER2JnYi1MTDJIdVRwcmZ3?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-28T09:33:00",
+   "Title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+   "Source": "24/7 Wall St.",
+   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ0VpVFlJRXBXU1U2U2N2a1hZaVM0QktENmgtdW9TVGRlcElhMGJ4RlVxYS1EODZJcS05N2VQVDJRZVhCSU9VbW5QNFNoaURHV1Z1Z0hPUE9xbXVTQWJXVGR5UFJoNDFfYnVqYVR4b184QnlnTU16MUpwUFo4dUQxeW93RUpuSGdOTE1SdUFpaGR5WTBnSWVfR2dRcW9vVklMQ25TX25Ja2JQb281ZklzWGpsVmpDYlU?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-28T09:32:51",
@@ -186,6 +249,13 @@
    "Tag": "Markets"
   },
   {
+   "Time": "2026-12-28T09:25:10",
+   "Title": "Experts demand food import waiver, local manufacturing to curb inflation",
+   "Source": "Realnews Magazine",
+   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWTllcUZDakwzdXZlSThQdjNjLVpGaUhZdlYwYTBLSnp0d3pHa3Btd05nT0xIcV9EbGhkYTg0enRJbFFnakxMaXdRWHlEVzhXRF96T1hreWNmaWQxSXlSZFJpWUhqYVBMUmlZaldUYV9DWENMMnZHV2xQbTFrTElqTWdiUTdhSTFmenZkNXdUZWNyM2p0ZExiUld1Y3lzV1lEUGlN?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-28T09:15:00",
    "Title": "Oncolytics Biotech(R) Announces Reverse Stock Split to Regain Nasdaq Compliance and Advance Clinical Strategy",
    "Source": "Yahoo! Finance Canada",
@@ -197,6 +267,13 @@
    "Title": "Davao City inflation dips to 6%, still below nat’l rate",
    "Source": "SunStar Publishing Inc.",
    "URL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVDRnNlJmMjFRYmVtVk5Sak9yVkx5aTNrdjhGM3BSZlI4cFRWZGx3UElDOE1BcHk5T3ExVVM0bWkxMWZpQUwyeW5yS3FEQ19FN0FRZlVrb2YxbThiRFJfOVVlVHY3bEFIeGc3dGY2UmplclVQc0FFQUxmNWpXdDYzZGFsX1BtU2NESWpuZk9tZFBIcUNBYlFLRk1B0gGnAUFVX3lxTE5hTlEtZVNYNGF6cThwdFRRQ0oyQ3dBZVJQRklva1BzZms3aGlHdWhJUklrTi1DWF9MWFdnb0MwQUZYZnliSTBrdWNxYWxuWUVyOHV4eXlmX3ZnU0dKTDZ3WkJRbXM4QnFhdW15ZGt3djYybTlrcjh6R09FS0k1QTNwRkZuNDJTbkNTRUNkbHpGSGZCaU1xNXpJa0g1dHV4X0MzU256Mk9n?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-28T09:08:01",
+   "Title": "Egypt’s Economy Eyes Growth of Up to 5.4% in 2027/2028 as Inflation Declines",
+   "Source": "Sada Elbalad English",
+   "URL": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQVJUY3pyeUMzcko0cnNiRXZPU2oxVjdXM3RYT2U0a3JJQ2E0VzZMVXFGd1pBaUVhVDJFTl8wakFsbm02d1RIUGlYYnduU3ZreDVnNnZEa3ZjejBLTDFNbWN3eGUxbndBWkNhaXlGQUxnZnZDRVVXR0VGTlhFcnRhZUdnVS15X2VGYndyWEx0cFh1VWM?oc=5",
    "Tag": "Economy"
   },
   {
@@ -221,6 +298,13 @@
    "Tag": "Central banks"
   },
   {
+   "Time": "2026-12-28T09:05:05",
+   "Title": "Figma Stock Got Much Cheaper As Its Sales Grew",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.trefis.com/stock/fig/articles/638981/figma-stock-got-much-cheaper-as-its-sales-grew/2026-12-28?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-28T09:02:00",
    "Title": "The year in Australian politics: one moment made sure inflation would drive Labor to distraction",
    "Source": "The Guardian",
@@ -233,6 +317,13 @@
    "Source": "Yahoo Finance",
    "URL": "https://www.trefis.com/stock/aapl/articles/639057/for-apple-stock-memory-costs-matter-more-than-demand/2026-12-28?.tsrc=rss",
    "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T09:00:16",
+   "Title": "Financial predictions: What's next for inflation, interest rates, home prices and credit scores",
+   "Source": "Waco Tribune-Herald",
+   "URL": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcWxiZnpGWEo4VGpLREk4RjZ0SHZ6REQ2SFJFMFoxVkRGNjhTUEwyUTlZMjQ2OUxtQTlwU2FHLWFESlI2aE1GcDVIajhqSU04ZkRLYnp2b3kwdTdPQkVlT05LcWhNMHZOWV8xN3BEMTRvRFZ4M3BEbHNJdVkyekdCWjZsX1lRZFUzT2MxRDJGeWJZcEdkYUd0bUFUUW1aTW96VlJ2WjhwV1k?oc=5",
+   "Tag": "Economy"
   },
   {
    "Time": "2026-12-28T09:00:15",
@@ -281,97 +372,6 @@
    "Title": "The S&P 500 Just Flashed a Warning Sign Seen Only 8 Times Since 1950. Here's Where History Says the S&P 500 is Headed Next.",
    "Source": "The Globe and Mail",
    "URL": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPRVAxeFoyWjNnQjIxSUN0dTM2cHNFaUVoVHZMbDJLa3U4Y2FjWHRiZUdjNDh5UmVlOGkxc1ZDLThzSS1nNWYyY04tN1I5UkgteUF2X3BPTkQwVm9Fd2NBcUNfdWRaeTdyZE0tbHNfVFN4bzVVNVBzNVZZVFRmaHZZZEVSQ19MbGFnSm1JLU53SEZpTmgxTHZIaG5weDFDbWhHQ2N2eGRBOXNqVlpQcUNHbEhyMk9lS2hDYzdTMmdLcUJRV2RxTTd2TDRUQlI3dWl1S0JuMkxLaWs0OFNSLXpRdG43ZzctWktQZ1J3dTcwcmUzSnc5UGQ1OGlSSVJRNC03aU9pX1FPc1ZqSF8zUlRhUjJyTjVyNV9Gb1NNV2RGNUZGNWYw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T08:50:03",
-   "Title": "Stock futures sink after U.S. airstrikes against Cuba",
-   "Source": "CBS News",
-   "URL": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T08:49:57",
-   "Title": "Why Ciena Stock's Fall Hasn't Made It Safer",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.trefis.com/stock/cien/articles/638916/why-ciena-stock-s-fall-hasn-t-made-it-safer/2026-12-28?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T08:48:18",
-   "Title": "Massac County Unemployment Fell to 2.9% in November, Down from 4.6% a Year Ago",
-   "Source": "WMOK",
-   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdDFZS3dxdGRYT1hJdTlOS2htdld1TkZ3eXUwRmo4LUw0aTRQRERnbWRDSWxnRm0wTmtrRE5lQWhyQWhFWlR0NkFvQXBhTFl5R2Y1ZlFMemNwYkFteUVmcFBUdFR3T2llWHpTci1rZFA5VGNfTzVYYkhLNmRadFRGcXJEQ19aOGo1Q25xSFN6eWZaQVZqaDc0amJuMjNsWXRyWEJ2SGxBUWFaU2hpQXktRQ?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-28T08:40:53",
-   "Title": "Watch CNBC's full interview with Robert Greifeld, former Nasdaq CEO",
-   "Source": "CNBC",
-   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOG9xMDdhbllzZXpFOFpub0JyOHRPLUVEWk9FM3RINTVLbk5UdEdQeVBGVGVsX1k2eG1Id0VhTGw5ajRBay0zdGxhNlREWGJKTm9vXzZIOUhKWk1hbWU2YUE5Ynp6M1BiTnpHOHVpWUlrZ1p5MTdnemtLSm5PMi1BQ2V5M3pTY3JWdk1NbGd1bFhOdlVBamRZeFFVU0FVYm1aRFN1aExhaUUxTlpD?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T08:40:53",
-   "Title": "2027 should bring more IPOs, says former Nasdaq CEO Robert Greifeld",
-   "Source": "CNBC",
-   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMVQzY1Bmbk90bXFMT01rQVoxUTdfWi0zaF9HSEpyZWZSU0JkR3BGeF9tY0NHenVkdjNhVmhkTV9WLWtfMUlsUUJVVEg0amlXQ0RxTUpwQVU0NHJYbVNLcExvbnUybFRFTl8ydHFWOUlfZ2pLUzgwSGViTWtHMHpJa25aU1BqSTA3MFdYS1ItSko2WC1BOHRtT3V1d0RKVmZiVEdYYnZnRm5HMEhPSHc?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T08:37:16",
-   "Title": "XRP Lands Wall Street Journal Ad as Analyst Backs $26.30 Despite Looming Q4 Record Loss",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZTFIT2duZVFYMXhRTlJzQ183M0Rad291V0UtZDFHbUV2VW5UZGJQVTBIT2c4WUl1WmJpWExWc0drVlNmWktpbkllTjFreUQweTZWeHB2WG1JQ242cmhERkZtbEtDX1dyMkVJQ0VGMkVrOHhVbGpacEtCc0t4bHNrU0EyZko2TnNfNFhnMTNsazZQTk12YlptdjNB?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T08:35:36",
-   "Title": "S&P 500 Premarket Losers for Dec. 28: Super Micro Leads Declines",
-   "Source": "ChartMill",
-   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQmlwYzdxMExZbUJmTm93Z056R0pvZ2lJNzlIQ3RiZUhqS21GS0lPZV9xQjVQMmVYLW9CQmdPNGRneGZKUkZ2emhWZnpMcHdqVEVmYWRJXy04ekx5Y0tubnlFSnJBdmJGY1BhOWJidGJzeEpydTdYODJMZ3dSRzFFWFBlZjBWTlNzdnNCNk5lck5oaF9aUWlwWUdpSHZXY2Y4Q1FGekQ0YnU1dTdHY2tZX0VDQQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T08:32:33",
-   "Title": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXFuMkUxR1dGNHNhaUVzODdCbHpid0Mwcm92Z3J5dTNReEh3S2ZERHlXRGY5VG9rUzJ5TlF1eGg0OFV1Q1FCUFk3ZDNBUlFlc1VkMEh3RmlIQ2VlR25HTGYxemlBbXFNdEd5LXYtRDBsejdOQWU0SVowUlNwTGlJdkRpbnJPcERwZ3hJN09kQkxmTUtlZnpyVFdxYktLT0ZqVVFfNnNGUlhTLWtNeS1XT1Rrdw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T08:25:00",
-   "Title": "A Jump in the Stock Market’s Fear Gauge Tests the Year-End Rally",
-   "Source": "Barron's",
-   "URL": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xdFZFc1NkWFBOZzN2R2VwNlZoOXJDaTdudmNMZFdEZkdSWDEtVjNHOFpGbnBkS0ZRSmhrbDVjb3dzdkFQRms2elVpbDJVSlVkU0RsVVF1N2pfR3dOZ0w2TjZ1T3dleFB3S3NJdWh6OHlJLWhCMklKUg?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T08:24:22",
-   "Title": "Trump calls Federal Reserve the ‘biggest and most dangerous enemy’ of the US",
-   "Source": "Brussels Signal",
-   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONlZYLXhfcmMxTHBOOHVUa0FLV0t5WEFCelNHa3J1Snl5RUVDcENQcEZqZzBnYjFUTUFQQmdfVl9ZVTMyVmhzVVB3UlFVVW5tRkpxWjJuRHNLelNfWWhVdC02Q2lCSEhUTm92S1RGdmVhSTkxNzBNZ1BwRG4ydF9XZjJlcUk3UXpKdVg5aWtrUWNpZzYyeUpfRU5MakxZZ0hzcE1LYU9YTlpSdU5VUFE?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-28T08:23:42",
-   "Title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Trump Announces US Strike on Cuba",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-132342864.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T08:23:01",
-   "Title": "4 S&P 500 Financial Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
-   "Source": "Yahoo Finance",
-   "URL": "https://247wallst.com/investing/2026/12/28/4-sp-500-financial-dividend-stocks-that-struggled-in-2026-and-can-rebound-in-2027/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T08:21:34",
-   "Title": "Fairmount Biotech Opportunities completes $75 million IPO on Nasdaq By Investing.com",
-   "Source": "Investing.com Canada",
-   "URL": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZG9XTEF2M1dyRWZ0RzlZM2dqNjIzWEJELURYNU1zR2lDSDNIVi1OQXR0LW1Gejk4OVlIeUdKeHBPNTNzcjFZSm41SlBpNkc4eVJBRXBaSFRBN3BwamxVUm1UZXNGNXY2ZzhmOEZvd19CVWdFWl9PRmJCRE93ZVE3Z1EtaGRsTU5nektUby1qNkt6UU9TVmdGYXB4cW03OWdTNE40MnVvYmpOeHhESnBLanBINzVSbkZuRmFEeDVEWFJvRFdNLWc?oc=5",
    "Tag": "Markets"
   }
  ],
