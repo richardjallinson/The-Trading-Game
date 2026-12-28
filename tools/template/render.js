@@ -191,6 +191,18 @@
   }
   if (t === '2026-12-24' && $('tg-cadence')) $('tg-cadence').textContent = $('tg-cadence').textContent.replace('3:45 PM ET', '12:45 PM ET');
   if (D.updated) $('tg-updated').textContent = 'Numbers last refreshed ' + when(D.updated) + ' ET';
+  // Paused games: a PAUSED marker file next to the game's data (data/PAUSED, data/wallstreet/PAUSED, ...) shows a short notice.
+  // The marker's text is for maintainers, so visitors see a standard line. Dec 29-31 the person kept only Leveraged in play.
+  {
+    const dir = GAME === 'regular' ? 'data' : (G.file || '').replace(/\/[^/]*$/, '');
+    let note = null;
+    try { const res = await fetch(dir + '/PAUSED?t=' + Date.now(), {cache: 'no-store'}); if (res.ok) note = ''; } catch (e) { /* no marker */ }
+    const holidayWeek = GAME !== 'leveraged' && t >= '2026-12-28' && t <= '2026-12-31';
+    if (note !== null || holidayWeek) {
+      const pz = el('p', 'tg-paused', (holidayWeek ? 'Paused this week' : 'Paused for now') + ': no trading here. Only the Leveraged game is in play' + (holidayWeek ? ' Dec 29 to 31.' : '.'));
+      const lede = $('lede'); if (lede) lede.after(pz);
+    }
+  }
 
   const rows = D.standings || [];
   const b = D.benchmark || null;
