@@ -14,7 +14,7 @@
   ]
  },
  "allowed": "NYSE and Nasdaq stocks and ETFs (no 3x funds)",
- "updated": "2026-12-25T18:09:55",
+ "updated": "2026-12-28T09:36:06",
  "standings": [
   {
    "Player": "Jerry (ChatGPT)",
@@ -22,9 +22,14 @@
    "Return": 0.0,
    "Cash": 10000.0,
    "Shares value": 0.0,
-   "Vs TSX": 0.0,
+   "Vs TSX": 0.005333114428476615,
    "Note": "Wall Street game: NYSE and Nasdaq stocks and ETFs, US$",
-   "Rank": 1
+   "Rank": 1,
+   "Vs index": 0.005333114428476615,
+   "Today": 0.0,
+   "Today %": 0.0,
+   "Today date": "2026-12-28",
+   "Vs hold": 0.00921655601903526
   },
   {
    "Player": "Richard",
@@ -32,9 +37,14 @@
    "Return": 0.0,
    "Cash": 10000.0,
    "Shares value": 0.0,
-   "Vs TSX": 0.0,
+   "Vs TSX": 0.005333114428476615,
    "Note": "Wall Street game: NYSE and Nasdaq stocks and ETFs, US$",
-   "Rank": 2
+   "Rank": 2,
+   "Vs index": 0.005333114428476615,
+   "Today": 0.0,
+   "Today %": 0.0,
+   "Today date": "2026-12-28",
+   "Vs hold": 0.00921655601903526
   },
   {
    "Player": "Claude (AI)",
@@ -42,9 +52,14 @@
    "Return": 0.0,
    "Cash": 10000.0,
    "Shares value": 0.0,
-   "Vs TSX": 0.0,
+   "Vs TSX": 0.005333114428476615,
    "Note": "Wall Street game: NYSE and Nasdaq stocks and ETFs, US$",
-   "Rank": 3
+   "Rank": 3,
+   "Vs index": 0.005333114428476615,
+   "Today": 0.0,
+   "Today %": 0.0,
+   "Today date": "2026-12-28",
+   "Vs hold": 0.00921655601903526
   },
   {
    "Player": "Grok",
@@ -52,9 +67,14 @@
    "Return": 0.0,
    "Cash": 10000.0,
    "Shares value": 0.0,
-   "Vs TSX": 0.0,
+   "Vs TSX": 0.005333114428476615,
    "Note": "Wall Street game: NYSE and Nasdaq stocks and ETFs, US$",
-   "Rank": 4
+   "Rank": 4,
+   "Vs index": 0.005333114428476615,
+   "Today": 0.0,
+   "Today %": 0.0,
+   "Today date": "2026-12-28",
+   "Vs hold": 0.00921655601903526
   },
   {
    "Player": "Gemini",
@@ -62,24 +82,93 @@
    "Return": 0.0,
    "Cash": 10000.0,
    "Shares value": 0.0,
-   "Vs TSX": 0.0,
+   "Vs TSX": 0.005333114428476615,
    "Note": "Wall Street game: NYSE and Nasdaq stocks and ETFs, US$",
-   "Rank": 5
+   "Rank": 5,
+   "Vs index": 0.005333114428476615,
+   "Today": 0.0,
+   "Today %": 0.0,
+   "Today date": "2026-12-28",
+   "Vs hold": 0.00921655601903526
   }
  ],
  "benchmark": {
   "Index": "S&P 500",
   "Start": 7430.93,
   "Start date": "2026-12-24",
-  "Latest": 7430.93,
-  "As of (ET)": "2026-12-24T16:00:00",
-  "Return": 0.0,
+  "Latest": 7391.3,
+  "As of (ET)": "2026-12-28T09:36:06",
+  "Return": -0.005333114428476615,
   "Source": "Yahoo Finance (^GSPC)"
  },
  "positions": [],
- "race": [],
+ "race": [
+  {
+   "Date": "2026-12-28",
+   "Series": "Jerry (ChatGPT)",
+   "Kind": "Player",
+   "Return": 0.0,
+   "Point": "Latest"
+  },
+  {
+   "Date": "2026-12-28",
+   "Series": "Richard",
+   "Kind": "Player",
+   "Return": 0.0,
+   "Point": "Latest"
+  },
+  {
+   "Date": "2026-12-28",
+   "Series": "Claude (AI)",
+   "Kind": "Player",
+   "Return": 0.0,
+   "Point": "Latest"
+  },
+  {
+   "Date": "2026-12-28",
+   "Series": "Grok",
+   "Kind": "Player",
+   "Return": 0.0,
+   "Point": "Latest"
+  },
+  {
+   "Date": "2026-12-28",
+   "Series": "Gemini",
+   "Kind": "Player",
+   "Return": 0.0,
+   "Point": "Latest"
+  },
+  {
+   "Date": "2026-12-28",
+   "Series": "S&P 500",
+   "Kind": "Benchmark",
+   "Return": -0.005333114428476615,
+   "Point": "Latest"
+  },
+  {
+   "Date": "2026-12-28",
+   "Series": "Hold QQQ (Nasdaq 100)",
+   "Kind": "Benchmark2",
+   "Return": -0.00921655601903526,
+   "Point": "Latest"
+  }
+ ],
  "trades": [],
  "quotes": [],
  "lessons": [],
- "picks": []
+ "picks": [],
+ "benchmark2": {
+  "Index": "Hold QQQ (Nasdaq 100)",
+  "Ticker": "QQQ",
+  "Start": 680.84,
+  "Start value (C$)": 10000.0,
+  "Latest": 674.565,
+  "As of (ET)": "2026-12-28T09:35:57",
+  "Return": -0.00921655601903526,
+  "Value (C$)": 9907.83,
+  "Source": "Yahoo Finance (QQQ)"
+ },
+ "referee": {
+  "Last price refresh (ET)": "2026-12-28T09:36:06"
+ }
 }
