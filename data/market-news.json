@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-28T14:50:56",
+ "updated": "2026-12-28T15:06:17",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7483.5,
-   "Change %": -0.14,
-   "As of (ET)": "2026-12-28T14:40:55"
+   "Price": 7479.0,
+   "Change %": -0.2,
+   "As of (ET)": "2026-12-28T14:56:15"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28178.0,
-   "Change %": -0.33,
-   "As of (ET)": "2026-12-28T14:40:55"
+   "Price": 28146.5,
+   "Change %": -0.45,
+   "As of (ET)": "2026-12-28T14:56:15"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50907.0,
-   "Change %": 0.05,
-   "As of (ET)": "2026-12-28T14:40:51"
+   "Price": 50878.0,
+   "Change %": -0.0,
+   "As of (ET)": "2026-12-28T14:56:14"
   },
   {
    "Name": "S&P/TSX Composite",
@@ -32,23 +32,23 @@
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 15.6,
-   "Change %": 5.26,
-   "As of (ET)": "2026-12-28T14:35:46"
+   "Price": 15.64,
+   "Change %": 5.53,
+   "As of (ET)": "2026-12-28T14:51:16"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.04,
-   "Change %": 0.16,
-   "As of (ET)": "2026-12-28T14:35:53"
+   "Price": 5.03,
+   "Change %": 0.08,
+   "As of (ET)": "2026-12-28T14:51:13"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6967,
-   "Change %": -0.09,
-   "As of (ET)": "2026-12-28T14:50:56"
+   "Price": 0.6966,
+   "Change %": -0.1,
+   "As of (ET)": "2026-12-28T15:06:15"
   },
   {
    "Name": "Nikkei 225",
@@ -165,6 +165,20 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-28T14:49:00",
+   "Title": "Nasdaq Sent Lower By Cuba Strike, Chip Bill",
+   "Source": "WSJ",
+   "URL": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUpkeFRleENEbUVaajFwcGFHVmo0UndTY0NfREYxLXBOUVBOenRpTmY2aU1aZ092ZEhJWjcyX2stRHRyQzRTYlFiYkpGd0xUQTNzM2YxY2dsS3pZZi1JTDU2alVRWXRuV0NvdU5TMXBiQm9fS05vRjBKQ0U5cmVIXzAyWEtPZ21vYmRoTXVGd0hxei0xVTFtbGV5NA?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T14:32:25",
+   "Title": "SCHD Is Beating the S&P 500 by the Most Since It Launched",
+   "Source": "Yahoo Finance",
+   "URL": "https://247wallst.com/investing/2026/12/28/schd-is-beating-the-sp-500-by-the-most-since-it-launched/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-28T14:31:14",
    "Title": "Stock market sinks after U.S. airstrikes against Cuba",
    "Source": "CBS News",
@@ -184,6 +198,13 @@
    "Source": "KCTV",
    "URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS0Fhdm9OT015RXVtTFB4cFFnRVJtWEY1RG1sWWFKTy15WlJBcGhER3N6TFRXUDh0YWZfRlpYTi10TnNDSEpHRHVpUjBhYXFCZGtYUTZueWtFVmkyQWJ4OGlOZG9yTjEwOGU0ZThHTWVlaXZFMWp6cE9RN2V5V3A4ODItS2ZDLXI1WVRBbXR0TXdWb0dVLTVCS04tVzFZRksx?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-28T14:22:09",
+   "Title": "Roblox Stock's Run Was Hiding In Plain Sight",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.trefis.com/stock/rblx/articles/639135/roblox-stock-s-run-was-hiding-in-plain-sight/2026-12-28?.tsrc=rss",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-28T14:16:50",
@@ -352,27 +373,6 @@
    "Source": "Crowdfund Insider",
    "URL": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPTDVkT3hWOTFwV281Zjc2NHZfeFhKLUxjZnU4cjJjRmZaRngyS0lKVXIxN3B2N3lzZXIwMTdHam8xb1NnR2JSWnhGMmx0cnBleDgzSjVWZHhlbXpVcTNRWk1MTUJONHQzV0dpQURJSWE4a0FnZ2tweFR5WDFld2ItSmV1d3E5R2NueVlBVlNvX3djMmFxTnFJWUhOUDIzQ3RzcklkQzF0UzlFSnFfZDZVejM0WWRuell6eEJjVkpSYTJFdnRnZXpLTzMzUWhyTmpxZ29XY1dxU3NMaUtWdFJrVWlja21tZlF2NUp3cVRhRDlZUFYzY3Z4SVVVME1ZZGJLakM4TVlHRldoT1hRNlJxRXpWS2E3UE1m?oc=5",
    "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-28T12:48:34",
-   "Title": "Peso gains in Christmas week as inflation jumps to 4.68%",
-   "Source": "Mexico News Daily",
-   "URL": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ3QyRWlEZC1yeFdzUklNR0dSVXF6S0dRSm5XNlBZbHBZTnR0QjF0dExlbmhxcWN2NGhmcUdCcUtkRHpyeU92WjlkWFpJLV9sb2g5R2JEeHVEVHpSV2NlUzRZSUJJMkVWQjVTY1ZHOGdJelp5Q3lwSlNYZW5PWmk5TmZfUEI3TUFkUUJtRUdibTBGMjFUZk14MQ?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-28T12:45:19",
-   "Title": "Nvidia Stock Fell After The Cuba Strike. The Bigger Risk Is China, 10% Of Its Sales",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.trefis.com/stock/nvda/articles/639217/nvidia-stock-fell-after-the-cuba-strike-the-bigger-risk-is-china-10-of-its-sales/2026-12-28?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T12:42:08",
-   "Title": "US strikes on Cuba put India on oil-price watch amid inflation concerns",
-   "Source": "Business Standard",
-   "URL": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS0wtdFl3emlpSGg2R2l4dko2blk5WjMzV291MS1ZQzZpSHlabVNjWnhEaG1xNDZ0cVN6QTJzSGlzaDYzdHpqY1NGWHdvQURzYU5HWjZYOWhqOGotMmlBUVNPZzRGTHRZdThrdFR0YTJKR1ZvVGQwVjZ1WkFtM1p5QmQxU2xHcHBhWkUyM0pPVW9XWWtpQ3RvbDl3SkJJZDJOcWU4VFlNQmRLQ2ZEdlZTNzVoSkFFRWN1U2dJb3A2QlA5dmtJT09SYWJWTDZ4bGVnX0JzQ9IB2gFBVV95cUxPamJTcC1jTHBVSDBYNm81dF93WlIyQUxKS1dxR3M2ek1CN0IxRXQ1RUdBenMxSkZZYmxsSWdUQkNWMEhfUGx2M0hpNTJMaUljbnNSVjFnZHNhYTNEMUZNd0N6Sl9LTkxkMnJ2M29ocHJzZWhDMXhIblpLYVE1aHJid281ZGFPQ1RwU0gzd1Z0cDNRaV9VbjVKUGFrX2FFZVZIVGkxcm84RFNuTU9vam9NRW02d0ROWi1ST2RIeW45OU83RjJ6bXkzazVzbmhMQ2ZFRVlrdWMxeFg3UQ?oc=5",
-   "Tag": "Economy"
   }
  ],
  "sources": [
