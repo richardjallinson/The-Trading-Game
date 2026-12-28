@@ -166,6 +166,7 @@ about the oil game only):
 
 
 WS_GAME = os.path.join(REPO, "data", "wallstreet", "game.json")
+BAY_PAUSED = os.path.exists(os.path.join(REPO, "data", "BAY-PAUSED"))   # person paused Bay Street Dec 28: bots decide the Leveraged account only
 WS_PAUSED = os.path.exists(os.path.join(REPO, "data", "wallstreet", "PAUSED"))   # person paused Wall Street Dec 28: no WS prompts, trades or turns
 WS = None   # Bots vs. Wall Street (data/wallstreet/game.json), loaded in main() from its start (Mon Dec 28) on US trading days
 
@@ -195,6 +196,37 @@ Answer with ONLY one JSON object, no other text:
    "reason": "one plain sentence"}}], "orders": [stop_loss / take_profit orders as in the rules above, US$ prices, optional]}},
  "summary": "one or two plain sentences on what you saw and why you did or didn't trade"}}
 Use "wallstreet": {{"trades": []}} to hold."""
+
+
+ALL_IN_RULE = """ALL-IN RULE (the person's rule for this three-day week, Dec 29-31; it binds the bots only):
+- Every day you must keep ALL your cash invested in the six leveraged funds, by the 12:45 PM scan, which is your last chance
+  to get fully invested that day. The only cash you may leave over is too little to buy one more whole share. You may split the money between funds.
+- You may sell at the end of the day (the 3:45 PM scan) or hold overnight: a position you hold counts for the next day.
+  If you sell, you must be fully invested again by 12:45 PM the next day. On Dec 29 you start with C$10,000 in cash.
+- Nobody buys for you. The referee checks at 1:00 PM and flags any bot that was not fully invested. Choose which funds and how much of each yourself."""
+
+ASK_LEV_ONLY = """It is the {when} scan. Decide your LEVERAGED account only (Bay Street is paused this week).
+Answer with ONLY one JSON object, no other text:
+{{"leveraged": {{"trades": [{{"action": "Buy" or "Sell", "ticker": "HOU, HOD, CNDU, CNDD, SPXU or SPXD", "shares": whole number,
+   "reason": "one plain sentence a non-trader understands"}}], "orders": [stop_loss / take_profit orders as in the rules, optional]}},
+ "summary": "one or two plain sentences on what you saw and why you traded or held"}}
+Use "leveraged": {{"trades": []}} to hold what you have (only fine if you are already fully invested)."""
+
+
+def lev_only_prompt(player, bot, scan_text, now):
+    """Bay Street is paused (data/BAY-PAUSED): a short Leveraged-only prompt with the all-in rule. Smaller than the full
+    prompt (no playbook, no TSX stock table), so the paid API turn is cheap."""
+    lines = [f"You are {player}, one of five players in 'Bots vs. Bay Street', now playing only the LEVERAGED game this week "
+             f"(Jerry = ChatGPT, Gemini, Grok, Claude, and a human player). Time now: {now.strftime('%a %b %-d, %Y %-I:%M %p')} ET.",
+             round_line(now), "", ALL_IN_RULE]
+    lines += lev_block(player, bot)
+    packet = "\n\n".join(x for x in (section(scan_text, "MARKET DRIVERS"), section(scan_text, "LIVE MARKET CUES")) if x)
+    if packet:
+        lines += ["", "MARKET PACKET (overnight cues and live cues; same for every player):", packet]
+    lines += ["", oil_news(), "", market_news(), "",
+              "Use web search for news that moves oil, the TSX or the S&P 500: at most 2 searches this turn (the referee pays for each one).",
+              "", ASK_LEV_ONLY.format(when=now.strftime("%-I:%M %p"))]
+    return "\n".join(lines)
 
 
 def ws_round_line(now):
@@ -364,12 +396,14 @@ def round_line(now):
             "the week). Everyone restarts at the start of a round, and the winner is whoever leads at the round's last close.")
 
 
-def build_prompt(player, game, scan_text, mode, now, bot="", ws_only=False):
+def build_prompt(player, game, scan_text, mode, now, bot="", ws_only=False, lev_only=False):
     import scorecard
     me = next(s for s in game["standings"] if s["Player"] == player)
     mine = [p for p in game["positions"] if p["Player"] == player]
     if ws_only:
         return ws_only_prompt(player, bot, now), me, mine
+    if lev_only:
+        return lev_only_prompt(player, bot, scan_text, now), me, mine
     others = [p for p in game["positions"] if p["Player"] != player]
     lessons = [l for l in game.get("lessons", []) if l.get("Player") == player][-5:]
     playbook = open(os.path.join(HERE, "scan", "PLAYBOOK.md"), encoding="utf-8").read()
@@ -497,6 +531,8 @@ def main():
     now = now_et()
     today = now.date()
     ws_only = False
+    if BAY_PAUSED and mode in ("brief", "report"):
+        print("Bay Street is paused (data/BAY-PAUSED): no brief or report this week."); return 0
     if "--force" not in sys.argv:
         ch = referee.close_hour(today)
         if not referee.trading_day(today):
@@ -551,7 +587,8 @@ def main():
     scan_text = "" if ws_only else subprocess.run([sys.executable, "-I", os.path.join(HERE, "scan", "scan.py"),
                                 f"--hold={hold}", f"--value={me0['Total value']}"],
                                capture_output=True, text=True, timeout=400).stdout
-    prompt, me, mine = build_prompt(player, game, scan_text, mode, now, bot, ws_only)
+    lev_only = BAY_PAUSED and LEV is not None and mode == "scan" and not ws_only
+    prompt, me, mine = build_prompt(player, game, scan_text, mode, now, bot, ws_only, lev_only)
     ask = ask_gemini if bot == "gemini" else ask_grok
     try:
         text, usage = ask(model, key, prompt, search=(mode != "report"))
@@ -600,9 +637,9 @@ def main():
                                                                   "0.00", f"{lm['Total value']:.2f}", f"{sub} game"]])
         return 0
 
-    n = 0 if ws_only else place(bot, player, game, ans.get("trades"), ans.get("orders"), now, "")
+    n = 0 if (ws_only or lev_only) else place(bot, player, game, ans.get("trades"), ans.get("orders"), now, "")
     for sub, G, allowed in (("leveraged", LEV, referee.LEVERAGED), ("oil", OIL, referee.OIL), ("wallstreet", WS, None)):
-        if not G or not isinstance(ans.get(sub), dict) or (ws_only and sub != "wallstreet"):
+        if not G or not isinstance(ans.get(sub), dict) or (ws_only and sub != "wallstreet") or (lev_only and sub != "leveraged"):
             continue
         side = ans[sub]
         bad = [t for t in side.get("trades") or [] if not isinstance(t, dict) or

@@ -1041,6 +1041,37 @@ def side_game_can_start(name):
     return n.date() > d or (n.date() == d and n.hour >= close_hour(d))
 
 
+ALLIN_START = "2026-12-29"      # the person's three-day all-in week (Dec 29-31): Leveraged only
+ALLIN_CHECK_FROM = (13, 0)     # the 12:45 PM scan's trades are in by 1:00 PM ET
+ALLIN_BOTS = ("Jerry (ChatGPT)", "Gemini", "Grok", "Claude (AI)")     # the rule binds the bots, not the human player
+
+
+def all_in_check(game, now):
+    """Person's rule for the week of Dec 29-31 (Leveraged only): every bot keeps ALL its cash invested every day, by the
+    12:45 PM scan (apart from cash too small for one more share). The referee never trades for a bot; it only records, once
+    a day at 1:00 PM ET, whether each bot met it (game["allin"]), so the shortfall is visible and counted."""
+    if GAME_NAME != "leveraged" or (game.get("round") or {}).get("Start") != ALLIN_START:
+        return
+    d = now.date().isoformat()
+    if d not in (game["round"].get("Days") or []) or (now.hour, now.minute) < ALLIN_CHECK_FROM:
+        return
+    rows = game.setdefault("allin", [])
+    prices = [q["price"] for q in (quote(t) for t in sorted(ALLOWED or LEVERAGED)) if q and q.get("price")]
+    if not prices:
+        return
+    cheapest = min(prices)
+    for s in game["standings"]:
+        if s["Player"] not in ALLIN_BOTS or any(r["Date"] == d and r["Player"] == s["Player"] for r in rows):
+            continue
+        cash, total = float(s.get("Cash") or 0), float(s.get("Total value") or 0)
+        met = cash < cheapest
+        rows.append({"Date": d, "Player": s["Player"], "Cash": round(cash, 2), "Cash %": round(cash / total, 4) if total else 0.0,
+                     "Met": met, "Checked (ET)": iso(now),
+                     "Note": "All in by the 12:45 PM scan" if met else
+                             f"Not all in: C${cash:,.2f} cash ({(cash / total * 100) if total else 0:.0f}% of the account) was still idle after the 12:45 PM scan"})
+        print(f"  ALL-IN {d} {s['Player']}: {'met' if met else 'MISSED'} (cash C${cash:,.2f}, cheapest fund C${cheapest:,.2f})")
+
+
 def new_leveraged_game():
     return new_side_game("leveraged")
 
@@ -1066,6 +1097,8 @@ def main():
                 except Exception as e:
                     print(f"US quotes file failed: {e}")
             print(f"The {side} game starts {SIDE_GAMES[side]['start']}; nothing to score yet."); return 0
+    if side == "regular" and os.path.exists(os.path.join(REPO, "data", "BAY-PAUSED")) and "--force" not in sys.argv:
+        print("Bots vs. Bay Street (Regular) is paused (data/BAY-PAUSED): no scoring, trades or orders."); return 0
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     dry = "--dry" in sys.argv
     force = "--force" in sys.argv
@@ -1127,6 +1160,7 @@ def main():
         missing = reprice(game, "scan", today)
         if GAME_NAME != "regular":
             hold_benchmark(game, "scan", today)
+        all_in_check(game, now)
         if game.get("radar"):     # refresh only Best calls' prices; crowd/alert state waits for the hourly run
             tmp = json.loads(json.dumps(game))
             build_radar(tmp, game["radar"], now)
@@ -1164,6 +1198,7 @@ def main():
     missing = reprice(game, mode, today)
     if GAME_NAME != "regular":
         hold_benchmark(game, mode, today)
+    all_in_check(game, now)
     report_status(game, mode, today)
     build_radar(game, json.loads(before).get("radar"), now)
     if GAME_NAME == "regular":
