@@ -166,6 +166,7 @@ about the oil game only):
 
 
 WS_GAME = os.path.join(REPO, "data", "wallstreet", "game.json")
+WS_PAUSED = os.path.exists(os.path.join(REPO, "data", "wallstreet", "PAUSED"))   # person paused Wall Street Dec 28: no WS prompts, trades or turns
 WS = None   # Bots vs. Wall Street (data/wallstreet/game.json), loaded in main() from its start (Mon Dec 28) on US trading days
 
 WS_RULES = """THIRD ACCOUNT: BOTS VS. WALL STREET (separate US$10,000 account, separate scoreboard, from Mon Dec 28)
@@ -501,7 +502,7 @@ def main():
         if not referee.trading_day(today):
             # A TSX holiday the NYSE works (Mon Dec 28, 2026): only scans, and only the Wall Street account.
             ws_start = referee.SIDE_GAMES.get("wallstreet", {}).get("start", "9999")
-            if (mode == "scan" and os.path.exists(WS_GAME) and today.weekday() < 5 and today.isoformat() >= ws_start
+            if (mode == "scan" and os.path.exists(WS_GAME) and not WS_PAUSED and today.weekday() < 5 and today.isoformat() >= ws_start
                     and today.isoformat() not in referee.US_HOLIDAYS):
                 ws_only = True
             else:
@@ -542,7 +543,7 @@ def main():
     if "oil" in referee.SIDE_GAMES and os.path.exists(OIL_GAME) and today.isoformat() >= referee.SIDE_GAMES["oil"]["start"]:
         OIL = json.load(open(OIL_GAME, encoding="utf-8"))
     ws_start = referee.SIDE_GAMES.get("wallstreet", {}).get("start", "9999")
-    if os.path.exists(WS_GAME) and today.isoformat() >= ws_start and today.isoformat() not in referee.US_HOLIDAYS:
+    if os.path.exists(WS_GAME) and not WS_PAUSED and today.isoformat() >= ws_start and today.isoformat() not in referee.US_HOLIDAYS:
         WS = json.load(open(WS_GAME, encoding="utf-8"))
     player = cfg["player"]
     me0 = next(s for s in game["standings"] if s["Player"] == player)

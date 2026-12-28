@@ -200,6 +200,8 @@ def leaderboard(game):
 
 def run_one(dry):
     now = referee.now_et(); today = now.date()
+    if GAME == "open-wall" and os.path.exists(os.path.join(referee.REPO, "data", "wallstreet", "PAUSED")):
+        print("Open Wall Street is paused (data/wallstreet/PAUSED); nothing to do."); return 0
     if GAME == "open-wall" and today.isoformat() < referee.SIDE_GAMES["wallstreet"]["start"]:
         print(f"Open Wall Street starts {referee.SIDE_GAMES['wallstreet']['start']}; nothing to do."); return 0
     players = []
