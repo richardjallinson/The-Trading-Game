@@ -127,6 +127,7 @@ def run(ref, game, now, dry=False, force=False):
     game["positions"], game["trades"], game["quotes"], game["picks"] = [], [], [], []
     game["benchmark"] = {"Index": ref.INDEX, "Start": bprice, "Start date": bdate, "Latest": bprice,
                          "As of (ET)": bdate + "T16:00:00", "Return": 0.0, "Source": f"Yahoo Finance ({ref.BENCH_SYM})"}
+    game.pop("allin", None)                # the all-in week's daily checks (referee.all_in_check) belong to that round
     game.pop("benchmark2", None)           # the referee re-creates "Hold ..." from the close before the new Start
     race = [{"Date": bdate, "Series": s["Player"], "Kind": "Player", "Return": 0.0, "Point": "Close"} for s in game["standings"]]
     race.append({"Date": bdate, "Series": ref.INDEX, "Kind": "Benchmark", "Return": 0.0, "Point": "Close"})
