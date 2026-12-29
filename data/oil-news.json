@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-29T16:47:21",
+ "updated": "2026-12-29T17:52:49",
  "prices": [
   {
    "Name": "WTI crude",
    "Symbol": "CL=F",
-   "Price": 78.73,
-   "Change %": -1.45,
-   "As of (ET)": "2026-12-29T16:37:18"
+   "Price": 78.75,
+   "Change %": -0.23,
+   "As of (ET)": "2026-12-29T16:59:57"
   },
   {
    "Name": "Brent crude",
    "Symbol": "BZ=F",
-   "Price": 86.87,
-   "Change %": -1.27,
-   "As of (ET)": "2026-12-29T16:36:47"
+   "Price": 86.92,
+   "Change %": -0.3,
+   "As of (ET)": "2026-12-29T16:59:56"
   }
  ],
  "brief": {
@@ -80,12 +80,25 @@
    "Time": "2026-12-29T16:30:00",
    "Event": "API weekly crude inventories (industry estimate)",
    "Kind": "API",
-   "Actual": null,
+   "Actual": 8.5,
    "Expected": null,
    "Previous": 2.484,
-   "Headlines": [],
+   "Headlines": [
+    {
+     "Time": "2026-12-29T17:19:00",
+     "Title": "API Sees US Crude Inventories Surging",
+     "Source": "Crude Oil Prices Today | OilPrice.com",
+     "URL": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVFU3bXE0SzVBV2ZFbzNwUU9zOHBYLXN5MktRcVhraDBTYVlCTzVqVmVYVWtrLVFNTmlqZ2FhdUVQOERleUJfQllqdmxGbVI1S1NvZ1Y5OUttVl9UcmU1eTJqMTQweTF1S1lKY3l6ZktSRGJ4anhRTXY1eXo2Z3libnpqLXAzNi0tZl9FRzJsdUtjb1dpdFV30gGcAUFVX3lxTE1HTzN3STlqTnFGbTV1TVZ2b0QzXzJWcnhrRUVuOUs2ejZEM0RobWhSVEpEX2NKWmREb0JxekxuMHIxYUtfVHBsYkdSWUVwcFBZTkJxTkttYWFMelVWN0pMLWNwZ05KRlhGbHpFU0ktblNEaDJITVdtcHEtTWQ5MXhjZi1fb3l4Y3hnM1FINVNITk5xWHlOeE8zc1VJSw?oc=5"
+    },
+    {
+     "Time": "2026-12-29T17:40:53",
+     "Title": "API Crude Oil Stock 8.500M Barrel Build Vs 2.100M Barrel Draw Est.",
+     "Source": "scanx.trade",
+     "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSWxHakl3SjNnRzRkWlR4OUZTOFpDalNzRmJKU3V1djh3czAybmI4XzQ3Um9yZGV0eHpYTDVldVVKSEVsenRUU1dSdjhKeWx3YmtVQk04b2xsUG1GY1R4OUFHSHhnNU9zVC1YamMyeTVjLTNrdTNvX2FOb0xENzZVelQyczdRcG9sV3NaWko1MWJvRGxCNmt6ckpGQ0J5ZGI3QmxOczRELVpKaVJuU2JjQU9leHdGekU?oc=5"
+    }
+   ],
    "Status": "Out",
-   "Note": "Out: waiting for the first headlines."
+   "Note": "Crude stocks rose 8.5M barrels"
   },
   {
    "Time": "2026-12-30T10:30:00",
@@ -104,7 +117,7 @@
    "Kind": "API",
    "Actual": null,
    "Expected": null,
-   "Previous": null,
+   "Previous": 8.5,
    "Headlines": [],
    "Status": "Upcoming",
    "Note": "API report Tue Jan 5 at 4:30 PM ET. A bigger crude draw than expected usually lifts oil (good for HOU); a surprise build usually pushes oil down (good for HOD)."
@@ -122,6 +135,90 @@
   }
  ],
  "headlines": [
+  {
+   "Time": "2026-12-29T17:41:56",
+   "Title": "Oil Expert Warns That Betting on Lower Oil Prices in 2027 Could Backfire",
+   "Source": "TipRanks",
+   "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcVJUNWxYSWk2dkFZcTFEckNod2tHeHdjNEdLUmlTSDJvU19pWFNQdXBjV2hXeW5GTkZrYTRGMXRtanZxZnhjbTl5ZlJwR3pXWjZKdXVoY25Qbld5LTZ2UHFuNEFBczhHWUJZTUFURVc1Y3ZYTjZINkRBYmtDU0VLZGVTZ2tYdXc0akktWVYzcExkSW43c3NVT3N3MHF0VXlDSXFpUg?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-29T17:41:00",
+   "Title": "Oil prices dip despite Gulf tanker attacks and Strait tensions",
+   "Source": "The Business Times",
+   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTRKbzM3b2RBbzdGOWJ4Rmwtc2J4eTBvTmJDODB1UTRGR3JndzFzVEt3akRSVjR5RFdDcG84V2xvSWxJZTAtckFRZThKSjctNnF2LWZFMmZmWDRNZ2drM213X3JHclJmQVpuYXJuMHBPUFpiZWY0R0VyUVR5c2h1TDBjTHFqd191SXJVTjYyTC1HbWlJMmNjeFFOT3hERFllN1BmakVrUDBiSjRRSHFWTXhB?oc=5",
+   "Tag": "Geopolitics"
+  },
+  {
+   "Time": "2026-12-29T17:40:53",
+   "Title": "API Crude Oil Stock 8.500M Barrel Build Vs 2.100M Barrel Draw Est.",
+   "Source": "scanx.trade",
+   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSWxHakl3SjNnRzRkWlR4OUZTOFpDalNzRmJKU3V1djh3czAybmI4XzQ3Um9yZGV0eHpYTDVldVVKSEVsenRUU1dSdjhKeWx3YmtVQk04b2xsUG1GY1R4OUFHSHhnNU9zVC1YamMyeTVjLTNrdTNvX2FOb0xENzZVelQyczdRcG9sV3NaWko1MWJvRGxCNmt6ckpGQ0J5ZGI3QmxOczRELVpKaVJuU2JjQU9leHdGekU?oc=5",
+   "Tag": "Inventory"
+  },
+  {
+   "Time": "2026-12-29T17:30:50",
+   "Title": "From oil prices to artificial intelligence, what will drive energy investment in 2027?",
+   "Source": "Oil & Gas 360",
+   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2lXSEhJNzI1WUkxWlZKYjRiYm5BRjNJZVZYRGNKaXVBN3NESExXZnBTWFRRdnhuTkVXRmkxSXUyVjdFM1B5S2NfbmhZY01sbGdjMmluazYtOFFMbDFub0NVcmJYZzA0dlBsb05wbkg3WEQ4cjBscWdrOG82emRKWlN2VGtnTU1yTlpXZ2xBRk1IRGI1TUZhamxvTkJXQmRnZko1MVdFUlV5MlN2V19EOExVRHI?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-29T17:19:00",
+   "Title": "API Sees US Crude Inventories Surging",
+   "Source": "Crude Oil Prices Today | OilPrice.com",
+   "URL": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVFU3bXE0SzVBV2ZFbzNwUU9zOHBYLXN5MktRcVhraDBTYVlCTzVqVmVYVWtrLVFNTmlqZ2FhdUVQOERleUJfQllqdmxGbVI1S1NvZ1Y5OUttVl9UcmU1eTJqMTQweTF1S1lKY3l6ZktSRGJ4anhRTXY1eXo2Z3libnpqLXAzNi0tZl9FRzJsdUtjb1dpdFV30gGcAUFVX3lxTE1HTzN3STlqTnFGbTV1TVZ2b0QzXzJWcnhrRUVuOUs2ejZEM0RobWhSVEpEX2NKWmREb0JxekxuMHIxYUtfVHBsYkdSWUVwcFBZTkJxTkttYWFMelVWN0pMLWNwZ05KRlhGbHpFU0ktblNEaDJITVdtcHEtTWQ5MXhjZi1fb3l4Y3hnM1FINVNITk5xWHlOeE8zc1VJSw?oc=5",
+   "Tag": "Inventory"
+  },
+  {
+   "Time": "2026-12-29T17:00:00",
+   "Title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
+   "Source": "OilPrice.com",
+   "URL": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-29T16:55:00",
+   "Title": "Crude Oil Prices Decline on Dollar Strength and Ample Supplies",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYkVHTUNmc3lBeWVOWFlRY2xwLTZlRkdtenhYeVh0aWthZkx2Ni1YdjhxYS1pS3lxbUpyNU9CQjEwOWhXeEdNWDdhT2RUaVVZSWFJR3JOR3ZxUmNPU1FtcFdwcXpzMEplTUJYdjVlcFJSckUtczJnaVVwbkNmWkdUc2p1TlQxbkNFZUk5Q3pXaWMyaTk5YkE?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-29T16:54:18",
+   "Title": "Crude Oil Inventories Surge, Exceeding Forecasts and Previous Levels By Investing.com",
+   "Source": "Investing.com Canada",
+   "URL": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMjVIMmZUNzgzdVBYcnE4ZmtRa082TEtlREtfLW1hUXNfOGFoMkQ0dFdJVExrMkt5enduaUVFR3FLUTRuUVVrNF9VY3BfbkxnOS0xVVhod1lSWnd6YjRBR2ZPZWNjZnBqaDlCNDJ0Uk5fOVNKUkoySHZWX3MyTW43SE44TUl0eHEybnNRbTgzNFRNdEJXODllQkx4UXNOVEQwWGtJVkJWb25yVVZYSUpjMC1wdm9MVzJESVpULXNyLUdnTmhWazVV?oc=5",
+   "Tag": "Inventory"
+  },
+  {
+   "Time": "2026-12-29T16:50:57",
+   "Title": "Crude Oil Inventories Surge, Exceeding Forecasts and Previous Levels",
+   "Source": "Investing.com",
+   "URL": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ081Z05wVVFoVlR2cjR0TEhUTC0tb01IbDY4VmpuVGh3SE42d0FmSllSLV9jdnhCblRhbWpya2xZSE05N09qWks3SHZUM0xDNnRvTmJ2Mmo3clVfTmJjejJfQXQ2YnFUNnRjUmp0ZTlwMkc5NkMxNy1hSm9PNHIxN2lEbVo3dGtmeGxZRFZlWnNMVmxXb0ppNjhoaFBuZ21VaUhlRTNZTDkxSG1JWW10RFl3dkRYYm9IbVo0bG1OQ3R1VzlJdi1BSjlmaw?oc=5",
+   "Tag": "Inventory"
+  },
+  {
+   "Time": "2026-12-29T16:45:30",
+   "Title": "US oil inventories reportedly up by 8.5M barrels",
+   "Source": "Breakingthenews.net",
+   "URL": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdGFURUdQNGpHVktZbTY1ZlZkSWdsMXJhaUplanBlTGlsVlFCZE1qT0xGV2dJR0NMbTYzZ19MUS1OaXdnankwaUQ1elZ0dGM2dktocHg0a1VHeEhjdklTYmFPMElPT2RmRTZBMTNRWjh2U0dTRi1DWXNOQnhURm16RDkyZHpHWGUxQ2lHNFFNM3d3Y1pJcmVyYg?oc=5",
+   "Tag": "Inventory"
+  },
+  {
+   "Time": "2026-12-29T16:36:10",
+   "Title": "[International Oil Prices] Decline Continues Despite Iran's Hard-Line Stance ... Brent Crude Oil Falls Below $90",
+   "Source": "파이낸셜뉴스",
+   "URL": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53cFNJcHNXb01lMG4wTjRaSnR6S05oTE1sbkl4Q2pSeDJmTjFFWTE5TlFaUUV6TlVVckFHNHlBeVNZZ1Q3OGd6aWxpbGV3cUE4RFI5RnI2Qm4?oc=5",
+   "Tag": "Geopolitics"
+  },
+  {
+   "Time": "2026-12-29T16:32:22",
+   "Title": "Canadian Financial Close: Loonie pressured by greenback, crude oil",
+   "Source": "The Western Producer",
+   "URL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQUo3UDVybmJVVzI1TXNRQ0JQek1MUERvdnh3aklVVWZ3cXJhRjlsQU1Kc0RPVGhQN1Frc29LSGlWLWJyUHFnNlIzTlBGSmdhQjhxQXRIaUZQS2JqeVo0bFdXYjUtTm8wbW9LVjgzY2VWVW1GNHZwRTk0cDFCUTFJU3k3S3lJbVNHMGtjVUhXc1NwTmF3cTI4MFBkbzFNN3dXSm1ibWVjZw?oc=5",
+   "Tag": "Price"
+  },
   {
    "Time": "2026-12-29T16:27:36",
    "Title": "TSX Closer: Index Rises as Energy Stocks Lead Gains Despite Falling Crude Oil Prices",
@@ -158,13 +255,6 @@
    "Tag": "Price"
   },
   {
-   "Time": "2026-12-29T15:15:25",
-   "Title": "Crude Oil Prices Decline on Dollar Strength and Ample Supplies",
-   "Source": "Barchart.com",
-   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSkNrSDFlUm1sTEEteFZSQXNlWXZmX0RMUXF5eHh2czhWMkhYd0R1QkhYV3AwcWszRHBqcC12NkFYcWY4WHFrRHZPQ3Y2Q1VjSElJZFdaVXprVUtuX0M1WkNkWjBTaU5XcS1QN2NJWjZXeUcyRHNpOHpHb2lMY18xRWljdk80dEFHZEQ0SDFDcVFEajlxMDUyQmVvQ29sa3JmY3lFYlNBVTNXZw?oc=5",
-   "Tag": "Price"
-  },
-  {
    "Time": "2026-12-29T15:09:58",
    "Title": "Is BP (LSE:BP.) Below Fair Value As Oil Prices Support Shares?",
    "Source": "Yahoo Finance",
@@ -197,6 +287,13 @@
    "Title": "Crude oil and Nifty break 26-year pattern as supply shock hits equities",
    "Source": "Business Standard",
    "URL": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWEZwdFlLdVp3V2VEWmdBeWlNT010Qmw5Z19CRFh2V0RaRTlhYklzTlNLaFp3c0kxU2VxSUtnZTFiTXF4ejduMkxYTjV6elhjbnlyZU5TeU9BbXNUN294NDZiRTdFSkR6cXgtYXVJcm52OGFRdzZCSGpIa2pjMnVoZVlsUHNESW9EYzVmXzIzY0Ztb1dWSUJmbUhiUHpncDBQOGk5eXZ1bHAtYjFfV0FUakR1dGh0TU1QUEVZNzd1WVRlbzdLelpsT0IzTGpKcUZPTjZzNNIB2gFBVV95cUxObGFEOVJ1WDVTMHZ2OGhWYmM5aE01YjNBaTRyeEg2RWthN3Jya1VoeW5NMnZGc21FVmN6Ym93Qk93dDk2OE9CZnRnbXE1dERyQThoWVZZZlZzeGVsN3o0NVAxUXRFTkhISlJaRURjdkt4MmRZTngzRDZnMXl5V016OGtrUDdvdUFVZUozUUpTcXFWWUV0cmVqTDNhUS1QczZLcTZYSnJxbl9kR3lzRy0tZ3lPTlRxMUJ6eDRXbDA0clgxRElrRnR1N1lLRFRIRVFOejFlalFjT2k2Zw?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-29T13:46:14",
+   "Title": "Texas oil tycoon warns people may be ‘severely underestimating’ the Cuba conflict’s risk to crude",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/energy/articles/texas-oil-tycoon-warns-people-184614778.html?.tsrc=rss",
    "Tag": "Price"
   },
   {
@@ -247,90 +344,6 @@
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdXNmT0tPNFZBcGJWRUYtbFVBd2hXMXVQYzJ5NWJLR0VGdzFTQnRCVnA2ZzZmYVlJSjNDRzJiZFJ4bkJEa3p6cDNFX1JYQjhSMTNyRUZuZHZ3emFJMFRJZDlTaDNIbEIxS0EwQVZqUHhtM2Fqczc1WlFTbjV3MlJUQ0FPTjFxZlRGb1NaX0xwTWZCLWZQWUQteU1uUHVla0ttaTdFM281RjlvUlRJWFlHS0NaT1Z4cW4yYWF3?oc=5",
    "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-29T13:20:00",
-   "Title": "With About USD 500 Million on the Table, Why Is NGL Energy Partners (NYSE:NGL) Leaving Crude Oil Logistics?",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT3hqNnBwZDJWbVR0WGVsY2d0c3p2NnN6RnhBN1BkbkFlQzg5X0RmSTFMZG1id2tObVFtZWZ4QkxjU1VaOVVHejJUeW12UnBkQVpkbEowc2NfTEhvS0tWMFlxc3Uxd3VORnR3SzZJR0QwSUJvbHVzbVFad2d1ckc4czlNTGtLQ2NkYzd5V2tJNk1LVnVyRFB5RWVlZTFfNVh5NnNzWE5PZzR4Q0VENWQ5MUw1eUJ5WXc2ZG00Q2VXem1rTUFmcjhPR1p4N3Vkdw?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-29T13:14:42",
-   "Title": "Oil prices decline despite renewed attacks on tankers in the Middle East",
-   "Source": "Economies.com",
-   "URL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX0x2N29Ca0p1NEtiTmo3R0xZbnFpWGtSTVNGdUh5Yjd5alNSTW5fMjdTRmtRUnF0NnpEQmEzeUJ4d1hrT2tLY05NbksyWXp1VjBwbjVXYkNwU0lDaTBvMlh5azY0ZlFMNXRPSW4tZ2puNlRaRXFTNG94RUU5aGJfaTNPbEQ1UmVCZ2tuQWJRLUZYY1U0OFREQWdfelN1SnVTb015d1l4SElxRlVQNkJPcEZkbFVaamlIRFBEbjlsODVYRVE?oc=5",
-   "Tag": "Geopolitics"
-  },
-  {
-   "Time": "2026-12-29T13:11:55",
-   "Title": "Fresh Hormuz tanker attacks fail to lift oil prices",
-   "Source": "Baird Maritime",
-   "URL": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOUhrRDZmYWlGTFNUT0I3Y3ljUVhBLWNLN3NWekZqR0ZSSjhGZlFzT1F5YmFrODRFUHdkMURUaTh4X01iNmdwMHo1NnpzMktKUkV1UzdtLV9tSmd0SmpwVi00RWFrUTdOSlo1VVk0Yzc2N0pRVnFoVlN0X1AzRE83SXpYU0ZPRzJCV05JLWp4ekdoSE1ZSHJ0M2JaVUVfNzTSAawBQVVfeXFMUE12X0xPVHowakJyY2c2U0JmU1Q5dlhSQll5VVpJcFlrUGRQNzlqZ2ZmZTdidEtCc2Jya0NNejFVLXgyQ2haS3pCRnpVcXVfNUhHWWQyQjk0OTY0clRWd2NES1kza2RteW9QNHZyNlpORmM0UUJrTDhIdTh3bFlwdDUyZGJMM0NqU0FPMTlXOWF4bGxxWXNhSGF1eWlEYm5iVmpCeUdZaXBjWUt6TA?oc=5",
-   "Tag": "Geopolitics"
-  },
-  {
-   "Time": "2026-12-29T13:05:11",
-   "Title": "Oil prices ease despite Gulf tanker attacks as Iran sets terms for talks",
-   "Source": "PrimeXBT",
-   "URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX0dvUUxqVzRqNzVyMGdkRFN3QWc2T1NVcExGSmlSQloyM2tWc2l4S0FBVUd5V2d6bXZPUTVQeVlORy1iNk9nYzBXd1hzNDRQU1hkR2VpUXBacXRJNVFRdi1NN21UWDB1MnowZndZZDM0T3VXLThzc1ZzRVZ4OHF5cnAwZENMeDJyR2hfR0tBRmlTX2lNWTdHbE4wUmF3MkZY?oc=5",
-   "Tag": "Geopolitics"
-  },
-  {
-   "Time": "2026-12-29T12:46:46",
-   "Title": "Oil prices lower despite Gulf tanker attacks",
-   "Source": "CNA",
-   "URL": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSXJpb0xzUEZfeUd0RjFmWlhzZGJmS0ZiaHhiVDAwMVZZcVhHVmhGeVFsbnNORm91Znhqc3BCOFJtUFJBV0lxZUFNRV8xOXNTeTlkOHRoVzU5ZVZ5Y2RFajlJVFZCcU5XaDZYX005N0ZxWEQ2NFc5OGZZdE9QdWo1VjZxcHIzRk80bFpFaElUTk15T0xLaGN6Ng?oc=5",
-   "Tag": "Geopolitics"
-  },
-  {
-   "Time": "2026-12-29T12:30:00",
-   "Title": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
-   "Source": "OilPrice.com",
-   "URL": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html",
-   "Tag": "Geopolitics"
-  },
-  {
-   "Time": "2026-12-29T12:10:02",
-   "Title": "Oil Prices Remain High: Will ExxonMobil's Upstream Business Gain?",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdHI2RVJoZ1l2clVHdUdEUGQyYlRUTU9lWkZITVJfeUM2WUMzQjZBYzlNNTBra3NMZXZlNkZqam5OaDhVYTBKRkVleDc5RENMRTJRWUhaNWR2VHQxckMyWlQ4emRxY3BSMG5mN3VfMThqTXEzYUZ0ZUgydXlRRTQzX2lMNWFiYUI5TXNCMG1LMXM1bUdLWU0ySkRXMkREUTRqWDdnZEdMV1RZeUN6SUtNZGlCQWl4dUhuSFNyZlFKX2dUNXpraU82UmpOTHpUTl91TXY3Z2VQcWM2aFNZX1F3?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-29T12:00:40",
-   "Title": "US Airstrike on Cuba Could Affect Stocks, Oil Prices and Retirement Accounts - What Experts Say",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc1VQYTB4aEVyTzlscFdYQVY3UjY5WnJPMERnbXhITEttTFFiejdtLVlEMjFDQjQ1dXRfTElpMC1qYld6TVJZN3VEb1d5QkNpQjZ5VGFvVlc5TVhzUmxGaFRsTUFnRU4zb1BBN3NjX0ZvSnY3dU15OHVkcDBaZTJjTDlfejhORVdmUTZZZXZPcFhZODg1UTFpOXM0dw?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-29T12:00:00",
-   "Title": "TSX Today: Suncor Stock Inches Closer to $100 Even as Oil Prices Slide Below US$80",
-   "Source": "The Motley Fool Canada",
-   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY1A5THhlNzlBbFM1U3ZneEJjMlFnb2VSVFd6YkNiZU5IVFM0cDRRV0VmRkdKYkoyRlRRRmZNZHg4YndqeW1OZ3MzMFN3UVJacVJ0RXRfZmk1TGo1SXpjWTJpSWFUT3I5VkVnVTA0cGE2UFVwNjZfaTVXZTVadzBTNEZ5NXItNXdHbUtNOGFkeW1Ud2Fld05lZ25hYjlZelRnMkxndW52ZEw4ZGZVYnpyYw?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-29T11:57:16",
-   "Title": "German Shares Edge Higher As Gulf Tensions Lift Oil Prices",
-   "Source": "Finimize",
-   "URL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdTdXNXFZWC1Vbmd4TlVjX3JhT000YWRKUC12VnFkQ1J5TklJclN5cXl3cnJmcHZrMWc2eXg5d0lvMGZBcm9CQ2NGenExRXcxWmVqMV8wYnNPNXUwM2Q5YlBfOHNzcmZkYTllOVRWazhCbVBZN2MtX3FVUVp0OV9xQVh4am1JZHJ6aUpEdE9nRUE?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-29T11:52:00",
-   "Title": "Russian Urals crude is selling at its steepest discount since 2022 — more than $40 a barrel below benchmark oil prices",
-   "Source": "Meduza",
-   "URL": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOd21UZDJjMVJYLWVLNXpvUmtwcXJCMmlOTmtxb1g0MVZBRVVRN3JpWlJ4ZzJOSjNrUzZySnFuU0JqRjlKQ0tycm5yY0lZMEV0eENtWDJEVWh5MDJMbzg2SUdpU21QRnRpOHNwMlB2Slc2VmhvVVJCQVBGWlBramZFVnVxcXg0cWxFSzllS1dDakxoOUU5SUx4aXZsRVVLLTRVVE1aM0h0U2dISXNGQ0EyZDlmOFRrS3BTNjF2ODdsbm9uQ3Bka3JGTEoybkQ2U0lsQ05ZNDNzbFlSMHpJRFBBVkRmZFd2NzjSAewBQVVfeXFMTXNzTGNJNHZVZk5RY0p2XzNtYnhpYUY4RTVDU3dSMms3c2VJOVU3aks1VnVuV2pOblQtSHhaZExRRHZxWVNPRkJpQ25kSFRxVlNRX1UwWENwdTlObHJqX2lqYmxiR0poSnFUdzc3VGM1ODBQcUxhWXY0ZTlMQ3RiS2pnM29fdXc5OUs1eVRVc2M3WUl5VnBnb3Mtc21jVWc1dE9BdXpiNjFKam9XYmkwYVN3RUg4UGlySjRSUjFqMGFwNFRBZDVBbjg5dC1uODBJVnVGbmI0NU9lSl96dk9WODB2SzlQT2ZPOWJQUlE?oc=5",
-   "Tag": "Geopolitics"
-  },
-  {
-   "Time": "2026-12-29T11:40:11",
-   "Title": "Analysts See Weekly Decline in U.S. Crude Oil Stockpiles",
-   "Source": "marketscreener.com",
-   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcTBSdFdYN0NLRV8xN0ltZEpYbVJSeVdxMVFhdlBTbTQ0U1prV2RUQkxWbU1VUGo4QnZ5ZTVRM01OVFVoTUNpbUxXQzNmZldFalFLeHpWWmRiS2ROUDNhb0hHTWNLcC1kSFdLYkVTTF9BNHJGUmtSeXZxU09uU0JWcnBYZ1VlNXdxRFBYZVQ4NVhUUmU0MGdoSTFRT0VCZ2FocTVVTEQyNERSbjh3?oc=5",
-   "Tag": "Inventory"
   }
  ],
  "sources": [
