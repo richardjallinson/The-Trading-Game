@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-28T20:17:05",
+ "updated": "2026-12-28T20:48:33",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7472.25,
-   "Change %": -0.11,
-   "As of (ET)": "2026-12-28T20:07:04"
+   "Price": 7470.0,
+   "Change %": -0.14,
+   "As of (ET)": "2026-12-28T20:38:32"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28164.0,
-   "Change %": -0.07,
-   "As of (ET)": "2026-12-28T20:07:04"
+   "Price": 28162.0,
+   "Change %": -0.08,
+   "As of (ET)": "2026-12-28T20:38:29"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50801.0,
-   "Change %": -0.08,
-   "As of (ET)": "2026-12-28T20:06:45"
+   "Price": 50753.0,
+   "Change %": -0.17,
+   "As of (ET)": "2026-12-28T20:38:32"
   },
   {
    "Name": "S&P/TSX Composite",
@@ -46,16 +46,16 @@
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6972,
-   "Change %": 0.03,
-   "As of (ET)": "2026-12-28T20:17:06"
+   "Price": 0.6967,
+   "Change %": -0.04,
+   "As of (ET)": "2026-12-28T20:48:34"
   },
   {
    "Name": "Nikkei 225",
    "Symbol": "^N225",
-   "Price": 60387.15,
-   "Change %": 0.73,
-   "As of (ET)": "2026-12-28T20:02:05"
+   "Price": 60481.62,
+   "Change %": 0.89,
+   "As of (ET)": "2026-12-28T20:33:30"
   },
   {
    "Name": "Euro Stoxx 50",
@@ -165,10 +165,59 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-28T20:44:26",
+   "Title": "Asian Stocks Set to Advance as Cuba Concerns Fade: Markets Wrap",
+   "Source": "Bloomberg",
+   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T20:25:29",
+   "Title": "Royal Bank of Canada (RY) Falls 0.2%, GF Score 84/100",
+   "Source": "GuruFocus",
+   "URL": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVkFrRWVOdWpMTWp2MVVWOU03dFFqQXpJeW41a2xGMG00ZHBiSUZvdTFwT1ZYWFBJSXFRM0xIMW1jQ3UzUGotMDBOcXNqOGNjR2VyQjZwR1hmRWxwbzI1UWJXVkFwQkpzeHljd0NjZ0ZGY2pucWhjQWllcFNZY0VSZ2E1T3pWSzg0dTNHRWdlZw?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-28T20:21:46",
+   "Title": "Form 4 SPDR® S&P 500® ETF Trust For: 28 December By Investing.com",
+   "Source": "Investing.com Canada",
+   "URL": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY3dybE5LYVFyMVJpZ3FLY09BYjdiYXM1cGFvQmlZNnRWWndCbFpEOTFrZlF1LW9OOEFBSVUtSmVDeGZSQ05sWUFKdXg0NS16T0dDY21MUG9pb3NRTjFTSTUyUWJ3NmNHbjBXVVVMMDRkMVNxZTNITUxNSk5XazFpSGxtMWN0WEotVkJUWl9NV0xZR3FFWVJQYUk5TjFpV1dqYWhnUUFSYnI?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T20:17:00",
+   "Title": "'The Easy Money in AI Has Been Made,' Says 'Big Short' Investor Steve Eisman. Here's What the Dot-Com Crash He Points To Did to a 62-Year-Old Retiree Living Off $1 Million in a Nasdaq Index Fund",
+   "Source": "24/7 Wall St.",
+   "URL": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNUlUtN25UUXBNYUlZblAyYVRoVmtNS1FzWjkwNV80OGRLRGZJMXROWWF3bkFKRmpIVkU3NG5mTk9QUTVHcFQ3YkZESnJGcnUtdXNBQTJsWVdTZTJWMGhvWFRaSF8tYmtaZXdIdzlGYWZicTNQdGFVcUpfaUUxRWFUQjN0X2RPbkFRZzhqZ2ZJMGhNWlpRbGdSRHB3U2g3TDUxU19TbGl4U1pHWV9aOW9wemk2WG9kRVFieGFRaWV4bFFUckpDRUxxcnRpVHhZYjZYVjUtbDNwc1NGT2xCYWJlcWI0aDI5OUZ4cE1oTGU1UHB2T0JfUFZzS2VwY1R5ak8xajhnTUhOdDgwb2ZUeGVSNUVwenB5eG1Ha2hLdVA0b1pTT2otQUdKVVNBQjFWeXFTV2tYdnphTDBYVGVMX1I1QkJlcFRnWDFPWWZvazY3TQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T20:15:00",
+   "Title": "Hong Kong Stock Market Poised To Open Under Water",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc0ZTMW1kbC1IY3BkcWdOSjZ5MzJMQmNHQTF6QlRFaXREYXl2OWJ5aTZrNlpRR19tRUlfS3V0azVyOE4xbkdLWUF0dHZoWDJLNkdOa0lKWDFmYXF6dFY1bnJkaG1ia0RWS0NWcGhwYWdBLThsZUszTTZPNjAxTER6bXAtMjE?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-28T20:12:11",
    "Title": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
    "Source": "Yahoo Finance",
    "URL": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-subdued-cuba-011211746.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T20:05:00",
+   "Title": "CoreWeave (CRWV) Was Removed From The NASDAQ 100 Index",
+   "Source": "Yahoo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZGlCSm1PbUp4Y3VCM3NnY0ptZ0JjWXZiVktpNzlEak0yTEh4SWh0T0dobWF3aHAyR1BRdUtZa2F1M0NEMU1ZZ1BzWnpqWXR2ZUhCc19VYThHQnllQ3BhWjBXY0NCZUNkZmtLRHNTUlJHVDVUMS0zcW5neWFLUTdRUV9nRHNhei1kelhFbXNkU3Z2WE5QeS1CeFh5RTNvUWs?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T19:55:00",
+   "Title": "Why ASML Holding Stock Triumphed Today",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zQ05xVU9Lemp0SFNlc1pfTTR5RURUcVVBOVhvQjNYRFR5aWRUWVNxMnpBV0RVUVVaRXBvOG1pOFl3aVc4Wnd6OElTbUNMYXlYd29TSUNRTUxpd3lZR3EyN0xLYW52S2x3Vm83NjE5Y3NiTFVPVlNfMFNR?oc=5",
    "Tag": "Markets"
   },
   {
@@ -179,10 +228,24 @@
    "Tag": "Markets"
   },
   {
+   "Time": "2026-12-28T19:49:00",
+   "Title": "Dow Jones Futures: Trump's Cuba Airstrikes Spark Stock Market Losses",
+   "Source": "Investor's Business Daily",
+   "URL": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObHBzdXBOQVZRZThVYmVqZFBxY3hpS1ZaU0ZXMkx2ZDdHNGtuRU53UVlCdnBHaTduVlpIcHZVWlFSN1NhRTIwN0swamZVNzBxbFhxb2Vmdi1LR1lUaG02NmFzLXNpekRZUHNVNUZ5aHRubEFGanY1REwtNnM2OU14S3JkRTdSQkhUUkFhZjRHUkkwaDladEFjRmtYRnAtb0xmZ2c?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-28T19:48:00",
    "Title": "Upland Software, Inc. Common Stock Begins Trading on the OTCQB Market Following Voluntary Delisting from The Nasdaq Global Market",
    "Source": "Nasdaq",
    "URL": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWXFJemllVk9FMXFld2ZQQU1UY2dxNmdGemRXc2pvRVlQX0Vxd0hqV1VQbEFweGVRcjM2T3JRelEzQVVIMC1HVUtfUjEyYlRwX1BQcDRnb0dGNXc3WDB0SmpsYWtWVTZ0X2hFVkRJRnRFTjVkMVB3VDBxM0VxbGRHMzk3VV9QV2trajNSS2pWaTNSOFhjX3FyT1l2a2ZvdFZLLUhlV0p5TXZMVVpiUHFEMUhibDVrUzN0R2RMa1lLVQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T19:45:00",
+   "Title": "AI Financial Regains Compliance with Nasdaq Minimum Bid Price Requirement",
+   "Source": "TradingView",
+   "URL": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT3hEUTJUc3U5VlMxdTNraGkzcUV5RllzWFJfaGlERjU0ZFoxSmtxMGFUZFVvbWRSZzhnNUhIbmZkS3h0LWZfNkt5ZXBFY1RHQ3N3NC1iRlpiX1lyYy1WVFUwSV9UTzc5cWY1TVlBbXBfbGRaZlhHUzhBSnlzWG1mQ3BUMVJwSDBKMlE1Rkh2d21GalFQWE5QOW9DS2pwamxhcElRc0ZaTTNYTVo0MUNVc0R3Rlp1ajNPWlJValZCbF9HWXNrd1R5YkpIbnhpUQ?oc=5",
    "Tag": "Markets"
   },
   {
@@ -197,6 +260,13 @@
    "Title": "Flex Spinoff to Join S&P 500 as IonQ Enters Midcap Index",
    "Source": "Barron's",
    "URL": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWWhCZVF6RHNKVGxqR1RVUHp6N3ljeE1FTjhiZDVfUUtzWHl3S1Q4N2FOWWZsNC1FbG1na0I1VUdMdGI3YXVLZkpwQ2dSTFRlVW5jaFpLLXlUUFZscXdMZTkteGY0UW9vU1JCS0lUV1hEdVA3Qko3MlVXSHhpTU9mX3NraXk?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T19:30:00",
+   "Title": "Taiwan Stock Market May Take Further Damage On Tuesday",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLTd5dFJIMjB4WTJQLW1neE9BeEttSi1yMDFYUjhiSVNVT1pGbjFLendCZmxNR1l5MUUxRW5oZlo5a0NKQ0ZsQ3NNSEZKZlJBN1lIOWdmZ0c2N2ZBamxORlZUNWZWOHZwR19JWjROSFNBZXNoTTJNS3NIN184aTNoaUVmU1R5NHVoODRn?oc=5",
    "Tag": "Markets"
   },
   {
@@ -218,13 +288,6 @@
    "Title": "Why Dell Technologies Stock Got Mashed on Monday",
    "Source": "Nasdaq",
    "URL": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWmllQWNmRkk5TmJEaHBkb09ld0RYSGxTeUJYRzE5dnJsYzRYLTliUW1yUUNBS3JoMEZHTWl4Z3dsalh4dlFMWFEwcy1ENVNhNWlISEFOcDUxM0hWMHJCNXU1SmhoNnl0cUJybEJldTNLTW9vZjFqeThVUy1sU0NtY2VhZw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T19:14:26",
-   "Title": "Asian Stocks Set to Advance as Cuba Concerns Fade: Markets Wrap",
-   "Source": "Bloomberg",
-   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
    "Tag": "Markets"
   },
   {
@@ -310,69 +373,6 @@
    "Source": "101 WIXX",
    "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ1hCcEVuZ2FuSTZIUy1weVZnNjZ0eEdlUU11N0lNc01yLUM1cWZLQ09rRW9xSUUySXNCYlE0RjF5S0lpVXpFSHB4N3NwajhDSjJvd2Y2ajVaWDE1TXQyMVRlbVhOMGNjcFpfV3Vjaml5QVRkbVBsazNOeVVGUm1tb2FZVl9tTE5QNk9iNE12eTJMQQ?oc=5",
    "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-28T18:25:00",
-   "Title": "Monday’s Charts – The S&P 500 Holds Its 200-DMA Even as a Death Cross Looms",
-   "Source": "RealMoney Pro",
-   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZTVxeXRfeTlrN2NZTHRJTW9Yd09pOWFkUWp0UVhNQktPaC16Nk5CcXg3MDRrSmRHcVUwRjlNS3Z0X09jRlRwZFcwanJUbGE1YXRxMW5QSE1VLUxQMmVSNkVmSURrckpiR0psTzROWnhWWVZ3N3FzV1dzd0U1cU1LRWJZckpWTHdxSWRnRURFekdkc0FnZmIyUjhiLVI3TFFzWExqUmF5Y2JFd3NJWXV3dlE0bGJ2UQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T18:24:00",
-   "Title": "American Rare Earths strengthens board ahead of Nasdaq listing and Halleck Creek financing",
-   "Source": "Proactive financial news",
-   "URL": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQeWRQS3V1ZTVqNHBRVnR0ZnpOazNjRkEyeGtZT2pZTThqaHR5YjB2VkpsNGxfRmFldkNkRWhmVC0zbU5mcko3dE1icDc5TWxRYTdCRk4zaXltTlhRS2w2RWMtTjAtbE1xTFg4S2wwX0dZRHNzc05OaV9NbV9rdWFOcEVpb0pIZ3d5eTBNSTRJcUxXeXQ3MEEtSTg5dkstaWN0eC1sd0FWOU1hRjZDWEg2NGhHa0sxTmlIRW1leXJmSWNfekxDWll1cjAzS3I3X0gzMG5KOVlGRl8wZUdwRTg1MXc0akpUc3ZpZW5USmhTXzNhMVU?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T18:16:43",
-   "Title": "Sanara MedTech completes merger with MiMedx Group and delists from Nasdaq",
-   "Source": "Investing.com Canada",
-   "URL": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbHhuVFJ6YnppYmRMVnR0VjZGZi0ydlpCSVJyV1BZWWw0cTBvcUM4RWQ5cjRRckpDdDZsYzh2MnppZG9haFRGNjZtcEh5QlRheVVJbU50Z2VBTExoMmdRaUxwQzBSQ0F1d1JiM3JiSm1MVmJrdjBCRWhHMUdvbUNEaExHbUJpc05JakRqcjNVOUxrcDM0bUhTcDFZQk1icmRTeGRTMGxGUTdBNzdiYTBaYVVGcXMzbXVRZklHWG1CQkMyWjNnV2U3OUpOY3VPRFU?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T18:15:00",
-   "Title": "Stock Market Eases After U.S. Attack On Cuba; Why A Big Wad Of Cash Still Benefits Portfolios",
-   "Source": "Investor's Business Daily",
-   "URL": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaVFoeEV0OVI1YXpNUklRMExXZUtSMHJGV3h4M3U3NnhhSkVoMV9VTkxaQjJtWnZTMDhKdjZNcDV3dV9fUHFVNEZwSXE0cWRQekpnVU5qYkh2QjdFRHJrNnlpeDZfMHRHMXBqWlZZYVFRSEk4S3p2YzNDam9SQURzSF9PdmJfUjUweW9mbGF2UDA1R2oxOUxYUXBxbDA5dG5DbFFScTdha2trUDZoWjNYNUUwejBwWXF6V0lSTDZfd2dhbXB1NTZrX1Y1MWxDUVIwM3JxTEhySDdZSERyWmozMQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T18:15:00",
-   "Title": "Japan Stock Market May See Continued Consolidation",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTWtIaU1CUHptdXlTV0h4dWxlNURWS3hpQ3lkNVFnQ0Z4WmpZZmlKNGZYRTJXM09abmZTMmpSakhlenp1cXN5aTBPOGQ0d25hcXFDLXBJb1VxdlNqQjI0eE9TV1MweVZHT0dyb1NvUUY1SHc4OGNyUG5aYnRpdkFnQ1k3T0JIMm9iMWZBZw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T18:10:00",
-   "Title": "Unemployment benefit payments resume as Maine DOL website remains down",
-   "Source": "newscentermaine.com",
-   "URL": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMzZCMjdhLXdPclRWZkZKTVM3UHRrOVgyTFNsSzA5YzMwYW9JOXFuRXdPT3E2RzlaeTE5ckJzZkxLZzRPdTEyRUprZ0JmUDAxTTljOW16QngtS19iOXp3dC1aZkIyTjZhMkxCOXZzcmFKTmJFQTFVWnRzV2NwZm5DbTU5VDVDZ281dktYZGFFYWRPdlhUVDlhb1hWc0VHUlVxcVpHTWZkOXBhRWZVdGpRejNRM0h3UjBkcmlwS1QxLWozNHpKMTc3NkVoeDByMng4WlpvX0oyalkybEsxdjA0TWtxc1hjNTBWVlJyWWNJMEI?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-28T18:05:00",
-   "Title": "China's 2025 GDP Final Verification at 140.06 Trillion Yuan, 5.0% Growth Matches Preliminary Estimate",
-   "Source": "BigGo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UdnUzYlNmeFdJSzJrZmNMMTh2c0FOLUhUMU44ZExQbktUWGFob2RZWEh5MXVBTlRYaG42V1B2cERSWlhmNG9oOHdmNW4tWXpmU2lGR1NhSTFhTVNLbHE1R2xxSTVQbzNsOWktSVdJQmk0dGctUkE?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-28T18:04:00",
-   "Title": "Connecticut unemployment phone appointments at capacity amid efforts to restore system after cyberattack",
-   "Source": "WFSB",
-   "URL": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSlZQQm1rNEFFbHNxR2RJVWhqMzZUZFJTX1Q5NlplbjFPMmstZjRYbFpzQm1fMm9qQTc1N0JsWjNpTnRxbGV1eEVpaEJFRmQyLWxqSG5SaUlrOTdOZGt0eEJoWnJLRFR6QTYxak44eHFJQzB1Wk5YMDdic3NPVGhjV0tOekZpa3dGMzd2WjJ4LWFwVnZWSUJlZjJ4cGVuajFDVjNDclpiNUNrTjVaRnpILTd2bHhvS0VnTmFwX1hHdDVMcGc0NW4xNVhaSdIB3wFBVV95cUxQMVRCZVF1VUdsSWQ3WXJjMHd6ZDVGNWVSbUFBRkxSYVhuV2pDWGE1MHRVWmpwTUg2ZC1fZzk4NG9BaXF0SnJaVXlMSXNNN042S1pyeXVXN1N6RE1jRXBNMVlkSHdvTGZDOU5rV3BzbWlWckZJVTlKQ2RCQXdGU0NEWU5TVzd6enNaZ09UdUluaTk1YlJnOE9aVi1TQWtROWtFdG5BQXUzZ0x5Z0VGcGxSNVJUZlpJZ0FaUzVKWmtsdzNqRzM5dVRKWHpCWE5VWUZTT3Z5MnBidURKaTdjb0Nv?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-28T18:02:32",
-   "Title": "Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 in index reshuffle",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/axiom-solutions-join-p-500-230232144.html?.tsrc=rss",
-   "Tag": "Markets"
   }
  ],
  "sources": [
