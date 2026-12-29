@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-28T18:33:16",
+ "updated": "2026-12-28T20:17:05",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7484.75,
-   "Change %": 0.06,
-   "As of (ET)": "2026-12-28T18:23:10"
+   "Price": 7472.25,
+   "Change %": -0.11,
+   "As of (ET)": "2026-12-28T20:07:04"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28230.25,
-   "Change %": 0.16,
-   "As of (ET)": "2026-12-28T18:23:16"
+   "Price": 28164.0,
+   "Change %": -0.07,
+   "As of (ET)": "2026-12-28T20:07:04"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50864.0,
-   "Change %": 0.05,
-   "As of (ET)": "2026-12-28T18:23:01"
+   "Price": 50801.0,
+   "Change %": -0.08,
+   "As of (ET)": "2026-12-28T20:06:45"
   },
   {
    "Name": "S&P/TSX Composite",
@@ -46,16 +46,16 @@
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.697,
-   "Change %": -0.04,
-   "As of (ET)": "2026-12-28T18:33:17"
+   "Price": 0.6972,
+   "Change %": 0.03,
+   "As of (ET)": "2026-12-28T20:17:06"
   },
   {
    "Name": "Nikkei 225",
    "Symbol": "^N225",
-   "Price": 59947.27,
-   "Change %": -0.49,
-   "As of (ET)": "2026-12-28T01:45:03"
+   "Price": 60387.15,
+   "Change %": 0.73,
+   "As of (ET)": "2026-12-28T20:02:05"
   },
   {
    "Name": "Euro Stoxx 50",
@@ -165,18 +165,165 @@
  ],
  "headlines": [
   {
-   "Time": "2026-12-28T18:29:57",
+   "Time": "2026-12-28T20:12:11",
+   "Title": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-subdued-cuba-011211746.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T19:51:44",
+   "Title": "AIFC regains Nasdaq minimum bid price compliance By Investing.com",
+   "Source": "Investing.com Canada",
+   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObXpWVXliMTRXS202Q1NfaWlsTkVPN1EyeW1jRWs5SlN1OGhLbVY2OFFFOW1VX3AtTnNJcE9aaFBJMTRWX3JwYnJISGIxOWRFdktLeGpXdVZQUW9oVlJOQXNFRmdxd3FKX0xRTEc5Z2EwWHBfcTBLWEl3Ung5aWotRGd4QnJzc0txWUV3QUxBdzk3dGxDUTNHaTNVREpMbjZwdGtpV2lQN1NSNnlYUnc?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T19:48:00",
+   "Title": "Upland Software, Inc. Common Stock Begins Trading on the OTCQB Market Following Voluntary Delisting from The Nasdaq Global Market",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWXFJemllVk9FMXFld2ZQQU1UY2dxNmdGemRXc2pvRVlQX0Vxd0hqV1VQbEFweGVRcjM2T3JRelEzQVVIMC1HVUtfUjEyYlRwX1BQcDRnb0dGNXc3WDB0SmpsYWtWVTZ0X2hFVkRJRnRFTjVkMVB3VDBxM0VxbGRHMzk3VV9QV2trajNSS2pWaTNSOFhjX3FyT1l2a2ZvdFZLLUhlV0p5TXZMVVpiUHFEMUhibDVrUzN0R2RMa1lLVQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T19:45:00",
+   "Title": "AI Financial Corporation (AIFC) Regains Nasdaq Bid-Price Compliance",
+   "Source": "TradingView",
+   "URL": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLXZ3aktXWEtpSWN0R0lSUTVGZHJXOFYxaVEwSDNkUk1oei0xRE5qY1dEOHpxc0ljWnhUX0dWOE53NXRlSHdseW9WNXJUVWtzU25tSEYtc3otZnFPSW1mX00wd3ZoT3ZBTlVQZGJ0LW12N05XYUV2VWhfNFEtV1JsTGg2aGdJTi1HWGY2b2hFbklGNmpGUENRa0s1NTNRcVU2RHo5SWRHTGMzWFk3eU5kcUdnUTJLNi0tSlZxQVZ0dVl5ZG5leFE?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T19:33:00",
+   "Title": "Flex Spinoff to Join S&P 500 as IonQ Enters Midcap Index",
+   "Source": "Barron's",
+   "URL": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWWhCZVF6RHNKVGxqR1RVUHp6N3ljeE1FTjhiZDVfUUtzWHl3S1Q4N2FOWWZsNC1FbG1na0I1VUdMdGI3YXVLZkpwQ2dSTFRlVW5jaFpLLXlUUFZscXdMZTkteGY0UW9vU1JCS0lUV1hEdVA3Qko3MlVXSHhpTU9mX3NraXk?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T19:27:31",
+   "Title": "CT’s GDP grew 5.3% in Q3 – 9th best in nation",
+   "Source": "Westfair Communications",
+   "URL": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVEs1QUZMU1lRNTVrZFFGazRER19Rc1dpZXdZelF0UW03Y2FmM0xkQzhzV0M0MlYzc3hIRGdfMlZwM2NNTFJYdjVMZnVxY2NkRVh6YUVqSW9jcmFtUVF6WUhEZWJHTTdTZ0FOZjNaSjdSMEhnTHVvSlZVc1dQZGo2ZjBXbw?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-28T19:19:50",
+   "Title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus",
+   "Source": "Yahoo Finance",
+   "URL": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T19:15:00",
+   "Title": "Why Dell Technologies Stock Got Mashed on Monday",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWmllQWNmRkk5TmJEaHBkb09ld0RYSGxTeUJYRzE5dnJsYzRYLTliUW1yUUNBS3JoMEZHTWl4Z3dsalh4dlFMWFEwcy1ENVNhNWlISEFOcDUxM0hWMHJCNXU1SmhoNnl0cUJybEJldTNLTW9vZjFqeThVUy1sU0NtY2VhZw?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T19:14:26",
+   "Title": "Asian Stocks Set to Advance as Cuba Concerns Fade: Markets Wrap",
+   "Source": "Bloomberg",
+   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T19:07:59",
+   "Title": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbklJd09ZQzRKQ2J0Sm1rSzhHNTFkWWY0U3NIdVN5d2Y3UFBqSExvQ1RPU3M0WGYxMEpqY3B0QjNpWmx1YmJKV3Rxa3NPbE5WWXBPVnNPTGVuajU3OGlfbUFuRUx0V1BnRDdFb3RvTUZ1OGdZSW9WbnIyN1JvUmtKZlNYdXptUjJ1Vmt0RGk1Uk5RMlVTOUJNN01KWE1OclBIaUF2Vk9KNlN1YUswYkVGYXpmOHZNWW1XSm5FNmxoMC0tTE5GOHVlQkdOVW8yMVRXLWI1dU4yUnUwOExoSmZ5cE1R?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T19:07:36",
+   "Title": "Kazakhstan's GDP grows 4.7% in 11 months as manufacturing and digital transformation drive expansion",
+   "Source": "International Business Times",
+   "URL": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85Zkx2dXhvWGRxRjJ5WDVwVTRQSHZnaGIxUXVNdGhCUm0yV21ZVUZXU0JmZkNneENubmd3R0FLZmpMbmU0bE93RGp5ektTVnFJbmJwUzJsaG4wOTh5cVNfN2FtcUtvT2J3YzQ0dllNUmQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-28T19:05:27",
+   "Title": "BoC’s Macklem ‘more comfortable’ with current rates as inflation cools",
+   "Source": "unpublished.ca",
+   "URL": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTkZEVkdRc2Z3T0hTLTZXZ0NHMlhXeEdidG12WTFISm1Za3BFa2NpZUFFZ2hmZlczSjA2ZlNsOVpvcWxFRTZkem5TU2FvbU9UUmUweV9aYUFFb1pkYW0zM3lZaExUTmdMU1B6MFB4cjNaNXp4N05xTUdiS3c2eGVBUFMzZWJEZzdvTUkwVTRHRVJzc3FsNHhramxkMVduajRBenlDRHotZG5hUHJ1MkRIc2toenRtbkN3Wm1aSGtLWFRZWkstOEd3VXBhLVVBU1FWaU5maS1XbUlFOU0?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-28T19:00:06",
+   "Title": "Options Trader Quits Their $100K-a-Year Job Cleaning Sewage Pipes After Making $200K in Two Weeks. Now They Want to Start a BBQ Business",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/options/articles/options-trader-quits-100k-job-000006158.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T18:50:00",
+   "Title": "/C O R R E C T I O N - S&P Dow Jones Indices/",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/flex-set-join-p-500-225400172.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T18:48:00",
+   "Title": "Hyperscale Data, Inc. Stockholders Approve Reverse Stock Split and Note Conversion",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaWtWS3BRcWZJNXczbDFtZlJWcGo4SVVtVjJGUVNaU082QWk4bXp1dzZYOEZFaWdsV1k1UjlpQXQyZnBaZGxfa3VEQlV1S3QzT3QxNE04aXRhcFZtcHJaYnNvdW91QjhXVzFBYS1mOWt1amlZNEJYWGtESGxicmU0LWxkZUdGa1NIRDN2SVNvaFhaX2RXVjFGWlNjNnVQUEx5OFJKVVdwQV9ZaWxjcnVMY0tn?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T18:48:00",
+   "Title": "Kansans once again able to file unemployment claims by phone",
+   "Source": "KCTV",
+   "URL": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdEY1eXJtUVd4UGR1ZGU4SGJGWGNqY2hNMmxUcnQzdGE0LWgwQmluWjNWd0htTWlmZkI3V0U0TjZNWXVzdk1NMFZfZFlpY0Rwb1NleEZPTkRVanM4VDJuV2dqXzJleDRzMktBalJ1bG1zdmpFN2FJYjlxU21XQTNfdHZlUlU3Q1liRF8wVmN2MUVkSjhJNjBBcmt5ZGN0UQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-28T18:39:20",
    "Title": "Cyberattack keeps Maine unemployment system offline; payments begin reaching claimants",
    "Source": "WGME",
    "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMkpybC1HM0VNaW5FQ3JzcGNlbkdkRWU0R2pSbjUtQjlvM0lBN0tHU2pHNWszVmxCUE9sVWFXc3I2alFHT2ZjSkdoNHRUN1ZFMjRYLWpnWEFJMmRpc2dXU05DVkZ5U0RWN1pnVVF2b2I1WUdBQ3pnTTBTdlBid1k0TGhYOUhTb0hBWFNkVWNvOHV0Um9HZGRVaWlQR1A4dmd2VEszUTMza0JydUx4Y2N2OUEzOA?oc=5",
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-28T18:26:16",
+   "Time": "2026-12-28T18:37:49",
    "Title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
    "Source": "ABC News - Breaking News, Latest News and Videos",
    "URL": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9VWDRaVjBWaTlZeVZTd0tEaFJvaXVmdkI4X2hRenlaQzYzTHR2Z2IyYU5RaFN4N1RxanZmRUtUMkpGSzlVVXp1V2ZYV2syVXZJTEtZSFZVT0NYd3BWN2VlUGRLN2xqb3VyVGZ0ekhhR0Vha2tBTkNONUFYQnBfZHI4T2U2NzhWTkNkeW5rcW1wNFI2QVNhVmpUODHSAaIBQVVfeXFMTXprS1FCQUxHV0w4c2hjUkpvN2pDb0Q0UG93eVVSTEVPdDVMMG50OWQ1VC1GRVZWYk1mMlQyeUdKS0dVYm9kS3JZZVdoT20wVGpRUTZoUnJneFJYVV9yQ2hHUGFoQnJRek9fSHN0SlhZY3NWM1VoNEVRY0dNMmxiNE9OcFFjcndZWm82Y3dXbDVlOTJlUjh3N193THRRZzFtcTV3?oc=5",
    "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-28T18:34:00",
+   "Title": "Kansas unemployment claims can be again filed by phone",
+   "Source": "KCTV",
+   "URL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONjlvME9CS2c1YW5ocmFtMWQ0bllrMGZPeXhVMHVLQ1NaZHJvUEpJT1N1NjRqbkNYNTlUaXZQdXVqbjBPTUZzald1WnIwZ0sxSElpUkFMeC1yQ2I5ZFJ3UzZqdjFxVWRaVzkzQ1MtZUxTVzc4UW9pSDFkRmwteHdJNlRBM0tnRkotc2ZCdWFMNHZxV3lnNXlIcFZ3?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-28T18:30:26",
+   "Title": "Why Vera Therapeutics Stock Topped the Market Today",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.fool.com/investing/2026/12/28/why-vera-therapeutics-stock-topped-the-market-today/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T18:27:11",
+   "Title": "Brazil’s Treasury sees debt-to-GDP ratio rising through 2031",
+   "Source": "101 WIXX",
+   "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ1hCcEVuZ2FuSTZIUy1weVZnNjZ0eEdlUU11N0lNc01yLUM1cWZLQ09rRW9xSUUySXNCYlE0RjF5S0lpVXpFSHB4N3NwajhDSjJvd2Y2ajVaWDE1TXQyMVRlbVhOMGNjcFpfV3Vjaml5QVRkbVBsazNOeVVGUm1tb2FZVl9tTE5QNk9iNE12eTJMQQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-28T18:25:00",
+   "Title": "Monday’s Charts – The S&P 500 Holds Its 200-DMA Even as a Death Cross Looms",
+   "Source": "RealMoney Pro",
+   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZTVxeXRfeTlrN2NZTHRJTW9Yd09pOWFkUWp0UVhNQktPaC16Nk5CcXg3MDRrSmRHcVUwRjlNS3Z0X09jRlRwZFcwanJUbGE1YXRxMW5QSE1VLUxQMmVSNkVmSURrckpiR0psTzROWnhWWVZ3N3FzV1dzd0U1cU1LRWJZckpWTHdxSWRnRURFekdkc0FnZmIyUjhiLVI3TFFzWExqUmF5Y2JFd3NJWXV3dlE0bGJ2UQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-28T18:24:00",
+   "Title": "American Rare Earths strengthens board ahead of Nasdaq listing and Halleck Creek financing",
+   "Source": "Proactive financial news",
+   "URL": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQeWRQS3V1ZTVqNHBRVnR0ZnpOazNjRkEyeGtZT2pZTThqaHR5YjB2VkpsNGxfRmFldkNkRWhmVC0zbU5mcko3dE1icDc5TWxRYTdCRk4zaXltTlhRS2w2RWMtTjAtbE1xTFg4S2wwX0dZRHNzc05OaV9NbV9rdWFOcEVpb0pIZ3d5eTBNSTRJcUxXeXQ3MEEtSTg5dkstaWN0eC1sd0FWOU1hRjZDWEg2NGhHa0sxTmlIRW1leXJmSWNfekxDWll1cjAzS3I3X0gzMG5KOVlGRl8wZUdwRTg1MXc0akpUc3ZpZW5USmhTXzNhMVU?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-28T18:16:43",
@@ -193,11 +340,11 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-28T18:12:00",
-   "Title": "BoC’s Macklem ‘more comfortable’ with current rates as inflation cools",
-   "Source": "Global News",
-   "URL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNDQ3dWlMX2RWbTh6UkY3cHUxM0UweVdTRzE3U3czendJYnRQdmZIM043clY2VWh4dVBpV0V4S3JtMTQ4U1lhSFM3Wm5jYXpXaGV5LWs5S21tbWFkam9zMk04UWIzV2dlaGV3aE9jVkZKakVBQTExazRlOU1RcW9HY2JPcU1zSFRDMEZDQWE5Zjc?oc=5",
-   "Tag": "Central banks"
+   "Time": "2026-12-28T18:15:00",
+   "Title": "Japan Stock Market May See Continued Consolidation",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTWtIaU1CUHptdXlTV0h4dWxlNURWS3hpQ3lkNVFnQ0Z4WmpZZmlKNGZYRTJXM09abmZTMmpSakhlenp1cXN5aTBPOGQ0d25hcXFDLXBJb1VxdlNqQjI0eE9TV1MweVZHT0dyb1NvUUY1SHc4OGNyUG5aYnRpdkFnQ1k3T0JIMm9iMWZBZw?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-28T18:10:00",
@@ -225,153 +372,6 @@
    "Title": "Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 in index reshuffle",
    "Source": "Yahoo Finance",
    "URL": "https://finance.yahoo.com/markets/stocks/articles/axiom-solutions-join-p-500-230232144.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T18:02:17",
-   "Title": "Inflation Takes Toll On Small Business Credit Card Satisfaction, Rewards Lose Appeal",
-   "Source": "CU Today",
-   "URL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVkVqZUY4T3hSS0pudkotYmxSWnZKSU9FcXV5ZUJzTDdOd0pma2R1eDdUSG14clo0TTZRcmE3M1lrWHEzRnNuNjFBaHptZldoMkZod0pjVUFTRDhEc2ZrUUgzTjFONzBMVUYzTW5PVjZsRGRSV2xvbEdzU2lEQ1U1MHdiMXhjVnFhdmlydktXaUprSExPRHFGNW9fLThVQW9TejE5dWNlNTNlWEhwYWYtRWVLOVhZV3c0V24xWVhheGNyRzA?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-28T18:00:00",
-   "Title": "South Korea Shares May Extend Monday's Losses",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa2ViRVA1WXJzWGkwYzhIR2hmNjZpM2t4OWNUVVZoMFR5R1JRS3ctY21tTmllMF9BLXdCaFNfMzhpSVBReHVvOHBfZEZ2VURhQW5VaTJ2ZnA2VUJoWGhEU09aVzVEQ19iSktSWmhOY0tXNWhSRENDWC1zWFd3bkJMTmZn?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T17:57:27",
-   "Title": "Stock Market Today, Dec. 28: Grab Shares Slip Amid Tech Sector Decline as Traders Eye Full-Year Earnings Next",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-grab-shares-slip-amid-tech-sector-decline-as-traders-eye-full-year-earnings-next/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T17:55:32",
-   "Title": "S&P 500 and Nasdaq-100: Futures Hold Key Levels Despite Chip Stock Weakness",
-   "Source": "FXEmpire",
-   "URL": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV1ZrMkR5NXdBLWx2OGE2U09iVXhEUTVtXzRfb1ZoNS1ZMW5jZXV0UFYwREtaTS1DSWxhRFJkS1p0cG5MU3NxRnUzU050emNJMVVTNWE1aS1hQXZlOFF6Y0loUG1lT21YSDNQeE5nWUxxeEJwdlI0Q0FYekdHN2hlcW45Uktkb21KdEo3d1gwNVR3Q0RHUFVZZS1MTWtaU2VmX1kxbWNFQ0ZUMW5yU2JIV1BqVnpUdVJveHBjZXlWNVluUQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T17:54:00",
-   "Title": "Flex Set to Join S&P 500; IonQ to Join S&P MidCap 400; Others to Join S&P SmallCap 600",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/flex-set-join-p-500-225400172.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T17:52:30",
-   "Title": "Russian Security Council: Moscow reports record military orders and 1% GDP growth",
-   "Source": "INSIGHT EU MONITORING",
-   "URL": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeERsdWVVczE5cVIwR29GRE5yaGVCUVdtWnFiMWpxb1prYlRJV3FjZUFUVDJUVXJYRDM0dkVRTDZ6cDlxSkZXSmpHa1hfM3RHeHlyNTRoR1lYcldUYXlCUjBzeXJFMXpiSHplOEVYcUlDaTd6M3p5SjJYMXJScG1oVDY0cWgzb0xEeXNNVHpTY3dQX2FxaTFGQ3I4RnN3LUdJVU9BVnI4ZkxaQ2V4R2RHX2kxRWhhR2dqSDFoeWQxNHV5aU4xZ2RPTUhEa0VHblE4SUN0bE1HelBOYnd1RXow?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-28T17:46:31",
-   "Title": "After a 2% drop in the S&P 500: 91 cases in ten years for SP:SPX by viprasol",
-   "Source": "TradingView",
-   "URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWRtOXZUWXQxR1o1azFFcGx1MnNCenRSRW9YMEFiR1lQaWVvVE9YTENOU3FWZGRVTFZsVGZhZ3Rmam1UZHBUNUdqbGdMSWdPOHZua2RickRtM0JyWTI5c29ETnpIRF9ZOUtldHp3NHA2UkNNNGVvRF93YUJqWWZMTUluYXFyUG15LUlKOFpNWWZDMDBJUFZhTU1zMm5WcmRt?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T17:43:17",
-   "Title": "Unemployment rate down, labor force grows in Heart of Georgia",
-   "Source": "The Courier Herald",
-   "URL": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRjNscmRfbmtTWVE5M3lncHFfaGhSLTljcG1NWTJSeEVsVzNSUm1DR2pJcFhQNWRfNDBOVHdpY080WUJFbm5TUlRqT3BPQUlGbngwdTgtWUtVTVFIMW5PdDM2RHFTbExWNkswYU9ZbVMtZ2Y1NWFzcGRHVV9JeTF3NjVnSGRrWWZoVUxtblR0MmlUVUp4TVlF?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-28T17:43:11",
-   "Title": "US stock bull market under pressure as 2027 kicks off",
-   "Source": "Reuters",
-   "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T17:40:02",
-   "Title": "Stock Market Today, Dec. 28: Stellantis Slides as Italy Asks for Updated National Investment Plan",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stellantis-slides-as-italy-asks-for-updated-national-investment-plan/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T17:39:00",
-   "Title": "Maison Solutions Inc. Reports Director Resignation and Resulting Nasdaq Noncompliance",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYW5HLWxhSUs0Ri04blFLTlN5WlhNTHBJNkxHOXl2QjkzeHdKVmVvelgwRmlrQXZqdkJ4Y3QyWnhVOXo2OFFQamFpSnlOUjFpek9zNTFTdW9lTy1jM1Q3WjNoOWwyYUFMMWlvZ2pXWFFSaFpaNGFWWDdya3ZYYVBjNFVReXRraC1URDVieWJ2SlYtaDlMQ2xBZFZabmVmOVM1bnc5OGJKOUlGeWEtTTNhR0E1RUZmdE0?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T17:39:00",
-   "Title": "Maine Dept. of Labor resumes issuing unemployment benefit payments following cybersecurity incident",
-   "Source": "WMTW",
-   "URL": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTE5GZDhsZFZEVnRvVm0tVUFsb29qTTlWc2RQb3c5eWZjYWRiZEU5MGxyMFpWaTlHTDB6QnBvZjRVa1V4TEZ6Z1dNcnBTWEtjcXZtbmx0cUlrN2RiN2dhYU9wWG16RTZZMUQ2bEQtb0M2ZUpmbU4yN3FiaEJQYjYwekY4eGxRWVlJS3k2NWpkenp2c25NMkNIVll5bnVWdVpibTdzMjBXZ3ozaWNaWENYVFVjV3dlWXZUakdJaXNnSVZqbXVYcGRIMW5BNmozZGc5SEE?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-28T17:32:00",
-   "Title": "Maine unemployment claimants face long waits as online portal remains offline",
-   "Source": "WABI",
-   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc2x4bDB6eG5XZ3dSTWhkbEtuaTFwa0UyYzR6eHhXQzZnd0FlYVZ2Z1ZSM2VCVkMtUEVhX1BSWVl6c2dDLXZHNS1CNU52Uk1ZaXJhWXpGLTBqUnVNVUgtdXk2M3Z1dlQ5bnF5SVh0MDdySzJOazFybVBockVFQlRmVk83cUdnM3ZKM1RvX1BmQ1lHekNEQnYyZkxWUVFNTTQ2WXFPbjZQbzc4QdIBvgFBVV95cUxOeGMzM3B0NGF2ZFFjVDhKcTBhWGtvVGFfRzlPdmhyTXZ4dUhCUFkwVXQ2c0xRX2tQdjB1Nmp2LVRXZ01WRFpOOGJBWmlDamFvOU5lZ2t1SmZOOVNiMzNCRERJV0xiOFlzSjc1MHpGNmUtYlE2d0ZzUEVkbWtwOXZMaTVGYTlDS01ZYjRTTHc5NWxtUjR5NkRmV1owZl94ZzRnYlZMRmNuM01pczVEQ1dvcjJBRFFsZ3gwRzBUeENn?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-28T17:31:00",
-   "Title": "Dow Jones Futures: Trump's Cuba Airstrikes Spark Stock Market Losses",
-   "Source": "Investor's Business Daily",
-   "URL": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObHBzdXBOQVZRZThVYmVqZFBxY3hpS1ZaU0ZXMkx2ZDdHNGtuRU53UVlCdnBHaTduVlpIcHZVWlFSN1NhRTIwN0swamZVNzBxbFhxb2Vmdi1LR1lUaG02NmFzLXNpekRZUHNVNUZ5aHRubEFGanY1REwtNnM2OU14S3JkRTdSQkhUUkFhZjRHUkkwaDladEFjRmtYRnAtb0xmZ2c?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T17:22:30",
-   "Title": "Stock market sinks after U.S. airstrikes against Cuba",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T17:19:05",
-   "Title": "Economists peg India's FY27 GDP growth at 7.5%, see inflation averaging 5.3%: Ficci survey",
-   "Source": "ET Manufacturing",
-   "URL": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUWIzNVZEMUtJUk9RaU5mMzV4RFZXRXh6UUFOOVdWVEx2UGpvVDRHd0pGRkZyYkVoSmFVdF85UXdzcW5IRVNVeS04Mi1pRXVvcERKZ0hWTWpQUm1qcWl4czl0Z2hydTlKSFVrOE1xNk9HVENxVmNwSDRrLVc4UlhTN0xKWXV5dDh1R3h5QjZFRHRXbGRHajBPT1VFN01IbFVLT3Z5Y2pLeEloc3Npa0t6WG5PVVpub2VhQWlpWkFDT0lveGVabXZySFJCNkxZejYyTkMzbklyUzAtQU5Ga2RGU1B0SGtfNmZyQUFVSkVvdk0zZ9IB9wFBVV95cUxORG0xU1ZqRERZM1BRR29XbkVycVRRdWMzMGhNOVI0bXJIRU81bUcyZ3dZUEpLdV8xeG1oUDZqTVFQMUc4S2VETWRGdmZSZ3AwSTh4cU5Zckh6VVdLTlNaaXBTWHV0S2NwV1BTbmJBM2Z4MnpZU3lhbzFyaDBHNms0a2w1XzFZTjZhNFp4VzZDYjlkOTlMUnIyUzU0d2JkMHFMRFQzeFBkaW0yX3BQVnBIQUVkUVplekczVW5xWFZPa3hva1pXZ3ppRFdWazdEQndNQlBRSWVPb3lNN2hNYmtzRnV3b3lLVFpwTDVBbk1oVEFhV3JmVnNN?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-28T17:18:12",
-   "Title": "Wall Street stocks fall amid Cuba strikes, tech losses",
-   "Source": "The Business Journal",
-   "URL": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xYlJnY3pSQktlTEl6UHFjbl9SVF8xUDN1LWhEd0p5TzlDN1Z5dGFZdVFQaWVDcWNDQzBuRXJpRXVzY29oanZDZWNyS0tWUnJLV19hTi1yZjFNV2ZQNGhSeTZiN3lkTldRajNkQVBONkU?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T17:17:00",
-   "Title": "Asian Stocks Set to Advance as Cuba Concerns Fade: Markets Wrap",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T17:16:55",
-   "Title": "Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T17:12:26",
-   "Title": "Upland Software moves to OTCQB after Nasdaq delisting By Investing.com",
-   "Source": "Investing.com Canada",
-   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN1J5dk14X1Uwb0RoMVlrNDRWOXZNdzRvelppMXRTOTJUOGZKcV9DQnc1ZWxWQm1FZlN0TGJYLTFJTTJGYkRQcVZpV2pWMDJXLTl2SkpmajA1NFBrYkVZMW05MlZWbzZHMG9mVnhLc0dLQ0k0MjVYQmczNmhHQ1IwUmtxWjd6dVhwZktSWjMwTjN1NkY4WUVLS29YVDUwd1ljeTFVc08wQXNMaTd0Tl9mLUNSdEc?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-28T17:09:57",
-   "Title": "Bruker's Sales Haven't Caught Up With Its Stock",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.trefis.com/stock/brkr/articles/638979/bruker-s-sales-haven-t-caught-up-with-its-stock/2026-12-28?.tsrc=rss",
    "Tag": "Markets"
   }
  ],
