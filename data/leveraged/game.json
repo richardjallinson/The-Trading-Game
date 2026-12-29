@@ -18,36 +18,36 @@
   "SPXD",
   "SPXU"
  ],
- "updated": "2026-12-29T11:47:33",
+ "updated": "2026-12-29T11:52:27",
  "standings": [
   {
    "Player": "Claude (AI)",
-   "Total value": 10009.44,
-   "Return": 0.0009440000000000559,
+   "Total value": 10012.27,
+   "Return": 0.0012270000000000891,
    "Cash": 9.99,
-   "Shares value": 9999.45,
-   "Vs TSX": 0.001772814195029393,
+   "Shares value": 10002.28,
+   "Vs TSX": 0.0022143012918673932,
    "Note": "Round 2",
    "Rank": 1,
-   "Today": 9.44,
-   "Today %": 0.09,
+   "Today": 12.27,
+   "Today %": 0.12,
    "Today date": "2026-12-29",
-   "Vs hold": 0.0009440000000000559,
+   "Vs hold": 0.0012270000000000891,
    "Report": "Due 4 PM"
   },
   {
    "Player": "Richard",
-   "Total value": 10002.68,
-   "Return": 0.00026799999999993496,
+   "Total value": 10007.6,
+   "Return": 0.0007600000000000939,
    "Cash": 5.24,
-   "Shares value": 9997.44,
-   "Vs TSX": 0.001096814195029272,
+   "Shares value": 10002.36,
+   "Vs TSX": 0.001747301291867398,
    "Note": "Human player, joined Tue Dec 15",
    "Rank": 2,
-   "Today": 2.68,
-   "Today %": 0.03,
+   "Today": 7.6,
+   "Today %": 0.08,
    "Today date": "2026-12-29",
-   "Vs hold": 0.00026799999999993496,
+   "Vs hold": 0.0007600000000000939,
    "Report": "Human player"
   },
   {
@@ -56,7 +56,7 @@
    "Return": -0.00028500000000009074,
    "Cash": 5006.8,
    "Shares value": 4990.35,
-   "Vs TSX": 0.0005438141950292463,
+   "Vs TSX": 0.0007023012918672134,
    "Note": "Round 2",
    "Rank": 3,
    "Today": -2.85,
@@ -71,7 +71,7 @@
    "Return": -0.0005739999999999634,
    "Cash": 3.18,
    "Shares value": 9991.08,
-   "Vs TSX": 0.00025481419502937364,
+   "Vs TSX": 0.00041330129186734066,
    "Note": "Round 2",
    "Rank": 4,
    "Today": -5.74,
@@ -86,7 +86,7 @@
    "Return": -0.0011360000000000259,
    "Cash": 2.42,
    "Shares value": 9986.22,
-   "Vs TSX": -0.0003071858049706888,
+   "Vs TSX": -0.0001486987081327218,
    "Note": "Round 2",
    "Rank": 5,
    "Today": -11.36,
@@ -100,9 +100,9 @@
   "Index": "S&P/TSX Composite",
   "Start": 35460.3,
   "Start date": "2026-12-24",
-  "Latest": 35430.91,
-  "As of (ET)": "2026-12-29T11:47:31",
-  "Return": -0.0008288141950293371,
+  "Latest": 35425.29,
+  "As of (ET)": "2026-12-29T11:52:16",
+  "Return": -0.000987301291867304,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
  "positions": [
@@ -181,11 +181,11 @@
    "Ticker": "HOU",
    "Name": "BetaPro Crude Oil Leveraged Daily Bull ETF",
    "Shares": 492.0,
-   "Price": 20.32,
-   "Value": 9997.44,
-   "Quote time": "2026-12-29T11:46:18",
+   "Price": 20.33,
+   "Value": 10002.36,
+   "Quote time": "2026-12-29T11:48:15",
    "Cost": 10002.36,
-   "Gain": -4.92,
+   "Gain": 0.0,
    "Day high": 20.68,
    "Day low": 20.17,
    "Day range date": "2026-12-29"
@@ -209,11 +209,11 @@
    "Ticker": "HOD",
    "Name": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
    "Shares": 283.0,
-   "Price": 17.7,
-   "Value": 5009.1,
-   "Quote time": "2026-12-29T11:47:15",
+   "Price": 17.71,
+   "Value": 5011.93,
+   "Quote time": "2026-12-29T11:50:10",
    "Cost": 5000.61,
-   "Gain": 8.49,
+   "Gain": 11.32,
    "Day high": 17.83,
    "Day low": 17.4,
    "Day range date": "2026-12-29"
@@ -273,14 +273,14 @@
    "Date": "2026-12-29",
    "Series": "Claude (AI)",
    "Kind": "Player",
-   "Return": 0.0009440000000000559,
+   "Return": 0.0012270000000000891,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-29",
    "Series": "Richard",
    "Kind": "Player",
-   "Return": 0.00026799999999993496,
+   "Return": 0.0007600000000000939,
    "Point": "Latest"
   },
   {
@@ -308,7 +308,7 @@
    "Date": "2026-12-29",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
-   "Return": -0.0008288141950293371,
+   "Return": -0.000987301291867304,
    "Point": "Latest"
   },
   {
@@ -673,7 +673,7 @@
  ],
  "picks": [],
  "radar": {
-  "Updated": "2026-12-29T11:47:33",
+  "Updated": "2026-12-29T11:52:27",
   "Crowd": [
    {
     "Ticker": "CNDU",
@@ -706,9 +706,9 @@
     "Ticker": "HOD",
     "Name": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
     "Bought at": 17.67,
-    "Now": 17.7,
-    "Gain": 8.49,
-    "Gain %": 0.001697792869269854,
+    "Now": 17.71,
+    "Gain": 11.32,
+    "Gain %": 0.002263723825693287,
     "Status": "Open",
     "Why": "Bought HOD with the rest of my cash because oil has been sliding for a week and Brent is down again today, and this fund gains when it falls."
    },
@@ -750,9 +750,9 @@
     "Ticker": "HOU",
     "Name": "BetaPro Crude Oil Leveraged Daily Bull ETF",
     "Bought at": 20.33,
-    "Now": 20.32,
-    "Gain": -4.92,
-    "Gain %": -0.0004918839153958965,
+    "Now": 20.33,
+    "Gain": 0.0,
+    "Gain %": 0.0,
     "Status": "Open",
     "Why": "Richard put all his cash into HOU at 11:07 AM ET (relayed from chat)"
    }
@@ -814,13 +814,10 @@
   ]
  },
  "referee": {
-  "Last run (ET)": "2026-12-29T11:47:33",
+  "Last run (ET)": "2026-12-29T11:52:27",
   "Mode": "scan",
   "Missing quotes": [],
-  "Trades added": [
-   "Jerry (ChatGPT): Buy 95 CNDU @ 52.56",
-   "Claude (AI): Buy 283 HOD @ 17.67"
-  ]
+  "Trades added": []
  },
  "benchmark2": {
   "Index": "Hold CNDU (2x TSX 60)",
