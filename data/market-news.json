@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-29T14:06:00",
+ "updated": "2026-12-29T14:20:56",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7446.0,
-   "Change %": -0.46,
-   "As of (ET)": "2026-12-29T13:56:00"
+   "Price": 7447.25,
+   "Change %": -0.44,
+   "As of (ET)": "2026-12-29T14:10:57"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28030.25,
-   "Change %": -0.55,
-   "As of (ET)": "2026-12-29T13:56:01"
+   "Price": 28004.25,
+   "Change %": -0.64,
+   "As of (ET)": "2026-12-29T14:10:57"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50744.0,
-   "Change %": -0.19,
-   "As of (ET)": "2026-12-29T13:56:00"
+   "Price": 50783.0,
+   "Change %": -0.11,
+   "As of (ET)": "2026-12-29T14:10:55"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35468.85,
-   "Change %": 0.02,
-   "As of (ET)": "2026-12-29T14:06:01"
+   "Price": 35459.88,
+   "Change %": -0.0,
+   "As of (ET)": "2026-12-29T14:20:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 15.91,
-   "Change %": 3.11,
-   "As of (ET)": "2026-12-29T13:51:01"
+   "Price": 15.72,
+   "Change %": 1.88,
+   "As of (ET)": "2026-12-29T14:05:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 5.06,
    "Change %": 0.56,
-   "As of (ET)": "2026-12-29T13:50:53"
+   "As of (ET)": "2026-12-29T14:05:53"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6943,
-   "Change %": -0.39,
-   "As of (ET)": "2026-12-29T14:06:01"
+   "Price": 0.6941,
+   "Change %": -0.42,
+   "As of (ET)": "2026-12-29T14:20:58"
   },
   {
    "Name": "Nikkei 225",
@@ -165,6 +165,41 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-29T14:19:56",
+   "Title": "RY: SEC Form FWP filed by Royal Bank Of Canada",
+   "Source": "Quantisnow",
+   "URL": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNEFkblhOV3hBanowOVc4blB2bFJzaEZpcVhqOEZtU2VzM0NaVjlGakZQU3JCbWNDVGlNX3E1NFp3SWFOcDdUb3FJTElpcTBERXpzQ3Y4QUxHeU9OQ0l1NE1WUDBVQ09xV1kwTkdrWFJscWtwRlB2LTdxejlJb1ZNSzlUeVA1WFh0WDZjbVBn?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-29T14:12:18",
+   "Title": "Nasdaq 100: Tech Selling, Rising Treasury Yields Pressure Stocks",
+   "Source": "FXEmpire",
+   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR1lfM3VPOVFxZmlTcjlCOFFUbXhnVkZXWkpFcGxMeFVlZWlsNXJYRXNlTENiMFFJVGZpZlhVelBTT3M3NlhtNVlORDdQdXNlLXFrSHhhYnJMc09tOW5QanJSc0dzb2JpYmhhSFBza3ZVOXZXR21GdHFqSERBbFVPSTg1c2R2RlhubV9qMk9Pd3JMV2ZhQTBQMlRmNHhsNEM1UzJtWDdTRWhFeGhxcjVCcFpOYw?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-29T14:12:01",
+   "Title": "Form FWP ROYAL BANK OF CANADA Filed by: ROYAL BANK OF CANADA",
+   "Source": "StreetInsider",
+   "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWnJwQjM2TFktQm12TW1NZlZOWHFoUDQ3MXJPeUNBcDBzZ1ZQN0d5ZWZ0UVZlbjlNbmFEaU1iM3dTVFhSWlV6d05kdFFnS3NJbU1sZlZjaHg5cFk5OWtWNXNXdzczUTRUWlNJLUlrRW5FZnlfUGY5SzNzS01vcWpzXzY5NVJPajBsWjZzczA0YW9sQlN0emxpZWdNY09QbWhHQzh5ZDl2R1FLYktKYWJ3UXM0QUFOZ0ktOHc?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-29T14:09:05",
+   "Title": "Warren Buffett Wrote That the Stock Market Moves Money \"From the Active to the Patient.\" History Says He Was Right.",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQbkhBcHM0U1YwUXpGMFNHZzNmWnZzMEt6Szl4OURybHY4NXVST2pxN2R4NDFZMHhkbkNLOGN5THJhUmF5eUZ6NmFMczVwRFlRRGdXNUxiQWt2R21vMEQyWGNBU1NzaU1LZFh2bThCbkw4eWZ4SGFYaUM1LTNvX1RCdE5ZZHV3NExyWUxCcVZwMzdLd2F5Q2JTRGRFVkNiVnp1UW13d1Z5SWY3anFZS19vYmtqbUNuRGQ5OVhFMUlXSmRydHpyZXkwazFJb1paQ3JvaGxGMXhRcmhkcFBodmV5VVE0aVlmSVJJaFFTZzR0TW1ycmFsNlRIeWFuNzZ5YlBoNnFEMm9HWFFUOWVfZUo5NGRuRFVXaDJrRXVHdmZjcGJoOVZm?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-29T14:05:25",
+   "Title": "Update: Equity Markets Fall Intraday Amid Communication Services Slump",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/equity-markets-fall-intraday-amid-190525204.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-29T14:05:22",
    "Title": "Portugal: Unemployment in footwear sector down 28% in last two years – producers",
    "Source": "Macau Business",
@@ -184,6 +219,13 @@
    "Source": "The Globe and Mail",
    "URL": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNZU9CVUpwUlBZQWVGUmpmV1dMN3hBQlZJSi1MZHVMdWVIblhLMUFGSG82amxkQjcwaEwxYmYxTzBocDNINzVPUDQzQVRudFFFd1YtS2hSSXZvT2l1UF93RFRNTS1mYThndE9jNnJ6dDk2RDJkWWtmMFhHcko0MGM4MzRwdEp0dmdUNWJSaklPVXZaekk0Qm1Wcng1clNvUkR2Ukppc3d3Y1labzRxeDFPS2Fra3F1YS13QklNcjdDZHVOSV9CNWlDall5dFVuaGtNMHJaaGVXV2FqZ1VJdEdqZ3YwWjFCbjcxVnpGZXl4djJrZjZSdFZYR3FPMHg4bUg5T0NWeGdYWW5RSVNYT0doY3lfM192VkU4YUJv?oc=5",
    "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-29T13:56:00",
+   "Title": "Runup in revenue for Pennsylvania schools outpaced by inflation",
+   "Source": "Yahoo",
+   "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN1A5aUh1X19JSThTN2cxcFhmMXB1VTRZaERYdFJWeWpaNnhOYTd4LVRRSWxKSHlFVFZqaHIteDZ2bGlXNjRlMFkwdENFTlRULVJHcmQtMEYyS2NjS2FDS25zUUJZZ0M3TkE3VENpOUZLY2JxcTBfaTBoX3pDSE5EeXBqN1RSNXhlUkgzdG9OQ3hxYkdIWmdjZE84MmZwdEs0OW5SbFlB?oc=5",
+   "Tag": "Economy"
   },
   {
    "Time": "2026-12-29T13:51:14",
@@ -214,11 +256,11 @@
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-29T13:41:02",
-   "Title": "Warren Buffett Wrote That the Stock Market Moves Money \"From the Active to the Patient.\" History Says He Was Right.",
-   "Source": "The Motley Fool",
-   "URL": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQczdKWk9KdzdnU3FJNG9xZk9UMTdxUFRkMzNKSkVqTjdjbUFEc09nRkU2d1ZGZjRlUHVPZjJieEZmelJxbWJrZ0FKdFdHQnYxSUpqZmJJOEdUVkdXQjVXZDhRZVl1c3JEMDJkRWQwWDlWMEhTa1c0cnRYMU1yUGZSRVFqNE5yV2NXWWpqVzVCT2UtaFQyYUd6NnBhWGg4TnJOcEtqSDNxRnM4LWxJWmZ2SGN6ZkdNcnVCUkMxVjFYRHctZ1pZckk1VVJ4TjB1SEtUY09tZnRINEh3Y3BfSmdQcHg0bXBOYnc1U3c?oc=5",
-   "Tag": "Markets"
+   "Time": "2026-12-29T13:42:38",
+   "Title": "Unemployment rates down across the board",
+   "Source": "The Covington News",
+   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYUVfckdpc2tLcnEzUVV5WW1uRm02RHF3YVViVklEY2tuTHBfdXpRYVZUR1lySGUxd1lqa1BlTktqMWY2c1BvemZnd3pzbURjNVIxZWRoYmxzMl9Wa3ZaekJsazZGOEZJQVRseXFuVDF6ZEw2cVloSEFfZGpNbGE5ekdjcjkzalJ6ZUd2a21mcG5GZDdsTVpqQklnNFctNzBlZ1hCelk0YTFacjFoMW91QmFSSUJfVFlmV1hJ?oc=5",
+   "Tag": "Economy"
   },
   {
    "Time": "2026-12-29T13:32:40",
@@ -247,6 +289,13 @@
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxON2V3Zk9UWF9QNWlHVWdsdzRVUTdvS3IzU0tKM1h5eG1kc25OaC1hTEZ5enE4U0tEQm5oN1ljYnNTQ1l4S2xaR0JoLVFDTkJ2dENfVFpLRl9FcDVPOU5KNWh2Q1VMTWUxeTRQOG5rZW55aXBEdXFwMEFTNnU0SnJUaTJVRjBsYm1lU2w0T2FqeENvZUQtdnZ3cnpIeHpCTVB4LTZLUUI5NFIyVURmYTk5RkhmMkxoa2dTeXJIMWVkMlA3c0o5OVN6dG9NWVRER2JSU1l4S1RzSUhyOEg1c2k1MkNwSGhUS3FHeEplV2d0RTZrWjJTZHYyQWozMUVsYjVEU0NnY2JPOVdYOWJwcW5Kc0tnQW82dG9GQWd6UkVlY3FCcXYtTWlGU1VBWkM4Q0ZFWEpyUmNzeG1xZFp0eGV6N2JHYXRibUtfMTRrSkVhRkVRUW01SXdjeVRULUlYTVdTQVlIU205SGlLNnhuYmt4dVpvQ1BwM2w0S3h1T1VR?oc=5",
    "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-29T13:17:35",
+   "Title": "State GDP Expands Across the Country",
+   "Source": "LBM Journal",
+   "URL": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZTZCbVNCT2h5UVZ4MG5tQVRhX21vM1hENFFUSDZBSTVUU2RnM0tfYjZLM2owQVl2UHdUeUFVTFFLWWpMVHB1eWJXVjFUS1ZCOVh3SkJwbzBnWHl6bGxWNUpKLVg1cTZXY20wZHc3NG5oMFJsSTFBRVUzUWk2ZTRrVl9waDU5NWtYMkpnOTZwN1hWbjlaeG5jSi0xeFpSa2lKdmtkbGE0bFZKU2ZDYjR3NV82ZmlTTE1uSXJZNDd6d1BDTDZkTTNRbV85S1YtOUpORlo1alZlQVcyQ1E?oc=5",
+   "Tag": "Economy"
   },
   {
    "Time": "2026-12-29T13:16:00",
@@ -324,55 +373,6 @@
    "Source": "Rediff.com",
    "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSVdldnYxRW10R3libGtEWnNZOW9ZZlVtMUUyUGIwQlNvaVE4R20tdm1KenowNWlySkthYmdna0ZYa2F4WjNsZTBxb21RWWVlRkp0MlZOZ2tERFVvcm00REtfZkRzZEtQV2I3Y05CZF9ST2UwMzAxRlpKZGRvenZQeUZ0VkNEWGlSV1loYldSZGNvLXRKRVVqWTFfQ0R5S0M0RzhScmN2YXlQdUE5c21hNDl0Zmw1VUJydGc3V2ctbVrSAcMBQVVfeXFMTUZPRDVadF9UVW9zWWtrNU9HWjVxckw5bEN3bXM5SmZCWFRUX2gzTURBeXRXazlPX0tCeXYzSWl5MDdEeVVPSVhIMGVKZ0hHZndWbng2c1pVeDI4OWR1WlVwVzZnaHhyOHJWVnNfUF8xVFBnOG5LdThFeUVhY1pYVkYxbV9TelVoUEZweEE3RFdwSE52YzV1T0lta1NaYTY4WHJYUXNnOHJLOFJURldjNnpLRlFlcUU5Rm9TNldwZVFOVFpF?oc=5",
    "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-29T12:22:00",
-   "Title": "U.S. Stocks Slip as Treasury Yields Rise",
-   "Source": "WSJ",
-   "URL": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVlnQW1NeUZKOGkxeWExQlgxX0JDZ1oyVDZZVXpHX010RGFJdEN2TzlkNFhOckZlWFVpZUs0R0hCUlctNVJYMjkxU3Y1emgtNFhSbk1iQVh6SGMyTEp6bnVEcGJidFpYT0c1YzlrS21hbGVjSElrWElsdmNTZ3VIdnZKb2ZGSTNRaDdkUg?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T12:21:25",
-   "Title": "New Jersey Raises Max Unemployment Disability And Family Leave Benefits For 2027",
-   "Source": "News12 | New Jersey",
-   "URL": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNi0zMExoVTVsaXBJdGR2V25fTnJFelpLZVdtOV9xZGVuU2xGeTBwNkp3ZHRsLVFETnFkOFhIUjNvQV9kTGhBR3VQZ3I4cnYta1FFdmNFa1Q1a2NaVnRYMW92ZDEtZFRGUGU5aGF2VzdyTThzelFNcVBudkJkZXdubldjNW5wUXNmRVhVbWhSdVZLY1F0ajJWX0k5TUo3MzJTYVJ2OTVLei1aNUNxMUozYXUxRVpheHlkT2tPTzdzVUZacG5jOWlUTmtKRVZWX09scDIwOHR5U1JsQWM?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-29T12:19:21",
-   "Title": "S&P/TSX composite index flat as trading resumes after holidays",
-   "Source": "BNN Bloomberg",
-   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQamRURk9pQVczMFk3RzZUYUozTGZVOEg5WjZJUVhMYnJFTkQ4RHZDVExnemg4cURHRUlZb2N4d2VhWGdNMm5hd0MxRDdZVll6cUVidGVWcFFiVTcwdFZwQkFLQ0VnbTJfLVZFR1dDbnhIdlE0WmtISGdDekxYSGhlTnpMTkNoMkZlX3BuN2xuWEpvblNyTW1WWkJWcVFtd2JoWC1BelQzQ3dNdW1oQi1YUVl3?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-29T12:18:22",
-   "Title": "The Stock Market Faces A Steep Decline In 2027 As The Fed Fights Inflation",
-   "Source": "Seeking Alpha",
-   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR2l2RVByNHFaV2VPdWxHTE41a0JKcktPaVlYRmZ5R0VnVndqaGJfcWxVdlNfY3BPcHFLV3ZHdE9UUE9Dd2FGRDZOMFJVZWE4MUNFNVRBVHJRenpJQWNMRE9SeWtOU1Jka3BhQWJZWEEyd2NwanJkTXFjU1dNN3kxa2FNdV9NRHJKVV9OalhuVkl3MUcwZklKekE1NjE3N2lzc0ZaZFBmc2hjbmxILW9INS1jTHV6dw?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-29T12:13:25",
-   "Title": "International Seaways (INSW): Spot Rate Surge Drives Highest Quarterly Earnings in 10 Years",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/international-seaways-insw-spot-rate-171325098.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T12:10:01",
-   "Title": "Wall St slips as AI jitters, rising yields curb risk appetite",
-   "Source": "Reuters",
-   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T12:05:14",
-   "Title": "Cerebras Systems Inc (CBRS: NASDAQ) Stock Price & News",
-   "Source": "Google",
-   "URL": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yd3N5NlRYX0FWcnBEcHlFaFd1RVZDWU15cnBBck0wZndtNTg2bTIzYWtVSVoyRF81ODRSczlTaUc4UUs4MVFwZW5kNUptRzNtT2EtWWN2N3pnWWpC?oc=5",
-   "Tag": "Markets"
   }
  ],
  "sources": [
