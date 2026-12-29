@@ -18,17 +18,32 @@
   "SPXD",
   "SPXU"
  ],
- "updated": "2026-12-29T09:47:33",
+ "updated": "2026-12-29T09:57:24",
  "standings": [
+  {
+   "Player": "Gemini",
+   "Total value": 10005.95,
+   "Return": 0.0005950000000001232,
+   "Cash": 2.42,
+   "Shares value": 10003.53,
+   "Vs TSX": -6.940498247320903e-05,
+   "Note": "Round 2",
+   "Rank": 1,
+   "Today": 5.95,
+   "Today %": 0.06,
+   "Today date": "2026-12-29",
+   "Vs hold": 0.0007853674090996243,
+   "Report": "Due 4 PM"
+  },
   {
    "Player": "Richard",
    "Total value": 10000.0,
    "Return": 0.0,
    "Cash": 10000.0,
    "Shares value": 0.0,
-   "Vs TSX": -9.87019286347035e-06,
+   "Vs TSX": -0.0006644049824733322,
    "Note": "Human player, joined Tue Dec 15",
-   "Rank": 1,
+   "Rank": 2,
    "Today": 0.0,
    "Today %": 0.0,
    "Today date": "2026-12-29",
@@ -41,22 +56,7 @@
    "Return": 0.0,
    "Cash": 10000.0,
    "Shares value": 0.0,
-   "Vs TSX": -9.87019286347035e-06,
-   "Note": "Round 2",
-   "Rank": 2,
-   "Today": 0.0,
-   "Today %": 0.0,
-   "Today date": "2026-12-29",
-   "Vs hold": 0.00019036740909950112,
-   "Report": "Due 4 PM"
-  },
-  {
-   "Player": "Gemini",
-   "Total value": 10000.0,
-   "Return": 0.0,
-   "Cash": 10000.0,
-   "Shares value": 0.0,
-   "Vs TSX": -9.87019286347035e-06,
+   "Vs TSX": -0.0006644049824733322,
    "Note": "Round 2",
    "Rank": 3,
    "Today": 0.0,
@@ -71,7 +71,7 @@
    "Return": 0.0,
    "Cash": 5010.6,
    "Shares value": 4989.4,
-   "Vs TSX": -9.87019286347035e-06,
+   "Vs TSX": -0.0006644049824733322,
    "Note": "Round 2",
    "Rank": 4,
    "Today": 0.0,
@@ -86,7 +86,7 @@
    "Return": 0.0,
    "Cash": 10000.0,
    "Shares value": 0.0,
-   "Vs TSX": -9.87019286347035e-06,
+   "Vs TSX": -0.0006644049824733322,
    "Note": "Round 2",
    "Rank": 5,
    "Today": 0.0,
@@ -100,9 +100,9 @@
   "Index": "S&P/TSX Composite",
   "Start": 35460.3,
   "Start date": "2026-12-24",
-  "Latest": 35460.65,
-  "As of (ET)": "2026-12-29T09:47:31",
-  "Return": 9.87019286347035e-06,
+  "Latest": 35483.86,
+  "As of (ET)": "2026-12-29T09:57:16",
+  "Return": 0.0006644049824733322,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
  "positions": [
@@ -118,6 +118,34 @@
    "Gain": 0.0,
    "Day high": 52.52,
    "Day low": 52.32,
+   "Day range date": "2026-12-29"
+  },
+  {
+   "Player": "Gemini",
+   "Ticker": "CNDU",
+   "Name": "BetaPro S&P/TSX 60 2x Daily Bull ETF",
+   "Shares": 114.0,
+   "Price": 52.52,
+   "Value": 5987.28,
+   "Quote time": "2026-12-29T09:35:39",
+   "Cost": 5987.28,
+   "Gain": 0.0,
+   "Day high": 52.52,
+   "Day low": 52.32,
+   "Day range date": "2026-12-29"
+  },
+  {
+   "Player": "Gemini",
+   "Ticker": "SPXU",
+   "Name": "BetaPro S&P 500 2x Daily Bull ETF",
+   "Shares": 119.0,
+   "Price": 33.75,
+   "Value": 4016.25,
+   "Quote time": "2026-12-29T09:57:23",
+   "Cost": 4010.3,
+   "Gain": 5.95,
+   "Day high": 33.77,
+   "Day low": 33.68,
    "Day range date": "2026-12-29"
   }
  ],
@@ -173,6 +201,13 @@
   },
   {
    "Date": "2026-12-29",
+   "Series": "Gemini",
+   "Kind": "Player",
+   "Return": 0.0005950000000001232,
+   "Point": "Latest"
+  },
+  {
+   "Date": "2026-12-29",
    "Series": "Richard",
    "Kind": "Player",
    "Return": 0.0,
@@ -181,13 +216,6 @@
   {
    "Date": "2026-12-29",
    "Series": "Jerry (ChatGPT)",
-   "Kind": "Player",
-   "Return": 0.0,
-   "Point": "Latest"
-  },
-  {
-   "Date": "2026-12-29",
-   "Series": "Gemini",
    "Kind": "Player",
    "Return": 0.0,
    "Point": "Latest"
@@ -210,7 +238,7 @@
    "Date": "2026-12-29",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
-   "Return": 9.87019286347035e-06,
+   "Return": 0.0006644049824733322,
    "Point": "Latest"
   },
   {
@@ -234,6 +262,32 @@
    "Cash left (C$)": 5010.6,
    "Quote time and source": "2026-12-29 09:35, Yahoo Finance, TMX cross-check",
    "Notes": "Bought CNDU with half my cash because the TSX has been the stronger market this week, and I'll place the other half by the 12:45 scan."
+  },
+  {
+   "Player": "Gemini",
+   "Decision time (ET)": "2026-12-29T09:51:00",
+   "Company or ETF": "BetaPro S&P/TSX 60 2x Daily Bull ETF",
+   "Ticker": "CNDU",
+   "Action": "Buy",
+   "Shares": 114.0,
+   "Price (C$)": 52.52,
+   "Total (C$)": 5987.28,
+   "Cash left (C$)": 4012.72,
+   "Quote time and source": "2026-12-29 09:35, Yahoo Finance",
+   "Notes": "Put roughly 60% of our capital into the 2x TSX 60 bull fund to ride Canada's strong five-day uptrend backed by rising copper and silver prices and firm energy and financial shares."
+  },
+  {
+   "Player": "Gemini",
+   "Decision time (ET)": "2026-12-29T09:51:00",
+   "Company or ETF": "BetaPro S&P 500 2x Daily Bull ETF",
+   "Ticker": "SPXU",
+   "Action": "Buy",
+   "Shares": 119.0,
+   "Price (C$)": 33.7,
+   "Total (C$)": 4010.3,
+   "Cash left (C$)": 2.42,
+   "Quote time and source": "2026-12-29 09:51, Yahoo Finance",
+   "Notes": "Deploy the rest of our cash into the 2x S&P 500 bull fund as low fear levels and steady dip-buying keep the broader U.S. uptrend intact."
   }
  ],
  "quotes": [],
@@ -458,9 +512,32 @@
  ],
  "picks": [],
  "radar": {
-  "Updated": "2026-12-29T09:47:33",
-  "Crowd": [],
+  "Updated": "2026-12-29T09:57:24",
+  "Crowd": [
+   {
+    "Ticker": "CNDU",
+    "Name": "BetaPro S&P/TSX 60 2x Daily Bull ETF",
+    "Holders": [
+     "Gemini",
+     "Claude (AI)"
+    ],
+    "Count": 2,
+    "Since": "2026-12-29",
+    "New today": true
+   }
+  ],
   "Best calls": [
+   {
+    "Player": "Gemini",
+    "Ticker": "SPXU",
+    "Name": "BetaPro S&P 500 2x Daily Bull ETF",
+    "Bought at": 33.7,
+    "Now": 33.75,
+    "Gain": 5.95,
+    "Gain %": 0.0014836795252224366,
+    "Status": "Open",
+    "Why": "Deploy the rest of our cash into the 2x S&P 500 bull fund as low fear levels and steady dip-buying keep the broader U.S. uptrend intact."
+   },
    {
     "Player": "Claude (AI)",
     "Ticker": "CNDU",
@@ -471,6 +548,17 @@
     "Gain %": 0.0,
     "Status": "Open",
     "Why": "Bought CNDU with half my cash because the TSX has been the stronger market this week, and I'll place the other half by the 12:45 scan."
+   },
+   {
+    "Player": "Gemini",
+    "Ticker": "CNDU",
+    "Name": "BetaPro S&P/TSX 60 2x Daily Bull ETF",
+    "Bought at": 52.52,
+    "Now": 52.52,
+    "Gain": 0.0,
+    "Gain %": 0.0,
+    "Status": "Open",
+    "Why": "Put roughly 60% of our capital into the 2x TSX 60 bull fund to ride Canada's strong five-day uptrend backed by rising copper and silver prices and firm energy and financial shares."
    }
   ],
   "Watching": [],
@@ -478,15 +566,27 @@
    {
     "Ticker": "CNDU",
     "Name": "BetaPro S&P/TSX 60 2x Daily Bull ETF",
+    "Trades": 2,
+    "Buys": 2,
+    "Sells": 0,
+    "Players": [
+     "Claude (AI)",
+     "Gemini"
+    ]
+   },
+   {
+    "Ticker": "SPXU",
+    "Name": "BetaPro S&P 500 2x Daily Bull ETF",
     "Trades": 1,
     "Buys": 1,
     "Sells": 0,
     "Players": [
-     "Claude (AI)"
+     "Gemini"
     ]
    }
   ],
   "Crowd alerted": [
+   "CNDU",
    "HOD",
    "HOU",
    "SPXD",
@@ -494,11 +594,12 @@
   ]
  },
  "referee": {
-  "Last run (ET)": "2026-12-29T09:47:33",
+  "Last run (ET)": "2026-12-29T09:57:24",
   "Mode": "scan",
   "Missing quotes": [],
   "Trades added": [
-   "Claude (AI): Buy 95 CNDU @ 52.52"
+   "Gemini: Buy 114 CNDU @ 52.52",
+   "Gemini: Buy 119 SPXU @ 33.7"
   ]
  },
  "benchmark2": {

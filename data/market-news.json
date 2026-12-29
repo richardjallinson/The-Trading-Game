@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-29T09:36:22",
+ "updated": "2026-12-29T09:51:04",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7473.75,
-   "Change %": -0.09,
-   "As of (ET)": "2026-12-29T09:26:20"
+   "Price": 7476.25,
+   "Change %": -0.05,
+   "As of (ET)": "2026-12-29T09:40:55"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28118.75,
-   "Change %": -0.23,
-   "As of (ET)": "2026-12-29T09:26:13"
+   "Price": 28192.5,
+   "Change %": 0.03,
+   "As of (ET)": "2026-12-29T09:40:55"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50775.0,
-   "Change %": -0.13,
-   "As of (ET)": "2026-12-29T09:26:19"
+   "Price": 50825.0,
+   "Change %": -0.03,
+   "As of (ET)": "2026-12-29T09:40:52"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35443.36,
-   "Change %": -0.05,
-   "As of (ET)": "2026-12-29T09:36:16"
+   "Price": 35465.13,
+   "Change %": 0.01,
+   "As of (ET)": "2026-12-29T09:51:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 15.67,
-   "Change %": 1.56,
-   "As of (ET)": "2026-12-29T09:21:16"
+   "Price": 15.51,
+   "Change %": 0.52,
+   "As of (ET)": "2026-12-29T09:35:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 5.06,
    "Change %": 0.52,
-   "As of (ET)": "2026-12-29T09:21:13"
+   "As of (ET)": "2026-12-29T09:35:53"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6959,
-   "Change %": -0.16,
-   "As of (ET)": "2026-12-29T09:36:22"
+   "Price": 0.6954,
+   "Change %": -0.23,
+   "As of (ET)": "2026-12-29T09:50:56"
   },
   {
    "Name": "Nikkei 225",
@@ -60,9 +60,9 @@
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 6294.78,
-   "Change %": 0.07,
-   "As of (ET)": "2026-12-29T09:21:15"
+   "Price": 6293.31,
+   "Change %": 0.04,
+   "As of (ET)": "2026-12-29T09:35:45"
   }
  ],
  "brief": {
@@ -165,6 +165,13 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-29T09:39:11",
+   "Title": "TSX opens lower as technology, healthcare drag, Cuba tensions weigh",
+   "Source": "marketscreener.com",
+   "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeXFRUkpBb0Y5azVlUXFpRm5vRHE2NEtyb1ZHVWN1RmlJc1dQZDU0aW95MUtYaEdMdExUaXZLZW5FVWdOdHJrT2R3ZXdrTzByT3ZQcC1qVHpaMTNvSldhbEc2RG1JT0RsMW5LMDNhMnp3Yk9fb0ZTY2Q2NWJtZ3JValRVNV9taDkyWWtFZzJSbEZFR2tucHRQQnJaQkVHX1F4a0w2RHRyTlFrd3l0WXk2S2RwTnBkZ2p4UVE?oc=5",
+   "Tag": "TSX"
+  },
+  {
    "Time": "2026-12-29T09:33:46",
    "Title": "Bitrue AI Launches Real-Time News Terminal to Help Traders Navigate Federal Reserve Volatility",
    "Source": "FF News",
@@ -186,11 +193,25 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-29T09:25:09",
+   "Title": "VIX Today: What Wall Street’s Fear Gauge Is Telling Investors Before the Opening Bell",
+   "Source": "Yahoo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa1k5SEdkMkxmMkdDVEVrLVJsYVBYV3p1RWRKVFE2TUJKaFhlcFpnVlRVclM2OEFjNURxemhIZkhjX3lRaWZGaEM3ZnFRR1M3MlpiT1V1WnRzVlJNcVJla00wMHNYZjNUeWF2ZjZTdDBvc21PcExpb20xeHJwdnFWOHBVMmFBc3pKMGI1VlVBa1N0VGpOVktz?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-29T09:19:11",
    "Title": "Russians trim fir-tree spending ahead of New Year as inflation bites",
    "Source": "marketscreener.com",
    "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY09zMkNHak14Y1RwNEZlM0tHM1Q5X2FUQTB4eUxZMktZeGVKR05oWEVXU0FWbFhrdE4tUmoyaE8wSGkyaVozeHJqV3E1bTlfSXFMckZuN2Fod0tlZlQyb1kzQlhWUlZGYmRfcFBnM0lsU0ZWd2xvTnk1dkx2emM3aDhsSHZWeXBoVG1BMEFwSW1qVHZ1bjFlTW5GZkFraHc4LVBUQjUxNXBVVXVlRlVFT3FaV09uekdUNC14QWp3?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-29T09:18:57",
+   "Title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+   "Source": "Yahoo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQzN4ZTlMZkVzNWdoUEVoMnY0dlQ0UGNCaEpabjh3V0EwVVhsb1Z2SmFlcHRMWmFHZEVEbFJQTTNXNU9pc1N4ZEtpQU4tVDc0TXNkWkN2anFsclZlbU5lMW9wQ2wxUi13WlBoTk4tZzI2U0xFbVFOODFEUVFETDFjWjBDWVN3ODdEZ09ERzJER3owVDg?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-29T09:18:05",
@@ -292,9 +313,30 @@
   },
   {
    "Time": "2026-12-29T08:45:00",
-   "Title": "Satellos Bioscience Inc. in Focus: The TSX/TSXV Catalyst Investors Are Watching Next (TSX:MSCL)",
+   "Title": "Auxly Cannabis Group Inc. in Focus: The TSX/TSXV Catalyst Investors Are Watching Next (TSX:XLY)",
    "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX1BmOE1TZjUwdlc0VERPUzk2c0dlbXlJWTlsSzZJbmkyWFp3V25oZjZmRnRhQ2E3Sm1CN1N3d2VLOFZFSVZRd18zQ2VUYnEtWkwwQ3lQSEFldHNsaEJYX1NDcU1La19ial9IaDZYU2RsWF80dXNpck42Nlc3S2hMLXNVdFZXNnJZZUFhaDVydnhIUkM1R1ozMUczWEpsSV9zRlZtMjY1U1dNZXRhZ0M1b1VoY3gzRUxCdUszMzhoM3NLQQ?oc=5",
+   "URL": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeUxVQVFvZDZkeWR1UzBQQ3h4c2lvOXZ0SGU1QTY3eEI0RHUtTDFWZ1FYNHBsdmhqUXJNMFAyMDJ3M0pYeGdXckpQdUV5M3puM3BnX24zX0xXdURHMTB5NDRGRVNSejF3U2V0TndCdVpaWTl2Z3AzNjJGRERmMDRLRTBnZnVSQl96SDZ1aFJ2WGxoR0FZdUtEUk9ldkFrVllvRVUyWmJ2WFlGWDNSNmd2U1M5R1lBVElPM1dHOEs2dw?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-29T08:45:00",
+   "Title": "Omni-Lite Industries Canada Inc. in Focus: The TSX/TSXV Catalyst Investors Are Watching Next (TSXV:OML)",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdTBzeUpaOXZIdG5fMWU2aGVfbVJsTVNHczF0ekVFU25acFR4YWFkRjdCd0ZQeXhHbzlBV3o4WjdKNVdNSEFIY2xCT2NPeVN2YjNwZzU4YThjSG1rZXJUdmd0SV9tRFVHUTN0bWQ4azB5dGFBalZaQWFXM0pUTnVXWDJRRU8zRFBpR2tkNXRmQnNTMk5ZTXJiMFhIX253dWdNME1fc096MXNnNmdfakdZa1EzelRSYkdFRFM3OFJ6Y3RiS29CT1VYRXY1bGFTQQ?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-29T08:45:00",
+   "Title": "Teck Resources Limited Class A in Focus: The TSX/TSXV Catalyst Investors Are Watching Next (TSX:TECK.A)",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMUJoMGZSNHlFQ0NEMUZtTE1vOFdZMGZJeERYV3Y0SmEwTWY0ZG42eTdEUnIwMkZSODE5aHZNWHozTWdua0JqTGh6MmFGdExMOVJBWGstMHkwY0s2VFFLa0dXdFY2d0FralA5bkpJM2RrS1htek1aRXlDT05hYnNhNjR0Z0RGbU5Jbm5DVDV2WnJvZFNrWmlvaWs2R1JuWHRwUV81SmlQU3RaYzRzOHMtQktpSXhWenJibDhuVWFSVHVCcy1VYUJr?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-29T08:45:00",
+   "Title": "Pan American Silver Corp. in Focus: The TSX/TSXV Catalyst Investors Are Watching Next (TSX:PAAS)",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPckYwUV8xcV9WRWR4TGhoY2JWY1FxelRXR2dqRmNGR212M1E2TlEtQWs2Qk5XMG10bHBSUmdiSUE3Y2FrZHpLbUJZZnh1eEx1clFCV3NWcUV1akIxeWxWZHdWbDQ3TGJoMWppNGEwWExrTmU0WXBjRkVWM2NNMjBleXB0R1VQaTN4OUk1OXF6c0NoVkVVaGFZRXZmUlBvVWFsLTREdGEwMXJZQlFFQjBTc3llc3R4QlhEcjdxUXhn?oc=5",
    "Tag": "TSX"
   },
   {
@@ -306,16 +348,16 @@
   },
   {
    "Time": "2026-12-29T08:45:00",
-   "Title": "Canadian Market Watch: Why Celestica Inc. Deserves a Closer Look Now (TSX:CLS)",
+   "Title": "Satellos Bioscience Inc. in Focus: The TSX/TSXV Catalyst Investors Are Watching Next (TSX:MSCL)",
    "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd3Q3NXBOY2Z3eVBtMWY1VEZ6OEtlWUdoUlJveHIxVzVsY0JkSG0xQ3Q5d0hPdXJHTVJYcXlnakh2Nm5mMURVVGF4c3hFLWYtSVRnRVhhMlN0REdKUHE1SUFTZGFvbEIzWV9wT3lIMXhPYmVzOEZsY3YxcGx6N0NIdmxDaG45Nkl5TmNFU0Y3RVZNR0MydUw0VDlIYWJLZTF3LXZzSDZRaTBCMnhG?oc=5",
+   "URL": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX1BmOE1TZjUwdlc0VERPUzk2c0dlbXlJWTlsSzZJbmkyWFp3V25oZjZmRnRhQ2E3Sm1CN1N3d2VLOFZFSVZRd18zQ2VUYnEtWkwwQ3lQSEFldHNsaEJYX1NDcU1La19ial9IaDZYU2RsWF80dXNpck42Nlc3S2hMLXNVdFZXNnJZZUFhaDVydnhIUkM1R1ozMUczWEpsSV9zRlZtMjY1U1dNZXRhZ0M1b1VoY3gzRUxCdUszMzhoM3NLQQ?oc=5",
    "Tag": "TSX"
   },
   {
    "Time": "2026-12-29T08:45:00",
-   "Title": "Auxly Cannabis Group Inc. in Focus: The TSX/TSXV Catalyst Investors Are Watching Next (TSX:XLY)",
+   "Title": "Canadian Market Watch: Why Celestica Inc. Deserves a Closer Look Now (TSX:CLS)",
    "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeUxVQVFvZDZkeWR1UzBQQ3h4c2lvOXZ0SGU1QTY3eEI0RHUtTDFWZ1FYNHBsdmhqUXJNMFAyMDJ3M0pYeGdXckpQdUV5M3puM3BnX24zX0xXdURHMTB5NDRGRVNSejF3U2V0TndCdVpaWTl2Z3AzNjJGRERmMDRLRTBnZnVSQl96SDZ1aFJ2WGxoR0FZdUtEUk9ldkFrVllvRVUyWmJ2WFlGWDNSNmd2U1M5R1lBVElPM1dHOEs2dw?oc=5",
+   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd3Q3NXBOY2Z3eVBtMWY1VEZ6OEtlWUdoUlJveHIxVzVsY0JkSG0xQ3Q5d0hPdXJHTVJYcXlnakh2Nm5mMURVVGF4c3hFLWYtSVRnRVhhMlN0REdKUHE1SUFTZGFvbEIzWV9wT3lIMXhPYmVzOEZsY3YxcGx6N0NIdmxDaG45Nkl5TmNFU0Y3RVZNR0MydUw0VDlIYWJLZTF3LXZzSDZRaTBCMnhG?oc=5",
    "Tag": "TSX"
   },
   {
@@ -331,48 +373,6 @@
    "Source": "36Kr",
    "URL": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCQUg0bW5DYUN4bHJaUi1HTHY3b2lLU004Q2pIaGtmVTZuMjlTamNJTnEwMExlNjI0d0R4NFpSbTZPaXY3WUpnVGtVMElpMjhOSEZF?oc=5",
    "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T08:43:39",
-   "Title": "Permanent Unemployment Risk for Humans: Anthropic Researcher Tao Lin’s Most Shocking AI-Driven Future Prediction",
-   "Source": "36Kr",
-   "URL": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FZGFEVXdtclBFMzdpajR6OEJoSk8xMVQ3dHNMemR2MGRicmN2ZTd3aENqTjlfdG9fejA5TldiY0s5VkxOMnk5RTRocFFzclZQOXdN?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-29T08:42:00",
-   "Title": "Industrial Innovation Watch: What Investors Are Tracking at Algoma Central Corporation (TSX:ALC)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNblF4Vm5jY1JNZEtRRVN1Y0hZT2ZZOU1SQVZXRDlLOURlMloyLVJwUkJWdW5DZmRfUC1ndml5eTNZUzlBYlZDWmlCUXFFZUN0ZENXMjhNR256SXFjUzJyXzhfM0oyd2pfd2dxU1o5Rl90Y3ktQkxaclI0dWE4TXg5NUoxVldHN2o4a3A3clNCVDdnc2cwQy1BdFZOLUU1Ql9KdHVCZGhIWF9XMF9PbS1Oalk0U1FkUENYYlRqSndqTXhsUE5yN0Z3?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-29T08:42:00",
-   "Title": "TSX and TSXV Mining Watch: Why Amarc Resources Ltd. Is Drawing Attention into 2027 (TSXV:AHR)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV2FmeklpVmFpU3hTVFh4NWpwR19uVDdMZDI3LTRKQ0J0OV96ZnFWYWY0RFlkN2JBcUxZV0FzNDhiYWFFMDd6WXNvRGhYR3RkYWxCYU9XNkg4bmp1azMzUUJZXzB5akVTMWVmZ1BLTWNCVUd6OVA1U2pkSm5DZEdldDJuV25QMzVTOUJILXhneWFlWjN4dnRHSUh1RGU4N054NG56ZUpLMUxqdldmQ3ROWXJ0ZEYxM09IYU9J?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-29T08:42:00",
-   "Title": "Retail Watch: The Growth Questions Facing Groupe Dynamite Inc. (TSX:GRGD)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUGVZaS1lSFI0TFJ6a09wMll5YzBsaUFxc2kzUmRXZFNZYmk2NnYtdkhiR2FfRjh3aU1ac0lPcExpYUlvNmU4UzlwWFhta09YRzVjMnlyVTVGNnZiWFlkRFVnMHdHQVRXa3NqV1ZIaFlTREc5RXhjSk9TVFh0a05INDVXUGVCRFRYZ0R3WHNmTjhHUzB5WU4xV3F6dk01a3pi?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-29T08:42:00",
-   "Title": "TSX and TSXV Mining Watch: Why Goliath Resources Limited Is Drawing Attention into 2027 (TSXV:GOT)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVkhXNjZVdWdSNU83WmxkWkdqTHF3TFBXM21KSVlwUHRCc0o3S3Bvc0s2QXdrRFNZbDRQLWg1WTJlZm1YbE1GOHZrME9xWXJZSVdkXzlkYURJc3FnTmRwcklGQkVsU0Q3VURZRXVES3RFMlFYV21BbHQxdFcwZUV5T1VaV0U4VUxBMWdEems0dFRGVGNBUzJtdVhtVVhNZ0hkQU55SWJ3bkl2Z0E2c0tmZ3ZWX3k4SG5haEFGT3NQSzJ0WlE?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-29T08:42:00",
-   "Title": "TSX and TSXV Mining Watch: Why Aquitaine Metals Corp. Is Drawing Attention into 2027 (TSXV:AQM)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOUFZbGRhSXBtaE5IWmd3R0hzZHpYT1dlZndGbU1oUEtQa0ZaTVF1eThTSGg0Nm5EWThLeFF6WEpYeGlGaHdodFEtX1hqNDNGY2c1cnZrelNLakZzVmNuWmxlN3JrVUZ0NG1leXktOGpmMTNRT2hta1kwRWgxQ2IzanJDLUsxQmNUdDdjQlVQSjM2TjZ3VHpoOFRFUWxLQ29KMGdYbktsTmtEZ2ZDNjhIbUJZbzFrb0RyVV81TUxn?oc=5",
-   "Tag": "TSX"
   }
  ],
  "sources": [
