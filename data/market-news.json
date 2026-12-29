@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-29T12:22:16",
+ "updated": "2026-12-29T12:36:00",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7453.0,
-   "Change %": -0.36,
-   "As of (ET)": "2026-12-29T12:12:17"
+   "Price": 7455.5,
+   "Change %": -0.33,
+   "As of (ET)": "2026-12-29T12:25:58"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28085.75,
-   "Change %": -0.35,
-   "As of (ET)": "2026-12-29T12:12:17"
+   "Price": 28106.5,
+   "Change %": -0.28,
+   "As of (ET)": "2026-12-29T12:26:01"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50778.0,
-   "Change %": -0.12,
-   "As of (ET)": "2026-12-29T12:12:15"
+   "Price": 50792.0,
+   "Change %": -0.09,
+   "As of (ET)": "2026-12-29T12:25:59"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35464.5,
-   "Change %": 0.01,
-   "As of (ET)": "2026-12-29T12:22:16"
+   "Price": 35448.58,
+   "Change %": -0.03,
+   "As of (ET)": "2026-12-29T12:35:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 15.79,
-   "Change %": 2.33,
-   "As of (ET)": "2026-12-29T12:07:16"
+   "Price": 15.78,
+   "Change %": 2.27,
+   "As of (ET)": "2026-12-29T12:20:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 5.06,
    "Change %": 0.48,
-   "As of (ET)": "2026-12-29T12:07:13"
+   "As of (ET)": "2026-12-29T12:20:53"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6945,
-   "Change %": -0.36,
-   "As of (ET)": "2026-12-29T12:22:18"
+   "Price": 0.6947,
+   "Change %": -0.33,
+   "As of (ET)": "2026-12-29T12:36:01"
   },
   {
    "Name": "Nikkei 225",
@@ -165,10 +165,45 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-29T12:23:28",
+   "Title": "India inflation outlook: Food prices and West Asia risks to cloud 2027 trajectory",
+   "Source": "Rediff.com",
+   "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSVdldnYxRW10R3libGtEWnNZOW9ZZlVtMUUyUGIwQlNvaVE4R20tdm1KenowNWlySkthYmdna0ZYa2F4WjNsZTBxb21RWWVlRkp0MlZOZ2tERFVvcm00REtfZkRzZEtQV2I3Y05CZF9ST2UwMzAxRlpKZGRvenZQeUZ0VkNEWGlSV1loYldSZGNvLXRKRVVqWTFfQ0R5S0M0RzhScmN2YXlQdUE5c21hNDl0Zmw1VUJydGc3V2ctbVrSAcMBQVVfeXFMTUZPRDVadF9UVW9zWWtrNU9HWjVxckw5bEN3bXM5SmZCWFRUX2gzTURBeXRXazlPX0tCeXYzSWl5MDdEeVVPSVhIMGVKZ0hHZndWbng2c1pVeDI4OWR1WlVwVzZnaHhyOHJWVnNfUF8xVFBnOG5LdThFeUVhY1pYVkYxbV9TelVoUEZweEE3RFdwSE52YzV1T0lta1NaYTY4WHJYUXNnOHJLOFJURldjNnpLRlFlcUU5Rm9TNldwZVFOVFpF?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-29T12:21:25",
+   "Title": "New Jersey Raises Max Unemployment Disability And Family Leave Benefits For 2027",
+   "Source": "News12 | New Jersey",
+   "URL": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNi0zMExoVTVsaXBJdGR2V25fTnJFelpLZVdtOV9xZGVuU2xGeTBwNkp3ZHRsLVFETnFkOFhIUjNvQV9kTGhBR3VQZ3I4cnYta1FFdmNFa1Q1a2NaVnRYMW92ZDEtZFRGUGU5aGF2VzdyTThzelFNcVBudkJkZXdubldjNW5wUXNmRVhVbWhSdVZLY1F0ajJWX0k5TUo3MzJTYVJ2OTVLei1aNUNxMUozYXUxRVpheHlkT2tPTzdzVUZacG5jOWlUTmtKRVZWX09scDIwOHR5U1JsQWM?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-29T12:19:21",
+   "Title": "S&P/TSX composite index flat as trading resumes after holidays",
+   "Source": "CTV News",
+   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORmpKNzhvNDJlbUVqZGdzeWtBTUFoNUc1QjJ6dFI3TXlaSldSc2xkbWRJcS1WQzU0cTVxdXJQUkx0a1U3MjBLcGNvbGI4b2w3b1lzaVRKWkE2WE1DbWNtRkUtOVQ1alNZQ0ZtdGptY3AwUk1HXzUtOHNFVDFrZlctWW9Fd1IydnF6WDliNlcxSU1NeUprQjNFVkdOT2VoUldCbjJV?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-29T12:18:22",
+   "Title": "The Stock Market Faces A Steep Decline In 2027 As The Fed Fights Inflation",
+   "Source": "Seeking Alpha",
+   "URL": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR2l2RVByNHFaV2VPdWxHTE41a0JKcktPaVlYRmZ5R0VnVndqaGJfcWxVdlNfY3BPcHFLV3ZHdE9UUE9Dd2FGRDZOMFJVZWE4MUNFNVRBVHJRenpJQWNMRE9SeWtOU1Jka3BhQWJZWEEyd2NwanJkTXFjU1dNN3kxa2FNdV9NRHJKVV9OalhuVkl3MUcwZklKekE1NjE3N2lzc0ZaZFBmc2hjbmxILW9INS1jTHV6dw?oc=5",
+   "Tag": "Central banks"
+  },
+  {
    "Time": "2026-12-29T12:13:25",
    "Title": "International Seaways (INSW): Spot Rate Surge Drives Highest Quarterly Earnings in 10 Years",
    "Source": "Yahoo Finance",
    "URL": "https://finance.yahoo.com/markets/stocks/articles/international-seaways-insw-spot-rate-171325098.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-29T12:10:01",
+   "Title": "Wall St slips as AI jitters, rising yields curb risk appetite",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
    "Tag": "Markets"
   },
   {
@@ -203,7 +238,7 @@
    "Time": "2026-12-29T11:56:14",
    "Title": "Buying the dip could be a dangerous stock market habit in 2027",
    "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/article/buying-the-dip-could-be-a-dangerous-stock-market-habit-in-2027-165614039.html?.tsrc=rss",
+   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd2V0V3dqeFRtSUJYVDEweE1jUzJUTGVjQzhYdGpvNXpjS1MxdlQxaXNQbnhHNEhtQ3dGNVpSX0wwLTl3bVRDMXZUeHBaRG0wVU1FUkZubThGWXcwaW1XS21rUmVZck9JQ1RiV2VXazctbFRUY3REODZSUGZGNHYzRG1ydmdfTW5STzdvLWR5MF95T21KZlJLaEpielhHdFJGSDN2ejBYUm1xNkZheXVvUUVNWWltaGxQQVJj?oc=5",
    "Tag": "Markets"
   },
   {
@@ -230,8 +265,8 @@
   {
    "Time": "2026-12-29T11:46:51",
    "Title": "Wall Street losing ground as declines in big tech and travel stocks weigh on market",
-   "Source": "Yakima Herald-Republic",
-   "URL": "https://news.google.com/rss/articles/CBMingJBVV95cUxQaXlvbFl3LTVUT2RUdXFReThJdHlsNkR0aVQ2U3ZoVjByRUJTWW5zc2RuWk12MGdmYk9ZRUt1NmhCQnVyTGhsMkpsa3hURmlwejVwQUNqQUN0dEloM1JlS0RsWU9HUUhycEhtV2VfanZwV1BPLURwbVpoaUo0NjctUndjbnQtNXJJdVE0YXNyekVYbFI0azZsLVRJaGxSNFpjRWNiQ21vZUgzYWdxNGdibEZ3aTBKNW5CVU05ZXNsQ183b29HVjI2OEtiZFhINW1aNVJPN0sxVTJ3VkF4MjZyZFdRTnBSUGZUN0FDSF95SjZBZXRIbFdqZVd5ajdoWklrUTRfOXRib3Y5U1NjWWxfdHZIcEo3eWhmNDdrOWp30gGjAkFVX3lxTE1mUWlGaHExaHlHX05pcThGaldqZldqU1NKUVpyTUdPWDJ6a3VrNGtBX0lSR3JFdzZCMGUyR1g4X2lHZXdjYVJEbnpzLVhXczJjVVhGbU9ZTEVLOTZ6b2w4cTdVTTQ3dnFKTVhmT0ppRllxUEppNW1makF5Y0JUYlpxM0ZKd1huR01xaFF6anBIcjg5alhFWE9ZaGVGcF9xblBRclgyWVRhMXRjM1pnX01vV2RXTzZsSlp6X2pldmF1UzZ1NGJCMTdqajZyWkpla0JMMXZ4WkFOOEk5RnkyclpTYzJqd0hpOTN3Zk1WYUtfcU5DOHo5SWxwTUtMRXNLM05EVUNtRUc4bFFCS3NiRHUtZ0NSRlVTOExyZVNTYnRfbG1FUQ?oc=5",
+   "Source": "hngnews.com",
+   "URL": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYlBFR3FBdmZDaFBYWU9NN0FGclVQdTNNMHJGTWFnNTlkSDZoN3ZncEhGZHVKYkxsM3NJU0RVcXhzTmQ0SWozcEpUMndqQm45Y00zWjZ6eTZjWVJuZGVkeUprUWVWTFM3ZkUzN3BYV0Z0Q1VLVGpya1JKNm1IWE5wUlc2c1pMRWd4dkpnNTlrZ3pfN011Tm9UdUE0YXhaTTBKbFVqNmxPcjFneGhaN2ZHSk1fblh4dFh2YUgzTmV1aUFKeUpjb0NIUm5YbDdxUHVUdXFIR0lhNEhER2trQWI3RUE2emI2SVRSak56dzlOUWpJbW1fSW5KbVZzR0JIZw?oc=5",
    "Tag": "Markets"
   },
   {
@@ -275,13 +310,6 @@
    "Source": "Nasdaq",
    "URL": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Mb2Z2dllVdENteXgzMGdKWVZRUWZLSG1JRkR5RXA2dl9GSkV2bi14Q09ia29NNlJZNHVOVTFjdUVweWFvRWJhdlpZTkozdG51Y3RlLUxQRW9sMFdTdVRPbzk4ejNPTWNTSDFj?oc=5",
    "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T11:32:38",
-   "Title": "S&P/TSX composite index flat as trading resumes after holidays",
-   "Source": "Yahoo! Finance Canada",
-   "URL": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNamNnSE1LVEtTZ1FTQl9xZUk0UlNsMGV6Zzl6eDA1WXI5WTlnZ3dxWXJkN3d2S3BrcDEwdTJhV3IxT29ZV0RWd0FfejFxOGxQRjFSZl9zUUFMd21xYU5OSl84S2Y3aEhBNi1Rckhwa2F4eUktOXhuanJ2ZVFNcUhmMA?oc=5",
-   "Tag": "TSX"
   },
   {
    "Time": "2026-12-29T11:25:29",
@@ -345,34 +373,6 @@
    "Source": "The Globe and Mail",
    "URL": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVzFCTnZGRDBwUkpPOUtzQzhreXBxNUZxUzd2SlhxZzBPT1p6ZEVyR2dZbmREVjFjTjJkRmZVejlQX1NZRUZaU3RYN1huRzFMaWNlbHU3ekhkeEJ4c2VXZ01rYmZfSmRUMUp1STZkbkN6N3R4WXE2amNCSk13SXRtQ2VQVjZXeHpHMGFEeXpMUEQyMnNvN2VkU0t3dVZuLU1OMWpqcWVnV0dfV0x0OV9zTmZIdEhVWndmc3hCZk1wdFRfaERGeUZmRVB4V2dyS2NDRmhuWTl3c0tYVUhFSG5ycmtTM3BrRF8xbUxOMjZHLVA2Qm8?oc=5",
    "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T11:01:00",
-   "Title": "Canadian Stocks Little Changed Following Long Holiday Weekend",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTFRQbDJqYjFZQk52d0EwZ2xjRG9IUUoyV3NTZGlRcmstQlJXREZFT0xoeWNYZWhYclc1cHZ4cHpxaVZyc2dLNnVMdDVoSzZmT0NnV0xtQjdJQXJYa0tHTDJJNERtd2s2am0zMF9iWE8zZnBjSVh1YmZaRkZDdUREZFQ0d2VxVmpzZFBlUHlVeVB5QlZfWmZDbw?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-29T11:00:01",
-   "Title": "A Key Question for Markets in 2027",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeTJ6SWZpVF9qSFZVbGhTdTZzSFgtbXRjVWNjWWxxWjNIRE9lWWU3RkRtR3JmcUt0eWllY25xVC1lOHdZcXozcWd3NWkzM01fMUZiUnpaWnFNWVJnakJqeWlab1p5Umd3elRTSGdjSEt3TGtMLV9nVkNZd1dOVmd0bVFzWFY0RTVRTlBZYV9hLVNTZw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T11:00:00",
-   "Title": "Helios Fairfax Partners: The Next Catalyst Investors Cannot Ignore (TSX:HFPC.U)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUEFuYzBDYy02eVZ3TlFFaGNWZ0g3WkNYdG5mQlhKT2RWNzJkcWFPeUZVaVNuRDVKOFNaWTBPamdNTE5WRXlzZFJnZVY1cVlEYVF6U1d3Mnl0NGota0RBQkRWQmk5Mk1ZMFZ6cjZDVUdQOWI2UzNNVktGempRZmFka1QzWnNVOTFwbC1MYlZUUTYtbG8xdmc3elZWQUJqVm9zZUY5VEl1WE9SaUtn?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-29T11:00:00",
-   "Title": "Medexus Pharmaceuticals: The Next Catalyst Investors Cannot Ignore (TSX:MDP)",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdEF4R1JtTjNCMW9LYmVBV0FuVkRkRE9BZW1naVl6dEgxSzRUS3FBMUxsZEhNc2ZjWG9pS0loRTFEQmU0ZGlHTS1SMEhlcENpVEN3aDZYQ19iRDN6X01kNW8zU2RMT2RfcHc5ZTViVkN6bXRIUFl3WENWb1E5YUVrbkUzY3FyNlVNcnBWZzZZeTdPZF9TalJrenNQZDJfRVhkZUxmcGZCTzlZSkU?oc=5",
-   "Tag": "TSX"
   }
  ],
  "sources": [
