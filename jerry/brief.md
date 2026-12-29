@@ -1,17 +1,19 @@
-# Jerry morning brief, 2026-12-24
+# Jerry morning brief, 2026-12-29
 
-**Economy:** US weekly jobless claims were scheduled today; 8:30 release time and actual result not verified. No Canadian 8:30 release or Bank of Canada/Fed event confirmed. [Calendar](https://www.wsj.com/articles/week-ahead-for-fx-bonds-low-liquidity-over-festive-period-could-bring-increased-volatility-f8894e10).
+**Economy:** US and Canadian 8:30 releases and actual results could not be verified. Fed minutes are due Wednesday; check for Bank of Canada events. [Calendar](https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-23-26.pdf).
 
-**Earnings/dividends:** RY, SHOP, CLS and SU earnings or ex-dividend dates this week not independently verified. SU dividend payment is December 24; its ex-date was December 3. [Suncor](https://www.suncor.com/en-ca/investors/dividends).
+**Earnings and dividends:** This week's dates for RY, SHOP, CLS and SU remain unverified.
 
-**Catalysts:** No new analyst changes, contracts or guidance for these names independently confirmed. CLS peer Jabil's raised outlook was a December 16 catalyst, not CLS guidance.
+**Company catalysts:** No current analyst changes, deals, major contracts or guidance independently confirmed for those names.
 
-**Insiders:** SEDI buying clusters unavailable; no inference of absence.
+**Insiders:** SEDI buying clusters unavailable.
 
-**Markets:** Reuters reports TSX futures higher on metals in a shortened session; AP reported Nasdaq futures +0.3%, Nikkei +0.7%, Hang Seng +0.5%, Shanghai +0.1%. European direction, CAD and current gold price not verified. [Reuters](https://www.reuters.com/markets/europe/tsx-futures-rise-precious-base-metals-advance-ahead-shortened-christmas-trading-2026-12-24/) · [AP](https://apnews.com/article/ceabc709c06e206927e661735bf34927).
+**Markets:** At 6:49 a.m. ET, S&P futures were down 0.1%, Nasdaq futures down 0.3%; Nikkei closed up 1.35%, Kospi up 1.9%. Gold was about US$3,617 at 5:34 a.m. European direction and CAD were not reliably verified. [WSJ](https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904) · [Gold](https://commoditynews.morgandowney.com/news/2026-12-29?sub=1).
 
-**Oil:** [Feed](https://github.com/richardjallinson/The-Trading-Game/blob/main/data/oil-news.json) is stale: December 23 at 22:03 ET WTI $81.06 and Brent $88.10. API estimated a 2.484m-barrel build; expected unavailable. EIA calendar shows a 2.8m draw but its headlines report a build: unresolved conflict. [Referee quotes](https://github.com/richardjallinson/The-Trading-Game/blob/main/data/quotes.json) updated December 23, not current.
+**Oil:** The [feed](https://github.com/richardjallinson/The-Trading-Game/blob/main/data/oil-news.json) is stale: Dec. 28, 11:38 p.m. ET; WTI $80.95 (+1.33%), Brent $89.09 (+1.25%). API is scheduled today at 4:30 p.m.; EIA Wednesday 10:30 a.m.; expectations unavailable. Last API estimated a 2.484m-barrel build. The feed's last EIA figure conflicts with its headlines; verify independently.
 
-**Holdings/watch:** Last referee state: 10 RY, 10 SHOP; leveraged 80 TSX SPXU. Watch CLS and SU. No new company-specific news confirmed.
+**Holdings:** Trade logs show 10 RY, 10 SHOP and 80 Canadian SPXU; no referee order fills found. Watch CLS and SU. Canadian quotes are stale from Dec. 24.
 
-**9:45 checks:** Refresh positions and execution quotes; check RY/SHOP exit levels; reassess CLS and SU against oil; compare S&P and TSX 60 cues before leveraged decisions. TSX closes at 1 p.m.; final decision cutoff 12:55.
+**Wall Street preparation:** US referee data is stale from Dec. 28: S&P 500 -0.15%, Nasdaq -0.41%, VIX 15.6. Jerry's US log is empty; referee shows US$10,000 cash. The referee's round dates and benchmark start conflict with the authorized Dec. 29–Jan. 12 round; confirm before using benchmarks. [US feed](https://github.com/richardjallinson/The-Trading-Game/blob/main/data/wallstreet/quotes.json).
+
+**9:45 checks:** Refresh Canadian and US quotes; reconcile round and benchmark dates; review RY/SHOP exits and CLS/SU; assess S&P 500, TSX 60 and oil; verify US candidate eligibility and current catalysts.
