@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-29T16:10:57",
+ "updated": "2026-12-29T16:26:11",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7455.75,
-   "Change %": -0.33,
-   "As of (ET)": "2026-12-29T16:00:56"
+   "Price": 7451.0,
+   "Change %": -0.39,
+   "As of (ET)": "2026-12-29T16:16:11"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28023.75,
-   "Change %": -0.57,
-   "As of (ET)": "2026-12-29T16:00:57"
+   "Price": 27990.75,
+   "Change %": -0.69,
+   "As of (ET)": "2026-12-29T16:16:11"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50828.0,
-   "Change %": -0.02,
-   "As of (ET)": "2026-12-29T16:00:55"
+   "Price": 50820.0,
+   "Change %": -0.04,
+   "As of (ET)": "2026-12-29T16:16:10"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
    "Price": 35533.16,
    "Change %": 0.21,
-   "As of (ET)": "2026-12-29T16:10:46"
+   "As of (ET)": "2026-12-29T16:20:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 15.55,
-   "Change %": 0.78,
-   "As of (ET)": "2026-12-29T15:55:46"
+   "Price": 15.52,
+   "Change %": 0.58,
+   "As of (ET)": "2026-12-29T16:11:01"
   },
   {
    "Name": "U.S. 10-year yield",
@@ -46,9 +46,9 @@
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6943,
-   "Change %": -0.39,
-   "As of (ET)": "2026-12-29T16:10:56"
+   "Price": 0.6938,
+   "Change %": -0.46,
+   "As of (ET)": "2026-12-29T16:26:14"
   },
   {
    "Name": "Nikkei 225",
@@ -165,11 +165,74 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-29T16:18:00",
+   "Title": "Market Tests Key Levels; Three Titans Near Buy Points",
+   "Source": "Investor's Business Daily",
+   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdnVGWWdoZ3VDRDY0S2tEU1pqeW56QjNUN1hmQl9USjBDdGN2S19zWnZ0Nkk5YWRzUXQxbEwzRTQ0X3Qtb3p2RUhlNlNYUmpkeHBYdTctRERTdEFiS1pZbFFKcUQ5ZE5pdHR3bi1PN0QzZGt5bDl5Sjl1MHE0U3RTeUJLd185SXVIdFk1SFpXZ282QzFhZnZjM3F0STRHYTh0ZmhseGhaVVdoWGZHTEx5UW5n?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-29T16:13:25",
+   "Title": "The Federal Reserve’s 2027 test: inflation, interest rates and jobs",
+   "Source": "dukagjini.com",
+   "URL": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUVNiUFBib05zbmQ1UGE1NU9yYTlBNVlrTkRaNkJaYm4wUWtoRFV1NUpHUTVYSVpuc1NsQVlXRk5yQV9zVzJsQW44X3VablZiZ2h2YmhRa2szcUJjOUlCaHpPZmRtcU9ZRWVVVUFZQmVNT3NBM19MUmJ3Wk5LQkRtSTEyek91bU0?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-29T16:12:57",
+   "Title": "Tech Names Are Dragging Markets in the Last Week of the Year. Stocks Fell.",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.ibtimes.com/stocks-fall-alphabet-gemini-code-theft-tech-shares-3811407?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-29T16:12:00",
+   "Title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+   "Source": "MarketWatch",
+   "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYkdqWVZ1Z3dsaVZpREhZRDZWc1dJRjIyYWQyZ3FfZDQ0blA4TFdfM2dBWFZuTTNlNGlTZ1VLS3czQ1BQV2RDUkZEWkZKVWZieVFKcUtuVzV1RmJIQ0F5ZV9wbXNKdmdPSXZBNDJSWWppeXpKdUp4ZXk3SXlTNEZ1aVBlQ3R1OGtkNktHZW1xa3F6bzRRRkFMUXhSaFFRbFB3TnFwQ0hBQjRwMl80MkNoM3ltRko1cDl2TGc?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-29T16:10:00",
+   "Title": "Balance Is Everything, and These 3 TSX Stocks Are Top-Tier Picks for 2027",
+   "Source": "The Motley Fool Canada",
+   "URL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSWNVaEs3eVhmWlRTR0dwVGFNRVlTdmcxLUZ3WXFSeVFvRWo0bHgzeE9pQzNwaUU2dWhEVUxIWU82WmMyTXVXdUdoSThqaF9fMUZBVXNySjd3UG9PbjBkeTNzVWxhYU5hVmx2QUdhODJiQjktVTFGTWxRVkJJeTUta3BINFdOOFh6ZmRUZjAxMlRTeFV0RmhMbndveXM5UjBZREJtcThMNA?oc=5",
+   "Tag": "TSX"
+  },
+  {
    "Time": "2026-12-29T16:04:40",
    "Title": "Michigan regional unemployment rates advance in November",
    "Source": "Moody on the Market",
    "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcVIxYW5FQVlpdk5UMGdCRzNaV19vMDVNem9jNnpsV2RqeEktWlk0eHJTR2wyQ3Q0dHNQR2poczFES3dSa3VCZTFZRElNUmpQSElxVXdQbmtNeGkzVDl6Q1BPX0FHZFNGeTRvVzZxcE1OalUyd1ppNHJ2bHFNUk9YSjZaazR3dnBvWnV5VTNMc1RKZWJB?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-29T16:03:01",
+   "Title": "The Pentagon Just Took Micron's Biggest Chinese Rival off Its Military List. Here's What Worries Me More About Micron Stock.",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.fool.com/investing/2026/12/29/the-pentagon-just-took-micron-s-biggest-chinese-rival-off-its-military-list-here-s-what-worries-me-more-about-micron-stock/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-29T16:02:45",
+   "Title": "Aptiv Is Out of the S&P 500, and It’s Going Strait to the Small-Cap Index",
+   "Source": "Yahoo Finance",
+   "URL": "https://247wallst.com/investing/2026/12/29/aptiv-is-out-of-the-sp-500-and-its-going-strait-to-the-small-cap-index/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-29T16:02:26",
+   "Title": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
+   "Source": "Bloomberg.com",
+   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSTFvTjF2bkxFOUw5b1g5Q2NXT0xhWl8wX3M3Qk5oS1R5alFILVJNUEM0WHdLalJwSVluQkJlTTctcHoxeWJTamxrWjdsMWVUczgyY3FSc2ZqaXljcjN0d3EzVC1ZTUNLaGhxQU5lLXdKbjBocUtsbmJHZEVEY3NsbG5HUzVWRi1tS3FPSk1LLVVrT0t5dVNKd24xVnJmYUNqSkcxaTMtS1d6OTMyOWIzZg?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-29T16:01:39",
+   "Title": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-29T15:58:24",
@@ -249,6 +312,13 @@
    "Tag": "Markets"
   },
   {
+   "Time": "2026-12-29T15:08:48",
+   "Title": "Cerebras Systems Inc (CBRS: NASDAQ) Stock Price & News",
+   "Source": "Google",
+   "URL": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yd3N5NlRYX0FWcnBEcHlFaFd1RVZDWU15cnBBck0wZndtNTg2bTIzYWtVSVoyRF81ODRSczlTaUc4UUs4MVFwZW5kNUptRzNtT2EtWWN2N3pnWWpC?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-29T15:00:00",
    "Title": "UAE Sees Hydrocarbon GDP Expanding by Nearly a Fifth in 2027",
    "Source": "Rigzone",
@@ -303,76 +373,6 @@
    "Source": "BNN Bloomberg",
    "URL": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOakFvTGVwcE50eUl0Nm9XSFNVQmdPNU10Z3NqdGxyc1M2Q09ERGpMaFdmQlZROFZVcDR4TEpjZWRJc0lfOVBqUC0xci1FY1JCZ01EYnhBSlVFWGFCRS04WHNpMTJMMHJZSWdvY3lOQ25EaHpwX1hMdmtaZDBSMEFpS3UzUk5iZDFrZUxpdHJjVmVKdUlhYzFGbTVya2dCWU1HRUcxSldJOG1zYmY4NHY3WkJlY1NlcHV3NDBxVV9fV3dVaktkblFibl9SOTZTZw?oc=5",
    "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T14:28:18",
-   "Title": "How Long Can a Comeback Take? $1,000 in Harley-Davidson From 2006 Is Still Worth Less Than $800 After a More Than 50% Rally This Year",
-   "Source": "Yahoo Finance",
-   "URL": "https://247wallst.com/investing/2026/12/29/how-long-can-a-comeback-take-1000-in-harley-davidson-from-2006-is-still-worth-less-than-800-after-a-more-than-50-rally-this-year/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T14:27:09",
-   "Title": "Warren Buffett Wrote That the Stock Market Moves Money \"From the Active to the Patient.\" History Says He Was Right.",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNc3pFU3FpNjBBVDJIMFlXNkZXazh3N25XNHJOVGoxTmFMb01wX3lReG9oSElnVTRUUVdHdDZ1dmp4WW85TDFENllCN21IV0wwa0FOamIxb1pjczc0dnhRU2hjeW5vMWtEbXh6S1lmUTVvUVpvam1hV1ZCQ1RXSnI3WnBjUjdOdWNhZUpFNFJaNGxra25zeDVBRUtvM2hMak1yUGdDRlZOWUZ6NFFVWTlpZ2hCM2hCWUphZkhjRVBJYjNXRTZZSmtZSFNtUDhZZWFRbW5sVEVLRlJtalBEYmdiTTBzQjBlbnUxY0dnNzdyWEVpUmlsX1Z2S2RYeFhSV0ktWmNoVDB5MEhkQWk1YWtnd3JRLU1lVHlYTnc?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T14:21:00",
-   "Title": "U.S. Stocks Slip as Treasury Yields Climb",
-   "Source": "WSJ",
-   "URL": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVlnQW1NeUZKOGkxeWExQlgxX0JDZ1oyVDZZVXpHX010RGFJdEN2TzlkNFhOckZlWFVpZUs0R0hCUlctNVJYMjkxU3Y1emgtNFhSbk1iQVh6SGMyTEp6bnVEcGJidFpYT0c1YzlrS21hbGVjSElrWElsdmNTZ3VIdnZKb2ZGSTNRaDdkUg?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T14:20:08",
-   "Title": "A Stagflation Warning Just Hit the Stock Market. 1 Stock Better Built to Handle It, and 1 to Avoid Adding To",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQcm52SEVGUGVPa0tSVXNmVDhzQWE3TG80LUFwNk9VVmsyOFhEYmFoR2lVRWtGRmo1MzZibWQxZWxDZEVIMEF6M1V6SHhsU0gyODFlemdCVWNqWG9NNERsMmFJVEpBUmRwd0ViQVhmcnVyTFdaRkRsb1d5c2pONmZPNGljNFJvaU9kWkp5YmpoVFQzMlk3eF9sRTg1c05lSnAtWmNZMWd5RTZreFB0bV94OUdfQzZGQWp5MlVKWGs0U21jWmZtdkZRdFpaUXhOMFVVbllsaE5lZmhEZWtZMDl1OWVreGhQNllPRlhmY0xTcEphZ2tsQ2NZRloxSDRuNkFpa2F5SWlEZHJva0FIRXBBT3g2Yw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T14:19:56",
-   "Title": "RY: SEC Form FWP filed by Royal Bank Of Canada",
-   "Source": "Quantisnow",
-   "URL": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNEFkblhOV3hBanowOVc4blB2bFJzaEZpcVhqOEZtU2VzM0NaVjlGakZQU3JCbWNDVGlNX3E1NFp3SWFOcDdUb3FJTElpcTBERXpzQ3Y4QUxHeU9OQ0l1NE1WUDBVQ09xV1kwTkdrWFJscWtwRlB2LTdxejlJb1ZNSzlUeVA1WFh0WDZjbVBn?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-29T14:19:29",
-   "Title": "S&P 500 and gold are bullish unless formations violated for 12/28/26",
-   "Source": "Kitco",
-   "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUFRVMVJIMmktT1BuOXBQc095c2NQVW16b3N5NEE2ZlJrM1l4aFAxTEdoMEhFYUJRTHBZSFZKVUwzXzNrWlJRV2FHd0tzSnA3Z2pOcDdjOFJMNXJKWHFfWjgxcmNTUEZSUVBldDVfT0pyMFdoc2c1VWg0R3o5MkRtOFg3bDNEeVRSSVppSWFCSXBjc0ZNZkwwOUVzTV9HczA1TjZ0eg?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T14:17:00",
-   "Title": "Wells Fargo revamps S&P 500 price target for 2027",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.thestreet.com/investing/stocks/wells-fargo-revamps-sp-500-price-target-2027?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T14:12:18",
-   "Title": "Nasdaq 100: Tech Selling, Rising Treasury Yields Pressure Stocks",
-   "Source": "FXEmpire",
-   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR1lfM3VPOVFxZmlTcjlCOFFUbXhnVkZXWkpFcGxMeFVlZWlsNXJYRXNlTENiMFFJVGZpZlhVelBTT3M3NlhtNVlORDdQdXNlLXFrSHhhYnJMc09tOW5QanJSc0dzb2JpYmhhSFBza3ZVOXZXR21GdHFqSERBbFVPSTg1c2R2RlhubV9qMk9Pd3JMV2ZhQTBQMlRmNHhsNEM1UzJtWDdTRWhFeGhxcjVCcFpOYw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T14:12:01",
-   "Title": "Form FWP ROYAL BANK OF CANADA Filed by: ROYAL BANK OF CANADA",
-   "Source": "StreetInsider",
-   "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWnJwQjM2TFktQm12TW1NZlZOWHFoUDQ3MXJPeUNBcDBzZ1ZQN0d5ZWZ0UVZlbjlNbmFEaU1iM3dTVFhSWlV6d05kdFFnS3NJbU1sZlZjaHg5cFk5OWtWNXNXdzczUTRUWlNJLUlrRW5FZnlfUGY5SzNzS01vcWpzXzY5NVJPajBsWjZzczA0YW9sQlN0emxpZWdNY09QbWhHQzh5ZDl2R1FLYktKYWJ3UXM0QUFOZ0ktOHc?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-29T14:10:42",
-   "Title": "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY0pBbkhqWC1rSmhUUDVyaDhjdlpuWjVnQkJ6TXZlVHZFYU1qN0o3MTEyb2RwemJnWjhaNlVCc3NsX2lrcFZuUTFna0xQZXFUOHRhNFdWR1M3ZFYxZVRWNEExd0pHMGx5S1hJWDRvalJOODZ1clB0WndMTm5JS2V3aXoyalhHeGJsaEJJWmd4MGJXc2NDRHpMZDdvYURCdmhuNURoeUg2MTJ0dnNRLV9QbjM0TQ?oc=5",
-   "Tag": "Economy"
   }
  ],
  "sources": [
