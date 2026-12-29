@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-29T09:21:09",
+ "updated": "2026-12-29T09:36:22",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7478.75,
-   "Change %": -0.02,
-   "As of (ET)": "2026-12-29T09:11:05"
+   "Price": 7473.75,
+   "Change %": -0.09,
+   "As of (ET)": "2026-12-29T09:26:20"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28145.5,
-   "Change %": -0.14,
-   "As of (ET)": "2026-12-29T09:11:09"
+   "Price": 28118.75,
+   "Change %": -0.23,
+   "As of (ET)": "2026-12-29T09:26:13"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50795.0,
-   "Change %": -0.09,
-   "As of (ET)": "2026-12-29T09:11:05"
+   "Price": 50775.0,
+   "Change %": -0.13,
+   "As of (ET)": "2026-12-29T09:26:19"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35460.25,
-   "Change %": 0.53,
-   "As of (ET)": "2026-12-24T13:20:01"
+   "Price": 35443.36,
+   "Change %": -0.05,
+   "As of (ET)": "2026-12-29T09:36:16"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 15.7,
-   "Change %": 1.75,
-   "As of (ET)": "2026-12-29T09:06:01"
+   "Price": 15.67,
+   "Change %": 1.56,
+   "As of (ET)": "2026-12-29T09:21:16"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 5.06,
-   "Change %": 0.56,
-   "As of (ET)": "2026-12-29T09:06:03"
+   "Change %": 0.52,
+   "As of (ET)": "2026-12-29T09:21:13"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.696,
-   "Change %": -0.14,
-   "As of (ET)": "2026-12-29T09:21:10"
+   "Price": 0.6959,
+   "Change %": -0.16,
+   "As of (ET)": "2026-12-29T09:36:22"
   },
   {
    "Name": "Nikkei 225",
@@ -60,9 +60,9 @@
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 6293.31,
-   "Change %": 0.04,
-   "As of (ET)": "2026-12-29T09:06:00"
+   "Price": 6294.78,
+   "Change %": 0.07,
+   "As of (ET)": "2026-12-29T09:21:15"
   }
  ],
  "brief": {
@@ -165,10 +165,45 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-29T09:33:46",
+   "Title": "Bitrue AI Launches Real-Time News Terminal to Help Traders Navigate Federal Reserve Volatility",
+   "Source": "FF News",
+   "URL": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObmJNNWJzS3lrdmtPbWVxeF9JTmVsb3dld0wxS1hNZWdOTEdZT2c3OHlNZGN2bXFwTEdNcmNiNDEzcXNwak1rNUY0M184LVhKbzNpMmVjaFpFQkdfMkZxVTlneUJFc2lFTUh1bmRXVktlUVR2YjU1Q1ZxUHhKOEM2TEhDenZVVjczSHcwMTNlMG9KbGctek5xQllCM2s?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-29T09:28:00",
+   "Title": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
+   "Source": "24/7 Wall St.",
+   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTnNoY3lMeHdEdE5jRm8wMDhkUDRRM2pxU2YzanRUT2xRbHVtY1hjY3I4T3JVWTZRakxiQVhlQl9ZaVdLWFg5ajg5OU1QbXFVY2JKSnFaRlVpTjMwejR3SGl3TkpaSk13UmdCZ3U1QlQ2UkxBNzlKQ3Q5R3NKQkNXMWp0WVJmUlZOTzk5QzNLZ2dYelc3NXVzZVZBbkg1TWQwWmMycXhEYlVjbVdlSFUyektLZUxJSHM?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-29T09:26:40",
+   "Title": "Russian Fir Tree Sales Fall as Inflation Squeezes Budgets",
+   "Source": "Global Banking & Finance Review",
+   "URL": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeUJCN0VodXBQaElSUk1WZFhpbWZmb1k1V2M3NEw4UXlaaFBaVHFvdHc5VlBxVnM1WHcyZ001emd3MUJFYURKNDhZRVZZT2E4WVZMeUlXbWZuaXc3ZU5HUlJZODNvV0ZvaGVHby0wQXQ4RWM1b09XOXhPQmczZ2NQbklfR3NjMXVQVXR3bW9SQ2R3MkRadE16RjE5NkJrZw?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-29T09:19:11",
    "Title": "Russians trim fir-tree spending ahead of New Year as inflation bites",
-   "Source": "www.marketscreener.com",
-   "URL": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQcGFTVVlYWXVzcjlDT3FNZ2Z1WEZuRkhhR1lNSjdDbVFua0kycHZCazNOT0hoZEtVbXBWbm16dmJhQkVXQkh3OFVMaFpLVnhLdE9MeV9SNTBXVlhsOWVaVWVvd1FQTkVoUm4zMng2M0p1Z2h6eG5lZ2FCY2pqVGM2VGZrenNlbHhUR3V2WDZVX2p4ZmlZRkFtbVViWHFocklvRGpSNXpmXzRhdUN5MDVVa2lPNDRBMmtMSGlWVElHNW5zRG44TmktWXJXWVBKdm9zRV84MGZ4eVM0SlpfSHI5TXhORlhHUmNUNlNhLTZXeXpPM0tEMUhTVmQzRXliWmJkblVIY3FHMnp0LTZFRTJHT0xuRzJ3TGdleUpacGVtaVZNdTR6MDVVaFZGaTl2VDM2bW5fel9zMlZpemJ4T2JmOEd3RQ?oc=5",
+   "Source": "marketscreener.com",
+   "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY09zMkNHak14Y1RwNEZlM0tHM1Q5X2FUQTB4eUxZMktZeGVKR05oWEVXU0FWbFhrdE4tUmoyaE8wSGkyaVozeHJqV3E1bTlfSXFMckZuN2Fod0tlZlQyb1kzQlhWUlZGYmRfcFBnM0lsU0ZWd2xvTnk1dkx2emM3aDhsSHZWeXBoVG1BMEFwSW1qVHZ1bjFlTW5GZkFraHc4LVBUQjUxNXBVVXVlRlVFT3FaV09uekdUNC14QWp3?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-29T09:18:05",
+   "Title": "Goldman Sachs: AI is adding half a point to US core inflation but it won't last",
+   "Source": "investingLive",
+   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTGVzblB4SHZzckh1RnhYUGtPdEczUkZsU3R3VURMT0h4RHJVSzJIaVJ3QkJsdS01enBVZG5EWXhXSWN6aHBrUmJGZEpQcHJKVzBuMGlNNGRTckZDQmxLbWdNdTRUdzZlVDBENEJoX0RRdHQ1YVFCNHFieFlEY042eHpDazNRdTNpamRBVlI1WF80RDV5VFlqdGNsX01tMjR4aDhvLWh3S29QcXUtdk4wMVln?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-29T09:17:18",
+   "Title": "Romanian budget deficit down to 4.4%/GDP at end-November",
+   "Source": "marketscreener.com",
+   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQWJrcm5KTGZUajJjV2ZrRVZybTR6bFBaY241M0VOVkNkWlB1QVVFTHdrYTQtZDc0UGNRQXRsVkxINHRCZWxHNHdmM09JOFlPdExsSXk2QnhTZEZ0cmVnZ19ydmdPNnA4QzVHSVM2N1V5SmNoWnppWENGS1huTWRVRE9WbDVDVC14NE1QUGc2SVNrLW5MZjVoQUxERnBhTmI2UW5WNlhhLXNqSUVL?oc=5",
    "Tag": "Economy"
   },
   {
@@ -257,9 +292,9 @@
   },
   {
    "Time": "2026-12-29T08:45:00",
-   "Title": "Auxly Cannabis Group Inc. in Focus: The TSX/TSXV Catalyst Investors Are Watching Next (TSX:XLY)",
+   "Title": "Satellos Bioscience Inc. in Focus: The TSX/TSXV Catalyst Investors Are Watching Next (TSX:MSCL)",
    "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeUxVQVFvZDZkeWR1UzBQQ3h4c2lvOXZ0SGU1QTY3eEI0RHUtTDFWZ1FYNHBsdmhqUXJNMFAyMDJ3M0pYeGdXckpQdUV5M3puM3BnX24zX0xXdURHMTB5NDRGRVNSejF3U2V0TndCdVpaWTl2Z3AzNjJGRERmMDRLRTBnZnVSQl96SDZ1aFJ2WGxoR0FZdUtEUk9ldkFrVllvRVUyWmJ2WFlGWDNSNmd2U1M5R1lBVElPM1dHOEs2dw?oc=5",
+   "URL": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX1BmOE1TZjUwdlc0VERPUzk2c0dlbXlJWTlsSzZJbmkyWFp3V25oZjZmRnRhQ2E3Sm1CN1N3d2VLOFZFSVZRd18zQ2VUYnEtWkwwQ3lQSEFldHNsaEJYX1NDcU1La19ial9IaDZYU2RsWF80dXNpck42Nlc3S2hMLXNVdFZXNnJZZUFhaDVydnhIUkM1R1ozMUczWEpsSV9zRlZtMjY1U1dNZXRhZ0M1b1VoY3gzRUxCdUszMzhoM3NLQQ?oc=5",
    "Tag": "TSX"
   },
   {
@@ -271,16 +306,16 @@
   },
   {
    "Time": "2026-12-29T08:45:00",
-   "Title": "Satellos Bioscience Inc. in Focus: The TSX/TSXV Catalyst Investors Are Watching Next (TSX:MSCL)",
+   "Title": "Canadian Market Watch: Why Celestica Inc. Deserves a Closer Look Now (TSX:CLS)",
    "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX1BmOE1TZjUwdlc0VERPUzk2c0dlbXlJWTlsSzZJbmkyWFp3V25oZjZmRnRhQ2E3Sm1CN1N3d2VLOFZFSVZRd18zQ2VUYnEtWkwwQ3lQSEFldHNsaEJYX1NDcU1La19ial9IaDZYU2RsWF80dXNpck42Nlc3S2hMLXNVdFZXNnJZZUFhaDVydnhIUkM1R1ozMUczWEpsSV9zRlZtMjY1U1dNZXRhZ0M1b1VoY3gzRUxCdUszMzhoM3NLQQ?oc=5",
+   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd3Q3NXBOY2Z3eVBtMWY1VEZ6OEtlWUdoUlJveHIxVzVsY0JkSG0xQ3Q5d0hPdXJHTVJYcXlnakh2Nm5mMURVVGF4c3hFLWYtSVRnRVhhMlN0REdKUHE1SUFTZGFvbEIzWV9wT3lIMXhPYmVzOEZsY3YxcGx6N0NIdmxDaG45Nkl5TmNFU0Y3RVZNR0MydUw0VDlIYWJLZTF3LXZzSDZRaTBCMnhG?oc=5",
    "Tag": "TSX"
   },
   {
    "Time": "2026-12-29T08:45:00",
-   "Title": "Canadian Market Watch: Why Celestica Inc. Deserves a Closer Look Now (TSX:CLS)",
+   "Title": "Auxly Cannabis Group Inc. in Focus: The TSX/TSXV Catalyst Investors Are Watching Next (TSX:XLY)",
    "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd3Q3NXBOY2Z3eVBtMWY1VEZ6OEtlWUdoUlJveHIxVzVsY0JkSG0xQ3Q5d0hPdXJHTVJYcXlnakh2Nm5mMURVVGF4c3hFLWYtSVRnRVhhMlN0REdKUHE1SUFTZGFvbEIzWV9wT3lIMXhPYmVzOEZsY3YxcGx6N0NIdmxDaG45Nkl5TmNFU0Y3RVZNR0MydUw0VDlIYWJLZTF3LXZzSDZRaTBCMnhG?oc=5",
+   "URL": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeUxVQVFvZDZkeWR1UzBQQ3h4c2lvOXZ0SGU1QTY3eEI0RHUtTDFWZ1FYNHBsdmhqUXJNMFAyMDJ3M0pYeGdXckpQdUV5M3puM3BnX24zX0xXdURHMTB5NDRGRVNSejF3U2V0TndCdVpaWTl2Z3AzNjJGRERmMDRLRTBnZnVSQl96SDZ1aFJ2WGxoR0FZdUtEUk9ldkFrVllvRVUyWmJ2WFlGWDNSNmd2U1M5R1lBVElPM1dHOEs2dw?oc=5",
    "Tag": "TSX"
   },
   {
@@ -338,41 +373,6 @@
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOUFZbGRhSXBtaE5IWmd3R0hzZHpYT1dlZndGbU1oUEtQa0ZaTVF1eThTSGg0Nm5EWThLeFF6WEpYeGlGaHdodFEtX1hqNDNGY2c1cnZrelNLakZzVmNuWmxlN3JrVUZ0NG1leXktOGpmMTNRT2hta1kwRWgxQ2IzanJDLUsxQmNUdDdjQlVQSjM2TjZ3VHpoOFRFUWxLQ29KMGdYbktsTmtEZ2ZDNjhIbUJZbzFrb0RyVV81TUxn?oc=5",
    "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-29T08:41:22",
-   "Title": "Drops Below 2%! Goldman Sachs Lowers U.S. Q4 GDP Growth Forecast: Unexpected Surge in AI Hardware Imports Widens Trade Deficit",
-   "Source": "富途牛牛",
-   "URL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbmhycTNRZnpoLUNQQ2szUTVfcHBaOEpMZ0dLZUY4N282QkRDYm1fc2hOeHBmWFFFM0xiS2V3a3BDNHNGMGxQVlZ6d2FPREhlVjc1NmNOYXhJV2xQbWZQMmZvVXlxWVJGVUlKMV94U3RaVmJOcDhLbExqaW1UdVBlNjNDd280bXJZOXRBSlFfQWlVRFRzcTZfY1hB?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-29T08:41:09",
-   "Title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Tuesday as Traders Assess Cuba Developments",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-134109778.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T08:41:04",
-   "Title": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSTFvTjF2bkxFOUw5b1g5Q2NXT0xhWl8wX3M3Qk5oS1R5alFILVJNUEM0WHdLalJwSVluQkJlTTctcHoxeWJTamxrWjdsMWVUczgyY3FSc2ZqaXljcjN0d3EzVC1ZTUNLaGhxQU5lLXdKbjBocUtsbmJHZEVEY3NsbG5HUzVWRi1tS3FPSk1LLVVrT0t5dVNKd24xVnJmYUNqSkcxaTMtS1d6OTMyOWIzZg?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T08:32:04",
-   "Title": "Brazil’s unemployment rate falls to 5% as farming and industry lose workers",
-   "Source": "www.razonysaber.com",
-   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdTFubVNoMTNrQU5QVnZrVXRNNDdybzFCQ2hYMmgzQlFmYndfWUwyckh2djhqb3RVU0FSaG5aOUlkeDBmRmVkekM3TVBxLWVudGJudzRnNHpjc0MzWmJ5b1JtSVNJdU90dUNGSFFQSmxackkxcDluZFgwemZvMGNzU2NKMDZWemRxYlZUYS1pUDZES3dIQnoySm41VG5fVUdGU25N?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-29T08:28:18",
-   "Title": "Indian markets poised for strong rebound in 2027 on robust earnings growth, easing inflation: HDFC Securitie..",
-   "Source": "bfsi.economictimes.indiatimes.com",
-   "URL": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPWGJtbWY1T2xSZVhzajRtRlVrSTVlYU9PRjJ5b2UwaE9DeXpoamVhRWhPcGE0bzBQZklJTjhIc0NNemxxMEl6VW9ZSXpmODFvWjZoT1RWaHdlX1JBY25RUWRMblcwSzRlQUxXUXV3cHpyQVBBVnFJYV94X0tacTd6U0dvSnZMNldvN2N5dE9Na1U5M1JkMmttdGRWenFCX2JzZmVxOEFIOWhGS3lRN3ZveXk5eUlNNWloR3hhNmdEVzFJN012UkZSb2ZselZ2eVppa3BwLVQtekxrXy1HczZGdnBuRURkLWRDZ01wWUg5S0doTXFSWDF3OENtY0xwc3ZveG9kUzNwOUhnNFB5WkHSAZMCQVVfeXFMUFdTR1hjOXRiRE14eTA0TkN6ZWpndnpUcmJ2LXN5dnNULTFVVHZGcWRNMm5DbHJjOHhidzlfcDhrbkxHYUFWZHlMOEhEZkxJMlROUkxGYnRGc3VBZHJBUDk3eTV6UmhoWFFQbmpxRWVycUJoNkpCRjJsa0NHZk0wVzVjdzZ6bHIySUdXZHJSOUVwVEZ6UW90dllqN0R4Wkd3QUM5YTBQbkZNdWNzdmY5NWxNNmtfWThQS1pFMm9QVExvZk92Vm01UGpxcGZHVnA0SnJPNmZDanBNWlc5eHpnZHNLR0lvS05CUWFJSDJ2eTdwLTZ1cmpEb2JmTC1Yc0JkQjAtcXVWaGI3TGNuWHB3eVI5cFU?oc=5",
-   "Tag": "Economy"
   }
  ],
  "sources": [
