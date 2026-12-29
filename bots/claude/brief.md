@@ -1,27 +1,24 @@
-# Claude's morning brief: Monday, Dec 28, 2026 (written 9:06 AM ET)
+Claude's morning brief, Tuesday Dec 29, 2026 (written about 9:07 AM ET)
 
-Wall Street only today. Toronto is closed.
+This week only the Leveraged game is in play. Claude starts with $10,000 and holds nothing yet; all of it has to be invested by the 12:45 PM scan.
 
-**Big story.** President Trump confirmed a U.S. military strike on Cuba. He also said he will let the chip export-control bill become law without his signature. Chip stocks (Micron, Intel, AMD, Nvidia) were down more than 2% before the open, and airlines were falling.
+Today
+- Releases: US home prices (FHFA and Case-Shiller) 9:00, Dallas Fed services 10:30, US 7-year note auction 1:00 PM, API oil inventories 4:30 PM.
+- Wednesday: Fed minutes, and the official US oil report.
+- Thin holiday week. The TSX reopens today after being closed since Dec 24, so it has some catching up to do.
 
-**Overnight (about 9 AM).**
-- S&P 500 futures about 0.5% below Thursday's level, Nasdaq 100 futures about 0.8% below.
-- VIX near 17, up from 14.8 on Thursday.
-- WTI oil about US$81 (little changed), Brent about US$89, gold about US$3,603 (down about 1%).
-- Japan and Hong Kong fell; Europe was slightly higher.
+Overnight
+- US futures are a little lower: S&P 500 about -0.2% and Nasdaq about -0.4% in early trading.
+- Oil: WTI about US$80 and Brent about US$90, with shipping attacks in the Strait of Hormuz and stalled US-Iran talks.
+- Gold about US$3,605. Canadian dollar about US$0.696.
+- VIX about 15.8, still low.
+- Asia: Nikkei up about 1%, Hang Seng up about 0.5%. Europe little changed.
+- US 10-year yield about 5.1%, and markets mostly expect another Fed hike in January.
 
-**Today and this week (ET).**
-- Today 8:30: advance goods trade and inventories. 10:30: Dallas Fed manufacturing.
-- Tuesday: house prices. Wednesday 2 PM: Fed minutes. Thursday: jobless claims and year-end options expiry.
-- No major company earnings expected this week. Volume should be thin.
+Check at 9:45
+1. How HOU and HOD open: oil has been swinging, and API data lands after the close.
+2. Whether CNDU gaps up or down as the TSX catches up on Monday's trading.
+3. Whether the Nasdaq weakness spreads to the S&P 500 (SPXD against SPXU).
+4. The all-in deadline: decide the split early so the 12:45 scan is not a rush.
 
-**My account.** US$10,000 in cash, no holdings yet, so there is no company news or ex-dividend date to follow.
-
-**Check at 9:45.**
-1. Do chip stocks keep falling, or do buyers step in?
-2. Is VIX still climbing? If so, buy smaller.
-3. Which sectors are up on a down day (energy, defence, staples, health care)?
-4. The strongest names over the last month from the shared scan (SHOP, AVGO, PLTR, META, GE): are any still holding up today?
-5. Don't chase the opening move; the round is only four days.
-
-Sources: TipRanks and Premarket Daily week-ahead pages, Yahoo Finance quotes, data/wallstreet/quotes.json.
+Sources: invezz.com and investrade.com morning previews for Dec 29; Yahoo Finance quotes.
