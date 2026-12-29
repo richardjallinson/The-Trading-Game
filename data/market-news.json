@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-29T11:51:04",
+ "updated": "2026-12-29T12:07:02",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7456.75,
-   "Change %": -0.31,
-   "As of (ET)": "2026-12-29T11:41:02"
+   "Price": 7459.25,
+   "Change %": -0.28,
+   "As of (ET)": "2026-12-29T11:57:01"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28127.5,
-   "Change %": -0.2,
-   "As of (ET)": "2026-12-29T11:41:03"
+   "Price": 28131.5,
+   "Change %": -0.19,
+   "As of (ET)": "2026-12-29T11:57:03"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50762.0,
-   "Change %": -0.15,
-   "As of (ET)": "2026-12-29T11:40:36"
+   "Price": 50784.0,
+   "Change %": -0.11,
+   "As of (ET)": "2026-12-29T11:57:02"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35419.11,
-   "Change %": -0.12,
-   "As of (ET)": "2026-12-29T11:51:01"
+   "Price": 35435.84,
+   "Change %": -0.07,
+   "As of (ET)": "2026-12-29T12:07:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 15.7,
-   "Change %": 1.75,
-   "As of (ET)": "2026-12-29T11:36:01"
+   "Price": 15.64,
+   "Change %": 1.36,
+   "As of (ET)": "2026-12-29T11:52:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 5.06,
-   "Change %": 0.48,
-   "As of (ET)": "2026-12-29T11:36:03"
+   "Change %": 0.56,
+   "As of (ET)": "2026-12-29T11:52:03"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
    "Price": 0.6946,
    "Change %": -0.34,
-   "As of (ET)": "2026-12-29T11:51:05"
+   "As of (ET)": "2026-12-29T12:07:03"
   },
   {
    "Name": "Nikkei 225",
@@ -165,10 +165,94 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-29T11:56:14",
+   "Title": "Buying the dip could be a dangerous stock market habit in 2027",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/article/buying-the-dip-could-be-a-dangerous-stock-market-habit-in-2027-165614039.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-29T11:53:22",
+   "Title": "HCP: Morocco’s Energy Transition Could Raise GDP by 4.57%",
+   "Source": "Morocco World News",
+   "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQkw4ZWpOXzlDd1dNbG1mT0xDcTNBR0pNbW1PWlJrUUlNOERNRkhkSXYzS1pKMmJjVXBDYklibm5BVEtCaUtsYWZ1OWtzdlhGa2hybVlrU29tME94S20wcXNzN0xuTnFaOWtyR3VDN0MtODhiQXhPeEtmSThwdDVQeXJxVGlXdWxmQl9nVGwwcWh2Q1NaNzAtQWJoVU5TV1M3dlo0VXhB?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-29T11:48:17",
+   "Title": "TSX Today: Canadian Stocks Stage a Comeback as Energy Fuels Soars 33% in Just 7 Sessions",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVWtkdVAtbGtYNDgxeDJUVWlsM1VKTGdjZ2d4Q1cxMVViMWVic21sTzJQTGhkQTdfRU55SG90NXdvVmZlMzF1bUE3a1l2UUZxWnc1bGtSZF94V0Z3RjdRNjU0bGdnUGVyQk9CRzU0d1VJX0h0cXRYVWx5SkJodjZwRWQzdXlKVGNidkxfdVNFUkY5S0k5LWpURmN5d3VjejZfYmNRV0RZUkU1N193NVRzNy15b0hXX195WXJrX010SkhIMUpXOWx4T2lBcS1NN1JsbFJkOFBPQVZmRm1yalA4d2tteDRzSm41MWpvSWJQVngzZ0lCNlpJMA?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-29T11:47:00",
+   "Title": "Seven Basic Money Questions, and Just 4% of Americans Got Every One Right. Adults 55 and Older Led on Inflation",
+   "Source": "24/7 Wall St.",
+   "URL": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQmZKdkd6aGtFVzBiQ1FTMGo5dDdwbHNvZVA2eGgxcU5EZVhCQVUwYlhfY0xrS0s5a2ZobldYNWt1T3dHbDBueEVWM2piV3pmcTZEZV96SEc2MnlMdzdnaGxabmdjUUxodndaeTQ5SlZjMnYycGRNT0NTVTRDMmVXSW1MRDlvX09nVkhBZGtBcVRVSDg5NU1KVEZBcXVoY3RsYXJuQzR0UFBNM05yX2doZHp2WVJabzRZb2Z3LVZyN2RibHJJSUFZSWZzbmI1QTdDOUFlZnQzcmE3ZV9qVFRYUlZ0RVZ2alVqRDQ0YkFiNWk?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-29T11:46:51",
+   "Title": "Wall Street losing ground as declines in big tech and travel stocks weigh on market",
+   "Source": "hngnews.com",
+   "URL": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYlBFR3FBdmZDaFBYWU9NN0FGclVQdTNNMHJGTWFnNTlkSDZoN3ZncEhGZHVKYkxsM3NJU0RVcXhzTmQ0SWozcEpUMndqQm45Y00zWjZ6eTZjWVJuZGVkeUprUWVWTFM3ZkUzN3BYV0Z0Q1VLVGpya1JKNm1IWE5wUlc2c1pMRWd4dkpnNTlrZ3pfN011Tm9UdUE0YXhaTTBKbFVqNmxPcjFneGhaN2ZHSk1fblh4dFh2YUgzTmV1aUFKeUpjb0NIUm5YbDdxUHVUdXFIR0lhNEhER2trQWI3RUE2emI2SVRSak56dzlOUWpJbW1fSW5KbVZzR0JIZw?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-29T11:45:00",
+   "Title": "2 TSX Stocks Under $20 Worth a Look Now",
+   "Source": "The Motley Fool Canada",
+   "URL": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2T1d4ckhBb2NCLWVDODR6QkdSeTB6clVTcm5EYnRMeDVQLU9UWUNQRmNiSnJPX0FlU093YVNUYUVrOEJvaTBVTHNmSGRGdjFwQ09JNVBuLS1Qc3hIVXZSZ001RHhuVGR3NlBhdmtvTG9OSjI2N3VoLTB3?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-29T11:43:37",
+   "Title": "Prediction: This Stock Market Bubble Will Burst in 2027, and 1 Popular Stock Could Crash With It",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOcWFrM2lzV1BkeEduaGpVbmNQaU1JZzQycU1yZDFYczhqN3FLaWdyaWF5TGwxMWVLRkEtZUotYlN0SHQ2TTAzMV9xTG1BU1dCU1JjRHRfbzFSYThycFBtVUsyZTZSQkI0WEZYM2lKMldIRkxQUWZVbDZpVF9TVXJOcVdISnMtY0NMNUNhY1FyUC1GSDlQdllDeXZMbHBOeU04Y08tN0EtdmlOSTRJRWo4ZGE2YThnaXMtVXpWeDdLa1A1eVhmN1daM0NvTzJtbVFIQjJfVF90Z3ZhZm1sczlrMm02SVNXNU15a3dZRzhsdm15QVV4eThRZTYtSngyMFZheDZhT0hnVDBqM29fOHc?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-29T11:40:00",
+   "Title": "Trump Blames Democrats for Iran Deal Delay, Cites 301% Inflation",
+   "Source": "ClashReport",
+   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOVFpQ21fcnNHZmFRZVVDTENKSGI5QnhsUjg2Nko5cUQ1WU1oNDlXRm9zX0k1aE5hSmtYc0pSalFDZm9ES1NLT2E0VG1yRDV3bFd2RUN2NWxETDhPTGduOHZ5Z0J5T2FrbUNVdjdjUzAxa0NYWkljZFVRYjg0SDJmc25DREl6bmJib1ZqN3FnYURGaG96clFtSDZZdlBJd05sT2RlcElBTFRRWmFBYzNpbnpEbHRpOEk?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-29T11:37:30",
+   "Title": "Prediction: Palantir’s Next Chapter Could Rewrite Its Wall Street Story",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSXVtUjZRVmxXWEpNbmpOVVVfeFgtUExNNFhQUTdqS2dMWTFuMUp3SEhRTFVDSFRUcF8wUnNyODFka3hEem5jV1NfSm9KUkVSOFd5QXh1a04zWUN4dmUyR0pxYXFhYml1MG9GUHJrWGpYNTV0Q1NHNWp2eU5zX1V1cTFuYkhkNWVfS2VYWmtzWGdlSUdDTFg5LWg0dUswR3ZZVGNjLTZGd2hRQmRTTEYzcFdXLVZVbVB4a1VGR1BuZW9wcnRuaGg2M2pEWTJMMGJqVUtVS2hXOTFYaTMwdldSVEhrTmsta0xOd2c?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-29T11:33:00",
+   "Title": "Why IonQ Stock Jumped Today",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Mb2Z2dllVdENteXgzMGdKWVZRUWZLSG1JRkR5RXA2dl9GSkV2bi14Q09ia29NNlJZNHVOVTFjdUVweWFvRWJhdlpZTkozdG51Y3RlLUxQRW9sMFdTdVRPbzk4ejNPTWNTSDFj?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-29T11:32:38",
+   "Title": "S&P/TSX composite index flat as trading resumes after holidays",
+   "Source": "Yahoo! Finance Canada",
+   "URL": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNamNnSE1LVEtTZ1FTQl9xZUk0UlNsMGV6Zzl6eDA1WXI5WTlnZ3dxWXJkN3d2S3BrcDEwdTJhV3IxT29ZV0RWd0FfejFxOGxQRjFSZl9zUUFMd21xYU5OSl84S2Y3aEhBNi1Rckhwa2F4eUktOXhuanJ2ZVFNcUhmMA?oc=5",
+   "Tag": "TSX"
+  },
+  {
    "Time": "2026-12-29T11:25:29",
    "Title": "Rates Slow Home-Price Growth; Elevated Inflation Lingers",
    "Source": "RISMedia",
    "URL": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbExjalJqYmsydFF4ajJCUElsM1NGdEdpemVfc0RXTEJhZElVSERMczFhUnluUElqQkhOWjRlUXVRMngyVTVvZGV6ZWN2SVJCRklJRVNTR2l2NDdYd19ZZHp3VUJfall3YmRUbUEtUWUwZVc4aTk0ZXdOLTVENzhTMjdMdjJQX2RMLWIyZE1PLThHZ3g2M2pz?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-29T11:24:56",
+   "Title": "Inflation, forex reserve pressures to test RBI in 2027, say experts",
+   "Source": "TradingView",
+   "URL": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZmw1YmlqR3YxcDBxVmNVT3ZjbEFVNEo2YU44b2Fha1Q4R3BJMGRLZlgxdWpKOTRkQ3NDanNSdzAzSjF3X19nc0txOGNrd25SUUNlRDdrc2RNQnM1NEQyakxuZGFPOUJNQVZPc2NFb1owb3k2UGxqRGFBVS1jSkZLZldldWdWVF9TOE5obFhpaVVJSS00UFZ6MHBkOEhvbHpKMlgtSmpvcTlFNmRJTTAtVVV3LUw2bmNJczAyRlZmSQ?oc=5",
    "Tag": "Economy"
   },
   {
@@ -179,10 +263,10 @@
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-29T11:15:02",
-   "Title": "Prediction: This Stock Market Bubble Will Burst in 2027, and 1 Popular Stock Could Crash With It",
-   "Source": "The Motley Fool",
-   "URL": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVEFURHhLLUVfNFdUeWhoZ3N6WjdURjZ1TlJjeGVtZzhYWGZ3Vmp6d2FLeVZKMm4zS3RNdk11ZmtwS3lrd0NhSFZ0aDVSNUMyMTJXRk9EZWxDdm9BZ3Q5a01NMnViTnpETWE3bDZwSHplSGVCU1RxUzExdEdKNi1NZ2RRWndXMTAzNEowQjl5ckNLemhOSUJPMUJ6aGJOMlpnakdmc2dIY2x5UXZkUUZGRmI2S1JwbWhjT0czRGZkcThPUl91R2VRcFN1eXRTV2lrWFNN?oc=5",
+   "Time": "2026-12-29T11:10:38",
+   "Title": "Housing and interest rate forecasts for 2027",
+   "Source": "Canadian Mortgage Trends",
+   "URL": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakVjM3dBa0s3cWhXM011OWowRjBjOXpwRmVpQTUzbGIzS2pCaE1BTEhNUEJzYW44VXZZTURua0dmRExRM2tKcjdST2hFcmExZUhEMUdKVjZPQ21Jakk0cmRxd1h2enA2dnkzel8zeWNYUkF6VFgtMEhNcm1NSEJlRmNmbTh2NTY4ekY3QjlfWmwwVjd6Tldz?oc=5",
    "Tag": "Markets"
   },
   {
@@ -200,18 +284,18 @@
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-29T11:04:00",
-   "Title": "Prediction: Palantir’s Next Chapter Could Rewrite Its Wall Street Story",
-   "Source": "24/7 Wall St.",
-   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOXJTT0VXejdLOTJMRUJhbzFyRmlQVzZHMEhpOVB1OWZOc2g4cFJmTFUwTGVhaERmd3FMWmZZb1NkTmdmNklKSklfdEZzdG9NaVdWYU1RN0FCa3YwNnhMbTVDNzFWR1RiazQ2eFN2Qi1JNFBGTTJlSmp0UmZnQUdxMGxIRDNnN1R6Rkg4clRETkhzbWpMVG5panJ3a2tPSXVGd1VkaTFhc2d3M05QMXpDSnRoZw?oc=5",
-   "Tag": "Markets"
-  },
-  {
    "Time": "2026-12-29T11:02:36",
    "Title": "UAE Central Bank Sees 9.4% GDP Growth in 2027 as Oil Output Rises",
    "Source": "PrimeXBT",
    "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORkpLTVlhWXFkV0xBU1hYVFZfR3Zac3poYS00cEZBZ0hkUEJiMmtNc3U0XzlMUzZrWmFDdnNzU2F0TTUyaUV4c2RmNFRobGw3SjlNUld5amdDZE96MkJ0WjItX1B1bUFVM1FfcUZobnU5M0h1VXp2SUxXZHgtcXJVOFp2QkIwdk9HdTVteko1MDZ0SzNERFE?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-29T11:01:17",
+   "Title": "Wall Street Downgraded Coinbase Right After It Landed a Bank Charter. I’m Buying",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVzFCTnZGRDBwUkpPOUtzQzhreXBxNUZxUzd2SlhxZzBPT1p6ZEVyR2dZbmREVjFjTjJkRmZVejlQX1NZRUZaU3RYN1huRzFMaWNlbHU3ekhkeEJ4c2VXZ01rYmZfSmRUMUp1STZkbkN6N3R4WXE2amNCSk13SXRtQ2VQVjZXeHpHMGFEeXpMUEQyMnNvN2VkU0t3dVZuLU1OMWpqcWVnV0dfV0x0OV9zTmZIdEhVWndmc3hCZk1wdFRfaERGeUZmRVB4V2dyS2NDRmhuWTl3c0tYVUhFSG5ycmtTM3BrRF8xbUxOMjZHLVA2Qm8?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-29T11:01:00",
@@ -270,6 +354,13 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-29T10:54:00",
+   "Title": "The 10 S&P 500 Stocks That Analysts Dislike Most For 2027",
+   "Source": "Investor's Business Daily",
+   "URL": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vSmVyY3AtUnJaV1FuNDE3aXJGUENVMEZ5Rl9xRS1HbnFHWHpiQ05Oc0hld1JxNTJ2RXRZQWtLbnJmT2FHZWUtaHdDcUtGRV9yUnk2akpMZU03Z1c1R0tHRWVIYTFBM3VhaHFlSHpkOGJOcHVWUExkRA?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-29T10:51:46",
    "Title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
    "Source": "WSJ",
@@ -282,97 +373,6 @@
    "Source": "The Financial Express",
    "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTlVjNlR4UENLSzJwRmJob2kwYWdrbVBRU3ZEUXRuOXlnbmJoeVkwXzZlenNqakpfZi1sWjA3OVNyZFpFdmRHaDJ5UzdjdGtKTjVPNndidmYxUkgxRTNzRmh4S3ZQdlRWMmVTMWRiOFRqcGM5c1JqVDRqYy1sX2FEQnh4SFFwMmVUYWdBZlRFX2NETXpRaEhwSlVUTV9HVHNjRHRlRNIBqwFBVV95cUxQa2tmblg5aVprTDhhN2NINnp5UGNkUm9iTy16dWhTWUtsX2M1cE9vdVlucVgxNmpDLWxoM0N1WDUxR3Z3U1BfUVVYd0JGd2Z3bnlidmlBT28zM3RVUEoyZ1Y0WHpBSC04dDNtXzZRTzFkSkFJOXU2aFBHU2Z0d21YWWEteFhRZmNMMjlOTXpSUnZudjBfX1hhdEg2dWoyNDdjVUZFVERTNmtuSkE?oc=5",
    "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-29T10:45:57",
-   "Title": "Wall Street Downgraded Coinbase Right After It Landed a Bank Charter. I’m Buying",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcE1ZYVgzRU56ZGlWMVYyTnZWSnc1TThXaWtZZFdFSld1TnJuYzdqanBzakJOVVBPZ3RCSkZxWmdGSVlScnctbnoySDdmOVVfWHpMQ0RtVHdoX3JvaVJfM2lwV1MzUGpHWGV4OHh4NG9ORFp1ZFNVWURaRzlsVVRScjJ0RWpKWFkzSDFBX1ktWlBtUVRKT2kzSTJ3Sy01WVB0VGE5S1dB?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T10:45:14",
-   "Title": "S&P/TSX Composite Index Flat in Choppy Mid-Morning Trade, Healthcare and Technology Stocks Fall",
-   "Source": "marketscreener.com",
-   "URL": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNejJ6c295TDVPcU9HSkpGTzZ1RVYyMzNWTTVZNDB5WFMxWEpVdy1VNHBfTnFwMHhKeWFqa0kyQXRKam9DeTlvR1JXbXZJSnpNWWk4cVdMZ2hTenVudjBob0VZZXkwRjktazJ6ZVhKejJLbjBvU1lKd0FXTGlqOFZVMFVfU3FmT1VNaHVCYXdJRmhMdGVaeUIyOXFGVDFxV1FWWGt2MVlKRmJfaU9Ja0tITmlYLUhYUHA3Y3lnWVZRSGFqR2ZZVC1OUVVZU3F2VUNpUkZLMjJRV0VqeldfanRhTA?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-29T10:41:29",
-   "Title": "Romania's Jan-Nov budget gap narrows to 4.4% of GDP",
-   "Source": "SeeNews",
-   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSlZhMzBkR0NNSDdjVTdHMjdvMndQZjF4bFJSN3JJWHd6QjZEX2tiVXJQT2NoVy1MWWtwX0Y5M1B5Z0hYY092RjFQeUc2VExyenNEbzRkcHRCZ3VLSUt4RW5pdTBzUm9DRVk3Q2hXenFSVWZkcG0ySzVlRmoyM0d4MEZ3RGVaRTVhcDBtTkV5MkZ5cm91?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-29T10:40:44",
-   "Title": "Wall Street muted as AI trade jitters, rising yields sap risk appetite",
-   "Source": "Reuters",
-   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T10:40:00",
-   "Title": "CTDOL stresses only eligible unemployment claimants should file by phone during ReEmployCT outage",
-   "Source": "Audacy",
-   "URL": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOODl6ckpKWFFrbFV6VnhCMXhsSE05anpYc0R2U0M2MGVnaC0zX1pKNVhSakpGMFB6by1iN0RqQ3RCZThTWU5oZjJkamR0RkNsYmpqWDU1TTRKeUtxZmpJMDVBckU2ZEttZElXemd4Z2I2VFdPWG1TT3VNU0R1NWJfaWk3MHYwWDFhWXFZa21VLTNxaE83TjZuNnFxNkE3U21tQ3NLVXlUTnU2RERQX1FyUmpUQ2tCS0RrTmN4Uk9jQVVqQTNEVVpwano4bTFGWm9mQUE?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-29T10:38:05",
-   "Title": "Market Expert Christian Salomone Talks Winning Portfolio Diversification Moves",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/video/market-expert-christian-salomone-talks-153805035.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T10:38:04",
-   "Title": "Tuttle Capital's Frances Newton on What Will Move Markets in Final Days of 2026",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/video/tuttle-capitals-frances-newton-move-153804473.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T10:35:00",
-   "Title": "Is SpaceX Stock a Buy Near $150? Here's My Honest Answer.",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbExJWUxTWndMWE1fX3ZFWWFVdWUwNkdibGdQYXJjcXJQLVY5UGRadjJ2LWc2a1NaMmd5UzJhTDlIYkxjSW14ckpTZVl4b3ZNYXVwanQ4OWM1dkZXdGo2OFYxNXRmdE5faDVmRDJvY2RoelJlNDJ0cDVQNFJTVEIzaWVCUVJVU28?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T10:33:55",
-   "Title": "You Probably Know the Taser, Not the Stock. $1,000 in Its Maker a Decade Ago Is Now Worth More Than $15,000",
-   "Source": "Yahoo Finance",
-   "URL": "https://247wallst.com/investing/2026/12/29/you-probably-know-the-taser-not-the-stock-1000-in-its-maker-a-decade-ago-is-now-worth-more-than-15000/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T10:32:46",
-   "Title": "Form 4 SPDR® S&P 500® ETF Trust For: 29 December By Investing.com",
-   "Source": "Investing.com Canada",
-   "URL": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU3VlQ3FhdFFnNUw5MzhoQkpoV0JfcThrSjU4N2M3QkVtZk5ibEM4VTdOTHRJNXdmUzBURnduZ0VfR1NORXEyR2lyQ0lmMnlCUExJaEZRZlBvVzhIbHdpMExqcVduQTBLNjlnbmlOeWlOcTBLcG84Z0NZNkcwRDFxVnRMMV9MRGNvb0hwOVAtTks1dTdjeXIyTy1SdUZZb2JkeUxzN1FGWHQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T10:30:00",
-   "Title": "S&P 500 Opposed Most Stocks for One Third of 2026",
-   "Source": "RealMoney Pro",
-   "URL": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOWhNX3BZR0ItNnZHdExKdnJlYjhYYXZjZGdYWW9zT3QzTmVzQnhVSHJLS0ZheXFPX2NCUXlDeEE1clREVENjVkZyYUNoNm9xbk9DNkpoN0ZXd1NlSnVyWnhnS0xiekRHd2JGZk15NHNwaFRSM3VqLUJpZkdzTEphQ281YnVhcGZGRm1DeEIwVGNNMmx0clRWNWpJUmVTbGs?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T10:26:00",
-   "Title": "Coinbase shares barely budge after reported $86 million theft",
-   "Source": "Proactive financial news",
-   "URL": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeXh1M2pZZTVWU1UyamRGa1pYTkxrQXRvWG9wTURoNm1xSzdmVDBLOERUUGwxY0FoU0xsRnFTVXFOTGJ3bERlZEVBcmg1V2l0cHNQRUszR0FhQ2VjR084cF9SelJZbFpPcW9DUncwN045VjE2bjJ6Zkg3ZXIxM3JrMkszZHNEMkk5MXJFRkhuMXRiNG1CQy1jTExDSDNpRjg3aVVKQmJ5TThUaEh4WWoyVkJKdmtfVHpSelpmZEJleGI5eV9jbXJMMlYwcw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T10:25:52",
-   "Title": "Wall Street opens mostly lower as declines in travel and tech stocks weigh on market",
-   "Source": "BNN Bloomberg",
-   "URL": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdzkyLTNLSl9HVGszUGlMWDMtb0dPaUpiNXNXTXpSeDdFbXI5eU1iWUQ4UnpienJIVnFDd2k1LWYycHFXWk1mSld1NHhfdlA4RUxhcHdXN2lod3Fzc1pIaTRaMjJWcWU3VURNZ3dKZU1YU0JrWU5mZDFhbHZJS281U0FRRENnX1FvZTJ5cUdxcXE1dmpsVTNYUzFwNEJNbXJVa1RPeEZGaG5DZjBWSDQySk04c09PS0dYRy1QemZlOGhoRXAwMlVIY0gtT2xadjA?oc=5",
-   "Tag": "Markets"
   }
  ],
  "sources": [
