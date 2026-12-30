@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-29T20:18:58",
+ "updated": "2026-12-29T20:50:51",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7454.0,
-   "Change %": -0.01,
-   "As of (ET)": "2026-12-29T20:08:55"
+   "Price": 7460.25,
+   "Change %": 0.07,
+   "As of (ET)": "2026-12-29T20:40:50"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28026.0,
-   "Change %": 0.02,
-   "As of (ET)": "2026-12-29T20:08:59"
+   "Price": 28091.25,
+   "Change %": 0.25,
+   "As of (ET)": "2026-12-29T20:40:51"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50839.0,
-   "Change %": 0.05,
-   "As of (ET)": "2026-12-29T20:08:46"
+   "Price": 50825.0,
+   "Change %": 0.03,
+   "As of (ET)": "2026-12-29T20:40:43"
   },
   {
    "Name": "S&P/TSX Composite",
@@ -46,16 +46,16 @@
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.694,
-   "Change %": 0.0,
-   "As of (ET)": "2026-12-29T20:18:59"
+   "Price": 0.6938,
+   "Change %": -0.03,
+   "As of (ET)": "2026-12-29T20:50:53"
   },
   {
    "Name": "Nikkei 225",
    "Symbol": "^N225",
-   "Price": 60899.66,
-   "Change %": 0.24,
-   "As of (ET)": "2026-12-29T20:04:00"
+   "Price": 61106.2,
+   "Change %": 0.58,
+   "As of (ET)": "2026-12-29T20:35:50"
   },
   {
    "Name": "Euro Stoxx 50",
@@ -165,6 +165,55 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-29T20:36:39",
+   "Title": "Asian Shares Slip as Investors Await Federal Reserve Minutes",
+   "Source": "Global Banking & Finance Review",
+   "URL": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZmU5NWFVdHlQX1lsUUw1T3BnaWVESzNGaDJJNEJzZnRES0RaUVljZURrNHo3WmFQaS1BM3ZIekRfdHM2YnBHejZnWEhMSk85Vm1UcWEzaVNPSWxNYzJ5LXhUNzdOeUNrOVNqa19pVkR0aFEzUWlUcDlMd1htV21JQTBMQWZ6S1RKS0lJd25mdGZSSHAyREs4?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-29T20:33:00",
+   "Title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+   "Source": "MarketWatch",
+   "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYkdqWVZ1Z3dsaVZpREhZRDZWc1dJRjIyYWQyZ3FfZDQ0blA4TFdfM2dBWFZuTTNlNGlTZ1VLS3czQ1BQV2RDUkZEWkZKVWZieVFKcUtuVzV1RmJIQ0F5ZV9wbXNKdmdPSXZBNDJSWWppeXpKdUp4ZXk3SXlTNEZ1aVBlQ3R1OGtkNktHZW1xa3F6bzRRRkFMUXhSaFFRbFB3TnFwQ0hBQjRwMl80MkNoM3ltRko1cDl2TGc?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-29T20:31:56",
+   "Title": "Royal Bank of Canada (RY) Up 0.2%, GF Value Says Overvalued",
+   "Source": "GuruFocus",
+   "URL": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdFFlM0NLVFR5YlU4REJsRTIxclFoWDhMMHY0d3hhSUNPMFQ1d2Z5OC1zcjJGODdRLWMwTFZpZ0l3TDJuM0RRclVTNGpRbjRfSWFvdGpRd05zQ19VQ1dkZ21FTXV0RXpfM1h6MkVCXzlvQy15STVOWlAxUVVrWGoyMUpyYXlzQ0t0UlhJUEc5cWtsamJwZ0UzTg?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-29T20:22:30",
+   "Title": "Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZmpaNE1SSFRQYTlTUENlSC0wRTJYdVVpWGs2RTNaMEk1Z2FoaXZEZFJtcEJFWERmcTcxbjNqNEpvaVY0MF92cXBNaDBwUWlEMGZFRktOMHFHeEduQm9pRHZQd2VGVWhRNDZURDg5Yl9iUXE0N05OaVZDU1dCeEZ5WFBQNDNSeWs2cVlKOFVmSEJoRWNnRTg2SUx4SEJLRGhCYjFGLWtGMGQtTVpodVlTczRXeDU5eElSclVUdlE2LU9wTHQ4SF9mUzlWZ3RYZ29tQXM0djZmbFpCZWhya1ZfSVRzQmlULUNCWXlBcGs0eHA?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-29T20:22:12",
+   "Title": "Year-on-Year Core PCE Inflation vs. 2%",
+   "Source": "Econbrowser",
+   "URL": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPczlZOHh2WGlyNm56RHVGZWtrRlhWMkt4Qkd1aWJCMXpsSUZObjdBSlhKRkpoYnlkTVNaYk5uUGd4SGhCUVJ2ZDBmc1NuLWhRcWJfSUxoc3QxTy1CajY4SXFDbG5iVUk1U2tWYlUwNVg4clRQSldrdFpfYks1QWRPMkdzSQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-29T20:04:00",
+   "Title": "China Stock Market May Open Under Pressure On Wednesday",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWG02Vy1oYnh1cHh4VHAzVjJFRkc2aDRxUlNxYUpnbHZoN1duY3BvYWZRelFiR0J2Nmw5U0Q2THEyODlEbnBVZjhtR2RGRE9hNUJUbWtBZHdRUVZCWElSVl9aNGFoVFotaDBqd0NPVU5lMDVBVlczR19DZU54Vjl6N2dadFUyQ3gtU0QxaQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-29T20:02:34",
+   "Title": "China pushes powerful SOEs to take greater role in stabilising stock market",
+   "Source": "South China Morning Post",
+   "URL": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOTVRZzJMclNNdU9uN1J1Zkh0Q2JYb012VEV3cnprQlNrZEU5emstamhadzlEZ2VYd241SFhuY3p0MkFLdExyTUdPZk5oSlFIQU40SVFlY2Y2Z2JJR2ZRVGpLZlpXN0ktVUhQalYtMDRFdThSQ2xOVDhzNGtFVUdCNXF6UnMxMVA0U2RTVkRSaHFZVzhpTHpKT25MNE5rcmd4eG1JWWJRY0lsQ2tBWnE5MWFMcjJ4Mk93YmNNNHVTRTlyY3UxR2UzenZYRdIBywFBVV95cUxNaFFkWHowMnV3TGVUby1zVmRuTDItOTRfaV9ucVdLTmExRi1CQkNuVFFCV2dpb3VlY3cwcXEwZURaWldBSjQwZmhNSTZrUmFtRkJzTFk1YkV5VWlpaXRFNGdrSDNZM2RWaDRodjAxeGZfUnVlTjc3VFFXVWY3M05yRE9OUDZscnk4b0ZReDBxRXhzdTNpRXlrWUtPMUVHbWRsNGRuTUZNc1k2RENOWnQyNVhVdlJ6SmticW0wM1lreHk2NE5Gc3BGUWZYWQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-29T20:00:36",
    "Title": "Metro Detroit residents fear losing homes amid struggles to access unemployment benefits",
    "Source": "WXYZ 7 News Detroit",
@@ -172,11 +221,11 @@
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-29T20:00:00",
-   "Title": "Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027",
-   "Source": "The Motley Fool",
-   "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMWVGT1ZDNUxyQ0trOXVtbVJ3N2dReEYtSXJBcTRoeEp3c0liVHRGbGhNbDlPbnVFTnlvckdtcktjcDNpcjlfaDV0dHdYU3VIMXg2Z2x2WUlTSG5PaU5ZdmFnVjJ3SGlwOVM1VnN5UUdBRHluWnlLMTJvSGdZdW9BYlUycnJmYTh6cmN5SnJ2VHZ0NFlWdmdGb0RiOW43dlJiM2lFckdYU0xwc0o5TTFSMG9WdFhGbzJndExpWkFyMjk?oc=5",
-   "Tag": "Central banks"
+   "Time": "2026-12-29T19:58:00",
+   "Title": "Australian Inflation Remains Elevated as Cost Pressures Persist",
+   "Source": "Kalkine",
+   "URL": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWHh4b0p2S1dWUVpYd293eWpVbFJCemdSRVpfUUFrUHJoclNIT0tOVkdMOTFQbDZGd1pvUHYxdnJCS1FzbVJKaUg3RE9PSFFBd0FkcFhsSFJLemFwN3RpX3o5RloxM3VPeEtMWGh4VDR1ZWJuNzZhSjZsNjVVOGp2TU41MXByZ29iZUx5dVhmc0ZLUEV5WXkzMmlId1duS21vSVNjLU5aanM?oc=5",
+   "Tag": "Economy"
   },
   {
    "Time": "2026-12-29T19:56:00",
@@ -187,10 +236,31 @@
   },
   {
    "Time": "2026-12-29T19:49:00",
+   "Title": "Asian Equities Poised to Drop, Treasuries Decline: Markets Wrap",
+   "Source": "Bloomberg",
+   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-29T19:49:00",
    "Title": "Taiwan Stock Market May See Renewed Selling Pressure On Wednesday",
    "Source": "Nasdaq",
    "URL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbXE0S2tmYUM2SG9Ja2U3d0IyOTNSLXdvYTF2djE3eHVyWW9ZalRIdnAxOVRDN3pocldRVS04Mk5VZ084OFlCV256b1l2emt6eXNPSGkyb2o1VFVXbjRaaUtpSFMzQ2JVQ3JUZ2h3Qk4xNVpUei0yeklwSTFJS0cwSWprZjJyeTMwRHozV2dPZ2VWaUw3QkoydXl3?oc=5",
    "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-29T19:45:00",
+   "Title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
+   "Source": "Yahoo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZktPVS10SDFCXzdTY252bWFwUmIzTjRDZkJza0JfODV3aXBkamlXdDZyRW91dGRZVjBmSTk5Nm01UWg3TFVDRE1TN0pON3RfeTJ5WHJiWDJ2dVcxb0NvWmU3NjdPVXd2cEJNQU1oT0lsTU5WZkpCTmdVTWZEUGt3SGV5VUFnRnk2YkNzbURaSkhELUVzd2c?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-29T19:42:09",
+   "Title": "Are markets preparing in advance for consecutive Federal Reserve rate hikes? U.S. Treasury sell-offs quietly \"awaken\"!",
+   "Source": "Moomoo",
+   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdHdlU3NtTXpBb2VES04tNWhhM0FUYmE5NE5iOElTSmVlcjV5eG9ya1JNVTBvZnBRY0xsaF9nVmFJMndXRnBFcEdWdlBTcWs4VXRDWHpVSEgtOUVQcFVOa01fQjBvZ2xPdFpzVjk1R2VWT3JBZzd2aE5mUld5ekI0MVFLcjZlQVUwUFNXZExxampGRExydEhDR2RlY3M4N1d4X2Nuc2tKZEpHeEpFMFZhbWNtOA?oc=5",
+   "Tag": "Central banks"
   },
   {
    "Time": "2026-12-29T19:41:00",
@@ -207,11 +277,11 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-29T19:35:00",
-   "Title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-muted-wall-003500305.html?.tsrc=rss",
-   "Tag": "Central banks"
+   "Time": "2026-12-29T19:36:15",
+   "Title": "Equities end lower as AI worries, rising yields stir caution",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-29T19:34:00",
@@ -221,25 +291,18 @@
    "Tag": "Markets"
   },
   {
+   "Time": "2026-12-29T19:25:25",
+   "Title": "The Stock Market Is Sounding an Alarm for the First Time in Nearly 30 Years. Here's Where the S&P 500 Is Headed in 2027, According to History.",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOQzdHR3hIcVpDMkRyQ1c0UkNaa3R5b3k1WXJOVlVXVkY4M3FLbWZ5QmNkODlTMTFVaTh6eFBYVHJIbTVPTThaRlVwV1MwZVlMYzVDR3FXclY3Wk5wTDdYR3BLRzJnNFBsUWp0ZzVwY2R2MXIzcG0tRUlMY0NXeXVoeHJGakstMHVrYmd1QmJaSGNGakg4NVVjWFE5MUZBVkdmYm03RUlobWFrbTQxMFQ2bTFRb3VES3J2UFlYaFVBeE0xV0dFNkdGNS05b2NBazNzWmlsRWtLa2pXZkZBM0pJWm5PcVRqOW5pU1Ayb1Z5OG9OTEZ6eTdJWTVKaFNBdnpscEpqNGd5RDBRQkp5NkpvMUpmbkxJSG1VNHRLYmtQTTRNcUlyUTVTTmt6QVlkMjVWOC1XblJTT0ZXdHpzRDR1VThnVUw?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-29T19:22:03",
    "Title": "Gold Steadies As Traders Await Federal Reserve Minutes",
    "Source": "Finimize",
    "URL": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZXhDWllJVzhvLXdoQjlWLTFIRUUzV09PQ0pkbXZSY1lrOXBsTHVXZ3dHREV0MXdQZ2RpSFM1UGh0aWRtWnNkZmZLNjQxMUYwVUIzMGNsS0o1ei1YR1NZYmdWUXo1NE5iOU5NZ05jZWJpWHlaa181TlNXRHRpWmp3ZTJBSURpTU40QlZv?oc=5",
    "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-29T19:20:37",
-   "Title": "The Stock Market Is Sounding an Alarm for the First Time in Nearly 30 Years. Here's Where the S&P 500 Is Headed in 2027, According to History.",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQUmw5SU1sbDhYaE4wVVd4Vm5ta2IxVU8xblRSU3dvYnFuc28wZGRfNDB0NmRQM0hKR1BIWEplcFBjZVJYWEFuNVQzQnZyRy1OcjBlbVk5OFliSmZoNVBSQ0pxQ2xIdWZabVFMNUFvZ050R2Q2SVFoZDFsWVpMZUJ1LTNOUlYzVkZWOEpFck8yV0NpZnRZQ2ItM0dIbjhtYko4RHBLX2JJa01Yb01vZzFYWjlSTkR6cHV6RVUwWFNnQ202ZWUxbTBfazE2bFFHZlIyY25kVDBESTFxelFodFp3dUo2Sy1VV3Exdl9EQ3dPem80Y1pjdGZEU09mWHNPSU5oMldBZHlRUUNWVzJzNVFaSXVzbkFWb3M4dnRGTkwxQnN0cWRDU2EzSDAtdGt5d1dNZHF5RVd1dVlXNkJ2ek83b2lGeUU1dmpp?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T19:10:00",
-   "Title": "Asian Equities Poised to Drop, Treasuries Decline: Markets Wrap",
-   "Source": "Bloomberg",
-   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
-   "Tag": "Markets"
   },
   {
    "Time": "2026-12-29T19:05:00",
@@ -277,6 +340,13 @@
    "Tag": "Markets"
   },
   {
+   "Time": "2026-12-29T18:51:07",
+   "Title": "Sherritt International Corporation (TSX:S) Announces Voting Results from Annual and Special Meeting of Shareholders",
+   "Source": "Yahoo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbE9WMlF5ekt0X1NhemxiYloxZ2N3OVgybFlNN0hZQ0YtYVczay1lQXlSaFN3NjAtbGs2RFlaZU9XeG1raG50aWJHWHc1OEgzVVRVb1k5WXVZRjVNTm81UmJWaWRQcmQ0NnJRakFUZWtwWlFGVzgzVXlBTkdMUk9ob0QwQ1hvbTg2UTQ5TExQaEVBWUFsbXlrR0hNZGwtVk55QUMyUjNFVUF4MWhvNkdKNHowYw?oc=5",
+   "Tag": "TSX"
+  },
+  {
    "Time": "2026-12-29T18:47:04",
    "Title": "Nordson Stock Has One Thing Left To Prove",
    "Source": "Yahoo Finance",
@@ -302,76 +372,6 @@
    "Title": "MLB Payrolls 2027: Dodgers Lead the Way",
    "Source": "BetMGM US",
    "URL": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oWUpySmRBMm1oM0lzakpVYlJFeXhfd2J6NldBZE9ONk9iaHZrbEdDMmlXcHo0YTFBalBuMm9ha0pfMUdUTzdNM2V3VWJqWWI3MjQwVjg2eWVadl9wWEdOS0plS3puRGliWTI3QUlHZS1sTXgybFRsYnl3?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-29T18:32:32",
-   "Title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
-   "Source": "Bloomberg",
-   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-29T18:25:01",
-   "Title": "Why Micron Stock Keeps Falling",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.fool.com/investing/2026/12/29/why-micron-stock-keeps-falling/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T18:23:27",
-   "Title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-   "Source": "CNBC",
-   "URL": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SUnJVa1dnVGNrREI5c2MxVnVMbjBlYjZkd0t3VFp5Slo2bDNmV0JOM1ZrVUZ5MnZCaW1PLXFZWEd2SU5JNlJ4UGZEQVhrWFRXc3NrNUZNaEFhX29VVFVxV3NfYy1fRzN3NThIWldVWdIBdEFVX3lxTE5mYkRINUd0dEJ2SEZITHNvcUFFUEQtaHpacmlsUndNVGdpTk9xQUhDRHFhemFUamViMkxoSzZUQlBtX0tfOVlLc05OcURjUndrMXM1dWxHYVowcjRTU283dG5TR3UxbTR0RElfUGdsbEc4eWpB?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T18:16:38",
-   "Title": "Plato Gold Corp. (TSX-V: PGC) Closes Critical-Mineral Flow-Through Private Placement Raising C$645,000",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcDRvX0UwVmxDa0hYdUYtT0FQLTJWcWhQWFVEWnVSMFlRVFpqNjdQN0RRdFZVYUdpY2NsR0lmSF95THhsSG94Vm9Fb1RpZXVWbERQZ3dJZ204LVM4UG81N2ZLUGhsXzZvbmtzT1BKdmtMQmc4R1dDWUNlemF2ekxveTlzWk5Na2t5Q0dka0VjQWpVeTltSlE?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-29T18:14:00",
-   "Title": "Japan Stock Market May Tick Lower On Wednesday",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWmQ3bVRzbjBnZGtyRHJfWHY2bnF1Smh2VHpkZ2FzMk92RzRtSy00QWlpRll2UUkyb05pdDVfa2tDclRoTEtqV2JyX1lFQ09ia0FWM3FOQlFxeVd4WE1WeGY1dkRiZXNGOWFzajRvalY0QW13NXFWUHBGRTRnWlNiQQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T18:13:09",
-   "Title": "Vanguard's S&P 500 Fund Has Doubled a $10,000 Investment in 4 Years. Here's What I Expect From the Next 4.",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPNWhFck5Dd3hoRzBOYmJ0bUxGTXFvVDY0TWxrWkZvRkVQR0tKRGFXT2tEZzVHbGxJdjJwUzYyZWRESHBGN2p4WndKNnBFblFNOUl6b29lY1NoVFhoSXJIb3FUbVNleHByd09TTThfYVQ0RzdsVzJYaGVzOFJDa1BsNThfUVVTbHp3OUEwZGVaMjBoN213UlZxbENPUWpIY1g4U3IwSTY3QklnUXhXM3V4QWQ1QUlCcXd2S3N5OHZDdXkxTUY5WTRFd01hU0ppUDA4LTZybmxRTk95TlFkNzBsNWNRVUlTbnhvUzctWk5DRWhET01BUVNlMklaOXI1SV8zR0ZpUy11Z1llZExfQmg3dmhQM09HMVU?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T18:12:13",
-   "Title": "Stock Market Today, Dec. 29: IonQ Jumps on S&P MidCap 400 Inclusion",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-ionq-jumps-on-s-and-p-midcap-400-inclusion/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T18:09:05",
-   "Title": "Five REIT ETFs worth tracking: yields, returns, and costs compared",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/real-estate/articles/five-reit-etfs-worth-tracking-230905873.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-29T18:07:10",
-   "Title": "Inflation uptick forecast for 2027",
-   "Source": "The Star",
-   "URL": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQUJ5aGFmclZsX2VQemt5Y2pwbmtxbTQ3ZXBSVVpfTENEeVBGdHJGeUhmczYtTHpGVmVEQTR2dFI5NDdZbTZPU01XRHcySHdlS0UwZ0RxX2dpOXVnTDVRRWg1amdlZkxMQU9MOVI1V3U0LTRZc0s4dzNlU3VULUc0WnBpZElUenI3Rm5RZ1RTQndicks5T3JXZm1TWQ?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-29T18:07:00",
-   "Title": "USCIS updated FY 2027 fees for inflation: how much asylum, TPS, and work permits cost now",
-   "Source": "El Cronista",
-   "URL": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOblVodlN3N0x5U2Zxb1pmT1piWGpGMFZxUlpOOXhaSUlHVElmMjdDcTdHMldmRFZYYkdGYUt2bTRNQnZYSzJzVTZoSGNLLUFHMEVMcUtlNlMzUHkyNUpLWWtNQ3R4YzRtVE85N2dlUk53eVoxMDlRVG9BRGxVSWV1czdnNkIwN3E2WWtlbzl4cTFqUWdNRnByU3VWLTZVckVOOTNnUDF1ZlR1RllSTVAzZldnVmx5TWdhUURpd2JFQlhxWU1UakE?oc=5",
    "Tag": "Economy"
   }
  ],
