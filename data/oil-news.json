@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-30T17:58:42",
+ "updated": "2026-12-30T18:33:37",
  "prices": [
   {
    "Name": "WTI crude",
    "Symbol": "CL=F",
-   "Price": 77.43,
-   "Change %": -1.9,
-   "As of (ET)": "2026-12-30T16:59:58"
+   "Price": 77.42,
+   "Change %": -1.91,
+   "As of (ET)": "2026-12-30T18:04:20"
   },
   {
    "Name": "Brent crude",
    "Symbol": "BZ=F",
-   "Price": 85.44,
-   "Change %": -2.0,
-   "As of (ET)": "2026-12-30T16:59:58"
+   "Price": 85.46,
+   "Change %": -1.97,
+   "As of (ET)": "2026-12-30T18:00:46"
   }
  ],
  "brief": {
@@ -52,7 +52,7 @@
    "Kind": "API",
    "Actual": 8.5,
    "Expected": null,
-   "Previous": 2.484,
+   "Previous": null,
    "Headlines": [
     {
      "Time": "2026-12-29T17:33:42",
@@ -84,12 +84,6 @@
    "Expected": null,
    "Previous": -2.8,
    "Headlines": [
-    {
-     "Time": "2026-12-30T12:35:39",
-     "Title": "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels",
-     "Source": "Quantum Commodity Intelligence",
-     "URL": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUkNjckpMM3FqN0JTSFpqMnh1Sjc4LU02WDJWWjVjanJTeVJidVVmVk43VlVSa2MybkhxaE1rQmZXYTdQdzZPLTVZNlFUd2NKZ2dvUlZuOVd3NWttYzJoY25fM3ZOb2Q5RTRMWnlFOG04d19PM2xCUU5ISW82ZVRMZDJFZnphenNweG91d1VOMEh5Sl81NjNBVlFhbFd2NzNyRDMwd21ReU4xRUdzRmM4?oc=5"
-    },
     {
      "Time": "2026-12-30T13:19:00",
      "Title": "Crude Prices Slump as Weekly EIA Inventories Build",
@@ -131,6 +125,13 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-30T17:58:11",
+   "Title": "ASX Preview: Australian Shares to Fall as Oil Prices Slide; Lendlease Group Agrees to Sell Stake in Milan's Santa Giulia Development to Intesa Sanpaolo",
+   "Source": "www.marketscreener.com",
+   "URL": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNck9mb0J4azVGUHdwV3NfZEpQWVkxNXdfUFlWV2hKemh1NzdraklFTjlsOURvazM2UW00T2NRYkdtTUdwcWN6UVV0SHdoVEJWZFpLMk1yNVNVaEc4ZWF6V3BrZm9rSDlYWTl2NUJpTG9HLUFzLWpGaEszQ1R5UHFvQzBCUzhzUThUSDlyelVPTF81YVIwX29qZVFmeUFSTWtaLTF2eW1sYzYwbTljT19JYkUwUlAzT1Z6SW9KXzVRQi1XSGhPdzYyUjZPSFZnbnZ0ek5GU2RDN21tT0FLdVlTQkhEZ2M?oc=5",
+   "Tag": "Price"
+  },
+  {
    "Time": "2026-12-30T17:17:00",
    "Title": "Oil prices rise as trouble returns to the Strait of Hormuz",
    "Source": "Yahoo Finance",
@@ -142,6 +143,13 @@
    "Title": "Chord Energy: A Staggering Valuation Disconnect Even At Conservative Oil Prices",
    "Source": "Seeking Alpha",
    "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTFFPMDZ2SUpLU1lXZmZqZ3cwaUQ0SElVdERkUWNTUVhJbGZaQlI0a24yZ2xFaDEyaWdqWHc2c0IyVWlKSFdqdVhQNHU0WXlGS3RramFiUy1SSzlNeEszbFlNNGNhdHNpazd5Y2owcG50eXRhNlN1UldUZURpd0Nra3pXTHM0WVlDYWFjNkRINDliUERpTHBsdUN0aE1GYWU1NEJWanJoM1hib01hMnBfZXZDOUd6Y3YyZWln?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-30T17:11:42",
+   "Title": "Dangote Refinery received 179 million barrels of crude oil in 2026, says NUPRC",
+   "Source": "Peoples Gazette Nigeria",
+   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUHJNcjdmb19PWDRlVFNMUGNnalpfdTd6WndsTUJINWZWeVd5eG0wT1lQRVVqcnZpcFFNeUdXenlFRUZsV0x2VGVsTkdJbk1KeTdVcWd2eVQ4b0taQjA2S3BkV1pxZVR2R2NSNWl5bHM2STBXeWxDa3RLTGQtNzRjQWVDbnB1Znh3V0Z0d1FwRnJaZGRBT19ST3Z3ZzJHbnNpZDBR?oc=5",
    "Tag": "Price"
   },
   {
@@ -201,10 +209,24 @@
    "Tag": "Price"
   },
   {
+   "Time": "2026-12-30T15:26:53",
+   "Title": "CBOT corn ends lower as crude oil sags, dollar firms",
+   "Source": "TradingView",
+   "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeEE0eFhfdmF0dW95UHB1RTFxYUo5VmpWa3hiUEw5RS0yX1RRMDJfMDF0VW9DQmxZZ1A2ZjVLVXl3eXp5WVNUWWsyR2ZYMzBPNUtXM2ZQa1ZxQlpZSURiaDV0MWloUk5WLUE2STEzREFUQVV6bjJJRXNVMnFwdnp4Uk05YkVhODU3eGxTWElKQS11dkpqNUNIb1htdlp4eUE2bGtjT3UzX1ZRMnNhU0FSZmhBd05YSHE4WFBUeDZB?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-30T15:15:17",
+   "Title": "US Crude Oil Prices Fall Over 3% as Rising Inventories Overshadow Middle East Supply Risks",
+   "Source": "Stocks Down Under",
+   "URL": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrOVN0U3lJRDI3U2liNm5PaDFzR3BDUndPaThEdXVKUEFiZmp3VU91VmhnOGctdnFKS01ncVAxdHBFNTd2VF9fS3ZKUkRFVG9vVXhlNWdXQ1JZelFJV2MxU2xSV0wyY21GNUZ2c0pac0t4SGlNcEVxMGRR?oc=5",
+   "Tag": "Inventory"
+  },
+  {
    "Time": "2026-12-30T14:55:05",
    "Title": "CME : WTI Crude Oil futures drop below $77 on inventory build.",
    "Source": "www.marketscreener.com",
-   "URL": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQLV83SWxqeWRESXo3dkNUdVZCdk9ONHhJdWNyWVB4WEFfOGJENzBTcDVKU0Z2QlZObFVxRFBFLXl6VTR1alA5a3pRUVhXTEdYQ2xqdGZQYWVQbTVCNTZPMWxFbVRsZUg5MkZMazZFeVN0dDVRWHUzZGEtQjNlUm1yY0dJbEZkSE92TkNua1RScnRQLVhXX0QzRVJ0N1hiTjVXLWVwSFk0LXhha2lGWjBtcGV4dlNZWHp5d0FPb3dqV0dZUHo0M3VGODJZNTczZDFNbWswZGVlM2JyZklGeHdqUWU4NXRKaEtVcHAxLUVocE1ZdF9LckxhdWFoZmJqSEV2N3JicWwta3VROGdPTGo0bzVmOFZmN2R2UVdQU1hVbjJMUQ?oc=5",
+   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSV9kWnJ2S29HSTJtWnMyT2d5WHFiOHBYa040QUZpckM5RE5IMmlORUx0eWc5OGVOblRuWkRSYm8ydXQyMU9wVm45Skk0aFpVUVI4UTctNEZ3djVabWJENEtNY1lUWnZsNU1YVVl4SUxqelc4dlBmcEs5UWJ3MTNfdDUyb1BfQ1YtSVFwMG5UcEdILVRQWVJUZFFtUkxRNENkWHJUU1NnRXZEcHBsOTg3MQ?oc=5",
    "Tag": "Inventory"
   },
   {
@@ -271,6 +293,13 @@
    "Tag": "Inventory"
   },
   {
+   "Time": "2026-12-30T13:27:09",
+   "Title": "Oil Prices Fall More Than 1% as Treasury Yields Rise, US Inventory Build and Geopolitical Risks Weigh on Markets",
+   "Source": "Tekedia",
+   "URL": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN19xeEdmZDdLSm5vRzBCa2RzLTNFX0xqZ2paX0Q3SGpSeUFNanN5c2JocHF0OGlONU5pUWVOOU4xTXJ6RlpQOVU0cEx0c0Z4ZDF5YkJMSUN6cFVVSXl2b0hJZU1rT1lHdWZ5cjRkaVdvSmZ5QmJGcEhfSzZtbG5KRDJMNnJhX2Nibjl6QjRLaGpLQkh5QnNmamVqelJ3LUxFbVJ1ZUJDUkFiSUJtTHZ2YTNyMFg2ZlU1LVhkUm44RDJjRTFVY1JwLTd5TGJqQzhM?oc=5",
+   "Tag": "Inventory"
+  },
+  {
    "Time": "2026-12-30T13:21:50",
    "Title": "Fifth consecutive daily decline for WTI as US crude inventories surge",
    "Source": "www.tmgm.com",
@@ -303,41 +332,6 @@
    "Title": "U.S. crude oil inventories increase by 0.8 million barrels",
    "Source": "Oil & Gas 360",
    "URL": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kamRlNkIyWTR2WF9aRWdiZG5WX2NBMWRpNXFLQkQ1b05mZzJsbkN0MEdreURldHV3cE1vSHZMVzV3eVAtX3hKd25teVNOeFRyMDh3WTdETlRZSE5uYmtadmZXZw?oc=5",
-   "Tag": "Inventory"
-  },
-  {
-   "Time": "2026-12-30T13:10:01",
-   "Title": "US crude buildup trumps war fears as oil prices tumble",
-   "Source": "Baird Maritime",
-   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaXdlWUlCMDlveENmVV96U3YxSTI2V0R1MW95RmQxMmpYb090TU90eGxQMGZKVkg5RTEwbVIwZ2NGdUJjd0prNTdRQl9uM1YyRTMtTmlqamtvb0JtajZ3SjBEdzQxejNxMTFMMjZBZjVXSm02ZE1QY0hld3N5Xy1VOXlFQjY0U3hhekIzSndvOXVhY0pGeXJsellZX2hCb0R2M1VJ0gGwAUFVX3lxTFBsekZCNTBGT0R4LVhKSjdvWVpiOFdRVjZObWpXQWJ6dzhiTUR0dUxTSnVobmI5MVZ4SGtzR0JwMWNkeVQwZkRWcFVuT3U2aDIyaFVIdHdMbkRjb1ZJdHp3NDRER29ZalVVWTc3TVprMUdTMHNnZUExbWdaYVQ4VjhNdWRTdVZwSGk4cW1wZkVhcTQ2SnJCUGUwRnlGMFczNHJKQTFjTUkxX2pYVGVOSFp5?oc=5",
-   "Tag": "Inventory"
-  },
-  {
-   "Time": "2026-12-30T13:08:15",
-   "Title": "American Airlines Stock Rises as Oil Prices Decline, Lifts Airline Sector Rebound",
-   "Source": "Benzinga",
-   "URL": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX1V0NDlYM2ZIMmE0c3l1anNORTNwTG1ZUkZhQU9FLWVLUW9QZm9TcHQzVV9ESF96ZnhYWFllUG0ybFdPV2Q5QWdFVHMtVzVCbnVVcTRSbUlLay1iYUxWUExqeWswYkJDd1doREY5QkFFQ1ZkZEkyMDYwbWJDVGNqbGlZc190R2FHS1NZUkMySy1yamx2VkktcVNxMHp5X2NkNThWSnlCbVItRGJRSGJVX3Z6TjVrQ2Y4TlRNLTFfMjNDSHBiZm10NGxNaw?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-30T13:06:27",
-   "Title": "Russian-flagged tankers carry 43% of shadow fleet oil exports - KSE Institute",
-   "Source": "Yahoo Finance",
-   "URL": "http://www.intellinews.com/russian-flagged-tankers-carry-43-of-shadow-fleet-oil-exports-kse-institute/?.tsrc=rss",
-   "Tag": "Geopolitics"
-  },
-  {
-   "Time": "2026-12-30T13:06:26",
-   "Title": "Russia's Urals discount hits record above $42 as crude slips below $50",
-   "Source": "Yahoo Finance",
-   "URL": "http://www.intellinews.com/russias-urals-discount-hits-record-above-42-as-crude-slips-below-50/?.tsrc=rss",
-   "Tag": "Geopolitics"
-  },
-  {
-   "Time": "2026-12-30T12:35:39",
-   "Title": "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels",
-   "Source": "Quantum Commodity Intelligence",
-   "URL": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUkNjckpMM3FqN0JTSFpqMnh1Sjc4LU02WDJWWjVjanJTeVJidVVmVk43VlVSa2MybkhxaE1rQmZXYTdQdzZPLTVZNlFUd2NKZ2dvUlZuOVd3NWttYzJoY25fM3ZOb2Q5RTRMWnlFOG04d19PM2xCUU5ISW82ZVRMZDJFZnphenNweG91d1VOMEh5Sl81NjNBVlFhbFd2NzNyRDMwd21ReU4xRUdzRmM4?oc=5",
    "Tag": "Inventory"
   }
  ],
