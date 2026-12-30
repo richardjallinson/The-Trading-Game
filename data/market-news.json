@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:51:03",
+ "updated": "2026-12-30T14:06:11",
  "prices": [
   {
    "Name": "S&P 500 futures",
@@ -25,30 +25,30 @@
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35415.67,
-   "Change %": -0.33,
-   "As of (ET)": "2026-12-30T13:51:01"
+   "Price": 35397.16,
+   "Change %": -0.38,
+   "As of (ET)": "2026-12-30T14:06:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 16.73,
-   "Change %": 7.59,
-   "As of (ET)": "2026-12-30T13:36:01"
+   "Price": 16.87,
+   "Change %": 8.49,
+   "As of (ET)": "2026-12-30T13:51:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 5.06,
    "Change %": 0.0,
-   "As of (ET)": "2026-12-30T13:35:54"
+   "As of (ET)": "2026-12-30T13:51:04"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6929,
-   "Change %": -0.16,
-   "As of (ET)": "2026-12-30T13:51:04"
+   "Price": 0.6928,
+   "Change %": -0.17,
+   "As of (ET)": "2026-12-30T14:06:12"
   },
   {
    "Name": "Nikkei 225",
@@ -165,17 +165,52 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-30T14:04:24",
+   "Title": "Fed Officials See More Rate Hikes As Inflation Progress Stalls",
+   "Source": "Forbes Middle East",
+   "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX1YyOUpXMGVpeFY4MUMxMmdPMHZYa1lzUXI5UmlDM3ZMWEpaZU5HY2FkOUZYckY5cThIRlhicUQ4bGE5ZlhoaElCVFhLRGJJdmVPcS12VWNSUjZYR2M3dG1MVmV2UnN4d0hFQ0l5Z0d5QU9vVi1LNnVjSHIzc3pQb0EtZVpQU1FrdGwzRmJNYVM4ZkFMaktwOGlfYkR4TkZqcExUcUxqYlQwWHFxTVU2N1R3aDR6cFIzRnc?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-30T14:02:00",
+   "Title": "Federal Reserve Releases Minutes From Dec. 8-9 Meeting",
+   "Source": "Mirage News",
+   "URL": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMGl3SVJBRDVHdFhuVTdYcFBOeHhRT0NWRnpUSGVYaUVhekdfMmFzMEZPTzhlRV8xd0xDSU9hdUFGNjJtNWhicjg0QmczRm1OeXltT2ZPOUIwenRtREVEbUItWmZzODNrcnBTUThieVZ1aVFlcnNrWkc1M3BLN1BLdU81SFc1cldi?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-30T14:00:01",
+   "Title": "Fed Minutes Show All Officials Supported December Rate Hike",
+   "Source": "Bloomberg",
+   "URL": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVU9UZVZ6bzFTQThieVV5b1c1Ri0tUnFxV3IyS21sUmprcnJHTTJ4ZFBIWVRpajBUc3FHdEpkTF9GN1FVbjhubVlrcG1ES1pBVUFCNnFINklkRmZBSW8zczNpbHpaQzMteWxCdEZVOW9MNnVKaXBjdTR4QzkzRTdiMVBhQTBBWXZTMENPbTRiT0Ffc1FlRV9JMnVLMDhfOEhhSUVKSVpMajB0UXkxRlFz?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-30T13:50:00",
+   "Title": "TSX Today: This Canadian Stock Just Matched the Market’s Entire 2026 Gain in Less Than 4 Hours",
+   "Source": "The Motley Fool Canada",
+   "URL": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS05PNmp4VDdENmhMUTZ5bFk4cGxaZXFSbmoyT000RVg3X1pXNEstZDhDYTJQMXN6MW15TWhMQXJ1dWh0WDZsd0RMaThGV3FHampmWm0zbUJZc1ljY0o5a25nMS1qamREVFVVOHhyV3BGZzV5SU5pMURJcmNMZUlBYlNCR1RqcHE3Q19SV1hZNUR5dGNJanJQMXc2ZmhIWUdtZC0yemtFMVpRMmVXMWdmcG4xSTJqM29uNWVzMHpsd0VDQQ?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-30T13:38:26",
+   "Title": "If You'd Invested $10,000 in the S&P 500 on the Last Day of 2025, You'd Have $10,980",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUXNhLTF6S1NKdjMwc09SdVBDaEQtOWJ3d1FsdFVVb0F1clc5cU5HQ2lqNXhIX2JwV1owVlJadW1RelJZZkxLZExNOXVzZjNYSzloejBHVGkxLU4ybHN0T1FzWlduVlpHNnFlcGh4LWZncG9XNE1XSGphcTNyWG8xcUdJSmNTd0tjMnVxMWVNcW81em9odzRrV3Q0TnFiZlVTSDJLdi14dEMtV2FueFRQMUgtRWNRUkltdm9Vcl9GeHc4WWswX0tjakpWVTVNeFZwb0o2Sm9rMFdFX3d3Rl9BakRJRGlNcUdyZ21VUWtiU2d0dzg?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-30T13:25:22",
+   "Title": "Equities Fall Intraday as Markets Await Fed Minutes",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-markets-await-182522336.html?.tsrc=rss",
+   "Tag": "Central banks"
+  },
+  {
    "Time": "2026-12-30T13:23:19",
    "Title": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street",
    "Source": "Yahoo Finance",
    "URL": "https://www.benzinga.com/markets/prediction-markets/26/12/64513545/big-tech-sp500-spending-2027?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-30T13:20:58",
-   "Title": "If You'd Invested $10,000 in the S&P 500 on the Last Day of 2025, You'd Have $10,980",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSGNTcmF6aDk0N1VHWXpVOFFNTWQ5b0l4UzR1aWRUQVZFcEVMaGZKNEk0dENud0Y3eE5wMlQzMmhPdjUyOElKRXV4R2JReVZmTC1xR2dGMzdnV0RPWlRFc1FaTjhRcE1FVzk4OTVLeWhVVGttQk4ybTc0UEszNVpFemlzSDNqTzZxd3RNbVdXVDBaMXA1RTU3ZjBXWWtWQmRoOWdQbFVUSkh3ekdsTTVVWXFWaVlvSEFnSEtMaXRodUdJMlJmSkl4N3kwMXV2NmdXUTd4UFhFSE5wR0EtMmwwSDQ4dUJRTFZvOWVuOW5mNW9hSEtnY1Jidnpn?oc=5",
    "Tag": "Markets"
   },
   {
@@ -338,41 +373,6 @@
    "Source": "Newsweek",
    "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVJnY2VINy1ub0FwVjRvUldvTkkwRTJ6eXd1Q2pUYlN2Ny02LU00UGNZbVdVVGw3SEtLbml1bzNINnpUR1BoUnN0UXNKSVotNWV2Q2VoZUowMWo0SElXbWRFYzJlZkpSaE1BOWFBc21IWjZOd29FQld2c1otQlY4b3RHcXVuNGkwTE5YeUJkS3dhOEt0?oc=5",
    "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-30T12:09:07",
-   "Title": "ICE Plans Macro Economic Futures Tied to US Inflation Data",
-   "Source": "GuruFocus",
-   "URL": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWUNfMVdhaUVxYXdMOC13UDdKcnpCaHNOZ0ZJYlJtZ1diZTRtNlhkMDBIWllocllTMHRoQkRjb1pBQ1NRY2s2eHcyNFpaaHRWbGc0aXRXZ2FQY3VpaHpKZnZsSzlDblVaUVpQWWpYOTA3R01FdjBaQ04zWDZsYzJlWXY0SnpjMFY5T2x4S3BRdVFqMGRQcTdZbXRtaEZ6QQ?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-30T12:08:56",
-   "Title": "What changes in 2027: Higher net pay for workers and reduced unemployment benefits",
-   "Source": "Howl.Link",
-   "URL": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE15THQ0V21iQUczNWNURFllMldJdGdvdm1nbmVmSmZtQ1l4bk1hdzNJSGhTbWdBNmlUNVRv?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-30T12:06:51",
-   "Title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T12:06:04",
-   "Title": "US Home Prices Are Still Near Peak, Except After Inflation",
-   "Source": "Better Dwelling",
-   "URL": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYW5JTGdsdFNFWjZ2LVliSXJrM1VBMzZUd3ZGWWlKWV9Cc0VnckxLcUhCVkprazJTSm91N1RqdWxIMnNrYllCVGdzWkZac1A5WnVHMzkya3QxQmFETjI1ZnlVZmd0Qlh3MEM2WDBaVU13aWJnaFFPMUNpcUMzWWttWXRNeVNHaFV5OF8yODdn?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-30T12:04:57",
-   "Title": "4 S&P 500 Consumer Staples Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQelZLNVF6YmxIUHY5T3IxaVVheERHTUNBT0FCZnpTQVNGQVVfLXg3R1FsbFRaR1pvWHZLZkZNOGFncGpPWndzc2pmTGNnbm50cjVTZTZjbGFmbGI4SXFydDVYMkhzRV9ydVg1Ni1OR19MLXNxSkFVNVpFRmhfOGU4UE5RWmhWMnlBa3ZxTHNZT05tOWxyeTJENEExOTFabk1hM1Y2ZFJBM1B5bGtuU2RUcUdNMlhQVE5vZFYwbmRNWklsUTBpekFHOUliT0JFSjhYYTZLaW9nN0d4bnFIVXNGUWxnSWhJTElBQ2NJVWdiQzhjWlZGaTBnbjdLTm9wbEZUWWc?oc=5",
-   "Tag": "Markets"
   }
  ],
  "sources": [
