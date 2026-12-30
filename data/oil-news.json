@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-30T10:36:01",
+ "updated": "2026-12-30T10:51:52",
  "prices": [
   {
    "Name": "WTI crude",
    "Symbol": "CL=F",
-   "Price": 76.89,
-   "Change %": -2.58,
-   "As of (ET)": "2026-12-30T10:26:03"
+   "Price": 76.92,
+   "Change %": -2.55,
+   "As of (ET)": "2026-12-30T10:04:57"
   },
   {
    "Name": "Brent crude",
    "Symbol": "BZ=F",
-   "Price": 84.97,
-   "Change %": -2.53,
-   "As of (ET)": "2026-12-30T10:25:51"
+   "Price": 84.84,
+   "Change %": -2.68,
+   "As of (ET)": "2026-12-30T10:41:51"
   }
  ],
  "brief": {
@@ -110,12 +110,25 @@
    "Time": "2026-12-30T10:30:00",
    "Event": "EIA Weekly Petroleum Status Report (official)",
    "Kind": "EIA",
-   "Actual": null,
+   "Actual": 5.0,
    "Expected": null,
    "Previous": -2.8,
-   "Headlines": [],
+   "Headlines": [
+    {
+     "Time": "2026-12-30T10:30:00",
+     "Title": "US EIA CRUDE OIL INVENTORIES +5.0 MLN BARRELS IN LATEST WEEK FROM PREVIOUS WEEK (VS. +0.5 MLN MARKETS EXPECTED)",
+     "Source": "TradingView",
+     "URL": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNk5taUZjeWJHOHJYQUREYThMS0xNdlVxc2dSaTBFWjRuZVpjeW5USFFYVWFuUlNBSGNCU1RBS3l3Q3Zvb2hFOWIxSkt0YWVDN0VLMEN4ZEJNM043aWpIbzltN2NPMGw5ZkhpcEdkLTBpQ21jcElCbDduUjI2X2dYRTZaUjdnWHUzakRidlpmQjVjT0VUbl9nQl83LTZPblhHRzFsRTBBeDJyT0RQYUVIMURSSEktZ0ZBQjFlZ1pNckR2M0o4Z05saEU5TXNIdmo4ODBLRl9KajFIZ2RydVZFSWFTdGVneS1KOEtUb3c4NngwM1NUckRycg?oc=5"
+    },
+    {
+     "Time": "2026-12-30T10:32:00",
+     "Title": "EIA: US crude inventories up 5 million barrels",
+     "Source": "Breakingthenews.net",
+     "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWVo3YTFCVU1IUUk3ZlQzNTNXeHN0WEsydmxYd0NuaXJyMmFQNEVscGZ6T2V4dnV5RlhDazZwQmpSZ2RPZkhJMHVLa01vMmo0WDM2UjdscGJWU25aemoxNEZDc0dkQ0RKVkRFcTJ3cW5ueGdLNERMQVdfSDJTSXAzb1Uxc0NoR0hYSHE2RFg0WllwRHRvalE?oc=5"
+    }
+   ],
    "Status": "Out",
-   "Note": "Out: waiting for the first headlines."
+   "Note": "Crude stocks rose 5M barrels"
   },
   {
    "Time": "2027-01-05T16:30:00",
@@ -134,7 +147,7 @@
    "Kind": "EIA",
    "Actual": null,
    "Expected": null,
-   "Previous": null,
+   "Previous": 5.0,
    "Headlines": [],
    "Status": "Upcoming",
    "Note": "EIA report Wed Jan 6 at 10:30 AM ET. A bigger crude draw than expected usually lifts oil (good for HOU); a surprise build usually pushes oil down (good for HOD)."
@@ -142,10 +155,38 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-30T10:43:18",
+   "Title": "US Total Crude Oil Stocks Increase in Week Ended Dec. 25",
+   "Source": "www.marketscreener.com",
+   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHBqX2liSlAwYWtxMzdPcGp5UU9GMzlHNVVuOWRxWlprM09pTTRzVllWSU55MmNuX1F3N0VWZVc4OWFGdjZqQnBtZnhIbm1qY216V2dtQ3RqdEc2aTVjS0VpWDdENmJJZ3dGeFdkQ25RYXFsZDdacmRtLW9JY1VvcGVnd2NSanVEWnpydUVDMW0wRzIzMXE4YTJBaWdlWHlSaml4blJZcVlUdVl4?oc=5",
+   "Tag": "Price"
+  },
+  {
+   "Time": "2026-12-30T10:36:27",
+   "Title": "Crude Oil Inventories Surge, Exceeding Expectations By Investing.com",
+   "Source": "Investing.com Canada",
+   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaU5LOElNaFpQNUJZZ3dxcUlkYzVYdEhBaXRoLTRiMkpPcW1KaHR2WWhtRURZTWIyZUFVN1N0VzhacmJVQmFHMDJKV05YR3h0cnJoSjNnbGxMTllMbzgwU0tlU0cyVnR6a3F2WTVlU1hMYUdlVkc0SUY2Ny00NFljN2JVYlRCckpibXktLVZ4bHRISHRzeEpNY2ZqS0JnRWxjdG9lZVlUMXRPS3hmS1cwTw?oc=5",
+   "Tag": "Inventory"
+  },
+  {
    "Time": "2026-12-30T10:32:52",
    "Title": "Crude Oil Inventories Surge, Exceeding Expectations",
    "Source": "Investing.com",
    "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORUU2TFkzNkRtSW1nbmtiaHZrcF94emViTEN5MWpESXF4N3lZdGQ4X29yOGVPaURLUklVdFM0RHVYUTk4czRzSFM0WHowbklveFdHb3kycE9ObFNMeUVBTjFfcG1tV1VDejgyMmxkVlE2SWlOUzludmxWQlNBbTUxWEMxTmk1M3I1MFNQQ2xyNTV1QzRXZkk4MjM1T3JQVjBTQ05TZ2l0bmVzSFQtNHROS3A4clE?oc=5",
+   "Tag": "Inventory"
+  },
+  {
+   "Time": "2026-12-30T10:32:00",
+   "Title": "EIA: US crude inventories up 5 million barrels",
+   "Source": "Breakingthenews.net",
+   "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWVo3YTFCVU1IUUk3ZlQzNTNXeHN0WEsydmxYd0NuaXJyMmFQNEVscGZ6T2V4dnV5RlhDazZwQmpSZ2RPZkhJMHVLa01vMmo0WDM2UjdscGJWU25aemoxNEZDc0dkQ0RKVkRFcTJ3cW5ueGdLNERMQVdfSDJTSXAzb1Uxc0NoR0hYSHE2RFg0WllwRHRvalE?oc=5",
+   "Tag": "Inventory"
+  },
+  {
+   "Time": "2026-12-30T10:30:00",
+   "Title": "US EIA CRUDE OIL INVENTORIES +5.0 MLN BARRELS IN LATEST WEEK FROM PREVIOUS WEEK (VS. +0.5 MLN MARKETS EXPECTED)",
+   "Source": "TradingView",
+   "URL": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNk5taUZjeWJHOHJYQUREYThMS0xNdlVxc2dSaTBFWjRuZVpjeW5USFFYVWFuUlNBSGNCU1RBS3l3Q3Zvb2hFOWIxSkt0YWVDN0VLMEN4ZEJNM043aWpIbzltN2NPMGw5ZkhpcEdkLTBpQ21jcElCbDduUjI2X2dYRTZaUjdnWHUzakRidlpmQjVjT0VUbl9nQl83LTZPblhHRzFsRTBBeDJyT0RQYUVIMURSSEktZ0ZBQjFlZ1pNckR2M0o4Z05saEU5TXNIdmo4ODBLRl9KajFIZ2RydVZFSWFTdGVneS1KOEtUb3c4NngwM1NUckRycg?oc=5",
    "Tag": "Inventory"
   },
   {
@@ -161,6 +202,13 @@
    "Source": "Kurdistan24",
    "URL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObVZXNlIwblNUZDV5WWRnTjZ6LWpHVGdMRk9NWC1zUHY1YnhUOTdKbWNWVkRBU3cyVl9vZGtwbW9BWlJaWEk0Z1dVVUd0MHkzVlUzQ3JmdV9MMFFxU1FScTQzUHdCeWRpOHAzc1NGTWtEWEY5Z2pYNGRMSXEzU29GZUlvWThjN2NCN0JnQkNIN0tvcHl3aGFqNHVxN01DTHJLVzBGWGd5U19uQUloTjlsRHFUOVFKajdudDFOU0ZJMU5fVXc?oc=5",
    "Tag": "Geopolitics"
+  },
+  {
+   "Time": "2026-12-30T10:07:49",
+   "Title": "Oil prices fall nearly 3% amid unexpected increase in US crude inventories",
+   "Source": "Economies.com",
+   "URL": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWjItaXBLVGk1WkZyMjl0b2x0b3ZtRGExanEyYXp0blNteGlRdzJHd1c2emNnSXl5Vlp3ZUNvZmh3ZF9yUEZzS2N0YUwtc3pRRm9jUE1QLXpwRlRnNDdmV0FyNllqN3d6TkF1ckc3Ul92ZDFVOGltVVEzX3VOeE1ZMGw1T0hMN1VMZmRVZXV6Y0NZRk1YN1JYblFvaUlUdXIzRFdIWG1STjZIckZsWk9lNlpPeE1vTmpxUWw0VTRqdWFJX2g1?oc=5",
+   "Tag": "Inventory"
   },
   {
    "Time": "2026-12-30T10:00:18",
@@ -314,41 +362,6 @@
    "Title": "Brent crude oil price on Dec 31, 2026 at 5:00 PM EST",
    "Source": "Robinhood",
    "URL": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcldOaXFJSDBCR0E2T3RZTF9DcE5neVNqZ2pTSm1QTjFJc0hxY0t0ZzdyZ0VUMm1MR0N3a05Pc0kweVhzNS1UY3NmRkNZb2s3S0lhYl9QZERhMVdJRFVVRy1ybmRpZnllMWhMZnVBM2w5UjRHTHV4ZkRHcXNsZGI4eWFwVkNQaEgxSTVkLXdFWXRoQV9YQ1p5TWFmdmt6T2NGN3laOGdRUWVUeUx3SFdSbjVRWEV6Mko0d3lqWF92eWRWOGM1aklHM0RfX2ppb29KaHlCdE5B?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-30T06:47:32",
-   "Title": "European Stocks Edge Higher As Oil Prices Ease",
-   "Source": "Finimize",
-   "URL": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb01MR05OaDNheHJISmdvT000V1R3MHppYVpPUkVEVnZiVUN6X1JILUNCWGdPaUJpRHVIX3BRSjlBSHRPLVlvRmhiTXgtSU0wV0pBY3M0MWQ0VndabHNXYk44VHpNeElqeFVxYmZDa0hoQUREclcyUllET0VGTFRQSA?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-30T06:43:59",
-   "Title": "Easing Oil Bills, Tech Optimism Lift European Bourses Midday",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/world-indices/articles/easing-oil-bills-tech-optimism-114359957.html?.tsrc=rss",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-30T06:38:03",
-   "Title": "Why Rising US Oil Inventories Could Benefit Gulf Coast Storage Stocks",
-   "Source": "Crux Investor",
-   "URL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSnlOb2xhVjJ0c3BCYmhIcmRiNU5iOU5rNllsWmRvclpaZllSWF9tcm5ZdTJSZ01PRDFPOVd0V0dvNGpLeG4wWUV6SXEyTV9zdkxkN1Q4Ry1Na2YyYjhCRjVHNDVrTVRPSmE0NVJqVkJKd0pGZVg3RE4ybVBSTDhSemI2NjNFb0xSU0NxQzkzUXZnNnBwSnk0NXZPbkRGX20wYy1hNlRtcw?oc=5",
-   "Tag": "Inventory"
-  },
-  {
-   "Time": "2026-12-30T06:37:22",
-   "Title": "Emirati Stocks Extend Gains As Oil Prices Fall",
-   "Source": "Finimize",
-   "URL": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbGhBYkFnenk3djZKUllDLWVWSl83YXF5UTI3dFNnODk5eU1ndU8tNG9xTUp5aWdIdU94MXplN3hrY2xaRWxaYkFUS1o3djVOcmhadDlqbEFVQURTV2tnT196aWpwajUzOGY4bXZFbm4weFhaTnNyOXlqOURVMXU3MA?oc=5",
-   "Tag": "Price"
-  },
-  {
-   "Time": "2026-12-30T06:31:03",
-   "Title": "Nasdaq Falls 0.61%, US Oil Prices Rise Above $78 a Barrel",
-   "Source": "وكالة الانباء الاردنية",
-   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQblBBYTBKN3Q4V3ludnRUd0VYWFl4eWJDVW1TSVNOUm5ESDZfbkFMNFFrZ29RdENFb1FUeTUwckNsMktqS1pwUzlrMzhpSU9UZVhtam5YdGpGemUwc3dqVEpjMWhnM0MxbnlYSjJ0cXR5X0ZmTEF0YnFOYUQwX0RNeU45Sm1MLXNreXlVUmtpa1M0X3RHT01VaWNLODR0MnlNdE5vUDBVdURJRU0?oc=5",
    "Tag": "Price"
   }
  ],

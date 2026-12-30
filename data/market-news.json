@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-30T10:36:03",
+ "updated": "2026-12-30T10:51:54",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7449.75,
-   "Change %": -0.07,
-   "As of (ET)": "2026-12-30T10:26:02"
+   "Price": 7427.5,
+   "Change %": -0.37,
+   "As of (ET)": "2026-12-30T10:41:53"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28070.75,
-   "Change %": 0.18,
-   "As of (ET)": "2026-12-30T10:26:03"
+   "Price": 27947.25,
+   "Change %": -0.26,
+   "As of (ET)": "2026-12-30T10:41:53"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50722.0,
-   "Change %": -0.18,
-   "As of (ET)": "2026-12-30T10:26:04"
+   "Price": 50693.0,
+   "Change %": -0.23,
+   "As of (ET)": "2026-12-30T10:04:58"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35534.76,
-   "Change %": 0.0,
-   "As of (ET)": "2026-12-30T10:36:01"
+   "Price": 35498.71,
+   "Change %": -0.1,
+   "As of (ET)": "2026-12-30T10:51:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 15.37,
-   "Change %": -1.16,
-   "As of (ET)": "2026-12-30T10:21:01"
+   "Price": 16.07,
+   "Change %": 3.34,
+   "As of (ET)": "2026-12-30T10:36:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.07,
-   "Change %": 0.16,
-   "As of (ET)": "2026-12-30T10:20:55"
+   "Price": 5.06,
+   "Change %": -0.08,
+   "As of (ET)": "2026-12-30T10:36:44"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6941,
-   "Change %": 0.01,
-   "As of (ET)": "2026-12-30T10:36:04"
+   "Price": 0.6943,
+   "Change %": 0.04,
+   "As of (ET)": "2026-12-30T10:51:54"
   },
   {
    "Name": "Nikkei 225",
@@ -60,9 +60,9 @@
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 6315.05,
-   "Change %": 0.29,
-   "As of (ET)": "2026-12-30T10:21:00"
+   "Price": 6307.01,
+   "Change %": 0.16,
+   "As of (ET)": "2026-12-30T10:36:45"
   }
  ],
  "brief": {
@@ -165,6 +165,20 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-30T10:41:59",
+   "Title": "Form 424B2 ROYAL BANK OF CANADA",
+   "Source": "StreetInsider",
+   "URL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORS0zbFQxSl82QnBUank5b0xRRVlUTnIzRUNZZ2hmY0NzZFZPRGZyQnVlTGtTQTRYc0t0SjJmUVNhX1NjcXFpSzhKcWpJc1hsNzA1WlNTdzctYmtkODFOZFNhU2UtYmMxZkFPLVhSSUV4SGZ2dWpoeHFRS2FQLTBkckplRnVuZDBmWl9HTDMzRWs?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-30T10:41:09",
+   "Title": "Iran’s Official Inflation Nears 100% as Tehran Runs Out of Economic Options",
+   "Source": "National Council of Resistance of Iran - NCRI",
+   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcXZydFpTWWhTNGZOVWRQRlhxRkZETXR4RmFFcktRQ1hieUUya0E1bzE3bml1X0Y1Vmt2Z2VFQ1E2YVNGWHN2X2RsLU1lWmt1U050NE1GZUl2WEotREhGSkZENzlfUWw4TjVESElUU1JPeDdaSzlGTjdJWDZkcHB0S29rVVRGcWU5cThJckNVTEJaQ2hVOWZLdUI0STJkWlhrd2l6Y1IwYkd5UQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-30T10:21:46",
    "Title": "Prediction: Trump's Attacks On Cuba Won't Crash the S&P 500. But They Could Give Rise to This 1 Big Risk.",
    "Source": "Yahoo Finance",
@@ -172,7 +186,7 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-30T10:12:44",
+   "Time": "2026-12-30T10:16:54",
    "Title": "Intercontinental Exchange plans futures on U.S. jobs and inflation data to rival Kalshi",
    "Source": "Quartz",
    "URL": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkN1pidk13M1VuVWdaYU5vbDI3SUdJV2U2bnJTTmlnOUQ0RXZDdUJaeE5henA4SmloUkZWOWZmLUVHeE1WVXVoRWVGSnpvVkh6YlRJR2VNN0dzZVBlalc1ZlZiTU1SdUJCWXVNRA?oc=5",
@@ -204,6 +218,13 @@
    "Title": "Canada’s November GDP Warning Puts the 2027 Recovery Story to the Test",
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRUJrdVd1R1otenZtbElVd2g3aEk0cDE1YlBROG44ZE9FN21IQnBiU2hWUUxDeFhIZ3MtZUE1NFhwVGk1cGltYTU1ekVqOE1uVEMtUllwc21OMkFkOEg3Z2p3ZmhUNE5XRHZXRUtMa296dnAxem51TkRCdXdJYktQTjA4YmF6WTdLZWN0Q2tyZGRpblM4WlRkc3Q2VHFUcDZiSUhjdnVKY1dLZw?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-30T10:11:00",
+   "Title": "Canada’s Third-Quarter GDP Revisions Reveal a Firmer Starting Point",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZC1ETVZSQXVOWjBOWUp6emluMi1PNV8xNnRwS1M1MnByeUN0VzhIQjBKMVJIem8ycTFNLVN0S3lRb2l1cU0wNTd6d2ZOdXR5ZG94Z1JGZVhVWEx1NFJSNU5ZUlI0cUVFem5lT1NKMjBrY1BtN093VWdVekM5cWp4RUJlZGQwbC1RME1TZjcydWpIYmRZY1dzYlhwdHZudnlkUVh0U3RB?oc=5",
    "Tag": "Economy"
   },
   {
@@ -284,6 +305,13 @@
    "Tag": "TSX"
   },
   {
+   "Time": "2026-12-30T10:08:11",
+   "Title": "MoSPI’s 2026 Review: New GDP and Inflation Measures, Faster Surveys and District-Level Data",
+   "Source": "The Policy Edge",
+   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZEl5UFpheG5vN3ZGd0VjaDU0ajN1Q3RiTDRSSjFyaVZfbjN3Vm1vSmZNUlprR1M0N0hmYktLT2NTeENvZ1lpQkk3aVU0dlBEUDRnWFlxeGNxOHhBd2ttZ0JudWdZay1OMUxMc2N6b1JDaG0xLXdxQ1FaYnFocEFiYUt4aWU5eXQybW5nS1g5b1FUd0RNZF9ZZVZ0Q19DN09tbUhBd2MwM0s2QlBwX3VfdDRaaWd5OWc?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-30T10:08:00",
    "Title": "State Street SPDR Portfolio S&P 500 Value ETF: What Investors Should Watch as 2026 Closes",
    "Source": "kalkine.ca",
@@ -345,34 +373,6 @@
    "Source": "ColombiaOne.com",
    "URL": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xaV9BRXdQLWlYQzU2c19VdFdXX0JLaEIzck9ZTUFRdWlnZ3NKU0cxQm5PbGljdDRlSGQtZlQ5MFNpSXVqc2NyLU1QTzRXZVlmWHNfRUh3NTRPZ0lfLWxkWDlWdlFPU2VSd2pDX1hLSUJ5cEE?oc=5",
    "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-30T09:40:22",
-   "Title": "Event contracts for macro watchers: How Kalshi markets price Fed decisions and inflation",
-   "Source": "FXStreet",
-   "URL": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVmM2TXlxdjVBakFNdDlHZFV4Vk5ZOHIzWnlrRkhVRWx5dXJVbXQ3MWJSZjZ1ekVZQXRadl8wZjdRQ3V1UTZmTVBGZ0pvMEJEaHhGUnFMRmtmbktCck5qYWlvVTBYaTR3YjVxajBiMG9FLUIzX2R4V3VqU0pGbGtieGc0SGREQXNfOElJWmNMQ0RpcHlWV3U1elFBRTE5QVRVUWxZSFF3ZGZxRkx5c1Q1UU9MdTNmXzktcTctb2hIRGZUcVUtVUliVkZHaDhQNUJwekIxdi1vTQ?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T09:38:49",
-   "Title": "Royal Bank of Canada stock price prediction: Sideways movement expected between buyer support and resistance",
-   "Source": "Traders Union",
-   "URL": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOano2TmZpTnBwVDdJV1lScmc2ZjUxaFYxb3BjTHpVTzZESDYtUUlTc3FxN19qSFlremFzR0taVWxlbXRqSUd2NnlJUEVOTHoxY0dRbjZJNUxudEUwajVCMkc1ZUx6UF9PazVra1VzLUt0UzVyQmE1RTB0c1NiYm5EbDNxQQ?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T09:37:13",
-   "Title": "TSX opens flat as tech gains offset energy drag; Fed minutes eyed",
-   "Source": "marketscreener.com",
-   "URL": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQlFZdEpFMjZpWTNkSzM1NmFVUElZSVZnU1NaNGhuNGJmNFhfdXVad3hNNFM2S3M0UVRTUUthTGtWVE5fRHJTSGk2WjBsUWh1RWJjYjFxeWpqZmpoWENodjVqMWVyREdwNVE1T1J2NFBkR2x1Rzdaa180WmNZUmpBSjMxSFU3czdmNE5kbDJfMlNmRTFBaExWLWdkRW8wSkJaRXhpUXd2anBuQTlHTkhzVnZ6RFJCM1JS?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T09:35:19",
-   "Title": "SNAPSHOT S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes",
-   "Source": "Reuters",
-   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-   "Tag": "Central banks"
   }
  ],
  "sources": [
