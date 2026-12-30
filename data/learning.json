@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:51:13",
+ "updated": "2026-12-30T15:02:48",
  "date": "2026-12-30",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
@@ -156,10 +156,73 @@
      "3 days later %": null,
      "Since %": -0.12,
      "Verdict": "Flat so far."
+    },
+    {
+     "Game": "Leveraged",
+     "Time (ET)": "2026-12-30T14:53:00",
+     "Action": "Sell",
+     "Ticker": "CNDU",
+     "Shares": 187.0,
+     "Price": 52.51,
+     "Reason": "Hawkish Fed minutes and a rising fear index are pushing stocks lower, so I am exiting the leveraged Canada long before more damage.",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
+    },
+    {
+     "Game": "Leveraged",
+     "Time (ET)": "2026-12-30T14:53:00",
+     "Action": "Sell",
+     "Ticker": "SPXU",
+     "Shares": 5.0,
+     "Price": 32.82,
+     "Reason": "The S&P is down about one percent with tech selling and higher rate fears, so I am closing the small leveraged US long.",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
+    },
+    {
+     "Game": "Leveraged",
+     "Time (ET)": "2026-12-30T14:53:00",
+     "Action": "Buy",
+     "Ticker": "CNDD",
+     "Shares": 468.0,
+     "Price": 10.62,
+     "Reason": "I am switching into the double-short Canada fund to ride the equity selloff into the last day of the round.",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
+    },
+    {
+     "Game": "Leveraged",
+     "Time (ET)": "2026-12-30T14:53:00",
+     "Action": "Buy",
+     "Ticker": "SPXD",
+     "Shares": 510.0,
+     "Price": 9.62,
+     "Reason": "I am also buying the double-short S&P fund because futures are down and the Fed minutes point to more rate hikes.",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
     }
    ],
-   "Mistakes": [],
-   "What has worked": []
+   "Mistakes": [
+    {
+     "Game": "Leveraged",
+     "Ticker": "SPXU",
+     "What": "Lost -2.4% round trip",
+     "Kind": "Commodity",
+     "Bought because": "A small slice goes into the fund that rises with the S&P 500 so every dollar is invested without using oil funds ahead o"
+    }
+   ],
+   "What has worked": [
+    "Leveraged Commodity: 1 closed, 0% wins, avg -2.38%",
+    "Leveraged Dip/turnaround: 1 closed, 0% wins, avg -0.10%"
+   ]
   },
   "Gemini": {
    "Post-mortems": [
@@ -5214,7 +5277,7 @@
     "Corr": 0.08
    },
    "Canadian dollar": {
-    "Beta": 0.86,
+    "Beta": 0.87,
     "Corr": 0.14
    }
   },
@@ -5414,7 +5477,7 @@
     "Corr": 0.8
    },
    "Canadian dollar": {
-    "Beta": 1.26,
+    "Beta": 1.27,
     "Corr": 0.35
    }
   }
