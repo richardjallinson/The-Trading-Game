@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-30T16:11:00",
+ "updated": "2026-12-30T16:25:58",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7368.25,
-   "Change %": -1.16,
-   "As of (ET)": "2026-12-30T15:04:59"
+   "Price": 7388.25,
+   "Change %": -0.9,
+   "As of (ET)": "2026-12-30T16:04:59"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27698.25,
-   "Change %": -1.15,
-   "As of (ET)": "2026-12-30T15:04:59"
+   "Price": 27793.0,
+   "Change %": -0.81,
+   "As of (ET)": "2026-12-30T16:04:59"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50232.0,
-   "Change %": -1.14,
-   "As of (ET)": "2026-12-30T15:04:58"
+   "Price": 50330.0,
+   "Change %": -0.95,
+   "As of (ET)": "2026-12-30T16:04:59"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
    "Price": 35318.87,
    "Change %": -0.6,
-   "As of (ET)": "2026-12-30T16:10:46"
+   "As of (ET)": "2026-12-30T16:20:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 16.89,
-   "Change %": 8.62,
-   "As of (ET)": "2026-12-30T15:55:46"
+   "Price": 16.77,
+   "Change %": 7.85,
+   "As of (ET)": "2026-12-30T16:10:46"
   },
   {
    "Name": "U.S. 10-year yield",
@@ -46,9 +46,9 @@
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6932,
-   "Change %": -0.12,
-   "As of (ET)": "2026-12-30T16:11:01"
+   "Price": 0.6931,
+   "Change %": -0.13,
+   "As of (ET)": "2026-12-30T16:25:58"
   },
   {
    "Name": "Nikkei 225",
@@ -165,11 +165,67 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-30T16:24:45",
+   "Title": "What changes in 2027: Higher net pay for workers and reduced unemployment benefits",
+   "Source": "The Brussels Times",
+   "URL": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeGNXZG5hTDQ2TmVlUnFQVDRhN2NqTHp1ODdtMHZYdjJ3SFFvUmVJNmtKdnNJODVBRGF0b05BMGt3NVZhTHY5dTJ1bWVoYm9IR2c3Z1FmZDdoSnRWZXNiVWszVXIyRUdUeEJoR1pvcjd3RG9rWXNIZy15N2xyMVlVUWhmaldHaWpBNFlyNEdjUDNMbXZ5TWxZZUxqUUt0MHo3bkphTlBnNDlRX1JpQW5faUpjUDlXTS1YcnJxUFhRVG9mX1RwWVE?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-30T16:24:02",
+   "Title": "Form 424B2 ROYAL BANK OF CANADA",
+   "Source": "StreetInsider",
+   "URL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNG1rbVRPakF2LXBiWlRZd2JSNDV5eHlpLTVWd2IzdkJCNE9vSjVsbXBIZVA1Tl9HdHpLQUVKRnZzQVJVSDFGWmRRV0dxQmxhSGhUakk4c2RYRW91MVo0X1N3V3cxS0FmSlNKd3JZbW1hcW1IRmdJQXFBY3MyVkRHbzVQb0tpMmNaNVBNY2l3STU?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-30T16:20:33",
+   "Title": "Bank Of Montreal (BMO): Autocallable notes linked to S&P 500 futures index, 2032 maturity",
+   "Source": "Quantisnow",
+   "URL": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONFVXZ2xHX3AtZVZxSnBLNHQ0YlBtdHlVeENvOUVmUlRQQUVpZkd0OVlmdF9ialRWbmx4MnA1Rncwd0tIR1JDZ3lvbXk1U2JqTlNvV2FNS2E4eXVrUnRVdHA4ck8wWnhYWVc4Qk93Y2lrUVRodHVDSXZoSl8zY1BwZFFYbw?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-30T16:20:00",
+   "Title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+   "Source": "The Guardian",
+   "URL": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-30T16:19:54",
+   "Title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation",
+   "Source": "13WHAM-TV",
+   "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcXcwUU02VVg5WDhPYktIam03cERJM3FyRVNxLWpTTFBkMjdZTThsVS13UDBQNFUtQ1BLSlhRQ1VOOUJzZ0RSdnJBV2ZaSGlNSjZvMnFValhmRHRQa1BvdjFjS1FXQWhLTFNPeW9HWnFQZWlXVVFfbDFyNlJXNnVhRWIzaU5zR1hmdzU3Zzliel82RlhGZ2NDN3BqUk5IdmVUS0tOYWptQ3VFLWljREJGaUx5TWNmTU9zUnc?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-30T16:18:42",
+   "Title": "Palatin Technologies reports regaining Nasdaq equity compliance after private placement",
+   "Source": "Investing.com Canada",
+   "URL": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeWVoQUhtdmZ1eXhmMU5jbTV6b19tSEpBZE4xTkZYOTFZbm9BNkw3VHdrQWdHM1RrMkZKZ0Z4RG1OR2VsUjBMQmU0dHhUc1pwQ05mWEFJbV9DSFRoRUFpT1FDSTBMMTcxM0o2ekREN2RNdGd0bzBJcW1mbHVDWURrUGhsdUpjdnFseHZzUlEtOHE1Y0NuczEyWjgwXzBuVXFKUjJMeDNmYzd3VElJenp4RDI5NThwTUJaTEZlN0pWTmNqV0xUNFZtd3o2eDYtYU9JM19MNmhDRkxtMG9LdThJcERB?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-30T16:01:41",
+   "Title": "Stocks drop as AI uncertainty mounts",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-30T15:58:55",
    "Title": "'Almost all' US Fed officials see more interest rate increases needed, minutes show",
    "Source": "www.thenationalnews.com",
    "URL": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRjNHX25VUS1UcjBuU3lJb2RtY25COHRLYUlXb3o2N3VscWw3UDlGUktMZkc3X2RSMkNTMlE4ejBjWGJLSmhqRmZ3SEpUSmhTVDliR3RCVGRFRU5ZMWQ0TXYtTnFSeUpVNEpYamtlcEVTYVc0NkpYUDBmbjVvb285NlprWlVVR1lwOG93?oc=5",
    "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-30T15:57:00",
+   "Title": "The S&P 500 May Have Cooled Off in Recent Months, but One of Warren Buffett's Favorite Market Indicators Is Still Sending an Ominous Warning to Wall Street",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPb1ppZkVPX1lndi01cEROaVFxNGEtS3hhYm9HV0xrZ2FFNFV0R2trRFRBTzc5YnM2eFRhb3FOTkpXek1vTGdWY0EzU2JiV0NzV09rYlZPSnFYaUczN01YNUNsWkNuQl9mNk9QVXJzMDlxak96cmRRQmpmMVBqQlB5WGFLZjljbkJSSXdVZ0IzT19hV2JjWDZqUVNDUEJlc3BJZWs4NzJHRG5sbU5acTBxaGFYcU5zeUVSemRkbG9TX2ZyU3lKTEpXVUtlVk15UGxCTUhidTU2c1lWRmN2bWZhalFha2J6bUdBVndfdmx3emRJQ1pCdDU3LUpyQnBIWERkSHRXeDlWNkVoM3kyN2I3WFVNYTFxS1NUTWtqenNOalQ2MmZHdi1NYmh4Z25zTVotQkRPUGYwNld2akJyLWhEbjB6c2EwNzVkamUzR2otdDhnQzlpZ0NNdUV3enM?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-30T15:56:36",
@@ -179,10 +235,10 @@
    "Tag": "Central banks"
   },
   {
-   "Time": "2026-12-30T15:55:01",
-   "Title": "The S&P 500 May Have Cooled Off in Recent Months, but One of Warren Buffett's Favorite Market Indicators Is Still Sending an Ominous Warning to Wall Street",
+   "Time": "2026-12-30T15:49:51",
+   "Title": "TeraWulf Sinks 8% as AI Infrastructure and Bitcoin Miners Slide With the Market",
    "Source": "Yahoo Finance",
-   "URL": "https://www.fool.com/investing/2026/12/30/the-s-and-p-500-may-have-cooled-off-in-recent-months-but-one-of-warren-buffett-s-favorite-market-indicators-is-still-sending-an-ominous-warning-to-wall-street/?.tsrc=rss",
+   "URL": "https://www.tikr.com/blog/terawulf-sinks-8-as-ai-infrastructure-and-bitcoin-miners-slide-with-the-market?ref=yahoofinance&tlnk=yf-261230-5w42q8q9&.tsrc=rss",
    "Tag": "Markets"
   },
   {
@@ -214,7 +270,7 @@
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-30T15:34:44",
+   "Time": "2026-12-30T15:37:43",
    "Title": "Fed minutes point to greater reliance on repo operations for money market pressure",
    "Source": "Reuters",
    "URL": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOemdxSjRpeGphRW1sakwtcmpqcHhUSWVabUdxVUlPdDBSeEF3VVlfdlozMEQxNFdNWGluZmw4X2pXekYzWDd6RHM2R2NjTFZ4RV80aVRjUmxxU3FEWlZhWXRHNGJnQW51S3pkclc3cmFwYXRzT0gtV0lNUFhGNTIxOW9LXzhyLWNKOXpzUXJQTmxOU1ZuUktFTXNRa0c1VHFkVEtFdV93QlktX1RCRVNpVXc2LUJyUnJH?oc=5",
@@ -284,17 +340,17 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-30T15:15:59",
-   "Title": "Form 424B2 ROYAL BANK OF CANADA",
-   "Source": "StreetInsider",
-   "URL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb196MnlwQ0hQVUV2ZFRhTExnd0VVaXBzOEg3ekN1OVVBRTlETHFBcHc3Tk56TThfLVhqRDJPbXcxSHlTZzhfMG1DMnhVRVQwcmlXRFdtZUtMN2xVaEtmaVFPdGxGd3ZjV1N2MjNLdVpuRUhEMnFLMHhJNFM2bUd4bkRYdG1vN0x4RjVWVmVuRFI?oc=5",
-   "Tag": "Central banks"
-  },
-  {
    "Time": "2026-12-30T15:12:36",
    "Title": "Central bank borrowing can curb inflation if directed toward development projects",
    "Source": "Iran Daily",
    "URL": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xSTl3Qlk5TzNlN0xhdjlzME55RDk3UFJ6RVFfa0p0ZGhXWW00ZHpudHREYWkxQ1dtQkxqQWptRVV5a1BmSFF1bzhvSUxxNFNFZ3dqNnZn?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-30T15:08:27",
+   "Title": "3 Insurance Stocks With Pricing Power As Sticky US Inflation Tests Weaker Businesses",
+   "Source": "Yahoo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaDB0eEl6dmRrdmtOMGpPa0FfRngyX1F0czVIMWlOaG9SVmgwWC1KV0ZsNGltR1JHZzdyY1YtdU02RjVjOW94X3I4OG5EWnNRbXc0cGhxQWxQNnNnQno4U1dDa3d1WHVfS2s2R1Q0SS1Ka2FJWEttbTlFZDdqUnA1ZmVYSFhtQ2YwbXpUMGVMRWRGeUwyYVFOQVRvWWdiZw?oc=5",
    "Tag": "Economy"
   },
   {
@@ -316,62 +372,6 @@
    "Title": "Fed Foresees Path to 2% Goal by 2029, Despite Persistent Inflation",
    "Source": "RISMedia",
    "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTHc3SFNJalUtU01Ed0VlYU9KTDRodXBuRlRvRlBrWTFTNlpiQWthWVZHc2hFYTJwUjR6N0JydThuY2NFUmh3U1NKbE1UelI3ZHVIOEZiNFhKUEoxNkFaME8tSjJtamxqVkIzMG5SS3otU0hwNjBMNWYyTnUtNXN5LVc5UEFvU21PX2czcUVoOWtxZGtHQ3NtNlhrRjBaS25QOW5LTFVqUWl3N1NMQlE?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T15:05:00",
-   "Title": "Why the S&P 500’s ‘Death Cross’ Is a Red Herring",
-   "Source": "Barron's",
-   "URL": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UdHBaQ01yTWpQR29BTURWaXBfNHA3c0UzLUNOZE51clRrUTE2aHo4bEdvcVZMc1pTVDBQNzdlM2tHazBKVlVkQlh3akVvREhfMGM2US1QUFVpWnF2c0UzY3FGS2g3eUVHOWhaODRkaUxSOHlWLW05Y0V0RWJhQQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-30T15:02:36",
-   "Title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-   "Source": "Reuters",
-   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T15:00:14",
-   "Title": "FOMC minutes show Fed sees more hikes needed in 2027, two voters favored 50-bps hike in December",
-   "Source": "Kitco",
-   "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaDlIb3VpVmZuM3VNMlhzV3pNVU03Y193bzd1dUI5cmFFVjRhWE16dG4yS0ZVeDgwdk40amNZM2VqdllHb1F6STBEcnZLNGkwNWtkSDhsQjRRZWxVRmdzMlBKd1ZmdXZnbWNuQ0FuNllTTnprcFg5VXJxMHZ6VWpfd0UxbDQ4LUNlZVN3MUc1NGd2bWp2ekNnX0JYbHc5azNsMUNOX0RwMHJ1SldCc1hDdG0tV0ZURWZFVzAtcFB3?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T15:00:00",
-   "Title": "Fed signals more US interest rate rises to keep inflation in check",
-   "Source": "The Times",
-   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb2sxZmU5RmxSV2ltZGZjUzUzck0wWkJESzdVd0ItY3FrVHVHcXZzNzhZblhvUENBa1hBSVhpazkyYTBpVVo3X29UdkhmaFoycWRXZXFKd2drTkxqVF81ck9BSzBGcnh1dUNHMGo3R2NvSk1pNENxYk90RHVyOFRxWmdIck84bUFuUXlKQ081Y1FabHllU1ExRHpkUE83d0dOcEdvcHdiTmRUdDZ3ZGRqeVRlQ3A?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T14:56:33",
-   "Title": "Fed signals potential rate increases as inflation worries persist",
-   "Source": "Latest news from Azerbaijan",
-   "URL": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQempIaDBUOVRiZU5MTkNQSGZScS1fSzVITnNZYURMWGtYUmtDZ1BMb0xkTFpFVGlGTkg5MUdieGJNVUxNX2ZUMlUwU01SdGNGS1FaanUyc0htUjRJUU1zRk8zOHJEWUNqTUp2ZHFwVFlBdENTeWJMSUxjZFpvNFVlU1A2UVdRWjg2NUNFWXZjaw?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T14:56:05",
-   "Title": "Most Fed policymakers see progress on US inflation as 'stalled'",
-   "Source": "France 24",
-   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHRNYngybmtWMWpYQmdrbHJmTlRkLVFZVVczQjIzSHVoVnJDWHRuNFpfMjd2bm0wWVRMQlZRdkpBVlNDZ2s5WEtVazRGV1YwN1BUelBxQ1VQbUFOVWhIb3FnX1Y0d2xkV3ZCSmNJelZIc05yVDhORm1TTndqUXBSQnhkbXFaU0RTeHhlWW9xM0xFejdtU2RFT0N5WjBqSkQzZlhoaUZZMjdWcWpH?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T14:54:00",
-   "Title": "Fed Officials Worried This Month That Inflation Progress Has Stalled",
-   "Source": "WSJ",
-   "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T14:53:10",
-   "Title": "Fed Minutes Show All Officials Supported December Rate Hike",
-   "Source": "Bloomberg",
-   "URL": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVU9UZVZ6bzFTQThieVV5b1c1Ri0tUnFxV3IyS21sUmprcnJHTTJ4ZFBIWVRpajBUc3FHdEpkTF9GN1FVbjhubVlrcG1ES1pBVUFCNnFINklkRmZBSW8zczNpbHpaQzMteWxCdEZVOW9MNnVKaXBjdTR4QzkzRTdiMVBhQTBBWXZTMENPbTRiT0Ffc1FlRV9JMnVLMDhfOEhhSUVKSVpMajB0UXkxRlFz?oc=5",
    "Tag": "Central banks"
   }
  ],
