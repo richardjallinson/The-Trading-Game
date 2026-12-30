@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-30T09:36:21",
+ "updated": "2026-12-30T09:51:47",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7458.75,
-   "Change %": 0.05,
-   "As of (ET)": "2026-12-30T09:26:20"
+   "Price": 7454.75,
+   "Change %": -0.0,
+   "As of (ET)": "2026-12-30T09:41:46"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 28129.0,
-   "Change %": 0.39,
-   "As of (ET)": "2026-12-30T09:26:21"
+   "Price": 28155.25,
+   "Change %": 0.48,
+   "As of (ET)": "2026-12-30T09:04:59"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50784.0,
-   "Change %": -0.06,
-   "As of (ET)": "2026-12-30T09:26:19"
+   "Price": 50838.0,
+   "Change %": 0.05,
+   "As of (ET)": "2026-12-30T09:41:39"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35600.37,
-   "Change %": 0.19,
-   "As of (ET)": "2026-12-30T09:36:16"
+   "Price": 35610.17,
+   "Change %": 0.22,
+   "As of (ET)": "2026-12-30T09:51:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 15.63,
-   "Change %": 0.51,
-   "As of (ET)": "2026-12-30T09:21:16"
+   "Price": 15.7,
+   "Change %": 0.96,
+   "As of (ET)": "2026-12-30T09:36:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.08,
-   "Change %": 0.32,
-   "As of (ET)": "2026-12-30T09:21:15"
+   "Price": 5.06,
+   "Change %": -0.12,
+   "As of (ET)": "2026-12-30T09:36:44"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6935,
-   "Change %": -0.07,
-   "As of (ET)": "2026-12-30T09:36:22"
+   "Price": 0.6934,
+   "Change %": -0.09,
+   "As of (ET)": "2026-12-30T09:51:49"
   },
   {
    "Name": "Nikkei 225",
@@ -60,9 +60,9 @@
   {
    "Name": "Euro Stoxx 50",
    "Symbol": "^STOXX50E",
-   "Price": 6316.36,
-   "Change %": 0.31,
-   "As of (ET)": "2026-12-30T09:21:15"
+   "Price": 6314.76,
+   "Change %": 0.28,
+   "As of (ET)": "2026-12-30T09:36:45"
   }
  ],
  "brief": {
@@ -165,6 +165,55 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-30T09:46:05",
+   "Title": "This Key Market Metric Just Flipped Green",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.fool.com/investing/2026/12/30/this-key-market-metric-just-flipped-green/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-30T09:45:16",
+   "Title": "ICE Plans Futures on US Jobs and Inflation Reports",
+   "Source": "The Defiant",
+   "URL": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRVVvcThGZFpPNHFnTnhHbmpES3ZxQ3hfS21ZVVp6aFluT1BsYXZ2aU5wTXNxZk9pXzdabGY0c3ZiYjRxX1dQQ2w2Q3NldGdBZWZlbU1YVUVrckFOcmpBM1ZRd3dKVWw4RkxseU5HRjBfY1FBN1ZLRFNnU1AycVBmQmsyVnh2Ql82anNuWFZQMjlFbk9ZeTRHVHg1bWwtRjZKY2c?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-30T09:45:00",
+   "Title": "Colombia’s Public Debt Rises to 63.6% of GDP in November",
+   "Source": "ColombiaOne.com",
+   "URL": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xaV9BRXdQLWlYQzU2c19VdFdXX0JLaEIzck9ZTUFRdWlnZ3NKU0cxQm5PbGljdDRlSGQtZlQ5MFNpSXVqc2NyLU1QTzRXZVlmWHNfRUh3NTRPZ0lfLWxkWDlWdlFPU2VSd2pDX1hLSUJ5cEE?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-30T09:38:49",
+   "Title": "Royal Bank of Canada stock price prediction: Sideways movement expected between buyer support and resistance",
+   "Source": "Traders Union",
+   "URL": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOano2TmZpTnBwVDdJV1lScmc2ZjUxaFYxb3BjTHpVTzZESDYtUUlTc3FxN19qSFlremFzR0taVWxlbXRqSUd2NnlJUEVOTHoxY0dRbjZJNUxudEUwajVCMkc1ZUx6UF9PazVra1VzLUt0UzVyQmE1RTB0c1NiYm5EbDNxQQ?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-30T09:37:13",
+   "Title": "TSX opens flat as tech gains offset energy drag; Fed minutes eyed",
+   "Source": "marketscreener.com",
+   "URL": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQlFZdEpFMjZpWTNkSzM1NmFVUElZSVZnU1NaNGhuNGJmNFhfdXVad3hNNFM2S3M0UVRTUUthTGtWVE5fRHJTSGk2WjBsUWh1RWJjYjFxeWpqZmpoWENodjVqMWVyREdwNVE1T1J2NFBkR2x1Rzdaa180WmNZUmpBSjMxSFU3czdmNE5kbDJfMlNmRTFBaExWLWdkRW8wSkJaRXhpUXd2anBuQTlHTkhzVnZ6RFJCM1JS?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-30T09:25:24",
+   "Title": "Is Boeing Stock Still Worth Holding? $100,000 Became $79,000",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.trefis.com/stock/ba/articles/640335/is-boeing-stock-still-worth-holding-100-000-became-79-000/2026-12-30?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-30T09:20:00",
+   "Title": "Prediction: This Magnificent Seven Stock Will Beat the Market in 2027",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZGw2QjZmQk16LVJzQ0ZrN3pQTVlFbkxnRjg1aTFVMHVCYmdUbzRYeFUxc2dHQjV2NG5xMUlJMHVPZkc0VmVSV1QyMnJ4NDFsa1QyZ19rMk45em5aWUVSQWJvc011R3NLVTZxMVJnM1k2cGgzQV91cGhkNzdYVWdJbGdSMjc3Nm1QenEtMjZRcGFoZw?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-30T09:18:00",
    "Title": "TSX Venture: PesoRama Inc. (TSXV:PESO) — Investors Reassess the Road From Potential to Progress",
    "Source": "kalkine.ca",
@@ -215,6 +264,13 @@
   },
   {
    "Time": "2026-12-30T09:18:00",
+   "Title": "TSX Venture: Cambria Gold Mines Inc. (TSXV:CAMB) — The Market Looks for Proof Behind the Growth Narrative",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOU3l5eXptNktISnVYWWp4SFhGNG1IcHNtR2hRV0tCSmcwR29tdzlnZWF3cWNXWXgwR3dpekpLMlhSQ2Y1Vk4wTnczdWoyVmZlQldNVW9EaFM3dnhWSXdrSnI3N0lDcFJqNjRLZTBnVDVQU3hvY3dXdmZtV0lpSGViSVk3RnRJRE5Tbm53emo2MWQxMHlGWUg5cGNFWDJkWFdPZjBDVlpMT3UwdVB1T2ozRkcwVjV6VkhEbDNGbm5OY3RvSXhSVks5Tg?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-30T09:18:00",
    "Title": "TSX Venture: Bravo Mining Corp. (TSXV:BRVO) — A Defining Execution Test Comes Into View",
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTW5HOUVFVjJVcEc5d1VKSUJlQWhad1BseU9FOUZvdFliRThYUFJ4bEdxTkZMa0JLNUIzOXFyeHlkNDJ3RWFrRVJkUk53a3otTktFVmtiN2JuTWhTMGdZTjNjb1MwRWV1aHZZS1BsNnkzN1MyZkcwb0VxbHRpTFZjT3huV1ZmLU9XNm04NnlVWWpHam1iZEIyS2pNWlJRX2JvVGJjdjB4N3dmUG5abEExUA?oc=5",
@@ -225,6 +281,13 @@
    "Title": "TSX Venture: Axo Metals Corp. (TSXV:AXO) — Milestones Put the Next Growth Phase Under the Microscope",
    "Source": "kalkine.ca",
    "URL": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR3JYbGJKbXM1dk9zcDlaT1ZrQldnWmcxbkpJYV92Q3RZcFdiQllrbWt6Ukk2aG5idHlNcy03UzVXa0JNMkNHbFhCdzRrbnl0VlE0VzA4TmJYSHVNcC1URTVBY2g1OWFuMDRXRUM5eEhGRXdUeDZrVHpwOGdMLWlrR2NnR3JOU2U5blIwVlV5SUE0LWxvODJveG5VcGV6cHU4cVJvZ2ZwVnd1RHgzREJkcDB6b21RYnhleFJVVEx1NnBWZw?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-30T09:18:00",
+   "Title": "TSX Venture: Canada Nickel Company Inc. (TSXV:CNC) — The Market Looks for Proof Behind the Growth Narrative",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeGk0WGZUd0V3V3RfQ2JTRkNndlNUQmxuanFHdHBKc21GSUdHUXE2VGJTRXp6NFVKRE93OW5QenBOemJYNlV5Tnpic0JQU0taeFBuSGsxVmNhSU5sT1UwTkNaTEhyZ3g0TndtUkNJMWJUV2Z0ZkthSmNSR2ROc3lvdjFQam4yNWlFeXdSSUNNTkhtb29RLUVqNGxXbS1sMXNIdnQ1c2lYZ3ZnVmtpbEVZbGNaWlItS0U3VTExRm45S3A3NVlLWUdVb2JXMA?oc=5",
    "Tag": "TSX"
   },
   {
@@ -263,6 +326,27 @@
    "Tag": "TSX"
   },
   {
+   "Time": "2026-12-30T09:16:54",
+   "Title": "ICE Futures May Soon Be Used to Bet on Jobs, Inflation Data",
+   "Source": "Bloomberg.com",
+   "URL": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOGl0WHltN2pZbHZRUFJENlFYX2FhM1BnQ2YzYjV0cHlEcE9HNzNsb0JVUF9NOG0wSEZPSXFoWW1YXzdwcEM3bEswbUtud1U0eDhGSjBPMEZkdlNzalJ0UVhsVnVCMElCS3lmMmxtNnl5a3RxVkI2UFNpakNqMjgyaXBUc3ZxRGl3OGxkNV9RTHEtc2pQZ1ZxNTM0WW5Ka0NrSVVpSmlUTlJPMGpVeWRyX1p2U2NFTks2MlNqbmJSVFBFQjRh?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-30T09:15:45",
+   "Title": "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Wednesday Ahead of FOMC Meeting Minutes",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-equity-141545248.html?.tsrc=rss",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-30T09:12:00",
+   "Title": "Bay Street Targets To Open Positive",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ec2F0ckhjNmNlR3Y5S1B2MnNWcXlUR2FadlRHa0l3ZmVQQ2kyOE50eDJnd1g5R0ZKcUJnT0lYb3U1SnAzcXJZQVRvdERSWFpMM0pVbnFCNlBIbGQ1WS1qd2Z3NlZFQVZTWGpEV2xvNnE2dw?oc=5",
+   "Tag": "TSX"
+  },
+  {
    "Time": "2026-12-30T09:10:01",
    "Title": "Our top 10 things to watch in the stock market Wednesday",
    "Source": "CNBC",
@@ -289,90 +373,6 @@
    "Source": "The Globe and Mail",
    "URL": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPaXhGeVI4bDlKeHVnUG15a245N29hYzhZb2ZtR09PalZKR0lNaVVUX3NLV25zQ0JaY05kVUdhX3E1cVlWeEtfNTgxSkxma1FSd1g0ZkI3QlEwOFF0SmF5dlRTb1M0MmMzWnNIb0pJVzBJNE5FbUdhWnl3VG8zUkpkMkRVYVJfRWRGOFBjZ2NVbzJIQUt6MWxpYTNSQUpGYjA3eGZ2ZWlTTWVBY0E3UEVwMW1QSUFPNl82MDdmb1ViX1dRckpRMTRrT2wzZ2hmRnk3RDQyaUZ1TjlEcDZmckdWWExvZ0FUUk05Vy00dkJSX2pvc3VPTE9vTkln?oc=5",
    "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-30T09:03:08",
-   "Title": "The S&P 500 Is Adding a New AI Infrastructure Stock. Here’s What to Know Before Investing",
-   "Source": "Yahoo Finance",
-   "URL": "https://247wallst.com/investing/2026/12/30/the-sp-500-is-adding-a-new-ai-infrastructure-stock-heres-what-to-know-before-investing/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-30T09:00:00",
-   "Title": "TSX Today: What to Watch for in Stocks on Wednesday, December 30",
-   "Source": "The Motley Fool Canada",
-   "URL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbGFaWklnOERYMDFQa0cxd0RYcVBwcWtmaEp1em1VM09EaGtkZElyUmpFeTBTcTJmbjVFdm9kWE9qSUwzeHV5MjQ1RmthX2xKc0d6al8tRUxkMzVfLV9WNDhFTEtJcDl3NTJLcmxBbW5UOWxQNEZDalRfbi1pTG9ILWoxTWh1QmZPeWw4M29SUnJ5R0pqM05fMHZB?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-30T08:58:00",
-   "Title": "US Inflation Stays Hot: Why the Federal Reserve May Keep Interest Rates Higher for Longer",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUVxTnc5VlFFeWk3NzBUTEV4V0tyY2F0cEl3SnFReTV2bUhvNGZOVk5yUTN3cjFoWEtacE9mSDFvZ1FEb3p2R2VrN29DTGU5Ukctck00cldRQUJTcllaVnF0RUFlMklLamhWNlRUZ1NjUnpyWm1ITWdSYkhraVJOekliQ3E1T3FfQ0diVEhlY1h5bkF1T2FvYUxDSHJJTTBiaU9nQzJtVi1ibFM5SEJxZl9wNlJSOFctRjgzMGl1c21oR1Y5?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T08:55:00",
-   "Title": "Conflict in the Taiwan Strait Could Impact the U.S. Economy; Research Firm Estimates 6.6% GDP Contraction in First Year",
-   "Source": "BigGo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTeEhDQWt1QnBSUnY3YWRQNUw2Y05Ycl93OS1GenN0SWhiVmh3bllvWHhURzZRaVhDU1I2aWhSeEVFSzJuSTlieEZQcUlRZVFUbkpQNDc1MTllVHpxR2MwWVRTWnVST2lkNlNaOVVrOC1VX1RHWXc?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-30T08:54:18",
-   "Title": "Unemployment benefit period to be cut by 60 days",
-   "Source": "Yahoo",
-   "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRUZtRktHVHUyYUVQa1NpUE9BVlJRT1B1a0luRnhLY2dsOUY5ejZ0VmdYdmFkVkhURjJISkZLOFZidk45ZmNEWVJERnBnRFZNbE5mRjh2bWpkOHFqMGRQdlNNSFI0d1B2TjRRYXBaVjRJRTlTOUJRVGF0M2Y3VHFjWEpXSUdhb2xnMTNyN3BRT08zZnotWkE?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-30T08:50:49",
-   "Title": "Türkiye puts inflation fight, sustainable growth and trade diplomacy at heart of 2027 economic agenda",
-   "Source": "Anadolu Ajansı",
-   "URL": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQM0FfS19wRmRiWTF0UU1xRlYyZGNnbThyaDRYTjFzeWJ3Ync4ek5VcEJUSU0yb3dpX3VCcnpsYTd5OGNCT09BMW5fWTNWMEwzVHdHYUZsUkpVU2Y3YjQzNUF4WXAzekdhLXV3VHFDeHVpNVhnWFo4bWl0eVEzVW9kVTkxZEFSQ1lmcE9rNzdoMGhkT0F2MHhjSUdqRC0xSjlCckhFV0VwUW1LT2hzMlBuU1JMNzdOdGFia2d2S0VpZXV4dEZPdVNVemIzX1h3ZmM0Z0lrdg?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-30T08:49:18",
-   "Title": "Update: US Equity Futures Rise Pre-Bell as Traders Await Fed December Minutes",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-134918708.html?.tsrc=rss",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T08:41:19",
-   "Title": "Same Cash For 10 Years: Dividend Fund SCHD Left $434,000 Less Than An S&P 500 Fund",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.trefis.com/stock/schd/articles/638555/schd-or-an-s-p-500-fund-for-10-years-of-income/2026-12-30?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-30T08:37:47",
-   "Title": "Romania's GDP to recover in 2027 as inflation eases, consumption picks up - RoEM",
-   "Source": "SeeNews",
-   "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMzdiQlZOU1VCZS1MTHRwVGlSRmFnY19TcFQwVjMzZ2FBS1kxclo1c0JDdDctY3J6V2ZqandZa0xwWHg4d0lSNjBJU0t5ZnlCQUFrRFpfYjFMVHl3am9vLXZDdXVjTmpGOFVDSVFudE5ydGVIaWdSeUVqR0tuNTZjQ1dqMGdmcmFfZGlvR1ppaGMtNFY4OUZUUmVHVmJmY1hWLUFnbW81ajF3SnNDUnc?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-30T08:35:00",
-   "Title": "Inflation at 3.7%, Mortgages at 7.21%: Five Gauges Show a U.S. Economy Still Fighting Prices Into 2027",
-   "Source": "BigGo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Wc05qY3RnRXBMMzNSeHBMVTlaMUQ1OVRmcU1UMmtqOVNuVDA4MkVSUFhBYUl1bzVpbjM0cWlsX0pRM0RBcG9xLS0tV015ZV83aWRQM0RfWTFIR25pd2JwTnhGN2J3dEFfYmgwTXhRb0JQd0hwR1E?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-30T08:34:03",
-   "Title": "Russians trim New Year celebration spending as inflation bites",
-   "Source": "Reuters",
-   "URL": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SSWxZbEFoSXZUWW9ENWhDVG9kaHB3SFQ2SHh1dWpLTGtEOGh6eF9TQ1cyTFVkUWhWR3FibV9FSlY2SnlMMHdBTnFKV3ZTeEoybjlHdVBIRFN1YVhSOWtKM19Qc0VvUlE?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-30T08:30:08",
-   "Title": "Vanguard Canada Announces Final December 2026 ETF Cash Distributions (TSX:VDY)",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOVRMSjk0OU5kcEhrdk1odHBRS3N2NmtWSXRIcXhobnBDRGttLUNCakxZS084ZlJtSXlJbzlsMHFISURaVS1iSXR5Z3JsUkNqbGtBNVV2Z3pQN3pNai0wUjFJQ3NMQTJ4RlUwcUlnaDVZQXNtVHRhcUxqM2JGOC1nTUVwdnNMWkZWNWpGbjJLY3NrX1JqVTBmSVBfSWdCOGJ3TUlPZ2U5S2g?oc=5",
-   "Tag": "TSX"
   }
  ],
  "sources": [
