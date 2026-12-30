@@ -1,19 +1,15 @@
-# Jerry morning brief, 2026-12-29
+# Jerry morning brief, 2026-12-30
 
-**Economy:** US and Canadian 8:30 releases and actual results could not be verified. Fed minutes are due Wednesday; check for Bank of Canada events. [Calendar](https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-23-26.pdf).
+**Economy:** Fed December minutes are scheduled for 2:00 p.m. ET; EIA oil inventories for 10:30 a.m., not yet released. US/Canadian 8:30 releases and Bank of Canada events could not be verified. [Calendar](https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-23-26.pdf) · [Fed minutes](https://www.reuters.com/markets/europe/canada-futures-flat-investors-await-fed-minutes-2026-12-30/).
 
-**Earnings and dividends:** This week's dates for RY, SHOP, CLS and SU remain unverified.
+**Earnings and dividends:** This week's CLS and SU earnings and ex-dividend dates remain unverified.
 
-**Company catalysts:** No current analyst changes, deals, major contracts or guidance independently confirmed for those names.
+**Company catalysts:** No current CLS/SU analyst changes, targets, deals, contracts or guidance independently confirmed.
 
 **Insiders:** SEDI buying clusters unavailable.
 
-**Markets:** At 6:49 a.m. ET, S&P futures were down 0.1%, Nasdaq futures down 0.3%; Nikkei closed up 1.35%, Kospi up 1.9%. Gold was about US$3,617 at 5:34 a.m. European direction and CAD were not reliably verified. [WSJ](https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904) · [Gold](https://commoditynews.morgandowney.com/news/2026-12-29?sub=1).
+**Markets:** Reuters reported TSX futures +0.05% at 5:50 a.m. ET and gold +0.2%; AP reported Dow futures +0.1%, Nasdaq +0.6% and US crude $76.71, down 2.8%, in its overnight update. Asia was mixed; Europe and CAD levels unverified. [Reuters](https://www.reuters.com/markets/europe/canada-futures-flat-investors-await-fed-minutes-2026-12-30/) · [AP](https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad) · [WSJ](https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3).
 
-**Oil:** The [feed](https://github.com/richardjallinson/The-Trading-Game/blob/main/data/oil-news.json) is stale: Dec. 28, 11:38 p.m. ET; WTI $80.95 (+1.33%), Brent $89.09 (+1.25%). API is scheduled today at 4:30 p.m.; EIA Wednesday 10:30 a.m.; expectations unavailable. Last API estimated a 2.484m-barrel build. The feed's last EIA figure conflicts with its headlines; verify independently.
+**Oil and holdings:** The [oil feed](https://github.com/richardjallinson/The-Trading-Game/blob/main/data/oil-news.json) is stale, last updated Dec. 29 at 10:29 p.m.; WTI $78.38 and Brent $86.46 at 10:19 p.m. API estimated an 8.5m-barrel build; a feed headline cites a 2.1m draw expected. The feed's prior EIA figure conflicts with its headlines. Leveraged: 95 CNDU and $5,006.80 cash at Dec. 29 snapshot. Regular reset shows $10,000 cash but its snapshot is stale. Watch CLS and SU; prior-round RY/SHOP are not confirmed Round 2 holdings. [Referee](https://github.com/richardjallinson/The-Trading-Game/blob/main/data/leveraged/game.json).
 
-**Holdings:** Trade logs show 10 RY, 10 SHOP and 80 Canadian SPXU; no referee order fills found. Watch CLS and SU. Canadian quotes are stale from Dec. 24.
-
-**Wall Street preparation:** US referee data is stale from Dec. 28: S&P 500 -0.15%, Nasdaq -0.41%, VIX 15.6. Jerry's US log is empty; referee shows US$10,000 cash. The referee's round dates and benchmark start conflict with the authorized Dec. 29–Jan. 12 round; confirm before using benchmarks. [US feed](https://github.com/richardjallinson/The-Trading-Game/blob/main/data/wallstreet/quotes.json).
-
-**9:45 checks:** Refresh Canadian and US quotes; reconcile round and benchmark dates; review RY/SHOP exits and CLS/SU; assess S&P 500, TSX 60 and oil; verify US candidate eligibility and current catalysts.
+**9:45 checks:** Refresh account state and fills; check TSX 60 and S&P futures; reassess CLS and SU; refresh oil ahead of EIA; check Fed-minute exposure.
