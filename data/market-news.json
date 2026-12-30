@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-30T14:06:11",
+ "updated": "2026-12-30T14:21:10",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7392.25,
-   "Change %": -0.84,
-   "As of (ET)": "2026-12-30T13:04:59"
+   "Price": 7378.0,
+   "Change %": -1.03,
+   "As of (ET)": "2026-12-30T14:04:59"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27792.5,
-   "Change %": -0.81,
-   "As of (ET)": "2026-12-30T13:04:59"
+   "Price": 27729.5,
+   "Change %": -1.04,
+   "As of (ET)": "2026-12-30T14:04:59"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50394.0,
-   "Change %": -0.82,
-   "As of (ET)": "2026-12-30T13:04:56"
+   "Price": 50313.0,
+   "Change %": -0.98,
+   "As of (ET)": "2026-12-30T14:04:59"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35397.16,
-   "Change %": -0.38,
-   "As of (ET)": "2026-12-30T14:06:01"
+   "Price": 35362.8,
+   "Change %": -0.48,
+   "As of (ET)": "2026-12-30T14:21:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 16.87,
-   "Change %": 8.49,
-   "As of (ET)": "2026-12-30T13:51:01"
+   "Price": 17.06,
+   "Change %": 9.71,
+   "As of (ET)": "2026-12-30T14:06:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 5.06,
-   "Change %": 0.0,
-   "As of (ET)": "2026-12-30T13:51:04"
+   "Change %": -0.08,
+   "As of (ET)": "2026-12-30T14:06:04"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6928,
-   "Change %": -0.17,
-   "As of (ET)": "2026-12-30T14:06:12"
+   "Price": 0.6932,
+   "Change %": -0.12,
+   "As of (ET)": "2026-12-30T14:21:12"
   },
   {
    "Name": "Nikkei 225",
@@ -165,11 +165,88 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-30T14:16:53",
+   "Title": "Dow Jones and S&P 500: Tech Selling Deepens Ahead of Fed Minutes",
+   "Source": "FXEmpire",
+   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0s2Q1ZHMmFRVmNaZGdEMld4QnhMUElSZ0pDT0xSZ1lhMlZlTzFRbFVpOE5vN2VuSm5PbWFabmE1dnU4dGxMb1N3andZNTJWZU1ycnd1WkM0SVBCOVNPMjBQd0p6azRQRTFXZ0xycC0zNkNHX2haOHBXZGFBUGladXdKSVNtbF9HaGZ1bWhpakJvMXhrLWdqQUoxdUREbTIyZlNabDUtRklvd2xRWW1EY2QxQQ?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-30T14:13:00",
+   "Title": "Fed Minutes Reveal \"Almost All\" Participants Favor Further Rate Hikes",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSUs2NUg0cjBiR3dscFBPb3BlYnRrcmQ4Z21QVG43ZllRMDJsWDUzdWJpZi04N0xscm9fOG56dGx6SE4waFlLdHA1RVB6cnpvTE85cWJ4NV9IaGRkV0pDQU1FeFJCZGhtWUNBVlNmNF9SNWR1MWJoclNzVnZLaEZsSmxuRWNYWGQtbWF1R1hhRmpWV1M3a24wdEpaWE92UnhW?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-30T14:11:08",
+   "Title": "Iran’s Regime Prepares Fuel Price Increases as Official Inflation Approaches 100 Percent",
+   "Source": "National Council of Resistance of Iran - NCRI",
+   "URL": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMEhpVXk4enlTdW5rQmNMaW85ODY1anJ3QzhZeExoN1VuSDQxWndzLVVKLUQzbDlnS19RQTBOM2h6aG1HYlA4cEtKNXdFUktPYWRSNHNIZnl2TVRKTWFQZzJqZE9MamVXMUo0NjNINkVVZ0drMG5RY1psZnRndHFYUG1uVDNaOU1rWm8wbWUwUWVPN0JsTVZydEM3bno5a0kzd0pDU3lVMWJXV2VKLWlmSjlJcHlLaFN0OVVqeGZ4MlBzRDl6WmQzag?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-30T14:11:00",
+   "Title": "Fed Officials Worried This Month That Inflation Progress Has Stalled",
+   "Source": "WSJ",
+   "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-30T14:07:17",
+   "Title": "TSX Today: This Canadian Stock Just Matched the Market’s Entire 2026 Gain in Less Than 4 Hours",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPWWZBZENlWDRTUktYTm1FLVJCZnFFdEk3MzdkX2FjX2U4VGFPcXd1SXM4YjVQTkQ0R0plY195OE1zNmc1U0psZnV4OTdaLTRVX01XclBVQ09hdTVWOVotQ3drZy0zdlZuLW5SUTdPQjZlYTZqbkNodEtLYTdySWFhSjA4emtjaV9Za1hMYUQyWXNmNmJJSm02WUJ0eXU4OGt6QTRfa0tlaTB6cnhCTG1SYjV4b2ZZeDczWGs3R2VqLUtldlZJTzN0TFJBQXV4eDRpLXk0Sm1tMkhLVDRNY0hEUEt2NzR1cm4zM2hxN095bXlRU3RXenE0TDdTTTBoaHJGNnRkUjdEdHBmdw?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-30T14:07:00",
+   "Title": "MORE FOMC MINUTES: 'MANY PARTICIPANTS WORRIED THAT ELEVATED INFLATION MAY BE BECOMING ENTRENCHED;' GLOBAL ENERY 'STILL NOT NORMALIZED'",
+   "Source": "TradingView",
+   "URL": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOM0lKNk82Vk54ZXBKN3JCY1dvYTV1cG9RYW9LRndIam1oTmlmb3ZIN3VFNV91N2pkNUFOYUwwSUJFNW0zUFMxeklhWUMzU2JFb1MzNmhXZVhkamdNekxSYnF2VWx5OTNnaTBzYXVhR2c0Zjk1ZTF6ZW5ZT0Z5WUxMN2Z2U0RtM3FGUUpGU1pTZS1ySEg4QmZnellwOUE1Z0duSHpWSTZNam1aeHd1NURDMzVhaUFtN1NVMmhaTVdOQVhKQXl3R21VQ3kyajlxM1lOWF8tZXJhcHpWNEk5bjFpZzgwUkkyR0NGMi1WdWZVOG5xTVVOcVpnRk1vS2RoTWxEdVlqMmFpQi1GLURsYTdHZDNnTmVSQQ?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-30T14:05:00",
+   "Title": "MORE FOMC MINUTES: 'MAJORITY OF PARTICIPANTS EMPHASIZED THAT INFLATION WAS BROAD BASED;' EX-HOUSING CORE PRICES 'REMAINED ELEVATED'",
+   "Source": "TradingView",
+   "URL": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcXlSMENuQXV3WnJqUWR2aXcteFY2WXRNbHRfQjR3MHZLcms3SXVZaWgtLXZEUzhYbGdVUWt5Uno2ay1TZWlBT241T0R2OThKNFRyY0lVdE10ZWxlek5TY2VaTlF5SDVnS0syR1l0VnNLYzhUSFhQUmh6MmxDTjdmc3F6OHIzM2VkbUtsNjRqN3VWSFVINUQweGVoVHZVX3BlbTFYNUdIci1hSV93WnZTcVpIbllrQ05XR1VGUkN4eHRNYk93eW1nWEJ2OENXQnJweWRsZWZUclNNMjN3YWhIenpFU29WRWFhM1dJSW91eG9zVVkxOG9wN1pHdG5DajdhTXVVVDJBa0t1TTlmY2t6eUdR?oc=5",
+   "Tag": "Central banks"
+  },
+  {
    "Time": "2026-12-30T14:04:24",
    "Title": "Fed Officials See More Rate Hikes As Inflation Progress Stalls",
    "Source": "Forbes Middle East",
    "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX1YyOUpXMGVpeFY4MUMxMmdPMHZYa1lzUXI5UmlDM3ZMWEpaZU5HY2FkOUZYckY5cThIRlhicUQ4bGE5ZlhoaElCVFhLRGJJdmVPcS12VWNSUjZYR2M3dG1MVmV2UnN4d0hFQ0l5Z0d5QU9vVi1LNnVjSHIzc3pQb0EtZVpQU1FrdGwzRmJNYVM4ZkFMaktwOGlfYkR4TkZqcExUcUxqYlQwWHFxTVU2N1R3aDR6cFIzRnc?oc=5",
    "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-30T14:04:00",
+   "Title": "Savara (NASDAQ:SVRA) Stock Actively Traded Today: Third Quarter Results and MOLBREEVI Regulatory Review",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTFk1cDViWDRjcDczdXVPMk9YTTZFcHRGSFZjVlNPVy1JVjkza284WUtkZXdsZVR3Z1ExelBMTHhmbkZPT2w5SE5rMmlZRWJXc0hIOHVHV3FrWWNFSUx0WGN4WE84b21vVFpoQXpZbnA0V1RwaWllOHU5TFl4VEZ4ZGoxQkl3VDM1QzVsN3pVRmtoc284VWEzRU9Lbi1CY1JvUy1HSkJEc0RJSUlvdl90WTc4eUVURmM2WGhnWDhmRk9qNHRvRVRwZlVRZkxIeUk?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-30T14:04:00",
+   "Title": "Sight Sciences (NASDAQ:SGHT) Stock Trades on Heavy Volume: A Look at Third Quarter Results and Raised Revenue Guidance",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUXF2bk1VNHAyaFZyNGVjOGF4SVYtN1NQeENNZVJESTVRYnZCWC1CYURQdEtPeFRYWDRsNVZVOEY5OEY2MTl1aDVpTTIwem9OZzhlcDlMcUpLWmdHZWR6RzZXeFFBR2Jld0xsNWpUTmVkTUF6SjB2SkNqQkRWcWFGdVM4UXpybWdPTS1saDIyejN3UFBmTzYtNEhGQ1doT09NNjgyaXVTREV2NUhuUTEyTVlHM3pGclFNVHZvdFFFNjFZQTk1SXg3RW1vd2d1cHhkSnYzUVlNZExSS2FQMXdRUnpnWQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-30T14:04:00",
+   "Title": "Inside the Third Quarter 2026 Results and Raised Revenue Guidance: Senseonics (NASDAQ:SENS) Stock Sees Unusual Volume",
+   "Source": "kalkine.ca",
+   "URL": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTGxRWkkxSUNITWZGZUxlbUFUMHBJZmNWaUdmcjNuLXhBRk14WTEzdGxYOGQxRFBkV3p1TzFnV285S3lRZDlzOFo3R3l6RV81bVBXdEpJZjJ4Ql9yQ1h5OW5uNnRqbHFkY1FDWGRwemNvcVRsaEtQbkZIaUVJckE0RTAzOEphblVGYnJaYU1JMmFZT1U4WDNqeWl3dDAzSDVjT0ltc1Ruc2hXVUg1RmM4NTRnXzJyWlVrWGJsR3JVdnZJTVBhZHBPLVdNWFhKZzAtQ2JILUVGeWtPZHRXOEdHT3pB?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-30T14:02:55",
+   "Title": "50 Years on Top Isn’t Saving Ford Stock",
+   "Source": "Yahoo Finance",
+   "URL": "https://247wallst.com/investing/2026/12/30/50-years-on-top-isnt-saving-ford-stock/?.tsrc=rss",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-30T14:02:00",
@@ -179,6 +256,13 @@
    "Tag": "Central banks"
   },
   {
+   "Time": "2026-12-30T14:01:27",
+   "Title": "Wall Street’s Hollywood Stock Picks for 2027",
+   "Source": "The Hollywood Reporter",
+   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM19pSTZjZUk4VDBGNU1OM000UEt6U1o1NWxnYUhsRURDd1U5WWFEeVBBblY0UXJnbDNiSG5OQ1VCMXozdnZfZTgzeXBnYVA2MXZ6TkF3WHlOcUZGYzJ4MmxjS09GOXVCeGRIZkQ3UThQdC1vaDQyLU02aXNwbVduUmJjWVZzMDlsd295R1pqZks5ZGc0bkswWkdRZ0xQM2tSYTBZRk1Kc1JDczg?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-30T14:00:01",
    "Title": "Fed Minutes Show All Officials Supported December Rate Hike",
    "Source": "Bloomberg",
@@ -186,11 +270,25 @@
    "Tag": "Central banks"
   },
   {
-   "Time": "2026-12-30T13:50:00",
-   "Title": "TSX Today: This Canadian Stock Just Matched the Market’s Entire 2026 Gain in Less Than 4 Hours",
-   "Source": "The Motley Fool Canada",
-   "URL": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS05PNmp4VDdENmhMUTZ5bFk4cGxaZXFSbmoyT000RVg3X1pXNEstZDhDYTJQMXN6MW15TWhMQXJ1dWh0WDZsd0RMaThGV3FHampmWm0zbUJZc1ljY0o5a25nMS1qamREVFVVOHhyV3BGZzV5SU5pMURJcmNMZUlBYlNCR1RqcHE3Q19SV1hZNUR5dGNJanJQMXc2ZmhIWUdtZC0yemtFMVpRMmVXMWdmcG4xSTJqM29uNWVzMHpsd0VDQQ?oc=5",
-   "Tag": "TSX"
+   "Time": "2026-12-30T13:59:11",
+   "Title": "European medtech stocks: valuation map and Smith & Nephew outlook",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/healthcare/articles/european-medtech-stocks-valuation-map-185911972.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-30T13:49:45",
+   "Title": "Update: US Equity Indexes Fall as Markets Weigh Diverging Signals From Washington, Havana",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-markets-184945804.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-30T13:45:00",
+   "Title": "Triad unemployment rate rises slightly to 3.5% in November as stagnant job market holds",
+   "Source": "Winston-Salem Journal",
+   "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM1R1S0VFM0tjSnFTc3JkUG1xMzkzM1RmQVo3MXFiREszRG9uaXZ5WHk0WWNMbnl3akdlT3RORG42Q3NFRXZCZnBlVFJBNnBOUTBhaWhFdkwySGgxX1Z6Mmg3TzBkM29tY2RMLXk0Q3pfTXlUU3Vvel9GamZ0eDVNdUZQd3NDYmVSUE8xNnFzem42QXBGNUwxR2p5Wm5aSklmd2xsQzhB?oc=5",
+   "Tag": "Economy"
   },
   {
    "Time": "2026-12-30T13:38:26",
@@ -274,104 +372,6 @@
    "Title": "Core PCE Inflation Accelerates to Three-Year High",
    "Source": "LBM Journal",
    "URL": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaUw1cHdSVGJwMEJ2V0Q1Z2RZUzZBOEtUZl95MVZJT0xUSXZVVnRkN1FoN2M1ZGpYX0drWDlMNHBLRkRacXFwNlNKZ3hqbGM4cmpkR0RyQ2NDOVBJMXNpQ21vQzNtSEthTFkwaDJlS01LdVZENGhoQ3dRMUh0a0R5OGdMQ2w4R3kyNUxycnRuVFNzSW9KVDFPaU9RdWd3eE14ZWJtbkcwbTBVZnRuMU1ucUpMeDJyWENwN2ljYlI1eGQ4UnE2bzM3U29uN0JvQ2tFaV8xYTVHZWVsMVBHeE9MMVBnQ1FKV296VU5R?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-30T12:49:04",
-   "Title": "Polar Power (NASDAQ:POLA) to Consolidate Shares 1-for-15 on January 4 in Bid to Protect Its Nasdaq Spot",
-   "Source": "kalkine.ca",
-   "URL": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVzF3TEZhSEZmWXZkOFpNdTM2VURHRU5lQ3JtRmd1MlJVREJBV1gtMC1xelEwb0dhVzZYbllHU19WNkVfUzc2aERKbkVjY3JPRm5kQktUSGpyUXgxU2Vzd1B1UmdxS3JiYWRqcFBsdXlUQjR2WXdKNUhoZFkzWUZ3LThJR1lHNzB2NmdTS2s0U1cxNmQxNjh1aENBbkRZYTQxYkh5SlpWWHBwczJ5dlJ3cTViZGwzRmJxUl9PQXQ0RnREMmdTV296RHA1bw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-30T12:43:40",
-   "Title": "Haoxin Holdings regains Nasdaq minimum bid price compliance By Investing.com",
-   "Source": "Investing.com Canada",
-   "URL": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMXdsUkJqcjhLbG9pNVRFcmdxcDFsbnR3LXR0QS04SkhTakxNdS1fbmNna19uUjluMVhKM3JqSkdSQkRHUGRPb3JMbHhWd1MyenBnRTVKUjBmbEpvTHBleGlERktlUms5VEREalQ5U3Qxc1Y2Q3RKTlBSS2pXU3dnakhYZThpbDRNeG81aURQOEpRWjVlcTlIemRpazV6QVNCS1dRNzN2MEl5LVhUOEVXX2o4djhPS0tlcTJ1WQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-30T12:42:05",
-   "Title": "Form 424B2 ROYAL BANK OF CANADA",
-   "Source": "StreetInsider",
-   "URL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU3Q3MUVpcXZFa3lXWnFGVERiYWl4SjVWcU0tOTBDQ3VMZXd5ZGlhYXRQRnNNRVBBUVluUG1DZXp3MXE5N29faS1fQ01rR2x6X0FXZEhOVmZTeHZ4TTZyV1VEanZvN0l1dGVJWWtOLUl5RGRvRW52UV84VUJvTnpxUWFDMHpoN3FZeWxLM05XTUY?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T12:37:44",
-   "Title": "US unemployment falls, but job gains remain concentrated",
-   "Source": "CEO Magazyn",
-   "URL": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTjh4cUxPV0xGMlR4NU9WWjI4NTRQRkpXWk5vRm5uOUt4bXNZT0NPdFlmZnJYSjNLSGRXNFl1dWdBclI5alhuLVBwcy11X21zazBvR19Bci1SdnJqNGo2dkxIUHViU05EelpqNW1wMzA?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-30T12:36:00",
-   "Title": "Gallatin County unemployment rate lower than state, country",
-   "Source": "Nonstop Local News Montana",
-   "URL": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRHBzekExcDFmQ2ZMUm45d3o4X1ZaUGhVanVNaFRBWjVxZWlQc2c1SzhXdHJVSHdVZ3VzZWlibGNIMVJHQTduSEJDSUljODAyUmdhXy05MTZteHZYY1VCaDZrcV94Q2xYemo5eUx5SjMyeHBIdWMwZkRYUWJqelMyUWVyUWUzRkE5Qy1aOUJ0eldUTWxveFd6d1M2MFNaU1hPdkVHUTIwV0hrSlNmVFRxakJKVVdsUXFrZFdHOE9wZWxYdTE3YmhTcmRXRVJibHNoeEhtR0Q1N28zcTZjSVZHdDFLcVI0Zw?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-30T12:35:19",
-   "Title": "S&P/TSX composite index drops in morning trading, U.S. markets also down",
-   "Source": "Castanet",
-   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRUNaOFBvQTgwUEZ3OU1jMFhLMEdCWXFta2tOWGlOLVE4Wmw1bTVkV08xSi1RUEVpMUJTY0pYZ0hIOV9ZOGVKZmJSM1N5d3JkRHBxX2JTV0RCNjRaZFBYdEZSYjBOZ1o3SE1wU3dUbzgzVjRKOHg0NHZOZ3Y1d1JfV2VBZHNUck1XNkUwaGVrYVF5eWZFY1BsemVSM2N2LWZJakxRbHdaLUplNHd5OEk4VEVxbUg1aGs?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-30T12:32:27",
-   "Title": "Investors brace for Fed minutes that could give insight on inflation battle",
-   "Source": "Forex Factory",
-   "URL": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN3BHMnBKQlpmQlpTNGxzdjFIeW9PSDlFeWFKLUk5djVxZEpaQmdndGNVS2Z0QkQzM0pUMUZHSGxmYWNFNTAzNjFYTzZ5OEFkVE53Zy1aSVJ2Qmh4S1d3eWhUY0REZ1RkS184Y1RobkNEd2UxMzZjdlVhOHBMWk8zR09HbnI2RWxKa3lTcWtTYS1FQXfSAZgBQVVfeXFMUGNZNFlXWlJhNkN0VmsyaTlHTkJ5U0drOUlfQWpQa1pXbkNiOHpFZ1I4bFZ6UlN4U0w4akk0QzRGdE1uLVhmQVNGMWdqdDdXSG1wenNsZ0ZEVzFKUUQ4dmQxRHhVeGVnXy1QVF84aGhmSGNzVFlDazk4WFZveEJnTG9TbjJkUDNzV2RjT25Wa3Vmck9tVTlxMTU?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T12:26:11",
-   "Title": "November unemployment in the United States",
-   "Source": "Nonstop Local News Montana",
-   "URL": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaF9sLXJIUWdaR3NKeTY0MjdMWnhpUU5ib0hxOGF5eWJRVmktZWlzNzhBSy1rQzNvam9qWndPeXJMc0M4UE9MUUtPZmlfdXA0N0VZQnhfdFpRMC13WkhHcm5MenB0ZHZtRUk0ZG5PYmZsMFZrcVB4WXhLeGdMZW9qZ1lhdzhQcnNBSHBTY3F5WHN4ME5lV2s0Sm52ZllzUDl0dTFYem0xcXJEaFp6THB4OEoyMnY1R2RRRjdNZVMzS25FT2YyQU5XTkNIY1E0Zw?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-30T12:23:42",
-   "Title": "Wall St wobbles as AI recovery fizzles out ahead of Fed minutes",
-   "Source": "Reuters",
-   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T12:23:25",
-   "Title": "Cerebras Systems Inc (CBRS: NASDAQ) Stock Price & News",
-   "Source": "Google",
-   "URL": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yd3N5NlRYX0FWcnBEcHlFaFd1RVZDWU15cnBBck0wZndtNTg2bTIzYWtVSVoyRF81ODRSczlTaUc4UUs4MVFwZW5kNUptRzNtT2EtWWN2N3pnWWpC?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-30T12:23:07",
-   "Title": "US stocks slide for third straight day as Wall Street rounds out final days of trading in 2026",
-   "Source": "Yahoo! Finance Canada",
-   "URL": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMno1bGhDVFpISjZ0WnZtaEk4Z0t2UXhzdUN4b2RyQzJWXzVQSG0yT01uZnFvbGszVU5XVExYYzN6Z3h5dHlZclRYUzM1N1JXUzZLdzlOaGdCa25XSmhWUmxveDdoc3lMWFl0QzJxRkd4N2ZqMHFPS25hbFpJN2h2NXBka3RqVmVOSnc?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-30T12:23:00",
-   "Title": "Haoxin Holdings Limited Regains Compliance with Nasdaq's Minimum Bid Price Requirement",
-   "Source": "Yahoo! Finance Canada",
-   "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUFlTNF9EdUxER0NBZlRZUnRVVnpPYkNjNHNZbGRmNTMyUmRfN3J1eXlWWFdOTWw3X3d1ZHB1V0k0MFVMeGtRWkpmWC1iSGphblh1TVVZZzFwaG5iVGFDZ2I1TWpXbHdCZS15VS1mNnNkZGt0cFMwNzBMS21rODdxOEd4MTBxWkdUYzJoZ0Y0bnlZdWRfS2c?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-30T12:13:37",
-   "Title": "How Far Is the Fed Willing to Go to Smother Inflation? Meeting Minutes May Offer More Clues About the December Vote - and the Next One.",
-   "Source": "Moomoo",
-   "URL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORVVVRFh1Rk5iRXVzRTRSVldKU0hNTmZhVDdZNzB2MGIxdHlsM3NackFOSm1GclJhOGViZEgwZkM2S1FWU0lMZzdOZ3UwbEM1TThXMmdIcTBfbUdQaTVMc1VEUlhtajR5aEVsOWFGaUpnbmpEbklQUk02MFJNZFBfWksxbGthNzFHLTl2bFlIWjU?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T12:11:00",
-   "Title": "Map Shows US Cities Where Unemployment Is Rising Fastest",
-   "Source": "Newsweek",
-   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVJnY2VINy1ub0FwVjRvUldvTkkwRTJ6eXd1Q2pUYlN2Ny02LU00UGNZbVdVVGw3SEtLbml1bzNINnpUR1BoUnN0UXNKSVotNWV2Q2VoZUowMWo0SElXbWRFYzJlZkpSaE1BOWFBc21IWjZOd29FQld2c1otQlY4b3RHcXVuNGkwTE5YeUJkS3dhOEt0?oc=5",
    "Tag": "Economy"
   }
  ],
