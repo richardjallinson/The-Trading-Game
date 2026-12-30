@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:51:57",
+ "updated": "2026-12-30T11:51:01",
  "date": "2026-12-30",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
@@ -109,6 +109,19 @@
      "3 days later %": null,
      "Since %": -0.17,
      "Verdict": "Sale was about right."
+    },
+    {
+     "Game": "Leveraged",
+     "Time (ET)": "2026-12-30T11:47:00",
+     "Action": "Buy",
+     "Ticker": "SPXD",
+     "Shares": 538.0,
+     "Price": 9.53,
+     "Reason": "Bought SPXD with the freed cash because US stocks are slipping and the fear index is up ahead of the 2 PM Fed minutes, and it cushions my TS",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
     }
    ],
    "Mistakes": [],
@@ -175,10 +188,46 @@
      "3 days later %": null,
      "Since %": -0.36,
      "Verdict": "Flat so far."
+    },
+    {
+     "Game": "Leveraged",
+     "Time (ET)": "2026-12-30T10:51:00",
+     "Action": "Sell",
+     "Ticker": "SPXU",
+     "Shares": 119.0,
+     "Price": 33.36,
+     "Reason": "Exit 2x S&P 500 bull as US stocks slip below their 200-day average under 5% Treasury yields ahead of this afternoon's Fed rate-hike minutes.",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
+    },
+    {
+     "Game": "Leveraged",
+     "Time (ET)": "2026-12-30T10:51:00",
+     "Action": "Buy",
+     "Ticker": "HOD",
+     "Shares": 209.0,
+     "Price": 18.89,
+     "Reason": "Rotate into 2x inverse crude oil after today's surprise 5-million-barrel EIA inventory build reinforced oil's sharp multi-day downtrend.",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
     }
    ],
-   "Mistakes": [],
-   "What has worked": []
+   "Mistakes": [
+    {
+     "Game": "Leveraged",
+     "Ticker": "SPXU",
+     "What": "Lost -1.0% round trip",
+     "Kind": "Dip/turnaround",
+     "Bought because": "Deploy the rest of our cash into the 2x S&P 500 bull fund as low fear levels and steady dip-buying keep the broader U.S."
+    }
+   ],
+   "What has worked": [
+    "Leveraged Dip/turnaround: 1 closed, 0% wins, avg -1.01%"
+   ]
   }
  },
  "backtests": {
@@ -5152,8 +5201,8 @@
     "Corr": 0.08
    },
    "Canadian dollar": {
-    "Beta": 0.97,
-    "Corr": 0.15
+    "Beta": 0.86,
+    "Corr": 0.14
    }
   },
   {
@@ -5172,8 +5221,8 @@
     "Corr": 0.68
    },
    "Canadian dollar": {
-    "Beta": 1.47,
-    "Corr": 0.34
+    "Beta": 1.4,
+    "Corr": 0.33
    }
   },
   {
@@ -5192,8 +5241,8 @@
     "Corr": 0.73
    },
    "Canadian dollar": {
-    "Beta": 1.55,
-    "Corr": 0.37
+    "Beta": 1.48,
+    "Corr": 0.36
    }
   },
   {
@@ -5213,7 +5262,7 @@
    },
    "Canadian dollar": {
     "Beta": 2.12,
-    "Corr": 0.2
+    "Corr": 0.21
    }
   },
   {
@@ -5232,7 +5281,7 @@
     "Corr": 0.61
    },
    "Canadian dollar": {
-    "Beta": 1.88,
+    "Beta": 1.87,
     "Corr": 0.2
    }
   },
@@ -5252,7 +5301,7 @@
     "Corr": 0.78
    },
    "Canadian dollar": {
-    "Beta": 0.72,
+    "Beta": 0.7,
     "Corr": 0.12
    }
   },
@@ -5272,7 +5321,7 @@
     "Corr": 0.66
    },
    "Canadian dollar": {
-    "Beta": 0.71,
+    "Beta": 0.69,
     "Corr": 0.16
    }
   },
@@ -5292,7 +5341,7 @@
     "Corr": -0.05
    },
    "Canadian dollar": {
-    "Beta": -0.28,
+    "Beta": -0.27,
     "Corr": -0.12
    }
   },
@@ -5312,8 +5361,8 @@
     "Corr": 0.05
    },
    "Canadian dollar": {
-    "Beta": 1.01,
-    "Corr": 0.35
+    "Beta": 0.96,
+    "Corr": 0.34
    }
   },
   {
@@ -5332,8 +5381,8 @@
     "Corr": -0.05
    },
    "Canadian dollar": {
-    "Beta": 0.99,
-    "Corr": 0.29
+    "Beta": 0.95,
+    "Corr": 0.28
    }
   },
   {
@@ -5352,8 +5401,8 @@
     "Corr": 0.8
    },
    "Canadian dollar": {
-    "Beta": 1.32,
-    "Corr": 0.36
+    "Beta": 1.26,
+    "Corr": 0.35
    }
   }
  ]
