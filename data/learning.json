@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:30:06",
+ "updated": "2026-12-29T20:19:03",
  "date": "2026-12-29",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
@@ -3182,12 +3182,12 @@
   },
   "XUT": {
    "Ticker": "XUT",
-   "Days": 252,
+   "Days": 249,
    "As of": "2026-12-29",
-   "Year %": 28.14,
+   "Year %": 27.78,
    "Daily swing %": 0.68,
-   "Any 5 days %": 0.5,
-   "Any 5 days up": 0.67,
+   "Any 5 days %": 0.51,
+   "Any 5 days up": 0.68,
    "Today": [
     "New 20-day high"
    ],
@@ -3201,10 +3201,10 @@
     },
     {
      "Setup": "New 20-day high",
-     "Times": 60,
-     "Avg next day %": 0.16,
-     "Avg 5 days %": 0.56,
-     "Up after 5 days": 0.67
+     "Times": 59,
+     "Avg next day %": 0.17,
+     "Avg 5 days %": 0.55,
+     "Up after 5 days": 0.66
     },
     {
      "Setup": "3 down days in a row",
@@ -5159,8 +5159,8 @@
     "Corr": 0.08
    },
    "Canadian dollar": {
-    "Beta": 1.2,
-    "Corr": 0.19
+    "Beta": 0.96,
+    "Corr": 0.15
    }
   },
   {
@@ -5168,7 +5168,7 @@
    "Symbol": "ZEB",
    "Oil": {
     "Beta": -0.13,
-    "Corr": -0.29
+    "Corr": -0.3
    },
    "US 10-yr yield": {
     "Beta": 0.31,
@@ -5179,8 +5179,8 @@
     "Corr": 0.68
    },
    "Canadian dollar": {
-    "Beta": 1.58,
-    "Corr": 0.36
+    "Beta": 1.47,
+    "Corr": 0.34
    }
   },
   {
@@ -5188,7 +5188,7 @@
    "Symbol": "XFN",
    "Oil": {
     "Beta": -0.14,
-    "Corr": -0.32
+    "Corr": -0.33
    },
    "US 10-yr yield": {
     "Beta": 0.26,
@@ -5199,8 +5199,8 @@
     "Corr": 0.73
    },
    "Canadian dollar": {
-    "Beta": 1.66,
-    "Corr": 0.39
+    "Beta": 1.54,
+    "Corr": 0.37
    }
   },
   {
@@ -5219,8 +5219,8 @@
     "Corr": 0.54
    },
    "Canadian dollar": {
-    "Beta": 2.0,
-    "Corr": 0.19
+    "Beta": 2.12,
+    "Corr": 0.2
    }
   },
   {
@@ -5228,7 +5228,7 @@
    "Symbol": "XMA",
    "Oil": {
     "Beta": -0.31,
-    "Corr": -0.31
+    "Corr": -0.3
    },
    "US 10-yr yield": {
     "Beta": 0.71,
@@ -5239,8 +5239,8 @@
     "Corr": 0.61
    },
    "Canadian dollar": {
-    "Beta": 1.79,
-    "Corr": 0.18
+    "Beta": 1.88,
+    "Corr": 0.2
    }
   },
   {
@@ -5259,7 +5259,7 @@
     "Corr": 0.78
    },
    "Canadian dollar": {
-    "Beta": 0.7,
+    "Beta": 0.72,
     "Corr": 0.12
    }
   },
@@ -5279,7 +5279,7 @@
     "Corr": 0.66
    },
    "Canadian dollar": {
-    "Beta": 0.73,
+    "Beta": 0.71,
     "Corr": 0.16
    }
   },
@@ -5299,8 +5299,8 @@
     "Corr": -0.05
    },
    "Canadian dollar": {
-    "Beta": -0.26,
-    "Corr": -0.11
+    "Beta": -0.28,
+    "Corr": -0.12
    }
   },
   {
@@ -5319,8 +5319,8 @@
     "Corr": 0.05
    },
    "Canadian dollar": {
-    "Beta": 1.1,
-    "Corr": 0.37
+    "Beta": 1.0,
+    "Corr": 0.35
    }
   },
   {
@@ -5339,8 +5339,8 @@
     "Corr": -0.05
    },
    "Canadian dollar": {
-    "Beta": 1.06,
-    "Corr": 0.3
+    "Beta": 0.99,
+    "Corr": 0.29
    }
   },
   {
@@ -5359,8 +5359,8 @@
     "Corr": 0.8
    },
    "Canadian dollar": {
-    "Beta": 1.38,
-    "Corr": 0.37
+    "Beta": 1.31,
+    "Corr": 0.36
    }
   }
  ]
