@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:28:08",
+ "updated": "2026-12-30T15:36:07",
  "prices": [
   {
    "Name": "S&P 500 futures",
@@ -25,16 +25,16 @@
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35373.0,
-   "Change %": -0.45,
-   "As of (ET)": "2026-12-30T15:28:01"
+   "Price": 35381.39,
+   "Change %": -0.43,
+   "As of (ET)": "2026-12-30T15:36:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.36,
-   "Change %": 11.64,
-   "As of (ET)": "2026-12-30T15:13:01"
+   "Price": 17.11,
+   "Change %": 10.03,
+   "As of (ET)": "2026-12-30T15:21:01"
   },
   {
    "Name": "U.S. 10-year yield",
@@ -46,9 +46,9 @@
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6931,
-   "Change %": -0.13,
-   "As of (ET)": "2026-12-30T15:28:09"
+   "Price": 0.6929,
+   "Change %": -0.16,
+   "As of (ET)": "2026-12-30T15:36:08"
   },
   {
    "Name": "Nikkei 225",
@@ -165,17 +165,24 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-30T15:27:30",
+   "Title": "What did the Fed minutes say today? Almost all officials expect more rate hikes",
+   "Source": "Nacionale",
+   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNE5JQnhuV3U3Mmc1RXNlWVQtYjBIUDBZYVBhWXpYbTM0TmVDbTJOUkNpN083UjVXcVh2UFhJenBLMWoweDh0ZEdINDRMalIzd0NFYlIyRXNPTjRNR1dWVlVtZ19wZUl2Yk0wZlhFYjIyNWtBMUxLR2tmd29kdTZ4Z19vZXd4b0o5c0NqZzdESnRrTGYyUFVCY0lmS25oVm1qNy1TcUhqUk44Rm1BTW9KdzJNYw?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-30T15:24:31",
+   "Title": "News | Increased Bank of Canada policy rate pressures 10-year bond yields",
+   "Source": "CoStar",
+   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQnZ6d1FTUVlHNzJGNm9LUXRsckRlbHFTZF82ajZMaFAycHJud3ZaU0dkTGJiYUU5TGlkSkZKLVVrUWpkZ2lTcVV6TXdfR2YzZlJyRllNdUtEU2VtNzZoNkRtenluY3VTUUVYLTdiYTZyZ3NfRldMN24wX2V3NFRPbmxuam5LM2sxeXFndmEtcU9GU3JOYnZ0enpmTFQzN3pLODIyVUpkdGlZanc?oc=5",
+   "Tag": "Central banks"
+  },
+  {
    "Time": "2026-12-30T15:22:26",
    "Title": "Almost All Fed Officials Backed More Rate Hikes Amid Sticky Inflation, Minutes Show",
    "Source": "www.marketscreener.com",
    "URL": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVy1pYVU2VURxanJpcEFHVGNLeG5WWHBEbng0ZVRPVHRzTEVPVThYcnUxMWNlQjFGSU5IU1pFX1p0REdNWk94QW1DQms2Nk5fYmlsaW5tejJvanFJU3ZzMXYtM25sUl9NQmltamdXZ3FDdGJWNG1LWmk4REg1cm41RHhtR1NoOU5ONnQtVzFxb1REdVV5YjhXNFJJVXp6VXk2YjFlV1h5RDcxcng4MEJ6MVE1ZUU1cXV4UUJ1WlNfNUFGUHIya0lVRmxXakpMempM?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T15:22:07",
-   "Title": "News | Increased Bank of Canada policy rate pressures 10-year bond yields",
-   "Source": "CoStar",
-   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQnZ6d1FTUVlHNzJGNm9LUXRsckRlbHFTZF82ajZMaFAycHJud3ZaU0dkTGJiYUU5TGlkSkZKLVVrUWpkZ2lTcVV6TXdfR2YzZlJyRllNdUtEU2VtNzZoNkRtenluY3VTUUVYLTdiYTZyZ3NfRldMN24wX2V3NFRPbmxuam5LM2sxeXFndmEtcU9GU3JOYnZ0enpmTFQzN3pLODIyVUpkdGlZanc?oc=5",
    "Tag": "Central banks"
   },
   {
@@ -184,6 +191,20 @@
    "Source": "Yahoo Finance",
    "URL": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slump-following-202102835.html?.tsrc=rss",
    "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-30T15:20:26",
+   "Title": "The S&P 500 and Dow Are Flirting With a Correction. 3 Blue Chip Stocks Built for Times Like These.",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQMC1Gbkd1ZFh1SzFHcm90RmxaeUhoR19IS1BKcGNNdzZWcm4ycHZHVzh1emxJVVpLOVZOSDYxWHZNY1pzVzVzUlFrUm41VmVHZnpkR3R4QWg5dHZ1UjR0Q3ppLTQ3T1JEODVrZmtuMFpMN2xTUHJTN2xoOTFCeGp6SThaX0hNSVBnWTgzeWE2b0JYeGI4LUkyNXVwcXNPT0NpdlU5TlJFRjhYR0V0ZHBQRlZxNnlvczk5TVdLRm5JYjF4X0taMmFZV0xRc0hKcUszWmNNS3lrM0M1QnhlSEtTcHV0eGh6ZU9pN0w2WGFmOEdMUTF1VDlTdGRjMDJFTVhCQ1paLWljYWo3RGpZanc?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-30T15:20:00",
+   "Title": "5 Stocks With Something to Prove in 2027",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52bmxtM1FWRk5EdExVZHhSRDhlS1dWRndUQ1dSZWhycFJhWnE4a25tLTdJVElOQkd3UTZjbXdlekh3RDdEOUx5X0ZadWF4Z0VidTAtSXNWLUFfY3VDdUlLNTIzVnhhVXFTYnFIZ0Rn?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-30T15:17:40",
@@ -205,6 +226,13 @@
    "Source": "Iran Daily",
    "URL": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xSTl3Qlk5TzNlN0xhdjlzME55RDk3UFJ6RVFfa0p0ZGhXWW00ZHpudHREYWkxQ1dtQkxqQWptRVV5a1BmSFF1bzhvSUxxNFNFZ3dqNnZn?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-30T15:07:35",
+   "Title": "Fed minutes signal further interest rate increases in 2027 amid persistent inflation",
+   "Source": "Economies.com",
+   "URL": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV0ItdUc4bGVHY2t2Q1hjaU4ybjBtWjBlZ0Vfc3hrTG01RFhRQ1MxYUxEVnhQbjZSVXM3WDFBVVRwN0VkazUzRHYxRUl5MUVuclpSSlBDbzVfYXJqMzZ2TmRGbGJBM1pmWXBOX0daZ1AxTnpTVEwyMnhjZGNyT3FiVDlmWHEzdTR4OGNKb0g2bjhTVW9UeElhclRoamowQjFEei1YUF94TW02SlN1QmE0ejN5ZWlqRGg2WDJLdUhERUpSWkc3NE1rcWI3b2c4X0tQVVF5NVVKM3JxUQ?oc=5",
+   "Tag": "Central banks"
   },
   {
    "Time": "2026-12-30T15:07:00",
@@ -233,13 +261,6 @@
    "Source": "Reuters",
    "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
    "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T15:00:02",
-   "Title": "The S&P 500 and Dow Are Flirting With a Correction. 3 Blue Chip Stocks Built for Times Like These.",
-   "Source": "The Motley Fool",
-   "URL": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPN0ZOWkxsRkFTY3I2UjBYaW9PdGowTUtIeHFENGZwb2lvUWxXMzluSzhXOGdYdnhFM1pLTkk3N2F3S1dXamNUOEtKOTNPQVRpTkxrVHdlZE5iZWdXb0ZIeVd5TFdlTEFFYk9tMlhLc2hJakRaWWtJYk16MThJYW9mUGZHTHlWdmZQYWNiTi15eW1oc3MwU1l6OEFQNjV0cWJndWtoWE16b0RRYmg2eUVROFBlTFlFUlJieFFXZi13ZzkydnJOSDhubHR6eXRudTJ6LUdzcg?oc=5",
-   "Tag": "Markets"
   },
   {
    "Time": "2026-12-30T15:00:00",
@@ -352,27 +373,6 @@
    "Source": "International Business Times",
    "URL": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYXE2UWxlSmlOLTczcjM0NmJHRDFiWGQtZVRDdThwOHlmOHFwX2tNeGVtSGNYV0JJb09jOFNuM0M3U3k3TmhyQWlmRVNMU0g2ZzhMY0doaUttVVoyb3BzUDk0SmtrbXAySUZPdUdqdGNYeEYtMGktNVVvbTNrLXZBQzlzanlidDdNd05zSy04X0JCLUk?oc=5",
    "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T14:32:57",
-   "Title": "Dow Jones and S&P 500: Tech Selling Deepens Ahead of Fed Minutes",
-   "Source": "FXEmpire",
-   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0s2Q1ZHMmFRVmNaZGdEMld4QnhMUElSZ0pDT0xSZ1lhMlZlTzFRbFVpOE5vN2VuSm5PbWFabmE1dnU4dGxMb1N3andZNTJWZU1ycnd1WkM0SVBCOVNPMjBQd0p6azRQRTFXZ0xycC0zNkNHX2haOHBXZGFBUGladXdKSVNtbF9HaGZ1bWhpakJvMXhrLWdqQUoxdUREbTIyZlNabDUtRklvd2xRWW1EY2QxQQ?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T14:31:42",
-   "Title": "Fed minutes point to more rate hikes as inflation refuses to cool",
-   "Source": "The Economic Times",
-   "URL": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeEtWVHN2QjRoM1d0NGY0dHJON2VEZjJFclA2aFlPNHM1UGE5SXpoM0ZCY2VOV0pxTDhocThfX2dkalFVVWxHWmlmdEFEZGRsa2M3WHZLVjJ4TUtGZHg3NXBmcFVvVjVkVGpHaHJTSTFwektTNGVYZWV3M2NTSnh6cWg2cktxdElIeFpWVW1mbmZ4R3NPWUoyaGtrRFdBa0lLQkJqY1Y1YTg0QjhkOEZfWHgzS3hGZWhwR285YWZrT3lZTkE1clZDcmtsSUhlZFlHNWNwX284RFp5N1VraGpJVTJEcGJBVXdkdXN30gHwAUFVX3lxTFBQdjdCWVBDcGVNSmF1aGZVaF8xM1VvVGRtaFo0dkVtNFRCRmF3Tzl4ZnN5RTZXQnNtMGEwU3JDWVJZTElzaGxzUDBkWTY0c1F2V0tjeE1rNEhHVzd0VUhuVXlSTzRFWmQ0VzB6eVJERjd5VHF4X1Q5R1p6UGdoSTJJQzVCN1RUcmVFbzNJMl95NGZrdDNVMi01WWpvM0o0VkxRc1pmQlcwalowLWZTNUlMV2RxYnk0OGJxTmJRYUtGeTJQSjJ1bW02bGVIS0tqYUotMkVzanJhQktvSlhFbTNUZmZUSWh4NTY5RG5OMl8taQ?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T14:31:21",
-   "Title": "Wall Street slumps as AI uncertainty flares",
-   "Source": "Reuters",
-   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-   "Tag": "Markets"
   }
  ],
  "sources": [
