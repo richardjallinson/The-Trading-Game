@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:21:22",
+ "updated": "2026-12-30T12:36:00",
  "prices": [
   {
    "Name": "S&P 500 futures",
@@ -25,30 +25,30 @@
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35451.83,
-   "Change %": -0.23,
-   "As of (ET)": "2026-12-30T12:21:16"
+   "Price": 35432.89,
+   "Change %": -0.28,
+   "As of (ET)": "2026-12-30T12:36:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 16.44,
-   "Change %": 5.72,
-   "As of (ET)": "2026-12-30T12:06:16"
+   "Price": 16.36,
+   "Change %": 5.21,
+   "As of (ET)": "2026-12-30T12:20:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.05,
-   "Change %": -0.24,
-   "As of (ET)": "2026-12-30T12:06:14"
+   "Price": 5.06,
+   "Change %": -0.04,
+   "As of (ET)": "2026-12-30T12:20:54"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6927,
-   "Change %": -0.19,
-   "As of (ET)": "2026-12-30T12:21:23"
+   "Price": 0.6929,
+   "Change %": -0.16,
+   "As of (ET)": "2026-12-30T12:36:01"
   },
   {
    "Name": "Nikkei 225",
@@ -165,6 +165,34 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-30T12:35:19",
+   "Title": "S&P/TSX composite index drops in morning trading, U.S. markets also down",
+   "Source": "Castanet",
+   "URL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRUNaOFBvQTgwUEZ3OU1jMFhLMEdCWXFta2tOWGlOLVE4Wmw1bTVkV08xSi1RUEVpMUJTY0pYZ0hIOV9ZOGVKZmJSM1N5d3JkRHBxX2JTV0RCNjRaZFBYdEZSYjBOZ1o3SE1wU3dUbzgzVjRKOHg0NHZOZ3Y1d1JfV2VBZHNUck1XNkUwaGVrYVF5eWZFY1BsemVSM2N2LWZJakxRbHdaLUplNHd5OEk4VEVxbUg1aGs?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-30T12:26:11",
+   "Title": "November unemployment in the United States",
+   "Source": "Nonstop Local News Montana",
+   "URL": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaF9sLXJIUWdaR3NKeTY0MjdMWnhpUU5ib0hxOGF5eWJRVmktZWlzNzhBSy1rQzNvam9qWndPeXJMc0M4UE9MUUtPZmlfdXA0N0VZQnhfdFpRMC13WkhHcm5MenB0ZHZtRUk0ZG5PYmZsMFZrcVB4WXhLeGdMZW9qZ1lhdzhQcnNBSHBTY3F5WHN4ME5lV2s0Sm52ZllzUDl0dTFYem0xcXJEaFp6THB4OEoyMnY1R2RRRjdNZVMzS25FT2YyQU5XTkNIY1E0Zw?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-30T12:23:07",
+   "Title": "US stocks slide for third straight day as Wall Street rounds out final days of trading in 2026",
+   "Source": "Yahoo! Finance Canada",
+   "URL": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMno1bGhDVFpISjZ0WnZtaEk4Z0t2UXhzdUN4b2RyQzJWXzVQSG0yT01uZnFvbGszVU5XVExYYzN6Z3h5dHlZclRYUzM1N1JXUzZLdzlOaGdCa25XSmhWUmxveDdoc3lMWFl0QzJxRkd4N2ZqMHFPS25hbFpJN2h2NXBka3RqVmVOSnc?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-30T12:23:00",
+   "Title": "Haoxin Holdings Limited Regains Compliance with Nasdaq's Minimum Bid Price Requirement",
+   "Source": "Yahoo! Finance Canada",
+   "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUFlTNF9EdUxER0NBZlRZUnRVVnpPYkNjNHNZbGRmNTMyUmRfN3J1eXlWWFdOTWw3X3d1ZHB1V0k0MFVMeGtRWkpmWC1iSGphblh1TVVZZzFwaG5iVGFDZ2I1TWpXbHdCZS15VS1mNnNkZGt0cFMwNzBMS21rODdxOEd4MTBxWkdUYzJoZ0Y0bnlZdWRfS2c?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-30T12:11:00",
    "Title": "Map Shows US Cities Where Unemployment Is Rising Fastest",
    "Source": "Newsweek",
@@ -193,6 +221,13 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-30T12:06:51",
+   "Title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
+   "Source": "Bloomberg.com",
+   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+   "Tag": "Central banks"
+  },
+  {
    "Time": "2026-12-30T12:06:04",
    "Title": "US Home Prices Are Still Near Peak, Except After Inflation",
    "Source": "Better Dwelling",
@@ -200,11 +235,25 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-30T12:04:57",
+   "Title": "4 S&P 500 Consumer Staples Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQelZLNVF6YmxIUHY5T3IxaVVheERHTUNBT0FCZnpTQVNGQVVfLXg3R1FsbFRaR1pvWHZLZkZNOGFncGpPWndzc2pmTGNnbm50cjVTZTZjbGFmbGI4SXFydDVYMkhzRV9ydVg1Ni1OR19MLXNxSkFVNVpFRmhfOGU4UE5RWmhWMnlBa3ZxTHNZT05tOWxyeTJENEExOTFabk1hM1Y2ZFJBM1B5bGtuU2RUcUdNMlhQVE5vZFYwbmRNWklsUTBpekFHOUliT0JFSjhYYTZLaW9nN0d4bnFIVXNGUWxnSWhJTElBQ2NJVWdiQzhjWlZGaTBnbjdLTm9wbEZUWWc?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-30T12:01:32",
    "Title": "Nigeria central bank sees faster growth, lower inflation in 2027 By Reuters",
    "Source": "Investing.com Canada",
    "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeW9rUG9NU0FyZTctbnlPcUdiQmszdDVfb0pkOVRXbUY3OFZfa181X3FmQzdoTGVLempnb0pLbm9uUFpkTUNWd2RReTJZLWxsYmR2WXlUeVRKaG9ERXYwdmxxZVZMOFN5ZnVDU0U3UDAzTGFvRHBHaTdfSGU4d0ExTHNtbjkwM0kxRk9NYzJvcTAzc2g3OU5RMU5mdzVIcDkyUWFTdGtxYXcyM2JZV2hpOWVqMFg?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-30T12:00:47",
+   "Title": "First Mid Bancshares Wins Federal Reserve Approval for Evergreen Merger",
+   "Source": "TradingView",
+   "URL": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQ0I3ci1nb0d0STZIeVdIWkVDRFZjZ0tFY3lsd1NwdGdZdDkyRXFMQWFKdWgyOC1STmY2YjZNRHYybFI4SFBPTkdoUTFUMGhxNk9uM1hra3VKbWo2a3FpN01rZmRURWpBemRKM2RYN3pDVk40cTVLNU9qZEdDLVJmY1pkZVdyYkxSUEhvaWVZb0w4Z2paTGRGTEdwaWpNSjNFYkxncG05UXRKaTUxMUM2MXlvbHRvdkN2SlRiT3l4ZUxXc3Y3LVlCUm9CbmhJQQ?oc=5",
+   "Tag": "Central banks"
   },
   {
    "Time": "2026-12-30T11:55:25",
@@ -284,11 +333,11 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-30T11:28:12",
-   "Title": "S&P/TSX composite index drops in morning trading, U.S. markets also down",
-   "Source": "CTV News",
-   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdFczWGpGUG1qSG9ma3lBSGVETHhJbHZCMkFfdTVwakZud0dMV2E5MURPYXBBdTAzLTN2cFcwN1AwaXZhUDRBQTlZendQWGN6OGRaSmxSTnR2SnhFUUxmcE9pM0hrRVhpd3dNTTNqZUNVV1FXbGtWVWk5SzlHMEt5R0NUXzlkRHdkSlBrWVg2alg1cHFyY3NWelZQNnJnNkd5YWhybWpPWndTdzRM?oc=5",
-   "Tag": "TSX"
+   "Time": "2026-12-30T11:28:00",
+   "Title": "US stocks slide for third straight day ahead of the release of Fed minutes",
+   "Source": "The Korea Times",
+   "URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaHlidDI1OEFRV0xVZWtqMl9yWnZsRFNBXzFrd3lqVUV1bHlydWdXWlhQV1Nza1RQZE9GbHF4N2JCcm1VVDdDS0wxQ2VzMk9BcWVwZDR1LW90MGZLVHk4ck9JLWwwQUc3b0tkSWpPOU8tSEVPcWZRaEN0eDNlOTZZSXg5OGtCb2hhQ0pVZVFMM2ZwZjZVbHhjY09lSmYtNG9hS3RvTUN0QVAwUl8xRWhEdTJ2ZlZSWDJMbGfSAb8BQVVfeXFMUEJMTTBsa19ScWFWSDc5SWZqMl83eWpwQzBZR2tMRjI5bzFWVFppZG11ek1PbG5Sd0ZvUVNyWmYxa29tY2txLU9oVHFKNkw4c21yUkVSSXdMX240TXBxLTRGV2UtTVZIbVI3eWh0czREMV9YOXBzWERXWDRTYnZ2U1FHZUYxZkxxSlRCUl9zdFRhRXRvamRWTUViS3p4MWxaUlNndnJhbS1vRlM5VmxTV01PV3FRUW0wd0I4U1U5N2M?oc=5",
+   "Tag": "Central banks"
   },
   {
    "Time": "2026-12-30T11:27:38",
@@ -323,55 +372,6 @@
    "Title": "US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build",
    "Source": "Yahoo Finance",
    "URL": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZEFYZ1hvRXVGenZEUlFMTW9Xb0dGczFPSU4ydVdqemgydk5IcWpTQmltS3NhcFVXLWY5UE9vWmExZ0dVX1k5cG9tdUxqcDY4UkZ1Qi1rUnBORTdCVXdJcjlUM0RKcGpmeWJqN29hOWlvdXRIM1Ruek5OT2JfMldmSlpoR0h5MExwYUp1VjA1aDE2XzcwQjVz?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T11:05:54",
-   "Title": "Why the death cross may be Wall Street's most overrated warning sign",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/video/why-the-death-cross-may-be-wall-streets-most-overrated-warning-sign-160554392.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-30T11:05:46",
-   "Title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T11:04:00",
-   "Title": "The S&P 500 just flashed a dreaded ‘death cross’ signal. Here’s what that means.",
-   "Source": "Business Insider",
-   "URL": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS3Vjb0EwcVpBMVBHVUlkZnMwUXJDRmYwREhoZDhBMkUzejVpRFNGMkJRVFcxaDBPSFVJMVo5Qjl1VHRUYVpQLW82Q0VxeEJwOEhxNFVUZ2luZkYtRmlHNVR0NmsyZHdZbXlHNVlUSUd6bjJDZU5SN2xfanJIcGtNaGNsZWI4dUV2MEl1YVNlQnpZYURIMFhLSE5acw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-30T11:00:00",
-   "Title": "TSX Today: BlackBerry Blasts Past $20 as Canada’s Year-End Rally Gains Steam",
-   "Source": "The Motley Fool Canada",
-   "URL": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkJlVUtEX0UzRHMyeVBQSENWMWg5SXhQbkdVSXdtVFdvYnZNdGZRdWl2NTRPLUlKWEQyXzBvNlZiVXd2c2VzYU9McWdHZjZHanBIQTJGeWFucHFhaXA1NUZSenFsQ21veEZqaXhTcHdMeVNwbFdxbVN2cmxETzhLWGNjNzl0OFp2eUNNMFFqQWpILW9Kb0xPYUtRSTZMdWlRVDNOU2lzT3Y?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-30T10:59:00",
-   "Title": "3 Stocks Down 30% or More That Can Rebound in 2027",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xZ21XcXRFTjlhV2RLTm54MUhEU0F5TzdyQUZtRkFnVmZ3a1duMGFqSjhTcmgyc3dZdkZHOS1RR05leF9Za3hySUtOVy1LNjZHSHFzdkFndWltWjdTRDZ2WEFoMUo5LVc5YThnRmRPVXlsbGVwQXI4MkI3V0lFZw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-30T10:55:00",
-   "Title": "Fed Minutes in Focus as Deutsche Bank Sees 50-Basis-Point Hike in Early 2027, Then a Pause",
-   "Source": "BigGo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5leHVpazZhbXJ5ZTJyMlc3RVF6RHotMndVU3hQV0RDT2JiSldaTDBpUG0teFVLSDROU1N3a0J6ZG1EQ2tSNGlGZGplMzVleGdQVk5tZ25OWWVMWmU0RDAyN2s5ekxmZTFaSTlJUGZtLVJ3WDBDMGc?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T10:51:21",
-   "Title": "TSX rises as tech gains offset energy losses; Fed minutes eyed",
-   "Source": "marketscreener.com",
-   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObDcxWENFVEVmUnI1MUNYVHFMOGRwdUNQR3JEMm1wdDgwRUI1YzFwU3lIc3FyVzk5dDczYkpTaUVpaXlwRGkzMVRhWm10Ylk4QlFfcHI3UTBSVml6dXgxbzFjMlFGLTZVNWtidGl6YjZvZ1BJdk5rTzJEVm9Wd1pGN2o4Z3BQd19WZGdiVGU1WVI0c0dHSE04bjZBMWRUQzU5blcxRzhwX3UtYUpMajh5MUdCSWs?oc=5",
    "Tag": "Central banks"
   }
  ],
