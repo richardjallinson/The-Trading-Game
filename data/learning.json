@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:28:13",
+ "updated": "2026-12-30T15:47:09",
  "date": "2026-12-30",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
@@ -204,6 +204,19 @@
      "Shares": 510.0,
      "Price": 9.62,
      "Reason": "I am also buying the double-short S&P fund because futures are down and the Fed minutes point to more rate hikes.",
+     "Next close %": null,
+     "3 days later %": null,
+     "Since %": null,
+     "Verdict": "Too early to judge (no close since)."
+    },
+    {
+     "Game": "Leveraged",
+     "Time (ET)": "2026-12-30T15:29:00",
+     "Action": "Buy",
+     "Ticker": "SPXD",
+     "Shares": 11.0,
+     "Price": 9.59,
+     "Reason": "Stock markets are still falling after the Fed signaled more rate hikes, so I am using the last of the cash on the fund that rises when the S",
      "Next close %": null,
      "3 days later %": null,
      "Since %": null,
@@ -3300,12 +3313,12 @@
   },
   "XUT": {
    "Ticker": "XUT",
-   "Days": 249,
+   "Days": 251,
    "As of": "2026-12-29",
-   "Year %": 27.78,
+   "Year %": 28.62,
    "Daily swing %": 0.68,
-   "Any 5 days %": 0.51,
-   "Any 5 days up": 0.68,
+   "Any 5 days %": 0.5,
+   "Any 5 days up": 0.67,
    "Today": [
     "New 20-day high"
    ],
@@ -5277,7 +5290,7 @@
     "Corr": 0.08
    },
    "Canadian dollar": {
-    "Beta": 0.89,
+    "Beta": 0.87,
     "Corr": 0.14
    }
   },
@@ -5297,7 +5310,7 @@
     "Corr": 0.68
    },
    "Canadian dollar": {
-    "Beta": 1.42,
+    "Beta": 1.41,
     "Corr": 0.33
    }
   },
@@ -5317,7 +5330,7 @@
     "Corr": 0.73
    },
    "Canadian dollar": {
-    "Beta": 1.5,
+    "Beta": 1.48,
     "Corr": 0.36
    }
   },
@@ -5357,7 +5370,7 @@
     "Corr": 0.61
    },
    "Canadian dollar": {
-    "Beta": 1.88,
+    "Beta": 1.87,
     "Corr": 0.2
    }
   },
@@ -5377,7 +5390,7 @@
     "Corr": 0.78
    },
    "Canadian dollar": {
-    "Beta": 0.71,
+    "Beta": 0.7,
     "Corr": 0.12
    }
   },
@@ -5417,7 +5430,7 @@
     "Corr": -0.05
    },
    "Canadian dollar": {
-    "Beta": -0.28,
+    "Beta": -0.27,
     "Corr": -0.12
    }
   },
@@ -5437,7 +5450,7 @@
     "Corr": 0.05
    },
    "Canadian dollar": {
-    "Beta": 0.97,
+    "Beta": 0.96,
     "Corr": 0.34
    }
   },
@@ -5457,8 +5470,8 @@
     "Corr": -0.05
    },
    "Canadian dollar": {
-    "Beta": 0.96,
-    "Corr": 0.29
+    "Beta": 0.95,
+    "Corr": 0.28
    }
   },
   {
@@ -5477,7 +5490,7 @@
     "Corr": 0.8
    },
    "Canadian dollar": {
-    "Beta": 1.28,
+    "Beta": 1.27,
     "Corr": 0.35
    }
   }
