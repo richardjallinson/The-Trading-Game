@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-31T11:06:11",
+ "updated": "2026-12-31T11:21:00",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7350.25,
-   "Change %": -0.56,
-   "As of (ET)": "2026-12-31T10:04:59"
+   "Price": 7312.75,
+   "Change %": -1.07,
+   "As of (ET)": "2026-12-31T11:04:59"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27639.0,
-   "Change %": -0.65,
-   "As of (ET)": "2026-12-31T10:04:59"
+   "Price": 27434.25,
+   "Change %": -1.38,
+   "As of (ET)": "2026-12-31T11:04:59"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49996.0,
-   "Change %": -0.63,
-   "As of (ET)": "2026-12-31T10:04:59"
+   "Price": 49805.0,
+   "Change %": -1.01,
+   "As of (ET)": "2026-12-31T11:04:59"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35171.11,
+   "Price": 35170.43,
    "Change %": -0.42,
-   "As of (ET)": "2026-12-31T11:06:01"
+   "As of (ET)": "2026-12-31T11:20:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 18.35,
-   "Change %": 9.1,
-   "As of (ET)": "2026-12-31T10:51:01"
+   "Price": 18.46,
+   "Change %": 9.75,
+   "As of (ET)": "2026-12-31T11:06:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.18,
-   "Change %": 2.47,
-   "As of (ET)": "2026-12-31T10:51:04"
+   "Price": 5.19,
+   "Change %": 2.59,
+   "As of (ET)": "2026-12-31T11:05:54"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6934,
-   "Change %": -0.01,
-   "As of (ET)": "2026-12-31T11:06:12"
+   "Price": 0.6926,
+   "Change %": -0.13,
+   "As of (ET)": "2026-12-31T11:21:02"
   },
   {
    "Name": "Nikkei 225",
@@ -62,7 +62,7 @@
    "Symbol": "^STOXX50E",
    "Price": 6311.32,
    "Change %": 0.23,
-   "As of (ET)": "2026-12-31T10:51:00"
+   "As of (ET)": "2026-12-31T11:06:00"
   }
  ],
  "brief": {
@@ -146,6 +146,27 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-31T11:12:09",
+   "Title": "Fed injects $20.5B in repo facility ahead of year-end",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVjBjLVhrX25acHhxdU0wRlNNNzIzNXh0elhtemFzZjVLQUIwaUw2NDVBZGo2YmVpQ1NINW13OWE0SnVfc1BKNzJWUWJkSmlSc1o2cnc2UVp5bk82Yk1nOTlMRlNIY3R3Y1NMNG1MQ0QyT01lN2RVTnNCZEFMYlVFdGpzVXAya1BFbWdtTTI4dTY5REVRRExJcnRQTWR2WnpZYTRN?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-31T11:09:00",
+   "Title": "Wall Street opens lower as oil and copper prices fuel inflation fears",
+   "Source": "Chosunbiz",
+   "URL": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcjFCZkh1ekYtd3NSME9DLW53dXhhdUwyUk9Va0JnQy11NVB4ckxoWEtLVnBFTlltXzN6dkZoTlF5T1A5NlpBTDNzWUs4cHAyemNlMkhOMnJNVFJid2tiTktnZ1dxalJISXhaOHRoVWFQaTIxblUxcEQ1N0ZXOTNUR2x4ZkV1aFdX0gGcAUFVX3lxTE15TDd6NW52RXV0bDJjYVNrR3ptTHdkZ1FkSHc2dkxKOElEY0FHczNMU3E0ZjhQSWxEMHdMdFJ3OXczNTZPdWkwVFdkbndUZGtRYkRVeUlWbDFPRzAtQmhqRUhUS0Q5VkhQeTA1Q05ja3FJZ0hhQjdveDVMM0NEYmZ5WlR4eF9hWmVjZ21SaGpVTC1WQ0g5VGNvZEtxVw?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-31T11:08:18",
+   "Title": "This Technology Stock Could Have More Upside Than Wall Street Currently Expects",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZWIyR0tJVmQtYjJlc0FwWjh0TXBRUzBWZjdhM0Nha09tUlFNeHFvUXhzbmo4TWpoTHExRmxzSExqdk0yeXgtUnU5T1dXVlVycUIxMmJUMW8xazlwMHpRWG5YZTdKQ0pWZ251LTY5OFhQUjJWYUJkQXNTWkYzd3Q4WEJEZ2RuNHRtM1RuVkU0dTFFNndHaGZ6MDl1cjdTdW0zSFZfVWdVREJXRzlIOXdtNmNJWVZhS183QWlENHdJWklDeWlsMzJSS042WHpsMUdiOGhucGlZZ3ROdHZOMDhHYnFHblIweWd6VGYxbHVmZ3ZkakVlREZB?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-31T11:00:00",
    "Title": "Minister predicts 6-7 percent GDP growth",
    "Source": "Taipei Times",
@@ -162,7 +183,7 @@
   {
    "Time": "2026-12-31T10:57:01",
    "Title": "S&P 500 Sinks Toward Key Options Level as Expiration Approaches",
-   "Source": "Bloomberg",
+   "Source": "Bloomberg.com",
    "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZTE5OEpQWWZLVjNObmdiN3JYWDBsYjNqX1l1TENSSFRLTVRZMVVGQUh3RUxCYmVOMWJUR0pCN2VzYjRlS21WdXBHN0VXamRpdWQ4Z0M3SGdhMThTYUd6OWFiWlNZNlh3ZkRTTTJiZ29qQ1doNmJTeDlITV9mQ24xdTNDbERWVVhWV3BQdGRKT0lLRHI5Ml9yWGNQQVdabGhScktNUE16b1BsWnYtVGFnaXNYdjk?oc=5",
    "Tag": "Markets"
   },
@@ -195,10 +216,10 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-31T10:44:46",
-   "Title": "This Technology Stock Could Have More Upside Than Wall Street Currently Expects",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOV2JqekVVYUc4dkVKWEtET1VLR01wVkh5cnpGVVVNYm5vNTRGRzV0RnA4UU9razNWVXl0dkw3X0U1Nkt3dHdsX0RTSkVPZURhR0huaTZ3Z0czZUs4TDFEVkRnbmxlaHl6NFZDZGdUVFhFU21rVU5oaXR0cTRMVGtYeFh6YV8ybW40bS1wbGFfcFNSMTQ5TGh6VUhCQktBdUJ1MjVNbVpQNnc0aGllNE5NMGJjZGJvWkR5b01MS0d4SzZTVzN1TjJ0Wk8zeE1QWl9aN2lxQlFMS0c2Mnh1eDM3R0FleWFEd3J6TE9jcGZKdERXRE9hYmhF?oc=5",
+   "Time": "2026-12-31T10:45:23",
+   "Title": "Your 'Safe' NRG Stock Now Falls With Nvidia",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.trefis.com/stock/nrg/articles/640747/your-safe-nrg-stock-now-falls-with-nvidia/2026-12-31?.tsrc=rss",
    "Tag": "Markets"
   },
   {
@@ -216,6 +237,20 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-31T10:42:41",
+   "Title": "Tesla Stock Has Fallen 16% From Its High. History Offers a Warning for 2027",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-fallen-16-high-154241181.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-31T10:42:21",
+   "Title": "US unemployment claims rise slightly as states recover from system breaches",
+   "Source": "Al Jazeera",
+   "URL": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSFk5ZEFpMF9yU1NrU1VOc05kc3p4cGZ0eUhENV9VXzQ5Yl9sTmVfeV9nS0ZYbHlXcG9sUnVvN0l3VWt1ak5Bbjk3QjJWem9pTlV3ZC1QbTNlWEFqeDM3OElfMV9YZVpjODZGallWQkRhX2JDQmI0V054akd1MWxxeHlBRzFQeWFLQjI4STRaMHYtaDFhQnJiZjE3bUxGRXBZbTctOUJqUXJ1dm9NVEdmYmhaYjQwWHI0Vk1CU9IBwgFBVV95cUxPdDlpUURlUEdKMlVrUjFzblNLQ2N6Ri1LejJncHVGdnpkVlJNdF91bFhTbXlMMDNTSFA4QkpadVE5SVQ3dzVITFpOTmJ3YmxWbTNQaDNodk9xeTBNbkkzWHFLSDMyeTdSUlZmR3pBTXVOMWxBUV9obkpCeV9GRTdsNFhEdHlUcWtVM0ZsaVBkVXA0MUpvaE1pT2JEaWI5VEw5anRvTlZZYXZmWENQLUJSaUc4QkRENXNGYnFETHJyeE1hUQ?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-31T10:40:37",
    "Title": "Canadian stocks are beating Wall Street — until you factor in the weaker loonie",
    "Source": "CBC",
@@ -223,11 +258,11 @@
    "Tag": "TSX"
   },
   {
-   "Time": "2026-12-31T10:38:20",
-   "Title": "US unemployment claims rise slightly as states recover from system breaches",
-   "Source": "Al Jazeera",
-   "URL": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSFk5ZEFpMF9yU1NrU1VOc05kc3p4cGZ0eUhENV9VXzQ5Yl9sTmVfeV9nS0ZYbHlXcG9sUnVvN0l3VWt1ak5Bbjk3QjJWem9pTlV3ZC1QbTNlWEFqeDM3OElfMV9YZVpjODZGallWQkRhX2JDQmI0V054akd1MWxxeHlBRzFQeWFLQjI4STRaMHYtaDFhQnJiZjE3bUxGRXBZbTctOUJqUXJ1dm9NVEdmYmhaYjQwWHI0Vk1CU9IBwgFBVV95cUxPdDlpUURlUEdKMlVrUjFzblNLQ2N6Ri1LejJncHVGdnpkVlJNdF91bFhTbXlMMDNTSFA4QkpadVE5SVQ3dzVITFpOTmJ3YmxWbTNQaDNodk9xeTBNbkkzWHFLSDMyeTdSUlZmR3pBTXVOMWxBUV9obkpCeV9GRTdsNFhEdHlUcWtVM0ZsaVBkVXA0MUpvaE1pT2JEaWI5VEw5anRvTlZZYXZmWENQLUJSaUc4QkRENXNGYnFETHJyeE1hUQ?oc=5",
-   "Tag": "Economy"
+   "Time": "2026-12-31T10:38:12",
+   "Title": "Fed could hike rates again in January before giving the stock market a break",
+   "Source": "Yahoo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWV9yQVJfeDlKVFdKdU8weXZwcTA4S1hkMmR5a0ZyazBBLXhmUU5ocmtpR1UxRGlYd0tXRkhYVlZyd05iNmoybjNjTE50SDJ4MW85LXNqRks0SkU2Y25sT0RGdnoyMTVFXzIzZ2lCRldEc1pDWnlwcVMwbnNjRlJMREdyTzdmdm9DVDk2VGoyX29vYmxyTXpQS3I0SzQ0Sk93aDVwVkN2bERkV1NScER6Sm9ONUdqQmFfdk1fWV96S3VBY19jdmgzUzdST0t0QQ?oc=5",
+   "Tag": "Central banks"
   },
   {
    "Time": "2026-12-31T10:35:40",
@@ -319,41 +354,6 @@
    "Source": "MySA",
    "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPalRwMXRsenNWaVpCYno0d2tVdnotUV96V2pNTlRDeENhdThQRkhQMkxLUTZZRUlHSHlUM1lLMmRrcmVpWlRndEdFWjh3MDBqbWQ2SmhOZHBpaWk0TFNYR1FSVGxVei01WC1CMW4wY2dKYUR6ZWRrVXBCaXFnNWNMRUltSGNKS3RyY2c5RXU2WXNYTGhaZndBZ001Y0xzdk9WUFVnZGNWZWZtUQ?oc=5",
    "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-31T10:05:38",
-   "Title": "The S&P 500's P/E fell this year, but there's no stock clearance sale",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/video/the-sp-500s-pe-fell-this-year-but-theres-no-stock-clearance-sale-150538685.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T10:05:21",
-   "Title": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T10:04:06",
-   "Title": "The 3 Consumer Stocks Wall Street Expects to Grow Earnings the Fastest in 2027",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNTJNOUtIeVVWVldpWS1xUlJ0V1BUN24xeFV1VU40TVI3blROb2cwdUJZMVFScWlndWdzTGtvQmlBNkxPdmtXWVdURlkycE1NSGtjTW1FeVdYTHF2QVQ0QldfRVR2SXc1SThqTE5zRWZlZldrbjFIRnZab1k3VGhHek1tOTV1RFg4ZmlKT01lVHBMb3gwLU1vVXRFOTRia2lKTXRpZHc5RWx3WUtmOTV3aWV5RFNybTVCUUJ3VU02T1FEM2I0NXcwNXJOTjl6a2hxRktfUzYyazRJUjNkM2EyaGVlUVNkWjMzQXJLNkJB?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T10:02:57",
-   "Title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-   "Source": "Yahoo Finance",
-   "URL": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T10:01:00",
-   "Title": "Trump Drives Markets With Oil and Copper Jump",
-   "Source": "WSJ",
-   "URL": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
-   "Tag": "Markets"
   }
  ],
  "sources": [
