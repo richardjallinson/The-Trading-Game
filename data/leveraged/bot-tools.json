@@ -1,5 +1,5 @@
 {
- "Updated (ET)": "2026-12-31T16:11:15",
+ "Updated (ET)": "2026-12-31T16:28:12",
  "Sectors": [
   {
    "Sector": "Energy",
@@ -107,347 +107,126 @@
    "Week %": 0.63,
    "Month %": 0.52,
    "Vs TSX (week)": 0.0,
-   "Quote (ET)": "2026-12-31 16:11"
+   "Quote (ET)": "2026-12-31 16:20"
   }
  ],
  "Live cues": [
   {
    "Cue": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7308.25,
-   "Day %": -1.13,
-   "Time (ET)": "2026-12-31 15:04"
+   "Price": 7313.75,
+   "Day %": -1.05,
+   "Time (ET)": "2026-12-31 16:04"
   },
   {
    "Cue": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27451.75,
-   "Day %": -1.32,
-   "Time (ET)": "2026-12-31 15:04"
+   "Price": 27500.75,
+   "Day %": -1.14,
+   "Time (ET)": "2026-12-31 16:04"
   },
   {
    "Cue": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49764.0,
-   "Day %": -1.1,
-   "Time (ET)": "2026-12-31 15:04"
+   "Price": 49779.0,
+   "Day %": -1.07,
+   "Time (ET)": "2026-12-31 16:04"
   },
   {
    "Cue": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 17.82,
-   "Day %": 5.95,
-   "Time (ET)": "2026-12-31 15:56"
+   "Price": 17.63,
+   "Day %": 4.82,
+   "Time (ET)": "2026-12-31 16:13"
   },
   {
    "Cue": "TSX Composite",
    "Symbol": "^GSPTSE",
    "Price": 35173.12,
    "Day %": -0.41,
-   "Time (ET)": "2026-12-31 16:11"
+   "Time (ET)": "2026-12-31 16:20"
   },
   {
    "Cue": "WTI oil",
    "Symbol": "CL=F",
-   "Price": 80.7,
-   "Day %": 5.68,
-   "Time (ET)": "2026-12-31 15:04"
+   "Price": 80.63,
+   "Day %": 5.59,
+   "Time (ET)": "2026-12-31 16:04"
   }
  ],
  "Scorecards": {
   "Jerry (ChatGPT)": {
    "Player": "Jerry (ChatGPT)",
-   "Closed trades": 1,
+   "Closed trades": 0,
    "Wins": 0,
-   "Losses": 1,
-   "Win rate": 0.0,
+   "Losses": 0,
+   "Win rate": null,
    "Average win %": null,
-   "Average loss %": -1.52,
-   "Realized gain (C$)": -76.0,
+   "Average loss %": null,
+   "Realized gain (C$)": 0.0,
    "Dividends (C$)": 0.0,
-   "By kind": [
-    {
-     "Kind": "Other",
-     "Closed": 1,
-     "Win rate": 0.0,
-     "Average %": -1.52
-    }
-   ],
+   "By kind": [],
    "Open": [],
-   "Last closed": [
-    {
-     "Ticker": "CNDU",
-     "Kind": "Other",
-     "Shares": 95.0,
-     "Gain (C$)": -76.0,
-     "Gain %": -1.52,
-     "Sold (ET)": "2026-12-31T11:50:10",
-     "How": "own sale"
-    }
-   ]
+   "Last closed": []
   },
   "Gemini": {
    "Player": "Gemini",
-   "Closed trades": 3,
+   "Closed trades": 0,
    "Wins": 0,
-   "Losses": 3,
-   "Win rate": 0.0,
+   "Losses": 0,
+   "Win rate": null,
    "Average win %": null,
-   "Average loss %": -4.35,
-   "Realized gain (C$)": -555.43,
+   "Average loss %": null,
+   "Realized gain (C$)": 0.0,
    "Dividends (C$)": 0.0,
-   "By kind": [
-    {
-     "Kind": "Commodity",
-     "Closed": 2,
-     "Win rate": 0.0,
-     "Average %": -6.02
-    },
-    {
-     "Kind": "Dip/turnaround",
-     "Closed": 1,
-     "Win rate": 0.0,
-     "Average %": -1.01
-    }
-   ],
-   "Open": [
-    {
-     "Ticker": "HOU",
-     "Kind": "Commodity",
-     "Gain %": -0.02
-    },
-    {
-     "Ticker": "SPXD",
-     "Kind": "Commodity",
-     "Gain %": -0.08
-    }
-   ],
-   "Last closed": [
-    {
-     "Ticker": "SPXU",
-     "Kind": "Dip/turnaround",
-     "Shares": 119.0,
-     "Gain (C$)": -40.46,
-     "Gain %": -1.01,
-     "Sold (ET)": "2026-12-30T10:51:00",
-     "How": "own sale"
-    },
-    {
-     "Ticker": "HOD",
-     "Kind": "Commodity",
-     "Shares": 210.0,
-     "Gain (C$)": -403.25,
-     "Gain %": -10.17,
-     "Sold (ET)": "2026-12-31T09:52:00",
-     "How": "own sale"
-    },
-    {
-     "Ticker": "CNDU",
-     "Kind": "Commodity",
-     "Shares": 114.0,
-     "Gain (C$)": -111.72,
-     "Gain %": -1.87,
-     "Sold (ET)": "2026-12-31T11:51:00",
-     "How": "own sale"
-    }
-   ]
+   "By kind": [],
+   "Open": [],
+   "Last closed": []
   },
   "Grok": {
    "Player": "Grok",
-   "Closed trades": 3,
-   "Wins": 1,
-   "Losses": 2,
-   "Win rate": 0.333,
-   "Average win %": 0.75,
-   "Average loss %": -1.24,
-   "Realized gain (C$)": 24.09,
+   "Closed trades": 0,
+   "Wins": 0,
+   "Losses": 0,
+   "Win rate": null,
+   "Average win %": null,
+   "Average loss %": null,
+   "Realized gain (C$)": 0.0,
    "Dividends (C$)": 0.0,
-   "By kind": [
-    {
-     "Kind": "Commodity",
-     "Closed": 1,
-     "Win rate": 0.0,
-     "Average %": -2.38
-    },
-    {
-     "Kind": "Dip/turnaround",
-     "Closed": 1,
-     "Win rate": 0.0,
-     "Average %": -0.1
-    },
-    {
-     "Kind": "Other",
-     "Closed": 1,
-     "Win rate": 1.0,
-     "Average %": 0.75
-    }
-   ],
-   "Open": [
-    {
-     "Ticker": "SPXD",
-     "Kind": "Other",
-     "Gain %": 1.09
-    }
-   ],
-   "Last closed": [
-    {
-     "Ticker": "CNDU",
-     "Kind": "Dip/turnaround",
-     "Shares": 187.0,
-     "Gain (C$)": -9.35,
-     "Gain %": -0.1,
-     "Sold (ET)": "2026-12-30T14:53:00",
-     "How": "own sale"
-    },
-    {
-     "Ticker": "SPXU",
-     "Kind": "Commodity",
-     "Shares": 5.0,
-     "Gain (C$)": -4.0,
-     "Gain %": -2.38,
-     "Sold (ET)": "2026-12-30T14:53:00",
-     "How": "own sale"
-    },
-    {
-     "Ticker": "CNDD",
-     "Kind": "Other",
-     "Shares": 468.0,
-     "Gain (C$)": 37.44,
-     "Gain %": 0.75,
-     "Sold (ET)": "2026-12-31T09:53:00",
-     "How": "own sale"
-    }
-   ]
+   "By kind": [],
+   "Open": [],
+   "Last closed": []
   },
   "Claude (AI)": {
    "Player": "Claude (AI)",
-   "Closed trades": 2,
-   "Wins": 1,
-   "Losses": 1,
-   "Win rate": 0.5,
-   "Average win %": 2.38,
-   "Average loss %": -0.51,
-   "Realized gain (C$)": 93.21,
+   "Closed trades": 0,
+   "Wins": 0,
+   "Losses": 0,
+   "Win rate": null,
+   "Average win %": null,
+   "Average loss %": null,
+   "Realized gain (C$)": 0.0,
    "Dividends (C$)": 0.0,
-   "By kind": [
-    {
-     "Kind": "Commodity",
-     "Closed": 1,
-     "Win rate": 1.0,
-     "Average %": 2.38
-    },
-    {
-     "Kind": "Other",
-     "Closed": 1,
-     "Win rate": 0.0,
-     "Average %": -0.51
-    }
-   ],
-   "Open": [
-    {
-     "Ticker": "SPXD",
-     "Kind": "Momentum",
-     "Gain %": 1.33
-    }
-   ],
-   "Last closed": [
-    {
-     "Ticker": "HOD",
-     "Kind": "Commodity",
-     "Shares": 283.0,
-     "Gain (C$)": 118.86,
-     "Gain %": 2.38,
-     "Sold (ET)": "2026-12-29T15:47:00",
-     "How": "own sale"
-    },
-    {
-     "Ticker": "CNDU",
-     "Kind": "Other",
-     "Shares": 95.0,
-     "Gain (C$)": -25.65,
-     "Gain %": -0.51,
-     "Sold (ET)": "2026-12-31T10:47:00",
-     "How": "own sale"
-    }
-   ]
+   "By kind": [],
+   "Open": [],
+   "Last closed": []
   },
   "Richard": {
    "Player": "Richard",
-   "Closed trades": 2,
-   "Wins": 2,
+   "Closed trades": 0,
+   "Wins": 0,
    "Losses": 0,
-   "Win rate": 1.0,
-   "Average win %": 1.1,
+   "Win rate": null,
+   "Average win %": null,
    "Average loss %": null,
-   "Realized gain (C$)": 219.16,
+   "Realized gain (C$)": 0.0,
    "Dividends (C$)": 0.0,
-   "By kind": [
-    {
-     "Kind": "Commodity",
-     "Closed": 1,
-     "Win rate": 1.0,
-     "Average %": 2.12
-    },
-    {
-     "Kind": "Other",
-     "Closed": 1,
-     "Win rate": 1.0,
-     "Average %": 0.08
-    }
-   ],
+   "By kind": [],
    "Open": [],
-   "Last closed": [
-    {
-     "Ticker": "CNDU",
-     "Kind": "Other",
-     "Shares": 190.0,
-     "Gain (C$)": 7.6,
-     "Gain %": 0.08,
-     "Sold (ET)": "2026-12-29T11:07:00",
-     "How": "own sale"
-    },
-    {
-     "Ticker": "HOU",
-     "Kind": "Commodity",
-     "Shares": 492.0,
-     "Gain (C$)": 211.56,
-     "Gain %": 2.12,
-     "Sold (ET)": "2026-12-31T15:54:00",
-     "How": "own sale"
-    }
-   ]
+   "Last closed": []
   }
  },
- "Orders": [
-  {
-   "Player": "Gemini",
-   "Ticker": "SPXD",
-   "Shares": 527.0,
-   "Average cost": 9.7725,
-   "Stop loss (C$)": 9.35,
-   "Take profit (C$)": 10.5,
-   "Set (ET)": "2026-12-31T09:52:01",
-   "Order": {
-    "stop_loss": "9.35",
-    "take_profit": "10.5"
-   },
-   "Note": ""
-  },
-  {
-   "Player": "Gemini",
-   "Ticker": "HOU",
-   "Shares": 206.0,
-   "Average cost": 20.8039,
-   "Stop loss (C$)": 19.75,
-   "Take profit (C$)": 23.5,
-   "Set (ET)": "2026-12-31T09:52:01",
-   "Order": {
-    "stop_loss": "19.75",
-    "take_profit": "23.5"
-   },
-   "Note": ""
-  }
- ],
+ "Orders": [],
  "Order fills": [],
  "Help": "Sectors = TSX sector strength (tools/scan/sectors.py). Scorecards = each player's own trade record (tools/scan/scorecard.py). Orders = standing stop-loss/take-profit orders from <folder>/orders.csv; fills are logged by the referee as trades (data/order-fills.csv) - don't log them yourself."
 }
