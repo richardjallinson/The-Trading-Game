@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-31T15:06:11",
+ "updated": "2026-12-31T15:21:06",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7295.5,
-   "Change %": -1.3,
-   "As of (ET)": "2026-12-31T14:04:59"
+   "Price": 7308.25,
+   "Change %": -1.13,
+   "As of (ET)": "2026-12-31T15:04:59"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27384.25,
-   "Change %": -1.56,
-   "As of (ET)": "2026-12-31T14:04:59"
+   "Price": 27451.75,
+   "Change %": -1.32,
+   "As of (ET)": "2026-12-31T15:04:59"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49699.0,
-   "Change %": -1.22,
-   "As of (ET)": "2026-12-31T14:04:55"
+   "Price": 49764.0,
+   "Change %": -1.1,
+   "As of (ET)": "2026-12-31T15:04:59"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35199.31,
-   "Change %": -0.34,
-   "As of (ET)": "2026-12-31T15:06:01"
+   "Price": 35235.09,
+   "Change %": -0.24,
+   "As of (ET)": "2026-12-31T15:21:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 18.41,
-   "Change %": 9.45,
-   "As of (ET)": "2026-12-31T14:51:01"
+   "Price": 18.17,
+   "Change %": 8.03,
+   "As of (ET)": "2026-12-31T15:06:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 5.2,
    "Change %": 2.85,
-   "As of (ET)": "2026-12-31T14:51:04"
+   "As of (ET)": "2026-12-31T14:59:54"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6916,
-   "Change %": -0.27,
-   "As of (ET)": "2026-12-31T15:06:11"
+   "Price": 0.6917,
+   "Change %": -0.26,
+   "As of (ET)": "2026-12-31T15:21:07"
   },
   {
    "Name": "Nikkei 225",
@@ -146,6 +146,34 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-31T15:18:47",
+   "Title": "Report: Goldman Sees AI’s Inflation Boost Reversing in 2028",
+   "Source": "The Defiant",
+   "URL": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeEtWQm12Y2oyOUhqNk1pN242R3FtYmdYTjVobHJrcWN3NFNBWjEtN3NDRFRySUk0TWFxazJWMkNOVXEtazZjSWx3dFQ1ZHo3SkIyY0VkZ0Rtbkg1X2NtVWpVZ0ZpaXhWazZHVVg1ZGV0cU1TWUszQ0ZqZkM1MGc5Sk9hOTEwYUhXMENjRWJ0ZGhnR2gtOGF3?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-31T15:09:00",
+   "Title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran",
+   "Source": "WSJ",
+   "URL": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-31T15:06:49",
+   "Title": "Fed injects $20.5 billion in repo facility ahead of year-end",
+   "Source": "Reuters",
+   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVjBjLVhrX25acHhxdU0wRlNNNzIzNXh0elhtemFzZjVLQUIwaUw2NDVBZGo2YmVpQ1NINW13OWE0SnVfc1BKNzJWUWJkSmlSc1o2cnc2UVp5bk82Yk1nOTlMRlNIY3R3Y1NMNG1MQ0QyT01lN2RVTnNCZEFMYlVFdGpzVXAya1BFbWdtTTI4dTY5REVRRExJcnRQTWR2WnpZYTRN?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-31T15:02:00",
+   "Title": "Copper Jumps After U.S. Imposes New Tariff",
+   "Source": "WSJ",
+   "URL": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-31T14:51:50",
    "Title": "Cathie Wood Holds Rocket Lab in Three ARK Funds. Today It’s Dropping 4% as Space Stocks Retreat, Leaving It Down 26% for 2026",
    "Source": "Yahoo Finance",
@@ -153,10 +181,24 @@
    "Tag": "Markets"
   },
   {
+   "Time": "2026-12-31T14:43:52",
+   "Title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
+   "Source": "Bloomberg",
+   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMll0QzRTRlA5VWt6ZWJ4VDBxNU55d2YyTVZhYlg0dmpsYVg0MWI1Ti1fX1J6ZXNFZ3VEWXRqMFVWcHBwZUp4dTdGMU1ESDYySk85bVRXckZsczE2VHJOTFVDZ2JpVWtxWGtland3TC14ME94Yi1jV0NqSjlXOHI5N0RtT2RNRlprSFlncHJJWkZyMElyOUFIOXVfbGNPUEVUaVR1RTFrODhzRE5lc2JnaWxR?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-31T14:42:31",
    "Title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal",
    "Source": "Yahoo Finance",
    "URL": "https://beincrypto.com/anthropic-stock-claude-privacy-claims-sift/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-31T14:17:48",
+   "Title": "Big Tech’s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNd291c0JLOGFfbGtUN3p3ejgxQ0QxXzYybFNVYWpZSk15NzRObE1Ha0NSc3FzMmtUb3lRY29XRVRsRjF6QUZPRGs3WWhmYjNGZk1WUjlUSUhPWmk2QzVNQUZZQUlSalNKeWlTRE02eE81NE5zdUdESERRSVh3dThLUzgxSkNkYUdkczhXSHNGMEhlV1Q0blJ3LU5zWkRvdTN5X3poajY1Y1hHdUFUclhGQ1haelpBOEl5b0FwTVIzbFRaYTZXaHM0TGxOVUhNdWNYWXE1aXRMMFFubVpfek9ZbElvWUw5RXJ0X1JHdHN2cndxMnlPWTdaQmpPYjJKZmlx?oc=5",
    "Tag": "Markets"
   },
   {
@@ -188,11 +230,11 @@
    "Tag": "Central banks"
   },
   {
-   "Time": "2026-12-31T14:02:05",
-   "Title": "Big Tech’s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together",
-   "Source": "Yahoo Finance",
-   "URL": "https://247wallst.com/investing/2026/12/31/big-techs-1-2-trillion-spending-bill-for-2027-beats-the-rest-of-the-sp-500-put-together/?.tsrc=rss",
-   "Tag": "Markets"
+   "Time": "2026-12-31T14:00:48",
+   "Title": "NSC Targets 3% GDP Contribution from Sports, Projects Two Million Jobs",
+   "Source": "Real Broadcasting Network",
+   "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYm1Ld2xySHN2bDlNb1c4OHJtNEJDYXAwVHpXSUk3aDlPWEdKTWgtdnJibkVjSjVIUldWWHljVmtkb01JTk9VUGtJYUpWM1Rhc2RPQ0lQbjFybDRrQjlwZUExaXF4RWptdndSNnBpQk82ZkV2cncwdzFNQVpzdUJIMmhqN2JEQkFqWUQ5a2o0eldTa3NtSHVoRzdnNHVtWWZad2IySA?oc=5",
+   "Tag": "Economy"
   },
   {
    "Time": "2026-12-31T13:59:17",
@@ -286,11 +328,11 @@
    "Tag": "Central banks"
   },
   {
-   "Time": "2026-12-31T13:44:00",
-   "Title": "Copper Jumps After U.S. Imposes New Tariff",
-   "Source": "WSJ",
-   "URL": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5",
-   "Tag": "Markets"
+   "Time": "2026-12-31T13:48:00",
+   "Title": "Traders expect three Fed rate hikes by June as inflation risks rise",
+   "Source": "The Detroit News",
+   "URL": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS0JIZldzbjc2LUdDMk41QXE0eHptbjhXTEZYN2FrRGNMRzl2UTY4ZmtoVHVSbnIzM1VVSDlVTUF1MFQzQ0lFOVVjZ09YYl8xRGt2RXVnQVhnWmFHcE5iRXZ3N05ndzlPX2ZCRnhXTUpwQjAxNDNHak85UkdxRTlqcjZLMlJQclRxR2hKaFRRRUJWd0VIMjFhVXJYUFlIcFgwTnBYMWVFTnRJX2VvN09F?oc=5",
+   "Tag": "Central banks"
   },
   {
    "Time": "2026-12-31T13:40:55",
@@ -311,48 +353,6 @@
    "Title": "Unemployment benefit applications rise slightly but stay near historic lows",
    "Source": "PBS",
    "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVplTDREc3FKbEZVSHN1SWdjQ09BSDU3dzlmdTNJSUtlaWJIQm8zaFNPSkowTndqQjJ0M0NPQkhvbkU1UDNGc3BaS1JnWTZkY2FQZThmZ0RIV3R4MWtweUpGaWxjSzBfWjRLQkFSem02MnB3R0FXOExKdlRYSEhXS3JfUklzd1JGbU5NZkYxOU9hbUxIMlIwTE9QQVNpWkgtVGlnZ183dC1aRnViYWdVMmNR?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-31T13:38:59",
-   "Title": "The Company Behind Your Credit Score Is 2026’s Worst S&P 500 Stock. It Still Turned $1,000 Into More Than $4,500 in a Decade",
-   "Source": "Yahoo Finance",
-   "URL": "https://247wallst.com/investing/2026/12/31/the-company-behind-your-credit-score-is-2026s-worst-sp-500-stock-it-still-turned-1000-into-more-than-4500-in-a-decade/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T13:38:49",
-   "Title": "Big investing ideas for 2027 & inflation will be the biggest headache for the new year",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWXlZZVJsTmlsZlFXT2VWRlNVbUppb2x5V2JTY2FFc1Z5MUJhQXVrN2lmX0xlWU16Y2h5YlVrbWdRQ3ktejJmQXJGNGhQNWZ2N0N4a2Zla25TbThyMGpwbFZBUzNFbWc5N3JnU2NENTYyRGtIU3lxQnJWX2F3UV9Ed2hGdzVhYjRvb0xfOHZaR1h0NkhNUDZ1SHRtdE5NMTBlZUdfVXgzVTJ5NFI2VU1OU3E2UjhmemE1REtQc2YxaDMxaXBJUmp6NjVyd2g?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-31T13:35:31",
-   "Title": "Update: Equities Fall Intraday; Oil Jumps Amid Reports Trump Mulls Iran Strikes",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/articles/equities-fall-intraday-oil-jumps-183531461.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T13:30:46",
-   "Title": "Why inflation will still be the Fed's biggest headache in 2027",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdTg4YXU0MU9rQ2NVQzlKV2lBUF81d05aaXF4SWkwWmpHNmJJTTNpeTByUWlJRlp0ZTFvaEZHSDVBaTM4NERtUWdkbGRISmdhLXFmYTBwVy1pbnJ6VFIxRUpBcXVsU2RWUFN6NUNQeVJHVTFNY01IZ3NhT3hSX1F3VXg0dXpxUVhlUkJLdXFEcDdTRl9aSWIxNmc3QVpGQ0xCYnE1RlpNYTc4dmdC?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-31T13:27:35",
-   "Title": "Traders expect three Fed rate hikes by June as inflation risks rise By Reuters",
-   "Source": "Investing.com",
-   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmxkVllNZEdjWkxxTUhCcm9sME4xQXN4U1pkZ1c1OUNodGxkWXhEWGNiWF93Z3FabHdPVXZod2lGWUVDMjhiSkk3em1RSksxLXY0U1V5dk5TMS1qb3owdmYtNWx1Qkx6VEZWS3NXd2s3UWdQNzFweUZJNUVkYnNYWFVabF9CeV8xZnJkczZaT1pMQzBHTUtxNVBpRmRyVnU5cXNNOFU2V1pXOHZMcmExSTYxSFdDajY0MzFj?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-31T13:27:00",
-   "Title": "Opinion: Ottawa is undermining its own fight against food inflation",
-   "Source": "SaskToday.ca",
-   "URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMDVoX0d5blJPdEN2T1A5cUlDUEF3clYtcmtQX0M3YUx5ckpNMEE1UHlWaC12LXBnODBOTFJ6TklUUHhSLTJFTWhGRUdTdTlJSmNMal95ZHh0YnEzUXFhSkEyamp1RHc4R1ktZFg1QXZxZDJ0Zm1jSlBoOWxvT1B6c29PR1o2NmIwVy1QaE90ZUQyUWlkQ0wxMVFyZjZMRmpGMklJeXdUWHlMSTh0?oc=5",
    "Tag": "Economy"
   }
  ],
