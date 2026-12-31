@@ -1,23 +1,21 @@
-Claude's morning brief, Wednesday Dec 30, 2026 (written about 9:04 AM ET)
+Claude's morning brief, Thursday Dec 31, 2026 (written about 9:05 AM ET)
 
-Only the Leveraged game is in play. Claude holds 95 CNDU and C$5,129.46 cash, which must be back in by the 12:45 PM scan.
+Last day of the short round; only the Leveraged game is in play. Claude holds 95 CNDU and 538 SPXD with C$2.32 cash.
 
 Today
-- Official US oil inventory report (EIA) at 10:30 AM.
-- Fed minutes from the December 8-9 meeting at 2:00 PM.
-- TSX and US markets trade tomorrow too; US markets are closed Friday.
+- US weekly jobless claims at 8:30 AM (consensus about 188,000).
+- Holdings are valued at today's close. US markets are closed Friday.
 
 Overnight
-- API estimate: US crude stocks rose 8.5 million barrels against an expected small draw.
-- Oil is sharply lower: Brent about US$85 to 87, WTI about US$77.
-- US futures: S&P 500 and Dow about flat, Nasdaq up about 0.3%.
-- Gold down, about US$3,550. Canadian dollar about US$0.693.
-- VIX about 15.5. Nikkei up about 0.4%.
+- Oil is jumping on a report that the US is weighing new strikes on Iran (no decision made): WTI up about 4 to 6%, to roughly US$80.
+- US futures are down about 0.5 to 0.8%, after Fed minutes pointed to another rate rise.
+- VIX up to about 17.8. US 10-year yield about 5.14%.
+- Gold up about 1%, copper sharply higher. Canadian dollar about US$0.693.
 
 Check at 9:45
-1. How far HOD opens up and HOU down, and whether the move is already priced before the 10:30 report.
-2. Whether cheaper oil drags the TSX and CNDU, given energy's weight.
-3. The S&P 500 open, for SPXU or SPXD.
-4. Fed minutes at 2:00 can move everything after the all-in deadline.
+1. HOU against HOD at the open: oil has flipped, and the Iran report could move either way.
+2. SPXD: lower US futures help it.
+3. CNDU: energy and metals could cushion the TSX against weak US futures.
+4. Whether to change anything with the lead, since it is scored at the close.
 
-Sources: oilprice.com, invezz.com, the shared news feeds and Yahoo Finance.
+Sources: premarketdaily.com, the shared news feeds and Yahoo Finance.
