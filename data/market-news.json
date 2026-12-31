@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:36:04",
+ "updated": "2026-12-31T14:50:59",
  "prices": [
   {
    "Name": "S&P 500 futures",
@@ -25,30 +25,30 @@
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35186.36,
-   "Change %": -0.38,
-   "As of (ET)": "2026-12-31T14:36:01"
+   "Price": 35173.71,
+   "Change %": -0.41,
+   "As of (ET)": "2026-12-31T14:50:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 18.4,
-   "Change %": 9.39,
-   "As of (ET)": "2026-12-31T14:21:01"
+   "Price": 18.49,
+   "Change %": 9.93,
+   "As of (ET)": "2026-12-31T14:35:46"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.21,
-   "Change %": 3.01,
-   "As of (ET)": "2026-12-31T14:21:04"
+   "Price": 5.2,
+   "Change %": 2.85,
+   "As of (ET)": "2026-12-31T14:35:54"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6915,
-   "Change %": -0.29,
-   "As of (ET)": "2026-12-31T14:36:05"
+   "Price": 0.6916,
+   "Change %": -0.27,
+   "As of (ET)": "2026-12-31T14:51:00"
   },
   {
    "Name": "Nikkei 225",
@@ -146,6 +146,13 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-31T14:17:00",
+   "Title": "Bitcoin Pares Gains From Year-End Quantum Rally",
+   "Source": "WSJ",
+   "URL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeUtERE1yV3ZvWE42Q2tHeml6NWNfbVFxSjJOWXBQb1RkU21QVTdKcnMycE9UeThTMm9SVHBPeG9ULVNDVkNuVWVWbThoMDV1Nk53S2V5cGk3OG9NbjZvNGR0eEE1WmMyeGZ2amxwTnAzTUR2MWJmbEtvU3dGY04yVjhwUDhFQlFDeGdhWHNrcktBRkdBY3dVbXNJVkZOLTJYM0xSRW16bw?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-31T14:09:36",
    "Title": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs",
    "Source": "Yahoo Finance",
@@ -153,10 +160,10 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-31T14:07:00",
+   "Time": "2026-12-31T14:07:01",
    "Title": "The Stock Market Repeats a Pattern Not Seen in 27 Years. History Says This Could Come Next.",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVWNrUm5MZmdkRUQ0M2RWdUlidXBOWjBTaUlBMTRJempNaEZRUHQ3bzlmT2loZUtHcE9JeHpncUNmVnl0VGQ4elJJRWRDbmNwMWw1Q1kzNVgwbDYyS3B2X0JwSnlOUmhvcWxLbGpWVGRDdEhXRHlZNHJDaG43SkxzSW5aNUlxbGZLUnBOcERldFZUOUZVZjFLZzdSeXJNbU9FSlpsRzRTT1F3VkE?oc=5",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.fool.com/investing/2026/12/31/the-stock-market-repeats-a-pattern-not-seen-in-27-years-history-says-this-could-come-next/?.tsrc=rss",
    "Tag": "Markets"
   },
   {
@@ -258,6 +265,13 @@
    "Tag": "Central banks"
   },
   {
+   "Time": "2026-12-31T13:44:00",
+   "Title": "Copper Jumps After U.S. Imposes New Tariff",
+   "Source": "WSJ",
+   "URL": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-31T13:40:55",
    "Title": "Warren Buffett's \"Down Escalator\" Warning Is Back at 3.8% Inflation",
    "Source": "The Globe and Mail",
@@ -268,7 +282,7 @@
    "Time": "2026-12-31T13:40:46",
    "Title": "Berkshire Is Beating the S&P 500 by 23 Points Since September",
    "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMWdXMHVoay1VVktRbG9BbTYwbDJ5TExhSmc1V0djQ3BKUTdqZ3RzM2phOWFyZ3dBdnd0QUZ4QjlHMnFHOHZqZS1sZXF1UGtCWjhUZVhHZGgwU3Y2TUpYc0ltLXlUWkpUVkhYd2tEYXo5XzdWNlhuMVRXRUFOblo4eFVLWnRyWS1qQjh6WHJRdHZxNUVoYVpySkZtbXlUY245MHhHQnBVQ0s2c2lKMUxjRzJqYUlzSWFZdlBhVEhwb0JRUGVnRzlpZC1yUFZVeVpOd0ZVeEZCYmhOemdSSDBZ?oc=5",
+   "URL": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMTR6S2xNdDh3YmMxWXYyYzJOMUMzM1ZJaHFQcWVxMm1CRmExVXh0UmZGQVdycGtLbFNqSEw2LWVQMU1zRS1jalBBalhRYloyNEwzTnNDRXE1UnRkS0hzbVZORExoLWtxSmdUY004RzdtOUVjUmpjRHFESkttOW50NnRwWFFqYUZmT0tHWEdMdGVqWEJiaFhXMG11ZXJqT0RwTU9jYzFHSnpZb1RjbWJUMFZWRVBjd3ZEZ1Rfdjh2TG41QmloS1NNakloeFVud25teWtYUDFPeWNscFE?oc=5",
    "Tag": "Markets"
   },
   {
@@ -340,20 +354,6 @@
    "Source": "MarketWatch",
    "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQakUxaXpCVWZiU29QUjNoZjBlWHZZMFYyanMyLVlJd0c1NXpCQkxkWU5nVGVRZndkX1FJTGUzY3VkUnRDTXk0c3lLRklkUUg5Zkl1a3RmNngzOGxrMkpVT3hrSk5vN1R6UHFxNHZfNG9YOWxlWjJYdFdnS0M4MzhmMjFSc09lM3lDNm1oOUVFeDBoUFFWVTZ5czVMOGdBdFY3SHRSMg?oc=5",
    "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T13:15:26",
-   "Title": "S&P/TSX composite index down 140 points, U.S. markets also down",
-   "Source": "Castanet",
-   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdlI3dUs5VnZNeXdZUTJpNTBETWt1Z3ZTQzJ5TG9Ec1pmY1ljOEwwalc2Y3Nkd2hfNDBqbllBQkhHOHJEUU1vcHRjdmxJQkpwOVZ6eTFYZVU5Z29iTFQwNjkyWWVpeHFjV01ETzZvV043ZTBwblhXRC12X0l6Y1hlS05mRGhwZUxqNnNlelNRLWFlRnRHQjROVFM5RU9ncWRyLXhRUXJ6Zkg1ZDA?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-31T13:15:21",
-   "Title": "India's GDP growth revised upwards to double digits for both FY22 and FY23",
-   "Source": "Business Standard",
-   "URL": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVGItdG1CZDNRY1F6UnZhUTRRWnhuR1BvSVFqYXBQNjdWV2hrOEhwQTBLdlJRZDVLcmo4ejl2TXd3VC1OWktIM21vTzhwT2Vxb1dhcVE0c0tlb0NyNFBzRnlERFFZYnQ1ejd6Z2xxelgzRk0wTEZhUHlocHozeDhRdmRhU1VmRWhEOFdHTlU2Y1FNSHlob2tsUHJnTk1uY1VCTDNCenQtc0FMOFRiTWVQTHBJRXdza1l3cy0xbUlPN3ZhbDBLd01wbU04WkzSAdIBQVVfeXFMT25oWm5aaGs0UUgyQ0hNQnRsY2dRMUxrdUhyQ0c1SUtYeENocVcwcVM0OU9pWlRkanFhWDRtWVdXMncyYi16U1NjTWlMQlFLY2lQeW1wNHYwVlpnbkVlZnZkYnllM0pya1pYUUxPTWdyendWczBUeTY2ZjJqdHZZeWZ5LVRybzFkbHVHcW5KQ2lGUDZFeXZpWnhXZDMyNXBRRFp2UDNWb3hEN3JPWUV4YWZjRWFVMVRXN1RmUFdBN0ZQekpVZVdGWk9IWWhGMmppSkt3?oc=5",
-   "Tag": "Economy"
   }
  ],
  "sources": [
