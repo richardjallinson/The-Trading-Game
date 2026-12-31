@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-31T12:05:59",
+ "updated": "2026-12-31T12:20:59",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7312.75,
-   "Change %": -1.07,
-   "As of (ET)": "2026-12-31T11:04:59"
+   "Price": 7300.25,
+   "Change %": -1.23,
+   "As of (ET)": "2026-12-31T12:04:59"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27434.25,
-   "Change %": -1.38,
-   "As of (ET)": "2026-12-31T11:04:59"
+   "Price": 27394.0,
+   "Change %": -1.53,
+   "As of (ET)": "2026-12-31T12:04:59"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49805.0,
-   "Change %": -1.01,
-   "As of (ET)": "2026-12-31T11:04:59"
+   "Price": 49725.0,
+   "Change %": -1.17,
+   "As of (ET)": "2026-12-31T12:04:59"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35157.03,
-   "Change %": -0.46,
-   "As of (ET)": "2026-12-31T12:05:46"
+   "Price": 35126.89,
+   "Change %": -0.54,
+   "As of (ET)": "2026-12-31T12:20:46"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 18.69,
-   "Change %": 11.12,
-   "As of (ET)": "2026-12-31T11:50:46"
+   "Price": 18.59,
+   "Change %": 10.52,
+   "As of (ET)": "2026-12-31T12:06:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
    "Price": 5.18,
-   "Change %": 2.43,
-   "As of (ET)": "2026-12-31T11:50:54"
+   "Change %": 2.55,
+   "As of (ET)": "2026-12-31T12:05:54"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6921,
-   "Change %": -0.2,
-   "As of (ET)": "2026-12-31T12:06:00"
+   "Price": 0.6919,
+   "Change %": -0.23,
+   "As of (ET)": "2026-12-31T12:21:01"
   },
   {
    "Name": "Nikkei 225",
@@ -62,7 +62,7 @@
    "Symbol": "^STOXX50E",
    "Price": 6300.81,
    "Change %": 0.06,
-   "As of (ET)": "2026-12-31T11:30:00"
+   "As of (ET)": "2026-12-31T12:00:00"
   }
  ],
  "brief": {
@@ -146,6 +146,34 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-31T12:13:03",
+   "Title": "Major Gold Begins Trading on the TSX Venture Exchange Under Symbol “MJOR”, Targets Q1 2027 Drill Start at JMW",
+   "Source": "Resource World Magazine",
+   "URL": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNzYzbzNOWmtxSktHNGlCSGp6cjlmSWdVZHI2OFNZc2Z3U1VCbGo2QmwzMjQydDRiN3cyem9qWkZaZm1PaXFLRUZlMFg0RFU5Rk1qd2VkLVV6WXRjWFhXWTFyVDE0cEdwcWVrSjFzMWs2UVpuVFptUlZMLWtsdmVQalVzU2pBQWc1V0lwNURnTWRmU1h6WUlLQzFhTXdFVV9XZk5yNEIxRURBaTBvOW9XN3N0UWN3WS1odFVXUjhHUUVPdzJFX0JNZU1NcVRQdw?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-31T12:05:00",
+   "Title": "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdXFHaFZQMEFqTVg2WDRnek9mdzhkOTVzVlI0cVludG9WNzh5S2hrTjFsMXFLeVBYcnBEd3lVeTFnUnhOUFlXSjEySzlOTi1qN1RQNWlUVmFSMzJjWW1WVV90cmlFNUNudEpPR0dxWTVNMEd6TXRwZkQ1SlRkd1pJLWU3RW5XbVBCNXRZY0c3SjdoT1FnbDIwUA?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-31T12:04:13",
+   "Title": "Middle East Tensions, Surging Crude Trigger Stock Market Stumble",
+   "Source": "Schaeffer's Investment Research",
+   "URL": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNckFRTXg4M256bVVZZjF1aWN4eE9jN3BwY1ZTeXJzXy1MZ2lnQm0zWEsxTVIwUHNIVHJfNFJvMjMzWUhJWFlwamh0UG1nU29oNW9jQnpob2pFSlZwYmd0Y3VtbmxIbS15OE5hdUdBb3AtV0hkQ3YwME4tenoybzBYYkFnMXltZzFsTENOUkppOE04aDA1bkd6Zl8tUVpIRGo0MmFHcEJSNzRvS1pZc3otRDhwaEFobTQ2LXdHTDZDR0FhQQ?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-31T12:04:00",
+   "Title": "Stocks Retreat as Crude Prices and Bond Yields Jump",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNUFQaWpHZHg1SEIwRUtIQXo3aFZhcmgwc2Zxcm9TQ2ZRMzFXSDdGY2V3czZyV3l4d1BrZFRyV1dmN3FRVUt6XzFwUjZyQmhsNkY2dVRGOUVwQ3kwYnhSRW9aMUhrWngtRXZ4NDF2bjFmbmh4ZUFNaDFrX2FEYkVCN3pSVnJZdEk?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-31T11:55:32",
    "Title": "Advasa Holdings enacts 1-for-100 reverse stock split effective on Nasdaq",
    "Source": "Investing.com Canada",
@@ -157,13 +185,6 @@
    "Title": "Wall Street slides on New Year's Eve as oil and copper climb",
    "Source": "Seeking Alpha",
    "URL": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZWRSTUhzLWJFSENtcUo4UWRJaUtjSnhrZENZY3pkS0owYU5nWGp2d1lqRnFEMXM1VlhWWE5NTHk0QWh4WlhLd2lHQWVMOFlUWnJoclZHanZzVjRacC0zVmh4UXZUUEdCd3VjZnZyTFBtZW1oWkFXWnJQdU9wOVdnYUFGRGo0Tlp1c3VrZFgxM2FvclFYRFNKRmtfdzhHQQ?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T11:45:01",
-   "Title": "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target",
-   "Source": "The Motley Fool",
-   "URL": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNkxCRkxJVVZUcHRfUWFzMzlXU1JReWplV0RWNEI4OTJIbkVJb0VURHBHbHpMcHU2bW9wVG5BMURYSW45YW1NdmZTVFlhdlNuZERMamttdEZZZm42alhfU1FoT1R6a0VWa2x5VmtxMVlwUDdKcml5S21oVUNMczJOcGEySHp4TDlXYmdwbnBTcG5DRmNXbHM0Si1NZEM5YzdTS1Z5WVFFbm1ua2F6aDM2UHhaQ2lSbkkx?oc=5",
    "Tag": "Markets"
   },
   {
@@ -195,10 +216,17 @@
    "Tag": "Markets"
   },
   {
+   "Time": "2026-12-31T11:40:09",
+   "Title": "Snap Stock's Real Test Is Its February Ad Sales",
+   "Source": "Yahoo Finance",
+   "URL": "https://www.trefis.com/stock/snap/articles/640804/snap-stock-s-real-test-is-its-february-ad-sales/2026-12-31?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-31T11:37:42",
    "Title": "Can the S&P 500 (SPX) Hit 8,800 in 2027? Here’s Why Evercore Sees Growth Stocks and NVDA Leading",
    "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5cmpFeTJHWXlKaW4wM2FfNWVjQ2k5dVhKTl9DVHhPZnJfUFl4dVZMTVB2Y2xqT2ItLVJCUHpVTFhqUlJEaVBxREdIMEtpYmVYalFsN25wd3J4LVRLblNNQ3pNMV9qcFByNkIxUF93?oc=5",
+   "URL": "https://finance.yahoo.com/news/p-500-spx-hit-8-163742007.html?.tsrc=rss",
    "Tag": "Markets"
   },
   {
@@ -223,6 +251,13 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-31T11:27:00",
+   "Title": "Worried about cyberattacks, data centers, and AI? So is the Fed.",
+   "Source": "Business Insider",
+   "URL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLVhvdlVLWEdPOXZMdlUtM01tekIyMnRrSlhPVVFrR081YW1RODFwb3FnY3lfU0F2SGdnczFoaHItbVJfSFFycUxQdFl0V3I1cGx3OTQ1aTFWaHBMUm9lNnZTbzZVd0JCaTJPcjNlLU5PbUhKUUprTmhNT18yekZhY3owMm1fN2pCX2hFZlc4N1NPNlpqZFhpRFFTb243RzNwZmxPM2Ytaw?oc=5",
+   "Tag": "Central banks"
+  },
+  {
    "Time": "2026-12-31T11:26:33",
    "Title": "S&P/TSX composite index down 140 points, U.S. markets also down",
    "Source": "Yahoo! Finance Canada",
@@ -238,16 +273,16 @@
   },
   {
    "Time": "2026-12-31T11:21:00",
-   "Title": "My Top 3 Under-the-Radar AI Stocks for 2027",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zLWFfSFRFd3F5VmlJOTBvZmVaUm5mTjgydGgyODhfSWVMUFFHTGxaelY1U1ZJb0xfVUw1WUFMaUszNmtpYWJRM19oaFBpYl9iUTVIVlFZLW16Z1g1a0JEU0Z4T2pKbV9RYnhYUzNXdHduY3ItT0E?oc=5",
+   "Title": "Stock Market Retreats To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Prices Leap: Weekly Review",
+   "Source": "Investor's Business Daily",
+   "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVkJ5Mmg1ODg5QVphTzF4aEoxczZBWTVzYkgwOWhMeXp4TnZIakkxREJjRVdsZGNEUkxiUUNybHRmWkpDa2RxbEVzLXZvajBBQm9BWnhQSjFfS19YVlEyLTNRNEdjbUw3anh1UVNvYUFFWS01eWZJeVJDM2xsakVya09PRkVqM05wbTlCTnl6T3hpLTdCTk05d3owd2ctX0RlOE9QbA?oc=5",
    "Tag": "Markets"
   },
   {
    "Time": "2026-12-31T11:21:00",
-   "Title": "Stock Market Retreats To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Prices Leap: Weekly Review",
-   "Source": "Investor's Business Daily",
-   "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVkJ5Mmg1ODg5QVphTzF4aEoxczZBWTVzYkgwOWhMeXp4TnZIakkxREJjRVdsZGNEUkxiUUNybHRmWkpDa2RxbEVzLXZvajBBQm9BWnhQSjFfS19YVlEyLTNRNEdjbUw3anh1UVNvYUFFWS01eWZJeVJDM2xsakVya09PRkVqM05wbTlCTnl6T3hpLTdCTk05d3owd2ctX0RlOE9QbA?oc=5",
+   "Title": "My Top 3 Under-the-Radar AI Stocks for 2027",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zLWFfSFRFd3F5VmlJOTBvZmVaUm5mTjgydGgyODhfSWVMUFFHTGxaelY1U1ZJb0xfVUw1WUFMaUszNmtpYWJRM19oaFBpYl9iUTVIVlFZLW16Z1g1a0JEU0Z4T2pKbV9RYnhYUzNXdHduY3ItT0E?oc=5",
    "Tag": "Markets"
   },
   {
@@ -318,41 +353,6 @@
    "Title": "S&P 500 Sinks Toward Key Options Level as Expiration Approaches",
    "Source": "Bloomberg.com",
    "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZTE5OEpQWWZLVjNObmdiN3JYWDBsYjNqX1l1TENSSFRLTVRZMVVGQUh3RUxCYmVOMWJUR0pCN2VzYjRlS21WdXBHN0VXamRpdWQ4Z0M3SGdhMThTYUd6OWFiWlNZNlh3ZkRTTTJiZ29qQ1doNmJTeDlITV9mQ24xdTNDbERWVVhWV3BQdGRKT0lLRHI5Ml9yWGNQQVdabGhScktNUE16b1BsWnYtVGFnaXNYdjk?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T10:53:50",
-   "Title": "Consumer Price Inflation Hits Three-Year High at 2.7%",
-   "Source": "조선일보",
-   "URL": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMjFMRHdZZ1I2SXp6emY3MHdkU3NwQnc2enhVeGdyWjl3dEx0ZF8tNHhWNjVJdktOQUJZRXFDbkRxY0NYRnNQODZiODVWVFhFT0ZXOXNxRHVDaWFqbng0VEZFMUp5Rzhpb3o4cWdOcTd0N0NxbjB3b3ZidXd3Mk5wdWtJakFpWHE5V1ZjSFNn?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-31T10:47:35",
-   "Title": "Inflation-Protected Treasuries Now Yield More Than IBM and Qualcomm Before Inflation Is Even Factored In",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU3UyUEFDNHBndjNtU19hWFVGNTlicWdOUGdmVG96eFBSeFRYV2FCOWNNeXpNaU1UVEpSS25kU2dlc0tETm4waERMak80MnVXZGJXdUlubFF2TWJpWWRmNkhQd3NvdVZmSVdMZ2JxY240elpYSFVnRkkwcUpHdzZfdUotRkMxdEJKR2gzRngyUE16R01ZWU5CWUtQR01oWHZKclRDaTBUMjY?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-31T10:45:27",
-   "Title": "Wall Street sees S&P 500 rising in 2027 — but it's split on how high it can go",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQXZPRXU1LUdqX0s3ZE5fWUlwZ0I5SEJtVGVxLV9RRjYzcEhWZkp5VGZreXJ6My1xa0xZaWRBRXZtM0ZPTTRTZmh2WTBVbHBmb00xQ3JkclBQZTRZZlBrNU9fUUl1cVJyZjk1N1B3N05NTHdSbFZpN3VBMEFKaFlmVTRrOUFhQm1TN3hzVmJmeHNxaDRRRWF5dm9nbkRNRW5XT2FUV09DNzZvQ2N2VGFCaHY1QmltRjh6VU5ucFVEclRoR2VFMl9J?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T10:45:23",
-   "Title": "Your 'Safe' NRG Stock Now Falls With Nvidia",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.trefis.com/stock/nrg/articles/640747/your-safe-nrg-stock-now-falls-with-nvidia/2026-12-31?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T10:44:00",
-   "Title": "Stock Market Awaits Earnings From MSC Industrial, Serial Acquirer Simply Good Foods",
-   "Source": "Investor's Business Daily",
-   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFlOTnRRT0JfS29zZFFtYVJOWDhNWU1wcXd0aXcwa2oxYi1waU9CVnotN3ZoTThVUWREVFk2dXgtM1VhQVpxeVJqUGhURTNpUnRMeDhsM0U4ZVZvaGVVWnJQM1A4TXNiR3E0VnU0eEN1Tk8yZWNTSjFrS3REZjhhN0pXdEZRUU1panZTMnRIQ25rTC04Q21mUFU2YXB4b29LcVJ1VVZ1SnZIT1ZGTHVhczNVbFc?oc=5",
    "Tag": "Markets"
   }
  ],
