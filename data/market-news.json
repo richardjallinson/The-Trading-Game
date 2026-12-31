@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:20:59",
+ "updated": "2026-12-31T12:36:03",
  "prices": [
   {
    "Name": "S&P 500 futures",
@@ -25,30 +25,30 @@
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35126.89,
-   "Change %": -0.54,
-   "As of (ET)": "2026-12-31T12:20:46"
+   "Price": 35103.24,
+   "Change %": -0.61,
+   "As of (ET)": "2026-12-31T12:36:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 18.59,
-   "Change %": 10.52,
-   "As of (ET)": "2026-12-31T12:06:01"
+   "Price": 18.74,
+   "Change %": 11.41,
+   "As of (ET)": "2026-12-31T12:21:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.18,
-   "Change %": 2.55,
-   "As of (ET)": "2026-12-31T12:05:54"
+   "Price": 5.19,
+   "Change %": 2.59,
+   "As of (ET)": "2026-12-31T12:21:04"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6919,
-   "Change %": -0.23,
-   "As of (ET)": "2026-12-31T12:21:01"
+   "Price": 0.6921,
+   "Change %": -0.2,
+   "As of (ET)": "2026-12-31T12:36:05"
   },
   {
    "Name": "Nikkei 225",
@@ -146,6 +146,27 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-31T12:25:00",
+   "Title": "Fed Minutes Flag AI Job Losses, Hackers, and Data-Center Costs as New Inflation Risks",
+   "Source": "BigGo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zckVoRXB1dExUazVQNnc5eU5VbW1adXRVdmt1Z3R6RUlWVTIzbzNrS25nOUZxejZ6U2MxS3NrOWVzWGtjeHpyOGZiSm1PU196VW12c1EtaE9SQV9jTTFuUUMtX3BnbFF6dFNjaV9WR2wyMndFcGc?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-31T12:20:15",
+   "Title": "BMO: Bank of Montreal sets $1,000 S&P 500 buffer notes due 2030",
+   "Source": "Quantisnow",
+   "URL": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQjN0WGtnQjczTFd6T2RkaVI1cjR3OVc2QXktbC02MmFvN1FhOEs4X0VLeW9uaDVnVGV4TW5TY2ZPbE9Lam9kNWVyM3VhTjNuQ0IxOTA1bEdpMmxBVHRHenlMN1l3UGYxOGprWHZFRnFPYnNwamlLSVpNX05xdUNjc2RrRUpBend5?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-31T12:19:25",
+   "Title": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
+   "Source": "The Motley Fool",
+   "URL": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNd0x4M1BSLVo5UTFCQlUwTGZGdFVxMVlfNnBRa1NzNWdxUXNKRkxqal9uQXJZLWIwaGhCMU4xNFFPSDhmTVJYS1ZITElNcFJXWmVCYUhDMDFrUUhYTlpLODRucnZxNGZoWDQ1TWk4eXRGdVlEQndqYl8zd3UxdVREQmx6aURJR0xLNlYzbXI2TTQyZE1jbWdmeFoxVjQ1bkRTaDJRUEp0Wks5M2FZRUhMNEIzSlVDNE9QSlNfM2pxOTBEc2hSdkdEenNpWlp0NDNFWHZaWC13?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-31T12:13:03",
    "Title": "Major Gold Begins Trading on the TSX Venture Exchange Under Symbol “MJOR”, Targets Q1 2027 Drill Start at JMW",
    "Source": "Resource World Magazine",
@@ -186,6 +207,13 @@
    "Source": "Seeking Alpha",
    "URL": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZWRSTUhzLWJFSENtcUo4UWRJaUtjSnhrZENZY3pkS0owYU5nWGp2d1lqRnFEMXM1VlhWWE5NTHk0QWh4WlhLd2lHQWVMOFlUWnJoclZHanZzVjRacC0zVmh4UXZUUEdCd3VjZnZyTFBtZW1oWkFXWnJQdU9wOVdnYUFGRGo0Tlp1c3VrZFgxM2FvclFYRFNKRmtfdzhHQQ?oc=5",
    "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-31T11:45:00",
+   "Title": "Xi Projects 4.6% GDP Growth for China",
+   "Source": "Briefs Finance",
+   "URL": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NRWdWNElQcUVyRXJqTUNFUnFOaDNGX1N1VmFGdzVkU1pMMkJ1VTJXM3F0N3pFX29rYll3Sl8zclFYdzlKZ2tlVU9MYWpTaExzQzZZWVh5bjRScmNGWWlkcmhZMVh1NWxQQUFORk5Ed0xSQQ?oc=5",
+   "Tag": "Economy"
   },
   {
    "Time": "2026-12-31T11:44:34",
@@ -237,6 +265,13 @@
    "Tag": "Markets"
   },
   {
+   "Time": "2026-12-31T11:32:00",
+   "Title": "Canadian Market Down Despite Rising Commodity Stocks",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeXI0VEM5YzJESy03RDlaTnpNYnpFSEJwNTJ0SnRMT0dLbDcwazdNRjZIbWhBaFlyc1p1bnFpRF96YXBiOENaQUt5Z09UV0lqeVZLVF9MNHZnZFlVSmw5MU8yUnhmaXNhTlp6aTA2aTNaVGNSQTRhU1l0SE1ZZUJvYXdxUXZ4eVRGSzdJVA?oc=5",
+   "Tag": "TSX"
+  },
+  {
    "Time": "2026-12-31T11:31:34",
    "Title": "Update: US Equity Indexes Fall in Midday Trading Amid Renewed Middle East Tensions",
    "Source": "Yahoo Finance",
@@ -265,10 +300,17 @@
    "Tag": "TSX"
   },
   {
+   "Time": "2026-12-31T11:25:15",
+   "Title": "Unemployment benefit applications rise slightly, yet remain near historic lows",
+   "Source": "Newser",
+   "URL": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYWxMVFhVbjZwS19KNzdfUGJWTFdQQ2FmNEFHYmR6T00wVHNzSU8zZEFRUUlRUEk4eTV5bDVOdU1PbndaQWdtbXdZOXZOTXlsekRLU2U3Vnhnc2dyQi1DbGJVQjVVeWNqaFlBQ0dSd184aHc4Q1Zwa3dQMG9iMTZEMGRRTll0NGtPeXVlM1c0QlEzR3kyQ2pFSkx4Q044ZUFFcnMxYWJoU2VUTnZYX0VaUF9uZFljcHZUOXVlZWw2NGZicFR0OUw1dlhSeVNFVDE4QjR4dkhzZjd5akZpdjVB?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-31T11:24:47",
    "Title": "Wall Street Bets on a Strong 2027 Despite Cracks in the AI Boom",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeGVZYzVqOUFZV25RRFFfUEx3aWk2TS04QzlwWVNZQlRfR0o1MXlhallfZGV6cnRLdGtfN0JSdGNVem9tVnNCSmVBOTJIZlYwcGNiTWUyWWt3U2R3eHFOdjZRaTNjaVM5Y0QtRVdabFNYT0EtT1RORndVZERQT19ScS1BNW5SUmNtTUdiaTlVMnR4MW1TQUE2TA?oc=5",
+   "Source": "Yahoo Finance Singapore",
+   "URL": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdEVtVnlIbDRodHJUV2tyU2JzVU5EeU8ycW1zcTJ5MHVsRGE0V245V2xGMDhBTThDcXlnMVpPQWJKVzV1clZxT29HcG1zTmRyYllpTEpnSlJJd0NmejVMQ3ltbjlTUEd3YlMtejVEMXNiczZxNldYaWp6U0VKaEc4LTNVdw?oc=5",
    "Tag": "Markets"
   },
   {
@@ -311,48 +353,6 @@
    "Title": "The Stock Nobody Expected Just Delivered Wall Street's Biggest 2026 Rally",
    "Source": "Yahoo Finance",
    "URL": "https://beincrypto.com/moderna-stock-best-sp-500-winner/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T11:09:00",
-   "Title": "Wall Street opens lower as oil and copper prices fuel inflation fears",
-   "Source": "Chosunbiz",
-   "URL": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcjFCZkh1ekYtd3NSME9DLW53dXhhdUwyUk9Va0JnQy11NVB4ckxoWEtLVnBFTlltXzN6dkZoTlF5T1A5NlpBTDNzWUs4cHAyemNlMkhOMnJNVFJid2tiTktnZ1dxalJISXhaOHRoVWFQaTIxblUxcEQ1N0ZXOTNUR2x4ZkV1aFdX0gGcAUFVX3lxTE15TDd6NW52RXV0bDJjYVNrR3ptTHdkZ1FkSHc2dkxKOElEY0FHczNMU3E0ZjhQSWxEMHdMdFJ3OXczNTZPdWkwVFdkbndUZGtRYkRVeUlWbDFPRzAtQmhqRUhUS0Q5VkhQeTA1Q05ja3FJZ0hhQjdveDVMM0NEYmZ5WlR4eF9hWmVjZ21SaGpVTC1WQ0g5VGNvZEtxVw?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-31T11:08:18",
-   "Title": "This Technology Stock Could Have More Upside Than Wall Street Currently Expects",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZWIyR0tJVmQtYjJlc0FwWjh0TXBRUzBWZjdhM0Nha09tUlFNeHFvUXhzbmo4TWpoTHExRmxzSExqdk0yeXgtUnU5T1dXVlVycUIxMmJUMW8xazlwMHpRWG5YZTdKQ0pWZ251LTY5OFhQUjJWYUJkQXNTWkYzd3Q4WEJEZ2RuNHRtM1RuVkU0dTFFNndHaGZ6MDl1cjdTdW0zSFZfVWdVREJXRzlIOXdtNmNJWVZhS183QWlENHdJWklDeWlsMzJSS042WHpsMUdiOGhucGlZZ3ROdHZOMDhHYnFHblIweWd6VGYxbHVmZ3ZkakVlREZB?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T11:03:55",
-   "Title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMll0QzRTRlA5VWt6ZWJ4VDBxNU55d2YyTVZhYlg0dmpsYVg0MWI1Ti1fX1J6ZXNFZ3VEWXRqMFVWcHBwZUp4dTdGMU1ESDYySk85bVRXckZsczE2VHJOTFVDZ2JpVWtxWGtland3TC14ME94Yi1jV0NqSjlXOHI5N0RtT2RNRlprSFlncHJJWkZyMElyOUFIOXVfbGNPUEVUaVR1RTFrODhzRE5lc2JnaWxR?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T11:00:00",
-   "Title": "Minister predicts 6-7 percent GDP growth",
-   "Source": "Taipei Times",
-   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jdzFGMzF4VEQyZXNjTjFZdGxNUXlhUW9XeXplNFBiM1pSTGdEWTJiUXBUQ1ZjWlBiNWxxWkszSS1LQjZtZm9uTmg1SllTbHNlcGx0dmFqbTRMWmdzOWxZU0xmcV91NEpZbVhxVzZxcEg3T0kwSnc?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-31T11:00:00",
-   "Title": "All officials at the US Fed backed hike, minutes show",
-   "Source": "Taipei Times",
-   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hT2hVd2V0NTFmWlhSbTA1NDU0TGpicFVXNFBOZmNoMTdZX245Zk5XVnZaS0FwblBRdU1xd0oxbDhTVTNZT3VQczd6YnNqczdYZkNfcUhoZ2lOQnl6a0tuRWI1eXFkeGJteUg3WWh1Z1dlS0lZcEE?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-31T10:57:01",
-   "Title": "S&P 500 Sinks Toward Key Options Level as Expiration Approaches",
-   "Source": "Bloomberg.com",
-   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZTE5OEpQWWZLVjNObmdiN3JYWDBsYjNqX1l1TENSSFRLTVRZMVVGQUh3RUxCYmVOMWJUR0pCN2VzYjRlS21WdXBHN0VXamRpdWQ4Z0M3SGdhMThTYUd6OWFiWlNZNlh3ZkRTTTJiZ29qQ1doNmJTeDlITV9mQ24xdTNDbERWVVhWV3BQdGRKT0lLRHI5Ml9yWGNQQVdabGhScktNUE16b1BsWnYtVGFnaXNYdjk?oc=5",
    "Tag": "Markets"
   }
  ],
