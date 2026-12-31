@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-31T13:06:01",
+ "updated": "2026-12-31T13:21:36",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7300.25,
-   "Change %": -1.23,
-   "As of (ET)": "2026-12-31T12:04:59"
+   "Price": 7285.0,
+   "Change %": -1.44,
+   "As of (ET)": "2026-12-31T13:04:59"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27394.0,
-   "Change %": -1.53,
-   "As of (ET)": "2026-12-31T12:04:59"
+   "Price": 27329.75,
+   "Change %": -1.76,
+   "As of (ET)": "2026-12-31T13:04:59"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49725.0,
-   "Change %": -1.17,
-   "As of (ET)": "2026-12-31T12:04:59"
+   "Price": 49623.0,
+   "Change %": -1.38,
+   "As of (ET)": "2026-12-31T13:04:50"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35105.19,
-   "Change %": -0.61,
-   "As of (ET)": "2026-12-31T13:06:01"
+   "Price": 35123.33,
+   "Change %": -0.55,
+   "As of (ET)": "2026-12-31T13:21:31"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 19.28,
-   "Change %": 14.63,
-   "As of (ET)": "2026-12-31T12:51:01"
+   "Price": 19.08,
+   "Change %": 13.44,
+   "As of (ET)": "2026-12-31T13:06:31"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.19,
-   "Change %": 2.59,
-   "As of (ET)": "2026-12-31T12:50:54"
+   "Price": 5.2,
+   "Change %": 2.77,
+   "As of (ET)": "2026-12-31T13:06:34"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6925,
-   "Change %": -0.14,
-   "As of (ET)": "2026-12-31T13:06:02"
+   "Price": 0.6921,
+   "Change %": -0.2,
+   "As of (ET)": "2026-12-31T13:21:38"
   },
   {
    "Name": "Nikkei 225",
@@ -146,6 +146,41 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-31T13:16:00",
+   "Title": "How the stock market has been transformed heading into 2027",
+   "Source": "MarketWatch",
+   "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQakUxaXpCVWZiU29QUjNoZjBlWHZZMFYyanMyLVlJd0c1NXpCQkxkWU5nVGVRZndkX1FJTGUzY3VkUnRDTXk0c3lLRklkUUg5Zkl1a3RmNngzOGxrMkpVT3hrSk5vN1R6UHFxNHZfNG9YOWxlWjJYdFdnS0M4MzhmMjFSc09lM3lDNm1oOUVFeDBoUFFWVTZ5czVMOGdBdFY3SHRSMg?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-31T13:15:26",
+   "Title": "S&P/TSX composite index down 140 points, U.S. markets also down",
+   "Source": "Castanet",
+   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdlI3dUs5VnZNeXdZUTJpNTBETWt1Z3ZTQzJ5TG9Ec1pmY1ljOEwwalc2Y3Nkd2hfNDBqbllBQkhHOHJEUU1vcHRjdmxJQkpwOVZ6eTFYZVU5Z29iTFQwNjkyWWVpeHFjV01ETzZvV043ZTBwblhXRC12X0l6Y1hlS05mRGhwZUxqNnNlelNRLWFlRnRHQjROVFM5RU9ncWRyLXhRUXJ6Zkg1ZDA?oc=5",
+   "Tag": "TSX"
+  },
+  {
+   "Time": "2026-12-31T13:15:01",
+   "Title": "Investing in the Stock Market in 2027? Make This Move First.",
+   "Source": "The Motley Fool",
+   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmtlcnEtdDZEaTdWV09aTmppaDlJNzFKa1czLXhRYnpIM2lSSDltSjl1NGtYUXI1UmFJOEdhVFJ1RmYzdXdYblhmZ1pUR3kteVRfUEdZdUNuWjBqWFpkbDJhRDVyRHhGWkhaZGVBRmZrUU1wQlpNbDJNNDhBazNUQ2tmNzlpcFhzcXlrTVNWbWZhWVVYdnFGekdNZEtoRGZxU0xV?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-31T13:14:17",
+   "Title": "KDOL resumes unemployment claim filing by phone",
+   "Source": "Great Bend Tribune",
+   "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSnowVGU5YjJNVnNRSVAxMExBZlBfWU53dDVpU0FwQVhzYmlZZkR0T1dRazNTRTlkN2djMGF3NjRZWkZsM014b0piUXR5dXpOODhWWlA0NHV5d0JrLWx5VHRrNEVTVGxrVmVfaEtLOUUtaHV5c0tmeFo0cjhVQUNDYXlOV0E5ZFg5ZDBIZG1QUEtnZw?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-31T13:10:00",
+   "Title": "Takaichi's reelection bid tested by inflation, local elections, scandals",
+   "Source": "Nikkei Asia",
+   "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTGdQWFYzbXY4ZWJXTmZXRE1VZzNPaXJ4U1B6QnotYkdNWVFVdE84aEctMVR4Uk9aRDZ2ZVZnTjBSZjRsdXlUM0pnSlR3UjhQODhUVGdrZFJSM0d6SWtadnhkX3BvS2phMVBENGtUZHNkWUZkV3JWRzJuTDdOTXZyTE9qcFRsTExrNTdBTjhCN0VJZzFZOFc2bk9paHVIMmZJLWZjcDJR?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-31T13:00:02",
    "Title": "Warren Buffett's \"Down Escalator\" Warning Is Back at 3.8% Inflation",
    "Source": "The Motley Fool",
@@ -153,11 +188,11 @@
    "Tag": "Economy"
   },
   {
-   "Time": "2026-12-31T12:59:25",
-   "Title": "S&P/TSX composite index down 140 points, U.S. markets also down",
-   "Source": "CP24",
-   "URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOelRrRERfeHBPMi1aZEs3eVNDTno5cU0yTUVwM1lBbjJ3Y1dwd3ZKRTB3TnBtbUlUMmRNdFJ0VGJXSUNsYS04LXhNNVFUMXF6UjNFSlF3RW44RzZJRnNzdGRicmFITWZlLWp2SE9tMGREUWtOZGVtR0YtTUN4N0Q4MEZTVzBlZG5EMnIySkdzcTJaemtna2k4aTRlb2FvX0RTOTBXaA?oc=5",
-   "Tag": "TSX"
+   "Time": "2026-12-31T12:55:02",
+   "Title": "The Stock Market Just Did Something Unprecedented at the End of 2026, and History Says It's Clear What Comes Next for Stocks in 2027",
+   "Source": "Yahoo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOVJNOTNKdHd4UDA2RDhtSFZMcnNSZmxpZUJfcFYzRGRVT3A0WXJpaXdIYnU4ZUw2bXBsODNQUExFaER3ZU5hd29zNS1remFBWW4teGM0ZVRtNEU0aXczVVZaUVZqLXljdksycnBKa0k1eVdNbEFnX2t1X3FfT29UOVYyUTBUMEREYWJpR0ZqVnd2NFd3T0c3MmRnUi0?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-31T12:54:53",
@@ -165,6 +200,13 @@
    "Source": "CT News Junkie",
    "URL": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUVlWbjZ3bDh5TU5sWFBQZ3JRTEtuZEwzSjVacU12ei1zWWtrMVM1R0x5cHBlU1pMV21TTzJyYmkwMTcxZDNoYl9WNF9pU3E4VVBpZHlUbWI5anB3WXA5Nlpyd1kxSDJKOVVlSFh4cGhVbnRkUklWSHBZMk55emNad2pUSlZrNHo0UUV0ZjQwT19wTkVTY1pBa3hHUmV5SHZMUHJFY3h2Y05tOTdiLU0zRkFaUGJXMjZLdGRGdUtBWHQzd0xCYkg4Vjd4VlNCdm9aRVZkcmxtOFgwcUFNNUltR3R3?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-31T12:45:00",
+   "Title": "Stocks Slump on Soaring Crude Prices and Bond Yields",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYUhfdHIxYlRCRXZudk9PaVNsYmhpWDI1ZUVWNVhsempzV1M1TkJQYlNfalVnbWR4dVYyWE9IbXZPTm9TcFJFdzlLaEtkNFA4XzZrb0RmcE1fZGZzNEl0eHJuQ09SZFdXV2RkR2lPRG0wVnQ2QVp3c1pSRHRPZ2tNYkt2UHpJb1Nz?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-31T12:39:25",
@@ -179,13 +221,6 @@
    "Source": "The Journal",
    "URL": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSnRnVnFoRHpWdTdHQ3MyR0NNSDUtakNoQWVYd0Vjc1haYnVQSnBXaG5yX0lURy1KcWVVeURnYWdtdVBQWmh4QUpiYmgtcGFEYWtlZjJody1kOTBTZFBrTjZHM05wWWp2U1E3Y0dweXYxZ2thYjlZUzhyV1NQMVh3OWdaenRsZw?oc=5",
    "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-31T12:35:02",
-   "Title": "The Stock Market Just Did Something Unprecedented at the End of 2026, and History Says It's Clear What Comes Next for Stocks in 2027",
-   "Source": "The Motley Fool",
-   "URL": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQ3VibnJBLWZsNHVUd0JGRlZxQUhnWGNyaTMxYUg5N0JVWm4zelVKZjUzV0ZLSUxJNEpsNlloZjJhU09JLWZJUHg4eEx5X2R2enF3Wm9uSmVJQ0w1MG94SjlCQmxQYTRKdk9jem9iU2JtdnNxbzRSd1BRZExNckJ4VW9IaWVqdjE1MmFlYm9TdWZsdDgzZzFxRUJlT2JMSG5hYk1Pd3R5SG9GMUVoZ1NqTjRhN2ZBWlFiaHpNS1pDTl92eEg5MjhYcWQtWWp3UkJ3bVU5Rk1OSFBqbnByTDZjbzRZbXBvOEg4bVVzM1ItOVUwRmRuUFZ2MEFqRlZLb2ViUXdF?oc=5",
-   "Tag": "Markets"
   },
   {
    "Time": "2026-12-31T12:32:00",
@@ -300,7 +335,7 @@
    "Tag": "TSX"
   },
   {
-   "Time": "2026-12-31T11:42:00",
+   "Time": "2026-12-31T11:43:17",
    "Title": "AppLovin Is on Track to Be the S&P 500’s Top Stock in the Fourth Quarter. It May Not Be a Fluke.",
    "Source": "Barron's",
    "URL": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb0dGSlFEalp2LXM4MHBBS1h6d05mUE1jRS14VEQzRXdjWUhfekhwVkl4RnJMSHM0Nld1MTZlXzVYeVNKSnF2c0t2aS1FMV9HM0NCZkl1ZUduMDZHWndGR0R5cUVoY1V5VXhCSEF1LUtNY2Z2b3ZPdzdtOFFqRV9MSU01N19kYUZ3Wm1XTV9Ba01EZmc?oc=5",
@@ -318,41 +353,6 @@
    "Title": "Snap Stock's Real Test Is Its February Ad Sales",
    "Source": "Yahoo Finance",
    "URL": "https://www.trefis.com/stock/snap/articles/640804/snap-stock-s-real-test-is-its-february-ad-sales/2026-12-31?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T11:37:42",
-   "Title": "Can the S&P 500 (SPX) Hit 8,800 in 2027? Here’s Why Evercore Sees Growth Stocks and NVDA Leading",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/news/p-500-spx-hit-8-163742007.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T11:37:00",
-   "Title": "Worst Stock of 2026? These 2 S&P 500 Names Are Battling It Out for the Booby Prize.",
-   "Source": "Barron's",
-   "URL": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWTdSQy1FM2NaOVNEbnh5QXhmVnJhQ0U0Sm5aQlVMOS1vMEN0al9vRTFmNXl5d2hadjhXRThnWVBjc3o1NTV2bUNhT0JxSmw3WDZ3RjBtSjBnUjdNUzhMQm5MbElwVVhDb2UtTXpSOVlqUVg2UktkQnc5SjQxUGR5cWxWM3BGZWt6TFE?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T11:33:00",
-   "Title": "What Wall Street Is Watching After Oracle Stock's Brutal 2026 Slide",
-   "Source": "Investor's Business Daily",
-   "URL": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPanp3OW94MC0tSHNhb0ZJUkJreGNiYnNpclRjTVJlYTVRY0xEOHhWVzZoWnZMdVZKVFFyTG1oRHVIUkw4S3NOV1l1RG02alZrbVhnOEVLcnlqWmZESFJON1FIWTA1cGVaYWUwWGNjSXVmMHp3SjlDdEtHUUx1SFktTmRn?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T11:32:00",
-   "Title": "Canadian Market Down Despite Rising Commodity Stocks",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeXI0VEM5YzJESy03RDlaTnpNYnpFSEJwNTJ0SnRMT0dLbDcwazdNRjZIbWhBaFlyc1p1bnFpRF96YXBiOENaQUt5Z09UV0lqeVZLVF9MNHZnZFlVSmw5MU8yUnhmaXNhTlp6aTA2aTNaVGNSQTRhU1l0SE1ZZUJvYXdxUXZ4eVRGSzdJVA?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-31T11:31:34",
-   "Title": "Update: US Equity Indexes Fall in Midday Trading Amid Renewed Middle East Tensions",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-midday-163134656.html?.tsrc=rss",
    "Tag": "Markets"
   }
  ],
