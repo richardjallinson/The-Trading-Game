@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:51:23",
+ "updated": "2026-12-31T11:06:11",
  "prices": [
   {
    "Name": "S&P 500 futures",
@@ -25,30 +25,30 @@
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35206.75,
-   "Change %": -0.32,
-   "As of (ET)": "2026-12-31T10:51:16"
+   "Price": 35171.11,
+   "Change %": -0.42,
+   "As of (ET)": "2026-12-31T11:06:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
    "Price": 18.35,
    "Change %": 9.1,
-   "As of (ET)": "2026-12-31T10:36:16"
+   "As of (ET)": "2026-12-31T10:51:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.17,
-   "Change %": 2.35,
-   "As of (ET)": "2026-12-31T10:36:14"
+   "Price": 5.18,
+   "Change %": 2.47,
+   "As of (ET)": "2026-12-31T10:51:04"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
-   "Price": 0.6935,
-   "Change %": 0.0,
-   "As of (ET)": "2026-12-31T10:51:23"
+   "Price": 0.6934,
+   "Change %": -0.01,
+   "As of (ET)": "2026-12-31T11:06:12"
   },
   {
    "Name": "Nikkei 225",
@@ -62,7 +62,7 @@
    "Symbol": "^STOXX50E",
    "Price": 6311.32,
    "Change %": 0.23,
-   "As of (ET)": "2026-12-31T10:36:15"
+   "As of (ET)": "2026-12-31T10:51:00"
   }
  ],
  "brief": {
@@ -146,6 +146,41 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-31T11:00:00",
+   "Title": "Minister predicts 6-7 percent GDP growth",
+   "Source": "Taipei Times",
+   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jdzFGMzF4VEQyZXNjTjFZdGxNUXlhUW9XeXplNFBiM1pSTGdEWTJiUXBUQ1ZjWlBiNWxxWkszSS1LQjZtZm9uTmg1SllTbHNlcGx0dmFqbTRMWmdzOWxZU0xmcV91NEpZbVhxVzZxcEg3T0kwSnc?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-31T11:00:00",
+   "Title": "All officials at the US Fed backed hike, minutes show",
+   "Source": "Taipei Times",
+   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hT2hVd2V0NTFmWlhSbTA1NDU0TGpicFVXNFBOZmNoMTdZX245Zk5XVnZaS0FwblBRdU1xd0oxbDhTVTNZT3VQczd6YnNqczdYZkNfcUhoZ2lOQnl6a0tuRWI1eXFkeGJteUg3WWh1Z1dlS0lZcEE?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-31T10:57:01",
+   "Title": "S&P 500 Sinks Toward Key Options Level as Expiration Approaches",
+   "Source": "Bloomberg",
+   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZTE5OEpQWWZLVjNObmdiN3JYWDBsYjNqX1l1TENSSFRLTVRZMVVGQUh3RUxCYmVOMWJUR0pCN2VzYjRlS21WdXBHN0VXamRpdWQ4Z0M3SGdhMThTYUd6OWFiWlNZNlh3ZkRTTTJiZ29qQ1doNmJTeDlITV9mQ24xdTNDbERWVVhWV3BQdGRKT0lLRHI5Ml9yWGNQQVdabGhScktNUE16b1BsWnYtVGFnaXNYdjk?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-31T10:53:50",
+   "Title": "Consumer Price Inflation Hits Three-Year High at 2.7%",
+   "Source": "조선일보",
+   "URL": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMjFMRHdZZ1I2SXp6emY3MHdkU3NwQnc2enhVeGdyWjl3dEx0ZF8tNHhWNjVJdktOQUJZRXFDbkRxY0NYRnNQODZiODVWVFhFT0ZXOXNxRHVDaWFqbng0VEZFMUp5Rzhpb3o4cWdOcTd0N0NxbjB3b3ZidXd3Mk5wdWtJakFpWHE5V1ZjSFNn?oc=5",
+   "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-31T10:50:00",
+   "Title": "Wall Street headed for weakest year since 2022 as AI jitters, rate hikes dent appetite",
+   "Source": "The Detroit News",
+   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkRocWZJOFRNeWxEV0djSG9SYThqSy1VbnpTSldpSmJkN3h0YUNoVUhDUTJiQU41TnNEZHdoc2pRMVYwN2JBY0VscnBMOTM1MXdCc1FJOTU4MEZ2bUphLWdfcGtzNm0tc2tVT050MGRsRUhuZDdKb0hvMmVabEdQV2VZbjJjeV9kd2VEbDYyNGpvX3JPZVlUT21raFR6X1Brb0JvWWZ4cGRWakFMZ0RSQXU1SQ?oc=5",
+   "Tag": "Central banks"
+  },
+  {
    "Time": "2026-12-31T10:47:00",
    "Title": "Inflation-Protected Treasuries Now Yield More Than IBM and Qualcomm Before Inflation Is Even Factored In",
    "Source": "24/7 Wall St.",
@@ -156,8 +191,29 @@
    "Time": "2026-12-31T10:45:27",
    "Title": "Wall Street sees S&P 500 rising in 2027 — but it's split on how high it can go",
    "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/article/wall-street-sees-sp-500-rising-in-2027--but-split-on-how-high-it-can-go-154527870.html?.tsrc=rss",
+   "URL": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQXZPRXU1LUdqX0s3ZE5fWUlwZ0I5SEJtVGVxLV9RRjYzcEhWZkp5VGZreXJ6My1xa0xZaWRBRXZtM0ZPTTRTZmh2WTBVbHBmb00xQ3JkclBQZTRZZlBrNU9fUUl1cVJyZjk1N1B3N05NTHdSbFZpN3VBMEFKaFlmVTRrOUFhQm1TN3hzVmJmeHNxaDRRRWF5dm9nbkRNRW5XT2FUV09DNzZvQ2N2VGFCaHY1QmltRjh6VU5ucFVEclRoR2VFMl9J?oc=5",
    "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-31T10:44:46",
+   "Title": "This Technology Stock Could Have More Upside Than Wall Street Currently Expects",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOV2JqekVVYUc4dkVKWEtET1VLR01wVkh5cnpGVVVNYm5vNTRGRzV0RnA4UU9razNWVXl0dkw3X0U1Nkt3dHdsX0RTSkVPZURhR0huaTZ3Z0czZUs4TDFEVkRnbmxlaHl6NFZDZGdUVFhFU21rVU5oaXR0cTRMVGtYeFh6YV8ybW40bS1wbGFfcFNSMTQ5TGh6VUhCQktBdUJ1MjVNbVpQNnc0aGllNE5NMGJjZGJvWkR5b01MS0d4SzZTVzN1TjJ0Wk8zeE1QWl9aN2lxQlFMS0c2Mnh1eDM3R0FleWFEd3J6TE9jcGZKdERXRE9hYmhF?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-31T10:44:00",
+   "Title": "Stock Market Awaits Earnings From MSC Industrial, Serial Acquirer Simply Good Foods",
+   "Source": "Investor's Business Daily",
+   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFlOTnRRT0JfS29zZFFtYVJOWDhNWU1wcXd0aXcwa2oxYi1waU9CVnotN3ZoTThVUWREVFk2dXgtM1VhQVpxeVJqUGhURTNpUnRMeDhsM0U4ZVZvaGVVWnJQM1A4TXNiR3E0VnU0eEN1Tk8yZWNTSjFrS3REZjhhN0pXdEZRUU1panZTMnRIQ25rTC04Q21mUFU2YXB4b29LcVJ1VVZ1SnZIT1ZGTHVhczNVbFc?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-31T10:43:26",
+   "Title": "RBI Financial Stability Report flags inflation risks: Will interest rates rise further in 2027? Expert weighs in",
+   "Source": "Livemint",
+   "URL": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOdEp4aF84d2M3MkNhRktySmFvc1NrUHlROHpxVFA5Y2VZbnZQRW5rSm11QmN0S2RzVDFFejlVOF9SSzJhVDh5WDZqZVFVeDJobzhBTTZTWWROcDNUaXBHdzJfOEFrRVlKSXR0aEtLZW0zNWlYTTNSVVNQdzBMakdFdGtFYmxPUGVCeHNWNXlKU2ZEQ2VaTVJfRnFLNzJJTlVlSkhHYncwU3FCQ2N6RDhzekRhZnFvTGJrTzZYaXdxZS13b0tTNmNycGFNLWtFTmxxS2w2VUdtc1pSZEU1OG9nc1VyTHlyUkVPekJLYUN3enFxMHlnUDFybG5wSER2OEpwMG51TnEwdVpVUdIBjwJBVV95cUxPTWtZS1huLVQ0UmNJa1RsU0F1S3dvc2lGV0ZQMEw2ckhhUTZ3a2lnQnlTdS1Lck91VEdqQmtXQW9CRGN2ZFVMUEIyY2xySmJHaWdxaUROS1hrRnk0NW10dEx4R09VR2RRcXp1QldEOWx1RWJKVTNYU2VtTHVUUHoxOW5EbFFrS1NTRTBtaVVhZVd6eEJ1bHR5cnlwYWdZSHo1TjZyWnR1aXVxSzNJa3RrZHgzM210eGRhMC1IUzNid083VEdhV0gxa3dKSlVXRnpScUVmREJaRlF4RTY5NXlFNElIeVI3RlpLMHVYd09RdHJhRmhzS2ZFY2JYVHM1V1lvQjRDNWcySE90X3pyUEdR?oc=5",
+   "Tag": "Economy"
   },
   {
    "Time": "2026-12-31T10:40:37",
@@ -174,6 +230,13 @@
    "Tag": "Economy"
   },
   {
+   "Time": "2026-12-31T10:35:40",
+   "Title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
+   "Source": "Bloomberg",
+   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5",
+   "Tag": "Economy"
+  },
+  {
    "Time": "2026-12-31T10:34:45",
    "Title": "S&P/TSX Composite Index Flat in Choppy Mid-Morning Trade As Base Metal Shares Surge",
    "Source": "Yahoo Finance",
@@ -185,13 +248,6 @@
    "Title": "Stock Market Oil Prices Treasury Yields | December 31 Barron’s Daily",
    "Source": "Barron's",
    "URL": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWHpSOGpVeThqSVRMTWpCd29VNHo4Y2pyYkw4MFR6djFCbElaUDdhaFpTclYzLVprX2hYX2RkNmsxWFZKbE9GaUl4SVZlSHlsa2F5NFRIdmxxLTBsQjVzWW1DZVg1M0ZUMS1TMGJNQ1RXd3Z6cWdldkJRQWdNM2ZFTw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T10:33:00",
-   "Title": "This Technology Stock Could Have More Upside Than Wall Street Currently Expects",
-   "Source": "24/7 Wall St.",
-   "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTjA3ZHpaMEhDYUxkS0YtSGlwMmhPVjZFVWhCTzVGX3pUVlJUS2dwbUVLZTVqeVdYTlZNYUtQZVlhQ09IRmlITm9YZE9GcENJM2FWUXR2U3JtN0l1QXMwMThWLUViR1ZsT0FyVlBIOU15d2hZWVRHVE01bEI0aHRwaTFqbjVLd3ZhLTd6Y3N5clI2T2h6LTBWbkJRdkpEUVlOZUxsSHllY3A1aDNfb1hqeEVSemJmZmFHVEMwMTJjdVo?oc=5",
    "Tag": "Markets"
   },
   {
@@ -211,8 +267,8 @@
   {
    "Time": "2026-12-31T10:20:03",
    "Title": "Wall Street slides on New Year's Eve as oil and copper climb",
-   "Source": "TradingView",
-   "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSTd4dFdTenp4WEpIeHIyYWVDcnVEN1BWa3l2Q1BiZTJUemYwQjhyb1VrbVBub3dlLWU0eDlNVjl1a1VJYW56aElXMEZmbm9ubFl4N3dRNjM3RGhOSlpMb24zVEhmMmotOFA3NGpjQ0JYOFg2NVB1YldwbjhveHhwY3pUbXREOVhDcFJXYUJ0YXRmaHZBZ3BpTXlkM3FMUWN2aU5lZmF2QmZkQWlfR3paYzAtVW5VTEhiS2J0dURuUzE?oc=5",
+   "Source": "Seeking Alpha",
+   "URL": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZWRSTUhzLWJFSENtcUo4UWRJaUtjSnhrZENZY3pkS0owYU5nWGp2d1lqRnFEMXM1VlhWWE5NTHk0QWh4WlhLd2lHQWVMOFlUWnJoclZHanZzVjRacC0zVmh4UXZUUEdCd3VjZnZyTFBtZW1oWkFXWnJQdU9wOVdnYUFGRGo0Tlp1c3VrZFgxM2FvclFYRFNKRmtfdzhHQQ?oc=5",
    "Tag": "Markets"
   },
   {
@@ -221,6 +277,13 @@
    "Source": "Fox News",
    "URL": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12MlRmYkgwUGZzNGlRVkxsdjJsTHdDRFNlNEVBVE55TU41S0I5QVVlM2xvZ3M3QlRDRVkxa1RhdDFyMUpRVUgzRFhBOUkxamVneE5RTnln?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-31T10:18:00",
+   "Title": "Faruqi & Faruqi, LLP Urges lululemon athletica inc. (NASDAQ: LULU) Investors to Seek Counsel Before the January 4, 2027 Lead Plaintiff Deadline in the Securities Class Action",
+   "Source": "Morningstar",
+   "URL": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPRXctcjY1RFkxNElPS1hfV1FUalZqdFpUb2tRb080d1IyWEpaN1BkejZhUzRnV3V6djZhcEVEbjBRS004YTByam5BeUpseFMwREswTkd2aW9JeXdYYmdoTV9GTjFtbkFqY3hYYlZfeXVONEdtclpYaktPcHh6LTRrT0hZekxfVzh2eDBKYXpYLTJhUXBweE43NHlDSGxHX2RUam5WNjJQOUpZcG1zNThacmZaWFA2eUdGdHJZLWpFczVCelFsNXJUeXRrckxkZVJYQkYyaDlkLTN2ODZCV3V2QzJTOUxoejd1dHBPcWN6SV91OTZmcktPYlk2WndxOG9BYkx3MjJxU3pQSnRvSkZiMHB5b0xhZjNHYzZ5SmFUZkZ6QzBLVUZJQ0Z0b0FlajUtVExEd1JJX0dfN0tzWHZzUUxxc3RaNGpEQjlz?oc=5",
+   "Tag": "Markets"
   },
   {
    "Time": "2026-12-31T10:17:40",
@@ -290,69 +353,6 @@
    "Title": "Trump Drives Markets With Oil and Copper Jump",
    "Source": "WSJ",
    "URL": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T09:51:05",
-   "Title": "Iran housing inflation reaches 35.5% year-on-year in December",
-   "Source": "نورنیوز",
-   "URL": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeGVqS2ZVM0tJYklHRzRUQWQyY1VFVkJiaXJfdlFXbXZYOGg2MHIxWjdHanJyQUF5dWZ5WDZyTElCMkpEZzlldzFUb1B5U3hza2dEd3JSUnVHYV9SN3FYVnQyOTV1bnUyM1ZDeWxpYm9YYnlZZ1VIa3lxYUdySW1CeHNRTDdKemlDd2xYbHF4dHJXaXcxNlpWaDZ3UQ?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-31T09:45:41",
-   "Title": "Week Ahead for FX, Bonds: U.S. Jobs Data in Focus in First Trading Week of 2027",
-   "Source": "WSJ",
-   "URL": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcExMcFNZVW0zb3dWTlZyMEY4NkpsaFRXUmFKWUJNcHRNVk8zWHU0clNDdmRtYkd3dHhWbV9zN3ltd2FOYTBVWUc4RW5ZX0tWMF9od1lSZ0w1MmxzaGVjTHBvXzh0Y2dtZTFfY1ZQQThFdHNyRXc1SkdmcGFmUVJKQS1CTGpHS3ZBSFA0WU1BLWZSeS1ZZ0M5d3NteTNTR2UtQ1dBUV9VekxUODlZaTYxYUVMWWJrOXhnSUZpVE1uZElyRmU0Ulg1Nw?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-31T09:41:24",
-   "Title": "India's post-Covid GDP growth revised to 11.9pc in FY22",
-   "Source": "The Federal",
-   "URL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWU9zeUdWc2ZGTGtENnNkRndmUGxPUllwUWNjVV9CVVRjeThtWFpUUVV0Y3N0eG1TclJiUWdxbzh5aTd0RkVhcWk0SW4taC1UdXhsSTVUYm85UlJCT3Q1ZTk3ZXdtbmFtOG41bC1tS3docGFxQVgteXh2SUlWQzVja1NiXzBVdVZEWHFrTVNlbkhfRnpiU3FMYndWTWVsbjlXRmdJ?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-31T09:41:13",
-   "Title": "Thursday’s Biggest Dividend Stock Calls From Wall Street: NRG, Truist, PNC and More",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObE1ONTdKTFQwTlRTUF9EczBWc3RSdGJiLXQwMlpXSXViOHJsWnB2S1NTMUtRTzQtMlZQTlVPUFIwLWxpbHJhM3kxMXlOZ1hrY08zSXdrczhlbnNYejhPQlh4Q0dkNHVhd0dlOWo1VmVXckZ2NlFqQTROYldNc3h3RWNYUEhYb0t0VUhKYzNkZEt4ZVM3cXVnUGc5U2tLTVlhQzJoY1ZTVm0zS2dhalZyZjBDMU1xTm5HRy1mb2M1VGl4ekUzMjZJV21SQ1AxNk1wcEpGOEdhaTUzS1Q3dTlHMk5QNV94S1ZlTWZKVGt6N1J0UTdtekE?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T09:41:01",
-   "Title": "4 S&P 500 Industrial Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbzhJMkdwQjRxamQweUZseWVoZ1hLUDEwNjlYUUFRQjM1LU9NM3ZCMzlZblJDanhrZkszUVJvRS0yU1Q5Z29ERDdjcklnN01aVVBtQXI1SlpUblZSbUJEdnpETDhKSWlpVHludVVHMHhrSU4weERYQzluQlltckRCem5LTllYdGNaNUszTzJnX3l6bWo3SktYMUo2N1B5d1Q0M3NOWXVtWFl2M2N6TXFwUlEzR285Y3VSMl9ZWHczRTVRaklUWHQ5V3RGeV9rcWhYdEZtRmlVajMxM093YU1RSVpNQXVKYjF1UjBJYVR2aDFwWGpOeXJSaC13?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T09:40:34",
-   "Title": "Federal Reserve Minutes Signal More Rate Hikes as Inflation Progress Stalls",
-   "Source": "the deep dive",
-   "URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOalhnNWwzN3RxSkotdFFlX3Zpb0dGZ25MQ0dpa2tNLXJtdHJpcGZUQWk4R0UyLTVOSHRDdm10cV82aTJrTlR1WUlCMmJhN1ZpZ2lBMDNITXRKQ0VTbXNNUVo3YnF0NGRTdkN1WEt4NkFaWkhIWHRRY0hSbG1pTncyR1NFRndNVURKWkRxMWZYMU1HNV96OUhTdm92dGFSck9C?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-31T09:34:07",
-   "Title": "TSX opens higher on final trading day of 2026, led by miners and energy",
-   "Source": "marketscreener.com",
-   "URL": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTmdwcnB4Qi1fdHNIOHdwbVNtZV9rc2dXc2FlR0s1c0REZ2NQLXdBY3ZiWTdEQ1BTV2JVdHZ0NlVBQXd0ejQ5UnE0Z0UwRWw1Y0YzWXE5SUIxYy05RzFxLXRJWjVzd3dtSEk5ajJqZTFnZ0FoWnl4RTFDTWw2dTlJYnpMSlA2V3dUR2VZNVd0Z1U2WVFDU0VicVg4RHlyNnk3czRPTWM5dmZZSTVodXZ6S3BvdWJjRkJpT0JNUTZZaS0?oc=5",
-   "Tag": "TSX"
-  },
-  {
-   "Time": "2026-12-31T09:33:52",
-   "Title": "FTSE 100 beats Wall Street as Nvidia scandal roils tech sector",
-   "Source": "Yahoo Finance",
-   "URL": "https://uk.finance.yahoo.com/news/ftse-100-beats-wall-street-143352592.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T09:33:51",
-   "Title": "Stock market declines as Wall Street heads into year-end (SP500)",
-   "Source": "Seeking Alpha",
-   "URL": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVl9lVVdvZk12UV94bVhPNGhIMjk4eW1LRmVFdlRUOVBZaU5wNHJjdFlLaVFBVldibEVUSHo5RFVhSE5CbGppTkxXM3I1UGE3SzRvbGhsN3BpRmdIVk9oaDllamljLVQ1VlJUOTJMY1NndWlienJXWEdwQXYxLWlraTloQnZXaXN0?oc=5",
    "Tag": "Markets"
   }
  ],
