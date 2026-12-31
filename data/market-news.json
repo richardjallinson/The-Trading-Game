@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-30T20:08:52",
+ "updated": "2026-12-30T20:23:22",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7383.75,
-   "Change %": -0.96,
-   "As of (ET)": "2026-12-30T19:04:55"
+   "Price": 7386.5,
+   "Change %": -0.92,
+   "As of (ET)": "2026-12-30T20:04:55"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27793.75,
-   "Change %": -0.81,
-   "As of (ET)": "2026-12-30T19:04:59"
+   "Price": 27825.5,
+   "Change %": -0.7,
+   "As of (ET)": "2026-12-30T20:04:52"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 50280.0,
-   "Change %": -1.05,
-   "As of (ET)": "2026-12-30T19:04:22"
+   "Price": 50252.0,
+   "Change %": -1.1,
+   "As of (ET)": "2026-12-30T20:04:43"
   },
   {
    "Name": "S&P/TSX Composite",
@@ -48,7 +48,7 @@
    "Symbol": "CADUSD=X",
    "Price": 0.6934,
    "Change %": -0.01,
-   "As of (ET)": "2026-12-30T20:08:52"
+   "As of (ET)": "2026-12-30T20:23:25"
   },
   {
    "Name": "Nikkei 225",
@@ -165,18 +165,32 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-30T20:11:42",
+   "Title": "U.S. stock futures steady after Wall Street’s third straight decline",
+   "Source": "Yahoo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMHdZSk9maUhETC1rSjh2cC14dUk4RHgxckltUFlVV05OMEs4dUMwTTFFSEl4bTdSSXhLMzhlTS1WT1VYYXcxODJvX2lPb29QVkpLOExoNkZvZGxLU3Y0dVBsRjU2SG10SU1jTmJOUlhXZWJaTl9jVUdKbHIzQUxWMjREdVdLaV9qby1rRi1XTVRpZldWNE5n?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-30T20:07:44",
+   "Title": "Dow Jones and S&P 500: Tech Selling Deepens Ahead of Fed Minutes",
+   "Source": "FXEmpire",
+   "URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0s2Q1ZHMmFRVmNaZGdEMld4QnhMUElSZ0pDT0xSZ1lhMlZlTzFRbFVpOE5vN2VuSm5PbWFabmE1dnU4dGxMb1N3andZNTJWZU1ycnd1WkM0SVBCOVNPMjBQd0p6azRQRTFXZ0xycC0zNkNHX2haOHBXZGFBUGladXdKSVNtbF9HaGZ1bWhpakJvMXhrLWdqQUoxdUREbTIyZlNabDUtRklvd2xRWW1EY2QxQQ?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-30T20:07:06",
+   "Title": "If a Stock Market Crash Does Hit in 2027, History Says How This Kind of Year Tends to Finish",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPWGNBeHNCOC11eC1oTUtjSEpTYXNpbG9qVmhoekpfZnIxcExwZ0czLUJpcUlLczh1R2JXaGplZG93UV8ybGFIamdWS0FNUzZWN0duZGtSVEJtR1dKbHl6dUs4VVlOVzRjMkM2U2Z3UXZySU13eDNIdnBXWnhyVmdlRXFsX2l6UmQxcXB1Ul95MEU3ZG9VNkhsSzcwOGdvZWV5VkV5b1BLU1N0TnVYak9Tdjk4SGdxOGwweE9VTU1MUlVseXR5MDdWaHlnVXdIeDcwdjhXSFFnb2U5bjhUMzBCTHVpek1LMjBLcXNwMWx3bzFmZUVFOUszd2xQdjA0dUJyS290VDVpbFVrZw?oc=5",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-30T19:55:13",
    "Title": "Bank of Korea Forecasts January Inflation Around 3%",
    "Source": "조선일보",
    "URL": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVmxHdTFTNmF5SVctZHNmS0JOTVJXLUswQV96dkhnd2tlWUN4TDNsWGxyc1JsdlBGSzZTNy1wdlFjUDVuQVdQZEpvWnRCWHRZSFRsSk5NYWd5V3E4MGVWdVpqZkVnZGZiY1lNaGk4bUtsZjVyZWRiM3dsX1B4ZXdNTnFqN1lSeDV5QlBVNFl3?oc=5",
    "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-30T19:41:00",
-   "Title": "If a Stock Market Crash Does Hit in 2027, History Says How This Kind of Year Tends to Finish",
-   "Source": "The Motley Fool",
-   "URL": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb0tSVjFvX2E4UmVpVkNjLXdOZENnV2k3TWdtajUwS3JwZG8xRDJBR2VxY3NpbzNkTkljX0FJX3ZkV1ZYVHFEcWxlQzRrSjlZcE5ELU1qcFR0MGZtdVl0VXF3MEpqbnVDYV90cm5UNzNkTEp3RUJOajJ4aWVZY0pzN3FJT2loemFYYThzSi1hNFlndGtKemR4NGpSMjZ2T0NQYzlZaFh6ZVo2SGhYOVpURXU1M3FKc3A1eWRyRGU4bGdIbzVhSEJoMTZUSXBuMzA?oc=5",
-   "Tag": "Markets"
   },
   {
    "Time": "2026-12-30T19:37:05",
@@ -186,11 +200,11 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-30T19:36:13",
-   "Title": "U.S. stock futures steady after Wall Street’s third straight decline",
-   "Source": "Investing.com",
-   "URL": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbWkzNWkwa2RCNEF1Z29JOUoyRDdSZkJjVG50YkNPZlJTYi1TRE9YenBBUV9YVldvT296OWJQM3pXYXJRYldDX0Q5OHNSZFhOSWwyMUJaVGxwa0VYQXI0MU5peFRObHM0UGphV3Zyc0Fub3l1UXdxUnJuU2JubXl1SUY1WG1YdlB1ay1yVUh6WGFENEQtbEZVbjVBTUlOWi1Ta0Y4S05GM0FLeEhGZ1UtbjYzd0tCaGdoYUpkd0xGMA?oc=5",
-   "Tag": "Markets"
+   "Time": "2026-12-30T19:30:34",
+   "Title": "Fed officials said progress on taming inflation had ‘stalled’",
+   "Source": "The Boston Globe",
+   "URL": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUTloX0Z5b2tteXN6V2dJZ1N0OVFaVEhmZjV5VllWODVUbzctaGY0NkxzRzlZZWZDLXRCdlBoRXhWWWxWVjdGNF9vUTlQdlA4UVdxZEoxZk5wZjVtbWxsNE8wbGpCOUkxeDJCRllLWVZUei03T2FhUUdqSFFlQXVNdWRHYnVqTjZaanU5QUMxOW5iaVE?oc=5",
+   "Tag": "Central banks"
   },
   {
    "Time": "2026-12-30T19:24:00",
@@ -232,6 +246,13 @@
    "Title": "Why Cisco Stock Bumped Higher Today",
    "Source": "Nasdaq",
    "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44dUtqaUVuTGwyOEZ2dmd1ak41V2tYRFlSbUZpaW9RZzljN0dnMUZHWUtobWh4WGxvUEEwMmd3dm9TQUU4RXFxaWdyUy1WbGFJWHZRVzlDaGsyejdsQ3kzNG93RWF5WHlvYU9GTWlrWnZKbXFoTnc?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-30T19:04:00",
+   "Title": "Singapore Stock Market May Extend Wednesday's Losses",
+   "Source": "Nasdaq",
+   "URL": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbFFMZXdaQWxtSzBaLS1YYlZvLUg0bFVRSVJrVWJkMUg4SlQ1amVQd3Bab0Z6MExBTFg0eUNUVEg0YlZ6aF9Xbm11LWJFTlBtNWZ6SEJuZHJGVC1zQ1FFOFR1aEw5QU1ZdTRncTg0YnQxYXF5ZW9BNVEwSFV4TkhCck9Vc29uT19mWHJlbEdB?oc=5",
    "Tag": "Markets"
   },
   {
@@ -352,27 +373,6 @@
    "Source": "RealMoney Pro",
    "URL": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZTFlMEFLUy1INHNYNjVkTmRqMzVwbkpMMHRRQmxLYXZKT1EwbHljSWFZRTRod25OOExiQi01Snl2SnRTQXl5Szc0UzFOODl2YU9iU201MlpIMndZRWdUdkgzOHBYZndHTjNCT05ia21EWWU1Z2FsMkFkSW9OTlVRN0l4enpvZkt3ZUREcjVMUFlOaVUyQndzV0lKZy1NNEJiUldHeEFtenNRTHhWN0NUNDRBUDAwQzZjVUhJaE9Bb0Y3M2dfUTZGbGxxY3J4akIwTHZpODhWajZObUxDNEpwNVhn?oc=5",
    "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-30T18:09:14",
-   "Title": "South Korea Inflation Speeds Up, Testing Bank of Korea After Three Rate Hikes",
-   "Source": "TradingView",
-   "URL": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVExsMzQ2dlRqcVpQbWxBOHo3Y0dBN1YzbnI5YjZueEt5NmhEVGpGa3BDU1BzeHkzQ2NDbzBMc0FBZ0VDRlVYakdXVVRncS1yN1RvUGtDUWM3TjE4cjR2ejdYTi1jOGJXYUJRbWVVVkhOTDBHSXVDRUwyOWhxa3VmbXNOanVQTmlOZC1yejQ1OVFwaFhac0k0ZjFDcXRJX2FJZFJLVzN5UEU0X2tHenktSlM0RkpHemNkM3Jtbl9yV3NkSU9jZnppNVpQRDQ3eHdCWEFHM2NR?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T18:08:58",
-   "Title": "The Fed Hiked Rates Again, and History Says Stocks Often Wobble. Here's What the Smartest Investors Are Doing Right Now.",
-   "Source": "The Globe and Mail",
-   "URL": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPeUZzNjhTaVRvRGRhdTFwekp4VEFoM2Z6WmwySG5xUGdFZmo2NzdhbGhGck5oSjNwOVd3aUxZamRCSHdqdUhQUXZFNGU1TjBRS0RQN0MyMTJkVjZKZW1qN3JHT2htVmx1QlBROGl5WEFLV3RLcDZfTlFkOXl2OU01dEFabGU3M3VBT09lcTdCY25PN3JvQWE5MzRqdzZnWTdTQ2RrTEx6ZkxLdTRVQzNiUlVRSTJLc3FBNGdVUm5LamFrc21vcE1zbC1VTlBHRXhVbEhpejZsNUVGTGM1Tk1DLVg4MVlLM2RQbU9IclJLdGlPMFhEdHJVSkpCS3RkMVRLWEFxdEdCR1E3ZnlLT0RSZi1xX1FyTno5TzNiOXhXcjhjRGdZX0Y4UGN0d2Q?oc=5",
-   "Tag": "Central banks"
-  },
-  {
-   "Time": "2026-12-30T18:00:05",
-   "Title": "Fed officials said progress on taming inflation had ‘stalled’",
-   "Source": "The Seattle Times",
-   "URL": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdllPX3NIdTFGeWIxNWNEY04xRXgxdG1ZZURHd1AxazgtM1hzeXRtRnZNbEk4Q2YtRThPdTRxSGUwZnNOeDJGOTIzV2I2MXVuM3JTRGkzYjI3UkxSMVNfTEduMGN6NW12WE1uamNEWmZILUozYVE5RzdOX0tqVXZTLUQtaW9UOEdiTTZ1RkhSeDZXSUtwckRpNWI0UkcwQnc?oc=5",
-   "Tag": "Central banks"
   }
  ],
  "sources": [

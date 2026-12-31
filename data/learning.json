@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:59:45",
+ "updated": "2026-12-30T20:23:28",
  "date": "2026-12-30",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
@@ -5270,7 +5270,7 @@
    "Symbol": "ZEB",
    "Oil": {
     "Beta": -0.13,
-    "Corr": -0.29
+    "Corr": -0.3
    },
    "US 10-yr yield": {
     "Beta": 0.33,
@@ -5281,7 +5281,7 @@
     "Corr": 0.69
    },
    "Canadian dollar": {
-    "Beta": 1.47,
+    "Beta": 1.46,
     "Corr": 0.33
    }
   },
@@ -5290,7 +5290,7 @@
    "Symbol": "XFN",
    "Oil": {
     "Beta": -0.14,
-    "Corr": -0.32
+    "Corr": -0.33
    },
    "US 10-yr yield": {
     "Beta": 0.27,
@@ -5310,7 +5310,7 @@
    "Symbol": "XGD",
    "Oil": {
     "Beta": -0.34,
-    "Corr": -0.3
+    "Corr": -0.31
    },
    "US 10-yr yield": {
     "Beta": 0.41,
@@ -5329,7 +5329,7 @@
    "Sector": "Materials",
    "Symbol": "XMA",
    "Oil": {
-    "Beta": -0.3,
+    "Beta": -0.31,
     "Corr": -0.3
    },
    "US 10-yr yield": {
@@ -5341,7 +5341,7 @@
     "Corr": 0.61
    },
    "Canadian dollar": {
-    "Beta": 1.9,
+    "Beta": 1.89,
     "Corr": 0.19
    }
   },
@@ -5369,7 +5369,7 @@
    "Sector": "Industrials",
    "Symbol": "ZIN",
    "Oil": {
-    "Beta": -0.14,
+    "Beta": -0.15,
     "Corr": -0.29
    },
    "US 10-yr yield": {
@@ -5390,7 +5390,7 @@
    "Symbol": "XUT",
    "Oil": {
     "Beta": -0.08,
-    "Corr": -0.35
+    "Corr": -0.36
    },
    "US 10-yr yield": {
     "Beta": -0.32,
@@ -5409,8 +5409,8 @@
    "Sector": "Real estate",
    "Symbol": "XRE",
    "Oil": {
-    "Beta": -0.05,
-    "Corr": -0.16
+    "Beta": -0.06,
+    "Corr": -0.18
    },
    "US 10-yr yield": {
     "Beta": -0.61,
@@ -5429,7 +5429,7 @@
    "Sector": "Consumer staples",
    "Symbol": "XST",
    "Oil": {
-    "Beta": -0.04,
+    "Beta": -0.05,
     "Corr": -0.12
    },
    "US 10-yr yield": {
@@ -5449,7 +5449,7 @@
    "Sector": "TSX index",
    "Symbol": "^GSPTSE",
    "Oil": {
-    "Beta": -0.09,
+    "Beta": -0.1,
     "Corr": -0.24
    },
    "US 10-yr yield": {
