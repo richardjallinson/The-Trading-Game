@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-31T14:06:04",
+ "updated": "2026-12-31T14:21:13",
  "prices": [
   {
    "Name": "S&P 500 futures",
    "Symbol": "ES=F",
-   "Price": 7285.0,
-   "Change %": -1.44,
-   "As of (ET)": "2026-12-31T13:04:59"
+   "Price": 7295.5,
+   "Change %": -1.3,
+   "As of (ET)": "2026-12-31T14:04:59"
   },
   {
    "Name": "Nasdaq 100 futures",
    "Symbol": "NQ=F",
-   "Price": 27329.75,
-   "Change %": -1.76,
-   "As of (ET)": "2026-12-31T13:04:59"
+   "Price": 27384.25,
+   "Change %": -1.56,
+   "As of (ET)": "2026-12-31T14:04:59"
   },
   {
    "Name": "Dow futures",
    "Symbol": "YM=F",
-   "Price": 49623.0,
-   "Change %": -1.38,
-   "As of (ET)": "2026-12-31T13:04:50"
+   "Price": 49699.0,
+   "Change %": -1.22,
+   "As of (ET)": "2026-12-31T14:04:55"
   },
   {
    "Name": "S&P/TSX Composite",
    "Symbol": "^GSPTSE",
-   "Price": 35152.64,
-   "Change %": -0.47,
-   "As of (ET)": "2026-12-31T14:06:01"
+   "Price": 35162.27,
+   "Change %": -0.44,
+   "As of (ET)": "2026-12-31T14:21:01"
   },
   {
    "Name": "VIX (fear index)",
    "Symbol": "^VIX",
-   "Price": 18.7,
-   "Change %": 11.18,
-   "As of (ET)": "2026-12-31T13:51:01"
+   "Price": 18.54,
+   "Change %": 10.23,
+   "As of (ET)": "2026-12-31T14:06:01"
   },
   {
    "Name": "U.S. 10-year yield",
    "Symbol": "^TNX",
-   "Price": 5.2,
-   "Change %": 2.93,
-   "As of (ET)": "2026-12-31T13:51:04"
+   "Price": 5.21,
+   "Change %": 3.01,
+   "As of (ET)": "2026-12-31T14:06:14"
   },
   {
    "Name": "Canadian dollar (US$)",
    "Symbol": "CADUSD=X",
    "Price": 0.6918,
    "Change %": -0.25,
-   "As of (ET)": "2026-12-31T14:06:04"
+   "As of (ET)": "2026-12-31T14:21:13"
   },
   {
    "Name": "Nikkei 225",
@@ -146,11 +146,39 @@
  ],
  "headlines": [
   {
+   "Time": "2026-12-31T14:09:36",
+   "Title": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs",
+   "Source": "Yahoo Finance",
+   "URL": "https://finance.yahoo.com/markets/article/datadog-stock-hit-after-a-reported-breach-as-hackers-come-for-the-cybersecurity-watchdogs-190936936.html?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-31T14:03:14",
+   "Title": "Traders expect three Fed rate hikes by June as oil surge adds to inflation risks",
+   "Source": "PrimeXBT",
+   "URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb2hNbHZGcEhQRzhPU0NZd2huTWY3cDlmdENKWGFCdlhweGh1SzlSMUZEaTlRb2ZjMW1tdW4xX0FnaVE4dTZfZnRYNlE0UmR6WHE1RkhZWjItYWEydTNrRHAwWm56UkVkTmJHc2prR2Z1TDdXeHUyXzBYTWFab3czS3hna0dwZUlPRmpjTUxLMWZBM3Q2Z1VyTTdTREMweVlUOXVJS3RUV0ZQdw?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-31T14:02:05",
+   "Title": "Big Tech’s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together",
+   "Source": "Yahoo Finance",
+   "URL": "https://247wallst.com/investing/2026/12/31/big-techs-1-2-trillion-spending-bill-for-2027-beats-the-rest-of-the-sp-500-put-together/?.tsrc=rss",
+   "Tag": "Markets"
+  },
+  {
    "Time": "2026-12-31T13:59:17",
    "Title": "Markets dip, oil prices soar and U.S. Treasury yields rise to close out a turbulent 2026",
    "Source": "BNN Bloomberg",
    "URL": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeVJnVkRIZ2p3NDhweGlOejhiZzlicDN1ZEJLcU10RzhtMElGMWkwZTZHSXQ3SDNxNlVPaWQ0aXZBb2gtWHNOOEtqMktHcS1zQkZjZE9xazg2cVVKRGhOMld1QnRkdmotUVBIQThuUVVCRl8ya3l0MEFMQUxKMkpFZ19ydV9PaFkzU2VFLTc2X1RtUm5kTGJUdXFTWU95ekRGbFFFS2JrVlhjTEVZS2EwVEZDS05oVnEwZXVWYlhhSWlENExoSEp4RlZQZEV6Y0E?oc=5",
    "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-31T13:58:29",
+   "Title": "CT unemployment system shutdown continues as ‘file by phone’ is used",
+   "Source": "Westfair Communications",
+   "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUklqeGM5R2x4R0EzLWdzWk1jQWxxN0NvTkRCUlJSUV8tSnE1TFc0NVVaRHRCSTNFUTE4ZVhlbDFoa1BONmxzSEhOUzlYTE1YZk8zTG1hSld3SE5pejc2YzhPTTNvY253YVRGTC1IU3VoUGJTWGlnc2RqSmhmaTduNEN1bHppSE9Gb25PYVdFQW9KYjNLb0lkd3FXMlZKMHRUWFJ3ODNKZmZWVzQ?oc=5",
+   "Tag": "Economy"
   },
   {
    "Time": "2026-12-31T13:55:37",
@@ -164,6 +192,34 @@
    "Title": "Bank Of Montreal (BMO): Notes pay up to 35% on S&P 500 futures index, due 2030",
    "Source": "Quantisnow",
    "URL": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbDJSd3ozcVpGWDVzVmRvVm9VZHFsQVhHemN6WmVaeURxLWluVHlUNUo5TDFvVnpiNlJlME1wRl9BS244MnZVeVNKaXUxZVY5SFNLbFBQcFJvdnB2UjhnbXZvdy1BZzV2TmdiQjdDelo0SDJlUVRIZjVxOXNLRGhBaHZZLWpEcW9k?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-31T13:55:34",
+   "Title": "Bank Of Montreal (BMO): Structured note offers 130% upside on S&P 500 futures index",
+   "Source": "Quantisnow",
+   "URL": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMHdvWjQwVHhET0xUS3ZsZ2RwLWpmeTB6Wm5UZ2t2SHJva1pUMmgxNm8tMUpWd3BrRnB5LXhadDNCLUZZUXVlZEpCc1hhOV9ncW9kckVEdDBIdXBTWWx0T3dyU1dCMGpPdVhxbGc4NGJudkM1d2YwMlpUSUtLU3l3VENjY3BBRE53?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-31T13:55:34",
+   "Title": "Fed officials signal support for future interest rate hikes to curb inflation",
+   "Source": "cbs19.tv",
+   "URL": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWlJoM3pHcElEamJVUVh0RGtnQjNSTWRsdVJPT2dwMmxYTTlPdTZOUTVZNHlOUmtOa1NvSlV4LVVnWGdpcms3c3J2UExqR2pGUjl5cVdTOGsxUUFfSTF1ME1SRGE0d0tmUUg1ckZQT18zYWc0NTNfZF9zdGZoVWRBS2dwTU4tWWdUaEpoS1o4ei1pMFVXbDJzdDFSNi0yUzAwUGpTVGR0bnlDTGh1R1ZKYzFJU3pZVDJLeGpHRlMtcEUzRDM2WUIycXBNaEZNekR1c1l0WDNwSUVJMmFOdGNPUlRneUMtMlBzQUk0Ug?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-31T13:55:00",
+   "Title": "Fed Rate Futures Price Three Hikes by June as Oil Spike Stirs Inflation Fears",
+   "Source": "BigGo Finance",
+   "URL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sS25IWVF5cEZVSFBxV0dhaXFQRld0NmtNLVEtVVBzNTZQazdKbC1iV3dNb1FZd0RqS01tbFpDd0kxTFY1U3l4UmxPNnY0N05NZGJsV1hvSmFsMUpwMWJtcUVnMmtnMEtFUkhSSERlVHZReFpmSFE?oc=5",
+   "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-31T13:54:30",
+   "Title": "Dollar Extends Rally to Reach Highest Level Since March 2025",
+   "Source": "Bloomberg.com",
+   "URL": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdVM0dS1DTTBWMEtjTlItSWtDSm5ZOEdGU0hSZ1VySXBFNlc0X1Q3RzBSVlg0aFVJQzV0VEZNS0pvMEF1Y1U0Z2EwV3Y4UzJYU3NldGdLcDZ3QUZUdGVnbHl4ZUJhZV96alZ2R2FVX3Z0eFNLRGpwcDRSRURpTV9BMnhvMkpaMnBScjJpeWthWVJxX3QzajNJT2RkelJxeGdUcjhNVmZqWThRLWF1S1V6Sg?oc=5",
    "Tag": "Markets"
   },
   {
@@ -183,8 +239,8 @@
   {
    "Time": "2026-12-31T13:45:00",
    "Title": "TSX Today: 2 Canadian Stocks I’m Watching Closely Ahead of Trump’s January 1 Tariff Deadline",
-   "Source": "The Motley Fool Canada",
-   "URL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNUFBbnE4UGVHcTZQWk9jTnZMU0drdlpVMjM0OU80UzloVFZ0alRveDRSTVRweHNQc3RYeW1xTXpnMmNvV244MkphaDFHVkxuNWgyTXZBaE9fV05XZVI4MkJwZXlyMVoyZDJDQ1dDSnltY1MxSnlnRl9QX1VHZWFhXzEzMXVCWElrbmx4cFk5LW1pSXg1dmdsdTRQbktjbnJ1b2p1TjYwQU92VjJDM2J5eUNvdDZpWVZwTWFSZW1B?oc=5",
+   "Source": "Yahoo! Finance Canada",
+   "URL": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNnAzUjdNblZsX0lwbmdUYUxEbjFoN0R3WU1Lb3ZiQkhYZXBwSGxRdHNFUkhSbVFIZVdtTzBMeFNDVFZJcUpFVEkzOTAxSDRXc3Y5NThySG9MUVNWTEFjZmVDZXVIV3dHWTZZZnhaZDdMSlB3alBORWlXNkI4R2pTRDJ3?oc=5",
    "Tag": "TSX"
   },
   {
@@ -192,6 +248,13 @@
    "Title": "Investing in the Stock Market in 2027? Make This Move First.",
    "Source": "The Globe and Mail",
    "URL": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPLWlTVUo2eTV3OEUzNmR2d1lQN3lTWkJPTU9yLTBOZU5nUWlobHhqWEx5WEVGUHdWeTFOMDJOVE4zVjVHdERlMndHY2VCRXkxeUJTWkhvRDNUYl96aVdWNU1KaEpCWmlnSXl2WEtpVV9FZU9xTllGdk4xazVkN2NPZ1p5cVIxcVdZMFJjUWtGTGF5aFhzMzNfS0RGM2JiNXNMQ0lsb0RUeVdDcmV6UFhKcFhWWmpHU01DX3B1LUlPdmctRmVyd2YyMmw1SmpHUmxHUXAxQnFJZjQ4NjA?oc=5",
+   "Tag": "Markets"
+  },
+  {
+   "Time": "2026-12-31T13:40:46",
+   "Title": "Berkshire Is Beating the S&P 500 by 23 Points Since September",
+   "Source": "The Globe and Mail",
+   "URL": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMWdXMHVoay1VVktRbG9BbTYwbDJ5TExhSmc1V0djQ3BKUTdqZ3RzM2phOWFyZ3dBdnd0QUZ4QjlHMnFHOHZqZS1sZXF1UGtCWjhUZVhHZGgwU3Y2TUpYc0ltLXlUWkpUVkhYd2tEYXo5XzdWNlhuMVRXRUFOblo4eFVLWnRyWS1qQjh6WHJRdHZxNUVoYVpySkZtbXlUY245MHhHQnBVQ0s2c2lKMUxjRzJqYUlzSWFZdlBhVEhwb0JRUGVnRzlpZC1yUFZVeVpOd0ZVeEZCYmhOemdSSDBZ?oc=5",
    "Tag": "Markets"
   },
   {
@@ -216,18 +279,18 @@
    "Tag": "Markets"
   },
   {
-   "Time": "2026-12-31T13:32:02",
-   "Title": "Berkshire Is Beating the S&P 500 by 23 Points Since September",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUjVyN2s2WVJMa2hlempXdUE4SU9BMExtWVpfVmVSczRiZGlMVzBJb0Q4WDRnQkl6X0VaczlWaDg2QUQxV2hubnd1Y2lXbUlfOHZHTHhKQWFKVzdBNHNsYXNkRnJCVzJrU2swSXpfdExka3N0eHBPN3JJNDJZVElldGZ5aHI3OFVzQU16X0tXaDhfYTJ4bnc?oc=5",
-   "Tag": "Markets"
-  },
-  {
    "Time": "2026-12-31T13:27:41",
    "Title": "Warren Buffett's \"Down Escalator\" Warning Is Back at 3.8% Inflation",
    "Source": "The Globe and Mail",
    "URL": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWjlfS2lVVEhsT2p6V0liWVRMV19UMk83UmVOeGpDdWg3OUtqbWNicFF1M1I5ZlctdjJMZkxYeWRMa3Y4WWRkWVRLV29rTjNEcmpmZkhQZFFhQ1NsYml1dWp5clN0X1kyTV8zUDF0cjRweWhzNVRTSm9LTFFlSWJDLXVZVDNGZ1dQdGpLQmJVSlNlODhUaXNyR3ZoclNFcTZ6bDJSWEZQcUQ0d1BILXA4VTFZRlJ0cHlUcFVJcVBfZDRFUzRqcl9Wcjc5Y1MzWWlwS2ZvclR6WmpoQkh6ajVhaVVvMUtIN2s?oc=5",
    "Tag": "Economy"
+  },
+  {
+   "Time": "2026-12-31T13:27:35",
+   "Title": "Traders expect three Fed rate hikes by June as inflation risks rise By Reuters",
+   "Source": "Investing.com",
+   "URL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmxkVllNZEdjWkxxTUhCcm9sME4xQXN4U1pkZ1c1OUNodGxkWXhEWGNiWF93Z3FabHdPVXZod2lGWUVDMjhiSkk3em1RSksxLXY0U1V5dk5TMS1qb3owdmYtNWx1Qkx6VEZWS3NXd2s3UWdQNzFweUZJNUVkYnNYWFVabF9CeV8xZnJkczZaT1pMQzBHTUtxNVBpRmRyVnU5cXNNOFU2V1pXOHZMcmExSTYxSFdDajY0MzFj?oc=5",
+   "Tag": "Central banks"
   },
   {
    "Time": "2026-12-31T13:27:00",
@@ -242,6 +305,13 @@
    "Source": "Reuters",
    "URL": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
    "Tag": "Central banks"
+  },
+  {
+   "Time": "2026-12-31T13:20:29",
+   "Title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
+   "Source": "Bloomberg.com",
+   "URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5",
+   "Tag": "Economy"
   },
   {
    "Time": "2026-12-31T13:19:38",
@@ -283,76 +353,6 @@
    "Title": "KDOL resumes unemployment claim filing by phone",
    "Source": "Great Bend Tribune",
    "URL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSnowVGU5YjJNVnNRSVAxMExBZlBfWU53dDVpU0FwQVhzYmlZZkR0T1dRazNTRTlkN2djMGF3NjRZWkZsM014b0piUXR5dXpOODhWWlA0NHV5d0JrLWx5VHRrNEVTVGxrVmVfaEtLOUUtaHV5c0tmeFo0cjhVQUNDYXlOV0E5ZFg5ZDBIZG1QUEtnZw?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-31T13:10:00",
-   "Title": "Takaichi's reelection bid tested by inflation, local elections, scandals",
-   "Source": "Nikkei Asia",
-   "URL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTGdQWFYzbXY4ZWJXTmZXRE1VZzNPaXJ4U1B6QnotYkdNWVFVdE84aEctMVR4Uk9aRDZ2ZVZnTjBSZjRsdXlUM0pnSlR3UjhQODhUVGdrZFJSM0d6SWtadnhkX3BvS2phMVBENGtUZHNkWUZkV3JWRzJuTDdOTXZyTE9qcFRsTExrNTdBTjhCN0VJZzFZOFc2bk9paHVIMmZJLWZjcDJR?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-31T13:02:24",
-   "Title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-   "Source": "Yahoo Finance",
-   "URL": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T12:57:00",
-   "Title": "Oil, Treasury Yields Jump on Prospect of Attack on Iran",
-   "Source": "WSJ",
-   "URL": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T12:55:02",
-   "Title": "The Stock Market Just Did Something Unprecedented at the End of 2026, and History Says It's Clear What Comes Next for Stocks in 2027",
-   "Source": "Yahoo Finance",
-   "URL": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOVJNOTNKdHd4UDA2RDhtSFZMcnNSZmxpZUJfcFYzRGRVT3A0WXJpaXdIYnU4ZUw2bXBsODNQUExFaER3ZU5hd29zNS1remFBWW4teGM0ZVRtNEU0aXczVVZaUVZqLXljdksycnBKa0k1eVdNbEFnX2t1X3FfT29UOVYyUTBUMEREYWJpR0ZqVnd2NFd3T0c3MmRnUi0?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T12:54:53",
-   "Title": "Labor Dept. Call Center Handling 4,000 Calls Per Day As Unemployment System Remains Offline Following Cyberattack",
-   "Source": "CT News Junkie",
-   "URL": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUVlWbjZ3bDh5TU5sWFBQZ3JRTEtuZEwzSjVacU12ei1zWWtrMVM1R0x5cHBlU1pMV21TTzJyYmkwMTcxZDNoYl9WNF9pU3E4VVBpZHlUbWI5anB3WXA5Nlpyd1kxSDJKOVVlSFh4cGhVbnRkUklWSHBZMk55emNad2pUSlZrNHo0UUV0ZjQwT19wTkVTY1pBa3hHUmV5SHZMUHJFY3h2Y05tOTdiLU0zRkFaUGJXMjZLdGRGdUtBWHQzd0xCYkg4Vjd4VlNCdm9aRVZkcmxtOFgwcUFNNUltR3R3?oc=5",
-   "Tag": "Economy"
-  },
-  {
-   "Time": "2026-12-31T12:49:04",
-   "Title": "Update: US Equity Indexes Fall as Oil Prices Surge on Geopolitical Concerns",
-   "Source": "Yahoo Finance",
-   "URL": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-oil-174904667.html?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T12:47:53",
-   "Title": "If You Bought $1,000 of Facebook Stock in 2016 and Never Sold, Here’s What You’d Have Today",
-   "Source": "Yahoo Finance",
-   "URL": "https://247wallst.com/investing/2026/12/31/if-you-bought-1000-of-facebook-stock-in-2016-and-never-sold-heres-what-youd-have-today/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T12:45:00",
-   "Title": "Stocks Slump on Soaring Crude Prices and Bond Yields",
-   "Source": "Nasdaq",
-   "URL": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYUhfdHIxYlRCRXZudk9PaVNsYmhpWDI1ZUVWNVhsempzV1M1TkJQYlNfalVnbWR4dVYyWE9IbXZPTm9TcFJFdzlLaEtkNFA4XzZrb0RmcE1fZGZzNEl0eHJuQ09SZFdXV2RkR2lPRG0wVnQ2QVp3c1pSRHRPZ2tNYkt2UHpJb1Nz?oc=5",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T12:39:25",
-   "Title": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
-   "Source": "Yahoo Finance",
-   "URL": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/?.tsrc=rss",
-   "Tag": "Markets"
-  },
-  {
-   "Time": "2026-12-31T12:35:24",
-   "Title": "Montezuma County unemployment hits 6%",
-   "Source": "The Journal",
-   "URL": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSnRnVnFoRHpWdTdHQ3MyR0NNSDUtakNoQWVYd0Vjc1haYnVQSnBXaG5yX0lURy1KcWVVeURnYWdtdVBQWmh4QUpiYmgtcGFEYWtlZjJody1kOTBTZFBrTjZHM05wWWp2U1E3Y0dweXYxZ2thYjlZUzhyV1NQMVh3OWdaenRsZw?oc=5",
    "Tag": "Economy"
   }
  ],
