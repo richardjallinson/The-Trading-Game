@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:23:28",
+ "updated": "2026-12-30T22:41:19",
  "date": "2026-12-30",
  "about": "Shared learning tools: same numbers for every player. Prices from Yahoo Finance (daily closes).",
  "post_mortems_and_mistakes": {
@@ -5249,8 +5249,8 @@
    "Sector": "Energy",
    "Symbol": "XEG",
    "Oil": {
-    "Beta": 0.47,
-    "Corr": 0.68
+    "Beta": 0.45,
+    "Corr": 0.66
    },
    "US 10-yr yield": {
     "Beta": 1.21,
@@ -5261,8 +5261,8 @@
     "Corr": 0.09
    },
    "Canadian dollar": {
-    "Beta": 1.06,
-    "Corr": 0.17
+    "Beta": 1.05,
+    "Corr": 0.16
    }
   },
   {
@@ -5301,7 +5301,7 @@
     "Corr": 0.74
    },
    "Canadian dollar": {
-    "Beta": 1.58,
+    "Beta": 1.57,
     "Corr": 0.37
    }
   },
@@ -5309,8 +5309,8 @@
    "Sector": "Gold miners",
    "Symbol": "XGD",
    "Oil": {
-    "Beta": -0.34,
-    "Corr": -0.31
+    "Beta": -0.35,
+    "Corr": -0.32
    },
    "US 10-yr yield": {
     "Beta": 0.41,
@@ -5321,7 +5321,7 @@
     "Corr": 0.55
    },
    "Canadian dollar": {
-    "Beta": 2.14,
+    "Beta": 2.12,
     "Corr": 0.2
    }
   },
@@ -5330,7 +5330,7 @@
    "Symbol": "XMA",
    "Oil": {
     "Beta": -0.31,
-    "Corr": -0.3
+    "Corr": -0.31
    },
    "US 10-yr yield": {
     "Beta": 0.72,
@@ -5341,7 +5341,7 @@
     "Corr": 0.61
    },
    "Canadian dollar": {
-    "Beta": 1.89,
+    "Beta": 1.88,
     "Corr": 0.19
    }
   },
@@ -5370,7 +5370,7 @@
    "Symbol": "ZIN",
    "Oil": {
     "Beta": -0.15,
-    "Corr": -0.29
+    "Corr": -0.3
    },
    "US 10-yr yield": {
     "Beta": 0.64,
@@ -5381,7 +5381,7 @@
     "Corr": 0.66
    },
    "Canadian dollar": {
-    "Beta": 0.75,
+    "Beta": 0.74,
     "Corr": 0.17
    }
   },
@@ -5389,8 +5389,8 @@
    "Sector": "Utilities",
    "Symbol": "XUT",
    "Oil": {
-    "Beta": -0.08,
-    "Corr": -0.36
+    "Beta": -0.09,
+    "Corr": -0.4
    },
    "US 10-yr yield": {
     "Beta": -0.32,
@@ -5401,7 +5401,7 @@
     "Corr": -0.03
    },
    "Canadian dollar": {
-    "Beta": -0.37,
+    "Beta": -0.38,
     "Corr": -0.16
    }
   },
@@ -5409,8 +5409,8 @@
    "Sector": "Real estate",
    "Symbol": "XRE",
    "Oil": {
-    "Beta": -0.06,
-    "Corr": -0.18
+    "Beta": -0.09,
+    "Corr": -0.28
    },
    "US 10-yr yield": {
     "Beta": -0.61,
@@ -5421,8 +5421,8 @@
     "Corr": 0.09
    },
    "Canadian dollar": {
-    "Beta": 1.04,
-    "Corr": 0.31
+    "Beta": 0.99,
+    "Corr": 0.3
    }
   },
   {
@@ -5430,7 +5430,7 @@
    "Symbol": "XST",
    "Oil": {
     "Beta": -0.05,
-    "Corr": -0.12
+    "Corr": -0.14
    },
    "US 10-yr yield": {
     "Beta": -0.82,
@@ -5441,7 +5441,7 @@
     "Corr": -0.05
    },
    "Canadian dollar": {
-    "Beta": 1.1,
+    "Beta": 1.09,
     "Corr": 0.32
    }
   },
@@ -5450,7 +5450,7 @@
    "Symbol": "^GSPTSE",
    "Oil": {
     "Beta": -0.1,
-    "Corr": -0.24
+    "Corr": -0.26
    },
    "US 10-yr yield": {
     "Beta": 0.37,
@@ -5461,7 +5461,7 @@
     "Corr": 0.8
    },
    "Canadian dollar": {
-    "Beta": 1.33,
+    "Beta": 1.32,
     "Corr": 0.36
    }
   }
