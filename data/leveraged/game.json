@@ -18,7 +18,7 @@
   "SPXD",
   "SPXU"
  ],
- "updated": "2026-12-31T15:36:15",
+ "updated": "2026-12-31T15:44:28",
  "standings": [
   {
    "Player": "Richard",
@@ -26,7 +26,7 @@
    "Return": 0.024375999999999953,
    "Cash": 5.24,
    "Shares value": 10238.52,
-   "Vs TSX": 0.031963922268001044,
+   "Vs TSX": 0.03224310772328487,
    "Note": "Human player, joined Tue Dec 15",
    "Rank": 1,
    "Today": 856.08,
@@ -41,7 +41,7 @@
    "Return": 0.022204000000000113,
    "Cash": 3.32,
    "Shares value": 10218.72,
-   "Vs TSX": 0.029791922268001203,
+   "Vs TSX": 0.03007110772328503,
    "Note": "Round 2",
    "Rank": 2,
    "Today": 101.29,
@@ -56,7 +56,7 @@
    "Return": 0.012831999999999955,
    "Cash": 7.2,
    "Shares value": 10121.12,
-   "Vs TSX": 0.020419922268001045,
+   "Vs TSX": 0.02069910772328487,
    "Note": "Round 2",
    "Rank": 3,
    "Today": 158.56,
@@ -71,7 +71,7 @@
    "Return": -0.007600000000000051,
    "Cash": 9924.0,
    "Shares value": 0.0,
-   "Vs TSX": -1.2077731998960672e-05,
+   "Vs TSX": 0.0002671077232848651,
    "Note": "Round 2",
    "Rank": 4,
    "Today": -57.95,
@@ -86,7 +86,7 @@
    "Return": -0.056076000000000015,
    "Cash": 8.86,
    "Shares value": 9430.38,
-   "Vs TSX": -0.048488077731998924,
+   "Vs TSX": -0.0482088922767151,
    "Note": "Round 2",
    "Rank": 5,
    "Today": -473.75,
@@ -100,9 +100,9 @@
   "Index": "S&P/TSX Composite",
   "Start": 35460.3,
   "Start date": "2026-12-24",
-  "Latest": 35191.23,
-  "As of (ET)": "2026-12-31T15:36:01",
-  "Return": -0.0075879222680010905,
+  "Latest": 35181.33,
+  "As of (ET)": "2026-12-31T15:44:16",
+  "Return": -0.007867107723284916,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
  "positions": [
@@ -113,7 +113,7 @@
    "Shares": 492.0,
    "Price": 20.81,
    "Value": 10238.52,
-   "Quote time": "2026-12-31T15:34:13",
+   "Quote time": "2026-12-31T15:41:59",
    "Cost": 10002.36,
    "Gain": 236.16,
    "Day high": 21.18,
@@ -127,7 +127,7 @@
    "Shares": 1047.0,
    "Price": 9.76,
    "Value": 10218.72,
-   "Quote time": "2026-12-31T15:34:02",
+   "Quote time": "2026-12-31T15:43:46",
    "Cost": 10089.89,
    "Gain": 128.83,
    "Day high": 9.87,
@@ -141,7 +141,7 @@
    "Shares": 1037.0,
    "Price": 9.76,
    "Value": 10121.12,
-   "Quote time": "2026-12-31T15:34:02",
+   "Quote time": "2026-12-31T15:43:46",
    "Cost": 10016.89,
    "Gain": 104.23,
    "Day high": 9.87,
@@ -155,7 +155,7 @@
    "Shares": 206.0,
    "Price": 20.81,
    "Value": 4286.86,
-   "Quote time": "2026-12-31T15:34:13",
+   "Quote time": "2026-12-31T15:41:59",
    "Cost": 4285.6,
    "Gain": 1.26,
    "Day high": 21.18,
@@ -169,7 +169,7 @@
    "Shares": 527.0,
    "Price": 9.76,
    "Value": 5143.52,
-   "Quote time": "2026-12-31T15:34:02",
+   "Quote time": "2026-12-31T15:43:46",
    "Cost": 5150.11,
    "Gain": -6.59,
    "Day high": 9.87,
@@ -364,7 +364,7 @@
    "Date": "2026-12-31",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
-   "Return": -0.0075879222680010905,
+   "Return": -0.007867107723284916,
    "Point": "Latest"
   },
   {
@@ -1082,7 +1082,7 @@
  ],
  "picks": [],
  "radar": {
-  "Updated": "2026-12-31T14:52:30",
+  "Updated": "2026-12-31T15:44:28",
   "Crowd": [
    {
     "Ticker": "HOU",
@@ -1236,11 +1236,10 @@
   ]
  },
  "referee": {
-  "Last run (ET)": "2026-12-31T14:52:30",
+  "Last run (ET)": "2026-12-31T15:44:28",
   "Mode": "scan",
   "Missing quotes": [],
-  "Trades added": [],
-  "Last price refresh (ET)": "2026-12-31T15:36:15"
+  "Trades added": []
  },
  "benchmark2": {
   "Index": "Hold CNDU (2x TSX 60)",
