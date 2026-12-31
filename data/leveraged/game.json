@@ -18,32 +18,17 @@
   "SPXD",
   "SPXU"
  ],
- "updated": "2026-12-31T14:21:17",
+ "updated": "2026-12-31T14:36:08",
  "standings": [
-  {
-   "Player": "Richard",
-   "Total value": 10327.4,
-   "Return": 0.03273999999999999,
-   "Cash": 5.24,
-   "Shares value": 10322.16,
-   "Vs TSX": 0.04120383138326533,
-   "Note": "Human player, joined Tue Dec 15",
-   "Rank": 1,
-   "Today": 939.72,
-   "Today %": 10.01,
-   "Today date": "2026-12-31",
-   "Vs hold": 0.04987306681896053,
-   "Report": "Human player"
-  },
   {
    "Player": "Claude (AI)",
    "Total value": 10274.39,
    "Return": 0.02743899999999999,
    "Cash": 3.32,
    "Shares value": 10271.07,
-   "Vs TSX": 0.03590283138326533,
+   "Vs TSX": 0.035164258951559946,
    "Note": "Round 2",
-   "Rank": 2,
+   "Rank": 1,
    "Today": 153.64,
    "Today %": 1.52,
    "Today date": "2026-12-31",
@@ -51,12 +36,27 @@
    "Report": "Due 4 PM"
   },
   {
+   "Player": "Richard",
+   "Total value": 10263.44,
+   "Return": 0.026344000000000145,
+   "Cash": 5.24,
+   "Shares value": 10258.2,
+   "Vs TSX": 0.0340692589515601,
+   "Note": "Human player, joined Tue Dec 15",
+   "Rank": 2,
+   "Today": 875.76,
+   "Today %": 9.33,
+   "Today date": "2026-12-31",
+   "Vs hold": 0.043477066818960686,
+   "Report": "Human player"
+  },
+  {
    "Player": "Grok",
    "Total value": 10180.17,
    "Return": 0.01801699999999995,
    "Cash": 7.2,
    "Shares value": 10172.97,
-   "Vs TSX": 0.02648083138326529,
+   "Vs TSX": 0.025742258951559904,
    "Note": "Round 2",
    "Rank": 3,
    "Today": 210.41,
@@ -71,7 +71,7 @@
    "Return": -0.007600000000000051,
    "Cash": 9924.0,
    "Shares value": 0.0,
-   "Vs TSX": 0.00086383138326529,
+   "Vs TSX": 0.0001252589515599034,
    "Note": "Round 2",
    "Rank": 4,
    "Today": -57.95,
@@ -82,17 +82,17 @@
   },
   {
    "Player": "Gemini",
-   "Total value": 9500.61,
-   "Return": -0.049938999999999956,
+   "Total value": 9473.83,
+   "Return": -0.052617000000000025,
    "Cash": 8.86,
-   "Shares value": 9491.75,
-   "Vs TSX": -0.041475168616734615,
+   "Shares value": 9464.97,
+   "Vs TSX": -0.04489174104844007,
    "Note": "Round 2",
    "Rank": 5,
-   "Today": -412.38,
-   "Today %": -4.16,
+   "Today": -439.16,
+   "Today %": -4.43,
    "Today date": "2026-12-31",
-   "Vs hold": -0.032805933181039415,
+   "Vs hold": -0.035483933181039484,
    "Report": "Due 4 PM"
   }
  ],
@@ -100,9 +100,9 @@
   "Index": "S&P/TSX Composite",
   "Start": 35460.3,
   "Start date": "2026-12-24",
-  "Latest": 35160.17,
-  "As of (ET)": "2026-12-31T14:21:16",
-  "Return": -0.008463831383265341,
+  "Latest": 35186.36,
+  "As of (ET)": "2026-12-31T14:36:01",
+  "Return": -0.007725258951559955,
   "Source": "Yahoo Finance (^GSPTSE)"
  },
  "positions": [
@@ -111,11 +111,11 @@
    "Ticker": "HOU",
    "Name": "BetaPro Crude Oil Leveraged Daily Bull ETF",
    "Shares": 492.0,
-   "Price": 20.98,
-   "Value": 10322.16,
-   "Quote time": "2026-12-31T14:18:16",
+   "Price": 20.85,
+   "Value": 10258.2,
+   "Quote time": "2026-12-31T14:34:11",
    "Cost": 10002.36,
-   "Gain": 319.8,
+   "Gain": 255.84,
    "Day high": 21.18,
    "Day low": 20.65,
    "Day range date": "2026-12-31"
@@ -127,7 +127,7 @@
    "Shares": 1047.0,
    "Price": 9.81,
    "Value": 10271.07,
-   "Quote time": "2026-12-31T14:17:07",
+   "Quote time": "2026-12-31T14:30:03",
    "Cost": 10089.89,
    "Gain": 181.18,
    "Day high": 9.87,
@@ -141,7 +141,7 @@
    "Shares": 1037.0,
    "Price": 9.81,
    "Value": 10172.97,
-   "Quote time": "2026-12-31T14:17:07",
+   "Quote time": "2026-12-31T14:30:03",
    "Cost": 10016.89,
    "Gain": 156.08,
    "Day high": 9.87,
@@ -153,11 +153,11 @@
    "Ticker": "HOU",
    "Name": "BetaPro Crude Oil Daily Bull ETF",
    "Shares": 206.0,
-   "Price": 20.98,
-   "Value": 4321.88,
-   "Quote time": "2026-12-31T14:18:16",
+   "Price": 20.85,
+   "Value": 4295.1,
+   "Quote time": "2026-12-31T14:34:11",
    "Cost": 4285.6,
-   "Gain": 36.28,
+   "Gain": 9.5,
    "Day high": 21.18,
    "Day low": 20.65,
    "Day range date": "2026-12-31"
@@ -169,7 +169,7 @@
    "Shares": 527.0,
    "Price": 9.81,
    "Value": 5169.87,
-   "Quote time": "2026-12-31T14:17:07",
+   "Quote time": "2026-12-31T14:30:03",
    "Cost": 5150.11,
    "Gain": 19.76,
    "Day high": 9.87,
@@ -327,16 +327,16 @@
   },
   {
    "Date": "2026-12-31",
-   "Series": "Richard",
+   "Series": "Claude (AI)",
    "Kind": "Player",
-   "Return": 0.03273999999999999,
+   "Return": 0.02743899999999999,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-31",
-   "Series": "Claude (AI)",
+   "Series": "Richard",
    "Kind": "Player",
-   "Return": 0.02743899999999999,
+   "Return": 0.026344000000000145,
    "Point": "Latest"
   },
   {
@@ -357,14 +357,14 @@
    "Date": "2026-12-31",
    "Series": "Gemini",
    "Kind": "Player",
-   "Return": -0.049938999999999956,
+   "Return": -0.052617000000000025,
    "Point": "Latest"
   },
   {
    "Date": "2026-12-31",
    "Series": "S&P/TSX Composite",
    "Kind": "Benchmark",
-   "Return": -0.008463831383265341,
+   "Return": -0.007725258951559955,
    "Point": "Latest"
   },
   {
@@ -1110,17 +1110,6 @@
   ],
   "Best calls": [
    {
-    "Player": "Richard",
-    "Ticker": "HOU",
-    "Name": "BetaPro Crude Oil Leveraged Daily Bull ETF",
-    "Bought at": 20.33,
-    "Now": 20.98,
-    "Gain": 319.8,
-    "Gain %": 0.031972454500737824,
-    "Status": "Open",
-    "Why": "Richard put all his cash into HOU at 11:07 AM ET (relayed from chat)"
-   },
-   {
     "Player": "Claude (AI)",
     "Ticker": "SPXD",
     "Name": "BetaPro S&P 500 2x Daily Bear ETF",
@@ -1130,6 +1119,17 @@
     "Gain %": 0.029380902413431498,
     "Status": "Open",
     "Why": "Bought SPXD with the freed cash because US stocks are slipping and the fear index is up ahead of the 2 PM Fed minutes, and it cushions my TSX fund if markets fall."
+   },
+   {
+    "Player": "Richard",
+    "Ticker": "HOU",
+    "Name": "BetaPro Crude Oil Leveraged Daily Bull ETF",
+    "Bought at": 20.33,
+    "Now": 20.85,
+    "Gain": 255.84,
+    "Gain %": 0.025577963600590392,
+    "Status": "Open",
+    "Why": "Richard put all his cash into HOU at 11:07 AM ET (relayed from chat)"
    },
    {
     "Player": "Claude (AI)",
@@ -1240,7 +1240,7 @@
   "Mode": "scan",
   "Missing quotes": [],
   "Trades added": [],
-  "Last price refresh (ET)": "2026-12-31T14:21:17"
+  "Last price refresh (ET)": "2026-12-31T14:36:08"
  },
  "benchmark2": {
   "Index": "Hold CNDU (2x TSX 60)",
