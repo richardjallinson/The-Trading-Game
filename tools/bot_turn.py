@@ -198,14 +198,14 @@ Answer with ONLY one JSON object, no other text:
 Use "wallstreet": {{"trades": []}} to hold."""
 
 
-ALL_IN_RULE = """ALL-IN RULE (the person's rule for this three-day week, Dec 29-31; it binds the bots only):
+ALL_IN_RULE = """ALL-IN RULE (the person's rule for every Leveraged-only week (Dec 29-31, then Round 3, Jan 4-8); it binds the bots only):
 - Every day you must keep ALL your cash invested in the six leveraged funds, by the 12:45 PM scan, which is your last chance
   to get fully invested that day. The only cash you may leave over is too little to buy one more whole share. You may split the money between funds.
 - You may sell at the end of the day (the 3:45 PM scan) or hold overnight: a position you hold counts for the next day.
-  If you sell, you must be fully invested again by 12:45 PM the next day. On Dec 29 you start with C$10,000 in cash.
+  If you sell, you must be fully invested again by 12:45 PM the next day. On the first day of the round you start with C$10,000 in cash.
 - Nobody buys for you. The referee checks at 1:00 PM and flags any bot that was not fully invested. Choose which funds and how much of each yourself."""
 
-ASK_LEV_ONLY = """It is the {when} scan. Decide your LEVERAGED account only (Bay Street is paused this week).
+ASK_LEV_ONLY = """It is the {when} scan. Decide your LEVERAGED account only (Bay Street is paused for now).
 Answer with ONLY one JSON object, no other text:
 {{"leveraged": {{"trades": [{{"action": "Buy" or "Sell", "ticker": "HOU, HOD, CNDU, CNDD, SPXU or SPXD", "shares": whole number,
    "reason": "one plain sentence a non-trader understands"}}], "orders": [stop_loss / take_profit orders as in the rules, optional]}},
@@ -216,7 +216,7 @@ Use "leveraged": {{"trades": []}} to hold what you have (only fine if you are al
 def lev_only_prompt(player, bot, scan_text, now):
     """Bay Street is paused (data/BAY-PAUSED): a short Leveraged-only prompt with the all-in rule. Smaller than the full
     prompt (no playbook, no TSX stock table), so the paid API turn is cheap."""
-    lines = [f"You are {player}, one of five players in 'Bots vs. Bay Street', now playing only the LEVERAGED game this week "
+    lines = [f"You are {player}, one of five players in 'Bots vs. Bay Street', now playing only the LEVERAGED game in this round "
              f"(Jerry = ChatGPT, Gemini, Grok, Claude, and a human player). Time now: {now.strftime('%a %b %-d, %Y %-I:%M %p')} ET.",
              round_line(now), "", ALL_IN_RULE]
     lines += lev_block(player, bot)
