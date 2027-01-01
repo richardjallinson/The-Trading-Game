@@ -1041,7 +1041,7 @@ def side_game_can_start(name):
     return n.date() > d or (n.date() == d and n.hour >= close_hour(d))
 
 
-ALLIN_START = "2026-12-29"      # the person's three-day all-in week (Dec 29-31): Leveraged only
+ALLIN_STARTS = ("2026-12-29", "2027-01-04")      # all-in weeks (person): Dec 29-31, then Round 3 Jan 4-8, Leveraged only
 ALLIN_CHECK_FROM = (13, 0)     # the 12:45 PM scan's trades are in by 1:00 PM ET
 ALLIN_BOTS = ("Jerry (ChatGPT)", "Gemini", "Grok", "Claude (AI)")     # the rule binds the bots, not the human player
 
@@ -1050,7 +1050,7 @@ def all_in_check(game, now):
     """Person's rule for the week of Dec 29-31 (Leveraged only): every bot keeps ALL its cash invested every day, by the
     12:45 PM scan (apart from cash too small for one more share). The referee never trades for a bot; it only records, once
     a day at 1:00 PM ET, whether each bot met it (game["allin"]), so the shortfall is visible and counted."""
-    if GAME_NAME != "leveraged" or (game.get("round") or {}).get("Start") != ALLIN_START:
+    if GAME_NAME != "leveraged" or (game.get("round") or {}).get("Start") not in ALLIN_STARTS:
         return
     d = now.date().isoformat()
     if d not in (game["round"].get("Days") or []) or (now.hour, now.minute) < ALLIN_CHECK_FROM:
