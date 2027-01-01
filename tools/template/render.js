@@ -197,9 +197,9 @@
     const marker = GAME === 'regular' ? 'data/BAY-PAUSED' : (G.file || '').replace(/\/[^/]*$/, '') + '/PAUSED';
     let note = null;
     try { const res = await fetch(marker + '?t=' + Date.now(), {cache: 'no-store'}); if (res.ok) note = ''; } catch (e) { /* no marker */ }
-    const holidayWeek = GAME !== 'leveraged' && t >= '2026-12-28' && t <= '2026-12-31';
+    const holidayWeek = GAME !== 'leveraged' && t >= '2026-12-28' && t <= '2027-01-08';
     if (note !== null || holidayWeek) {
-      const pz = el('p', 'tg-paused', (holidayWeek ? 'Paused this week' : 'Paused for now') + ': no trading here. Only the Leveraged game is in play' + (holidayWeek ? ' Dec 29 to 31.' : '.'));
+      const pz = el('p', 'tg-paused', (holidayWeek ? 'Paused this week' : 'Paused for now') + ': no trading here. Only the Leveraged game is in play' + (holidayWeek ? (t <= '2026-12-31' ? ' Dec 29 to 31.' : ' Jan 4 to 8.') : '.'));
       const lede = $('lede'); if (lede) lede.after(pz);
     }
   }
